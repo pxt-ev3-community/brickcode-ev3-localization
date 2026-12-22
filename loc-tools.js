@@ -10,6 +10,7 @@
  *   node loc-tools.js status [--strings-only|--docs-only]
  *   node loc-tools.js export [--strings-only|--docs-only]
  *   node loc-tools.js download [langs...] [--strings-only|--docs-only]
+ *   node loc-tools.js fetch-core [langs...] [--out <translationsDir>] [--refresh-core]
  *   node loc-tools.js crowdin-push [langs...] [--strings-only|--docs-only] [--skip-existing-sources]
  *   node loc-tools.js crowdin-status
  *   node loc-tools.js compile [--to-sim] [--refresh-core]
@@ -295,6 +296,7 @@ async function getUpstreamCoreTranslation(lang, filename, forceRefresh = false) 
             fs.writeFileSync(cachedFilePath, JSON.stringify(data, null, 2), 'utf8');
             return data;
         }
+        return {};
     }
 
     process.stdout.write(`  Fetching upstream core ${filename} (${lang})... `);
@@ -313,6 +315,45 @@ async function getUpstreamCoreTranslation(lang, filename, forceRefresh = false) 
 
     console.log(`[Not found]`);
     return {};
+}
+
+/**
+ * Fetches upstream MakeCode core translations (strings.json, webstrings.json, skillmap-strings.json)
+ * directly into <outTranslationsDir>/<lang>/ for pxt staticpkg --locs-src.
+ */
+async function fetchCoreTranslations(languages = [], outTranslationsDir = path.join(locRepoDir, 'translations'), forceRefresh = false) {
+    ensureDir(outTranslationsDir);
+    const transDir = path.join(locRepoDir, 'translations');
+
+    let langs = languages;
+    if (langs.length === 0) {
+        if (fs.existsSync(transDir)) {
+            langs = fs.readdirSync(transDir).filter(item => {
+                return item !== 'en' && fs.statSync(path.join(transDir, item)).isDirectory();
+            });
+        } else if (fs.existsSync(path.join(ev3Dir, 'pxtarget.json'))) {
+            langs = (getEv3TargetInfo().appTheme?.availableLocales || []).filter(l => l !== 'en');
+        }
+    }
+
+    console.log(`\n=== Fetching Upstream MakeCode Core Strings -> ${outTranslationsDir} ===`);
+    const coreFiles = ['strings.json', 'webstrings.json', 'skillmap-strings.json'];
+
+    for (const lang of langs) {
+        if (lang === 'en') continue;
+        console.log(`\n--- ${lang} ---`);
+        const langOutDir = path.join(outTranslationsDir, lang);
+        ensureDir(langOutDir);
+
+        for (const cf of coreFiles) {
+            const data = await getUpstreamCoreTranslation(lang, cf, forceRefresh);
+            if (data && Object.keys(data).length > 0) {
+                fs.writeFileSync(path.join(langOutDir, cf), JSON.stringify(sortJson(data), null, 2), 'utf8');
+            }
+        }
+    }
+
+    console.log(`\nCore strings ready in ${outTranslationsDir}`);
 }
 
 /**
@@ -728,8 +769,21 @@ async function crowdinStatus() {
 }
 
 const rawArgs = process.argv.slice(2);
-const flags = rawArgs.filter(a => a.startsWith('--'));
-const posArgs = rawArgs.filter(a => !a.startsWith('--'));
+const flags = [];
+const flagValues = {};
+const posArgs = [];
+for (let i = 0; i < rawArgs.length; i++) {
+    const a = rawArgs[i];
+    if (a === '--out' && i + 1 < rawArgs.length) {
+        flagValues['--out'] = rawArgs[++i];
+    } else if (a.startsWith('--out=')) {
+        flagValues['--out'] = a.slice('--out='.length);
+    } else if (a.startsWith('--')) {
+        flags.push(a);
+    } else {
+        posArgs.push(a);
+    }
+}
 const command = posArgs[0] || 'status';
 
 async function main() {
@@ -739,6 +793,10 @@ async function main() {
         const pxtarget = getEv3TargetInfo();
         const langs = posArgs.slice(1).length > 0 ? posArgs.slice(1) : (pxtarget.appTheme?.availableLocales || ['ru']).filter(l => l !== 'en');
         await downloadTranslations(langs, flags);
+    } else if (command === 'fetch-core') {
+        const outDir = flagValues['--out'] ? path.resolve(flagValues['--out']) : path.join(locRepoDir, 'translations');
+        const refreshCore = flags.includes('--refresh-core');
+        await fetchCoreTranslations(posArgs.slice(1), outDir, refreshCore);
     } else if (command === 'crowdin-push') {
         await crowdinPush(posArgs.slice(1), flags);
     } else if (command === 'crowdin-status') {
@@ -751,7 +809,7 @@ async function main() {
     } else if (command === 'status') {
         showStatus();
     } else {
-        console.log(`Usage: node loc-tools.js [status | export | download <langs...> | crowdin-push [langs...] | crowdin-status | compile] [--strings-only] [--docs-only] [--skip-existing-sources] [--to-sim] [--refresh-core]`);
+        console.log(`Usage: node loc-tools.js [status | export | download <langs...> | fetch-core [langs...] [--out <dir>] | crowdin-push [langs...] | crowdin-status | compile] [--strings-only] [--docs-only] [--skip-existing-sources] [--to-sim] [--refresh-core]`);
     }
 }
 

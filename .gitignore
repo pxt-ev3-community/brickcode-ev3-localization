@@ -3,3 +3,8 @@
 locales/
 node_modules/
 *.log
+
+# Upstream MakeCode core strings fetched by `node loc-tools.js fetch-core`
+translations/*/strings.json
+translations/*/webstrings.json
+translations/*/skillmap-strings.json
