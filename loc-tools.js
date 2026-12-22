@@ -21,7 +21,12 @@ const path = require('path');
 const https = require('https');
 
 const locRepoDir = __dirname;
-const ev3Dir = path.resolve(locRepoDir, '../pxt-ev3');
+const ev3Dir = [
+    process.env.EV3_DIR,
+    path.resolve(locRepoDir, '../pxt-ev3'),
+    path.resolve(locRepoDir, '..'),
+    process.cwd()
+].find(dir => dir && fs.existsSync(path.join(dir, 'pxtarget.json'))) || path.resolve(locRepoDir, '../pxt-ev3');
 const pxtDir = path.resolve(locRepoDir, '../pxt');
 const cacheDir = path.join(locRepoDir, '.cache');
 
