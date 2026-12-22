@@ -1,6 +1,6 @@
 # BrickCode EV3 Localization
 
-Localization source files, documentation/tutorials, and community translations for [BrickCode (MakeCode for LEGO® MINDSTORMS® Education EV3)](https://github.com/pxt-ev3-community/pxt-ev3).
+Localization source files, documentation/tutorials, and community translations for [BrickCode EV3 (MakeCode for LEGO® MINDSTORMS® Education EV3)](https://github.com/pxt-ev3-community/pxt-ev3).
 
 Translations are managed on Crowdin: [https://crowdin.com/project/brickcode](https://crowdin.com/project/brickcode)
 
