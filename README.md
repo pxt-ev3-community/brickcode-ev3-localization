@@ -1,6 +1,6 @@
 # BrickCode EV3 Localization
 
-Localization source files and community translations for [BrickCode (MakeCode for LEGO® MINDSTORMS® Education EV3)](https://github.com/pxt-ev3-community/pxt-ev3).
+Localization source files, documentation/tutorials, and community translations for [BrickCode (MakeCode for LEGO® MINDSTORMS® Education EV3)](https://github.com/pxt-ev3-community/pxt-ev3).
 
 Translations are managed on Crowdin: [https://crowdin.com/project/brickcode](https://crowdin.com/project/brickcode)
 
@@ -13,7 +13,9 @@ Translations are managed on Crowdin: [https://crowdin.com/project/brickcode](htt
    * **`translations/en/ev3/`** — English source files for translation (`Source` in Crowdin).
    * **`translations/<locale>/ev3/`** — Translated files per language (`de`, `fi`, `fr`, `ja`, `ru`, `zh-CN`, etc.).
 2. **Target-only translations:**
-   * Only **BrickCode / EV3 target** string files are managed in this Crowdin project (34 files, 1,712 keys: `target-strings.json`, `sim-strings.json`, and bundled library `*-strings.json` / `*-jsdoc-strings.json` files).
+   * Only **BrickCode / EV3 target** resources are managed in this Crowdin project:
+     * **34 JSON string files** (1,712 keys): `target-strings.json`, `sim-strings.json`, and bundled library `*-strings.json` / `*-jsdoc-strings.json` files.
+     * **287 Markdown files**: tutorials, projects, lessons (`docs/**/*.md`), and block API reference (`libs/*/docs/**/*.md`).
    * MakeCode core UI strings (`strings.json`, `webstrings.json`, `skillmap-strings.json`) are **not** stored here — they are fetched automatically from upstream MakeCode during compilation.
 
 ---
@@ -23,12 +25,10 @@ Translations are managed on Crowdin: [https://crowdin.com/project/brickcode](htt
 ```text
 brickcode-ev3-localization/
 ├── translations/                   # Language directories
-│   ├── en/ev3/                     # English source files (34 files)
-│   │   ├── target-strings.json     # Custom EV3 editor UI strings
-│   │   ├── sim-strings.json        # Simulator strings
-│   │   ├── base-strings.json       # Base library block labels
-│   │   ├── base-jsdoc-strings.json # Base library block tooltips / docs
-│   │   └── ...                     # Motor, sensor, screen, and storage libraries
+│   ├── en/ev3/                     # English source files
+│   │   ├── *.json                  # 34 EV3 target & library string files
+│   │   ├── docs/                   # Tutorials, lessons, and EV3 docs (.md)
+│   │   └── libs/*/docs/            # Block API reference docs (.md)
 │   │
 │   ├── de/ev3/                     # German
 │   ├── fi/ev3/                     # Finnish
@@ -51,20 +51,23 @@ brickcode-ev3-localization/
 ### GitHub Integration (Recommended)
 1. In the [BrickCode Crowdin project](https://crowdin.com/project/brickcode), connect **Integrations → GitHub** to `pxt-ev3-community/brickcode-ev3-localization` (`main` branch).
 2. [`crowdin.yml`](crowdin.yml) maps:
-   * Source files: `/translations/en/ev3/*.json` → `/ev3/%original_file_name%` on Crowdin
-   * Translations: `/translations/%locale%/ev3/%original_file_name%`
+   * JSON strings: `/translations/en/ev3/*.json` → `/ev3/%original_file_name%`
+   * Markdown docs: `/translations/en/ev3/**/*.md` → `/ev3/**/%original_file_name%`
+   * Translations: `/translations/%locale%/ev3/...`
 
 ### CLI / API Sync (`loc-tools.js`)
 
 ```powershell
-# Show target translation coverage
+# Show target translation coverage (JSON strings & Markdown docs)
 node loc-tools.js status
 
-# Re-export latest English EV3 source strings from ../pxt-ev3
+# Re-export latest English EV3 source strings & docs from ../pxt-ev3
 node loc-tools.js export
+# (optional flags: --strings-only, --docs-only)
 
 # Push sources and existing translations to Crowdin (requires CROWDIN_PERSONAL_TOKEN)
 node loc-tools.js crowdin-push
+# (optional flags: --strings-only, --docs-only, --skip-existing-sources)
 
 # Check translation progress on Crowdin
 node loc-tools.js crowdin-status

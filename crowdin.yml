@@ -9,8 +9,13 @@ base_url: "https://api.crowdin.com"
 preserve_hierarchy: true
 
 files:
-  # EV3 Target & bundled library strings (target-strings.json, sim-strings.json, *-strings.json, *-jsdoc-strings.json)
-  # Core strings (strings.json, webstrings.json) are not kept here - they are fetched automatically from upstream MakeCode.
+  # EV3 Target & bundled library string JSON files
+  # Core strings (strings.json, webstrings.json) are fetched from upstream MakeCode at build time.
   - source: /translations/en/ev3/*.json
     dest: /ev3/%original_file_name%
     translation: /translations/%locale%/ev3/%original_file_name%
+
+  # EV3 documentation, tutorials, and block reference Markdown files
+  - source: /translations/en/ev3/**/*.md
+    dest: /ev3/**/%original_file_name%
+    translation: /translations/%locale%/ev3/**/%original_file_name%
