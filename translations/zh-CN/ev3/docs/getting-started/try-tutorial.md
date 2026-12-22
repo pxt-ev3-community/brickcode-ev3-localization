@@ -6,7 +6,7 @@
 
 ![将乐符展示在 EV3 程序块上](/static/getting-started/01_EyesOn_Intro.png)
 
-很高兴可以帮助你开始体验 @boardname@。在本项目中，我们将指导你连接自己的 EV3 程序块，编制首段程序，并控制大型电机、触动传感器和颜色传感器。完成这些步骤需要 45 分钟。
+We are excited to help you get started with @boardname@. 很高兴可以帮助你开始体验 @boardname@。在本项目中，我们将指导你连接自己的 EV3 程序块，编制首段程序，并控制大型电机、触动传感器和颜色传感器。完成这些步骤需要 45 分钟。 These steps can take up to 45 minutes.
 
 ## Turn on your EV3 Brick @unplugged
 
@@ -32,6 +32,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 ## Change of mood @fullscreen
 
 将程序块屏幕 `||brick:show mood||` 模块拖进 `||brick:on button||` 模块。将情绪更改为`中性`。
+Change mood to `neutral`.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -50,6 +51,7 @@ Click the center button on the EV3 Brick in the web page. It should display the 
 ## Play some tunes @fullscreen
 
 将音乐 `||music:play sound effect||` 模块拖放在 `||brick:show mood||` 模块下方。将音效更改为 `communication hello`。
+Change sound effect to `communication hello`.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -60,7 +62,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Download to your brick @unplugged
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ### 可以运行吗？
 
@@ -74,7 +76,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ![EV3 Brick with Try in BrkProg_Save Folder in File Manager](/static/getting-started/try-in-file-manager.png)
 
-Use the Brick Buttons and navigate to the File Manager tab. Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
+Use the Brick Buttons and navigate to the File Manager tab.  Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
 
 ## Connect a Large Motor @unplugged
 
@@ -96,6 +98,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Tune your motor @fullscreen
 
+Change `large motor A` to `large motor D`.
 将`大型电机 A` 更改为 `大型电机 D`。 Click on the **(+)** sign and change to `1` rotation.
 
 ```blocks
@@ -106,7 +109,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Download @unplugged
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ### 电机旋转了吗？
 
@@ -126,7 +129,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Modify Your Program @fullscreen
 
-* 将一个 `||sensors:pause until touch 1 pressed||` 传感器模块添加在 `||motors:run large motor D||` 模块上方。
+- 将一个 `||sensors:pause until touch 1 pressed||` 传感器模块添加在 `||motors:run large motor D||` 模块上方。
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -137,7 +140,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Download @unplugged
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ### 按压触动传感器
 
@@ -170,7 +173,7 @@ Don't forget to select the color you want to detect (e.g., green)!
 
 ## Download @unplugged
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ### 将一块彩色积木放置在颜色传感器前方
 
@@ -182,7 +185,7 @@ Don't forget to select the color you want to detect (e.g., green)!
 
 ## JavaScript @fullscreen
 
-点击 **JavaScript** 选项卡，并将颜色传感器的探测颜色更改为黑色、蓝色、绿色、黄色、红色、白色或者棕色。将颜色名称的首字母大写。
+点击 **JavaScript** 选项卡，并将颜色传感器的探测颜色更改为黑色、蓝色、绿色、黄色、红色、白色或者棕色。将颜色名称的首字母大写。 Use Title Case for the color names.
 
 ```typescript
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -191,6 +194,6 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## 好样的！ @unplugged
+## Well Done! @unplugged
 
 你现在已经学习了如何控制 EV3 程序块的一些输入和输出。

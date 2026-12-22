@@ -204,7 +204,7 @@ forever(function () {
 
 ## Concurrent loops
 
-You can start up multiple `||loops:forever||` loops that run at the same time. Actually, only the code in just one of the loops is really running at any exact moment in time. Each loop, though, gets a turn to run all of its code and this makes them run [*concurrently*](https://en.wikipedia.org/wiki/Concurrent_computing).
+You can start up multiple `||loops:forever||` loops that run at the same time. Actually, only the code in just one of the loops is really running at any exact moment in time. Each loop, though, gets a turn to run all of its code and this makes them run [_concurrently_](https://en.wikipedia.org/wiki/Concurrent_computing).
 
 ![Multiple loops running at the same time](/static/labview/multipleloops.png)
 

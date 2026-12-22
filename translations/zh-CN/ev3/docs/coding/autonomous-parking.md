@@ -8,17 +8,17 @@
 
 **请思考：**
 
-* 无人驾驶汽车的工作原理是什么？
-* 怎样才能确保无人驾驶汽车的安全性？
-* 无人驾驶汽车需要做出哪类动作？
+- 无人驾驶汽车的工作原理是什么？
+- 怎样才能确保无人驾驶汽车的安全性？
+- 无人驾驶汽车需要做出哪类动作？
 
 ## 构建
 
 ### 搭建
 
-搭建一辆可以自动安全泊车且无需驾驶员的 @boardname@ 汽车。从构建这个模型开始：
+搭建一辆可以自动安全泊车且无需驾驶员的 @boardname@ 汽车。从构建这个模型开始： Start by constructing this model:
 
-[![![EV3—机器人驱动模块 (Driving Base)](/static/coding/autonomous-parking/ev3-robot-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
+[![EV3—机器人驱动模块 (Driving Base)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
 
 ### ~hint
 
@@ -30,9 +30,9 @@
 
 编制程序之前，请检查：
 
-* 所有连接线是否从电机正确连接至端口 B 和 C？
-* 机器人的轮子是否正确安装？
-* 机器人的轮子能否自由旋转？
+- 所有连接线是否从电机正确连接至端口 B 和 C？
+- 机器人的轮子是否正确安装？
+- 机器人的轮子能否自由旋转？
 
 ### 编制程序
 
@@ -40,8 +40,8 @@
 
 **请思考：**
 
-* 如何使你的机器人以不同的方式转向？
-* 机器人如何进行三点调头？
+- 如何使你的机器人以不同的方式转向？
+- 机器人如何进行三点调头？
 
 ### ~hint
 
@@ -73,19 +73,19 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### 下载并进行测试
 
-点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 思考
 
 从下列无人驾驶情境选择一种，并对其进行编程：
 
-* 平行停车
-* 斜角停车
-* 非字形停车
+- 平行停车
+- 斜角停车
+- 非字形停车
 
 ### ~hint
 
-在选择程序模块之前，为你的程序添加伪代码。
+Document pseudocode for your program before choosing programming blocks.
 
 ### ~
 
@@ -95,7 +95,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 2. 等待 1 秒。
 3. 反转电机，同时转动 1.5 圈。
 4. 反转电机，同时向另一个方向转动 1.5 圈。
-5. 6. 向前直线行驶 0.5 圈。
+5. 向前直线行驶 0.5 圈。
 6. 向前直线行驶 0.5 圈。
 
 ```blocks
@@ -111,9 +111,9 @@ motors.largeBC.steer(-50, -50, 1.5, MoveUnit.Rotations)
 
 ### 下载并进行测试
 
-点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
-### 分层教学
+### Differentiation
 
 创建一个程序，模拟显示泊车时的警示灯。
 
@@ -134,7 +134,7 @@ brick.setStatusLight(StatusLight.OrangeFlash)
 3. 将程序块状态灯设为橙色闪烁状态。
 4. 反转电机，同时转动 1.5 圈。
 5. 反转电机，同时向另一个方向转动 1.5 圈。
-6. 6. 向前直线行驶 0.5 圈。
+6. 向前直线行驶 0.5 圈。
 7. 将程序块状态灯关闭。
 8. 向前直线行驶 0.5 圈。
 
@@ -153,25 +153,25 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### 下载并进行测试
 
-点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ### 分享
 
 **请思考：**
 
-* 你经历了哪些挑战？
-* 有没有什么惊喜？
-* 你如何能够改进自己的程序？
-* 你的程序可以更流畅些吗？你是否使用了过多模块？
-* 是否存在更有效的程序构建方式？
-* 你的程序如何能够应用到现实生活中？
+- 你经历了哪些挑战？
+- 有没有什么惊喜？
+- 你如何能够改进自己的程序？
+- Can your program be more streamlined? Have you used too many blocks?
+- 是否存在更有效的程序构建方式？
+- 你的程序如何能够应用到现实生活中？
 
-## 拓展
+## Continue
 
-* 点击 JavaScript 选项卡，并通过更改程序中的数值进行实验。
-* 从程序块或音乐菜单添加自定义图像或声音。
-* 制作项目视频，尤其是最终展示和机器人性能。解释软件程序的一些重要功能。
-* 包括一张带注释的程序的图像。
-* 添加一张团队照片！
+- 点击 JavaScript 选项卡，并通过更改程序中的数值进行实验。
+- 从程序块或音乐菜单添加自定义图像或声音。
+- Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
+- 包括一张带注释的程序的图像。
+- 添加一张团队照片！
 
-恭喜！下一步将要设计什么？
+Congratulations! 恭喜！下一步将要设计什么？

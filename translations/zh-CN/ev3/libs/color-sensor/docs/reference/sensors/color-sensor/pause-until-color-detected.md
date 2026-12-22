@@ -10,7 +10,7 @@ The [color](/reference/sensors/color) you choose to look for is one of the color
 
 ## Parameters
 
-* **color**: the [color](/reference/sensors/color) to watch for.
+- **color**: the [color](/reference/sensors/color) to watch for.
 
 ## 示例
 

@@ -1,5 +1,4 @@
 {
-  "Image.blitRow": "从纹理缩放并复制一行像素。",
   "Image.clone": "返回当前图像的副本",
   "Image.copyFrom": "设置当前图像中与其他图像的所有像素，该图像必须具有相同的大小和 bpp。",
   "Image.doubled": "从两个方向将图像拉伸 100%",

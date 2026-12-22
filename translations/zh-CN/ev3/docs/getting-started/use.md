@@ -4,11 +4,11 @@
 
 ![EV3 驱动模块整体 w/长方体](/static/getting-started/EV3_GettingStarted_13.jpg)
 
-在本项目中，我们将指导你搭建一个驱动模块机器人，并对它进行编程以实现直线移动和转向。你还将搭建一个物体探测器模块，并对它编程以使其探测物体。首先完成[尝试](/getting-started/try)序列是明智的。
+In this project we will guide you through building a Driving Base Robot and programming it to move straight and turn. You will also build and Object Detector Module, and program it to detect an object. It’s a good idea to have done the [Try](/getting-started/try) sequence first.
 
 ## 联系
 
-如果你的学校配备了一个多功能机器人？你会怎么办？你会怎样使用它？
+如果你的学校配备了一个多功能机器人？你会怎么办？你会怎样使用它？ How would you use it?
 
 ![苹果采摘机器人](/static/getting-started/02_ApplePickerRobot.jpg)
 
@@ -16,7 +16,7 @@
 
 ## 搭建你的驱动模块机器人
 
-搭建 EV3 机器人驱动模块：
+Build the robot driving base:
 
 [![EV3 驱动模块](/static/lessons/common/ev3-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
 
@@ -38,9 +38,9 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* 将一个 `||motors:steer large motors B+C||` 模块拖进 `||brick:on button||` 模块。
-* 点击 **(+)** 号。
-* 更改到 `1` 圈。
+- 将一个 `||motors:steer large motors B+C||` 模块拖进 `||brick:on button||` 模块。
+- 点击 **(+)** 号。
+- 更改到 `1` 圈。
 
 ### ~hint
 
@@ -48,7 +48,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### ~
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 让它转起来
 
@@ -66,7 +66,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### ~
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 为你的驱动模块添加一个超声波传感器
 
@@ -95,10 +95,10 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* 将一个 `||motors:tank large motors B+C||` 电机模块拖进 `||brick:on button||` 模块。
-* 拖动超声波传感器阈值 `||sensors:set ultrasonic 4||` 模块并将它放在电机模块下方。
-* 拖动一个 `||sensors:pause until ultrasonic 4||` 模块并将它放在阈值模块下方。
-* 拖动一个 `||motors:stop all motors||` 模块并将它放在传感器模块下方。
+- 将一个 `||motors:tank large motors B+C||` 电机模块拖进 `||brick:on button||` 模块。
+- 拖动超声波传感器阈值 `||sensors:set ultrasonic 4||` 模块并将它放在电机模块下方。
+- 拖动一个 `||sensors:pause until ultrasonic 4||` 模块并将它放在阈值模块下方。
+- 拖动一个 `||motors:stop all motors||` 模块并将它放在传感器模块下方。
 
 ### ~hint
 
@@ -106,9 +106,10 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### ~
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
-点击 **JavaScript** 选项卡。更改并测试超声波传感器的数值。
+Click on the **JavaScript** tab. Change and test the number value of the Ultrasonic
+Sensor.
 
 ```typescript
 sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
@@ -116,4 +117,5 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 
 **恭喜！**
 
+You are ready to move on to the next steps.
 你已经准备好进入下一步了。可尝试一项[设计工程](/design-engineering)、[编程](/coding)或 [创客](/maker)活动。

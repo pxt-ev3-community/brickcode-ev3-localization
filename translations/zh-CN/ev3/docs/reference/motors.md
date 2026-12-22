@@ -14,7 +14,6 @@ motors.largeA.stop()
 motors.largeA.reset()
 motors.stopAll()
 ```
-
 ## 计数器
 
 ```cards

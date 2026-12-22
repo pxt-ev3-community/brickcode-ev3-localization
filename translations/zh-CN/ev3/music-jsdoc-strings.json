@@ -1,5 +1,4 @@
 {
-  "music": "产生音调。",
   "music.beat": "返回一个节拍的持续时间（毫秒）——节拍比例。",
   "music.beat|param|fraction": "当前全音符的比例，如：BeatFraction.Half",
   "music.changeTempoBy": "以一定的每分钟节拍数 (bpm) 调快或调慢节奏。",

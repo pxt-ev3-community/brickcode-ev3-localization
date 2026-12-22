@@ -6,11 +6,14 @@ Make your program wait until a button event from a remote beacon happens.
 sensors.remoteButtonBottomLeft.pauseUntil(ButtonEvent.Bumped);
 ```
 
-An [infrared beacon](https://education.lego.com/en-us/products/ev3-infrared-beacon/45508) works with an infrared sensor connected to the @boardname@. The beacon sends a signal over infrared with information about button presses on the beacon. The infrared sensor receives the signal from the beacon and records a button event.
+An [infrared beacon](https://education.lego.com/en-us/products/ev3-infrared-beacon/45508) works with an infrared sensor connected to the @boardname\@. The beacon sends a signal over infrared with information about button presses on the beacon. The infrared sensor receives the signal from the beacon and records a button event.
 
 ## Parameters
 
-* **ev**: the beacon button action to wait for. The button actions (events) are: > * `pressed`: the button was pressed, or pressed and released > * `bumped`: the button was just bumped > * `released`: the button was just released
+- **ev**: the beacon button action to wait for. The button actions (events) are: > \* `pressed`: the button was pressed, or pressed and released > \* `bumped`: the button was just bumped > \* `released`: the button was just released
+> * `pressed`: the button was pressed, or pressed and released
+> * `bumped`: the button was just bumped
+> * `released`: the button was just released
 
 ## ~hint
 
@@ -45,4 +48,6 @@ if (control.millis() - waitTime > 5000) {
 
 [on event](/reference/sensors/beacon/on-event)
 
-[EV3 Infrared Beacon](https://education.lego.com/en-us/products/ev3-infrared-beacon/45508)
+[EV3 Infrared Beacon][lego beacon]
+
+[lego beacon]: <[EV3 Infrared Beacon](https://education.lego.com/en-us/products/ev3-infrared-beacon/45508)>

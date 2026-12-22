@@ -6,11 +6,11 @@ Check to see if a remote beacon button is currently pressed or not.
 sensors.remoteButtonBottomLeft.isPressed()
 ```
 
-An [infrared beacon](https://education.lego.com/en-us/products/ev3-infrared-beacon/45508) works with an infrared sensor connected to the @boardname@. The beacon sends a signal over infrared with information about button presses on the beacon. The infrared sensor receives the signal from the beacon and records a button event.
+An [infrared beacon](https://education.lego.com/en-us/products/ev3-infrared-beacon/45508) works with an infrared sensor connected to the @boardname\@. The beacon sends a signal over infrared with information about button presses on the beacon. The infrared sensor receives the signal from the beacon and records a button event.
 
 ## Returns
 
-* a [boolean](/types/boolean) value that is `true` if the beacon button is currently pressed. It's `false` if the button is not pressed.
+- a [boolean](/types/boolean) value that is `true` if the beacon button is currently pressed. It's `false` if the button is not pressed.
 
 ## ~hint
 
@@ -40,3 +40,5 @@ forever(function () {
 [was pressed](/reference/sensors/beacon/was-pressed), [on event](/reference/sensors/beacon/on-event)
 
 [EV3 Infrared Beacon](https://education.lego.com/en-us/products/ev3-infrared-beacon/45508)
+
+[lego beacon]: https://education.lego.com/en-us/products/ev3-infrared-beacon/45508

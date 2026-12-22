@@ -8,11 +8,11 @@ brick.batteryInfo(BatteryProperty.Level)
 
 ## Parameters
 
-* property: the kind of information
+- property: the kind of information
 
 ## Returns
 
-* a [number](/types/number) which represents the value of the property requested.
+- a [number](/types/number) which represents the value of the property requested.
 
 ## 示例
 

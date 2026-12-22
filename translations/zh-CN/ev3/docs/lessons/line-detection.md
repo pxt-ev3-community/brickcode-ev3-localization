@@ -10,9 +10,9 @@
 
 Make sure that you can answer the following questions:
 
-* Can autonomous cars react to different traffic light signals?
-* 如果驾驶员在开车时睡着了会发生什么？
-* 我们如何能够探测到驾驶员正在打瞌睡？
+- Can autonomous cars react to different traffic light signals?
+- 如果驾驶员在开车时睡着了会发生什么？
+- 我们如何能够探测到驾驶员正在打瞌睡？
 
 Think about what you have learned, then document it. Describe the problem in your own words. Creatively record your ideas and findings.
 
@@ -30,7 +30,10 @@ Start by constructing this model. Read the building instructions [here](https://
 
 ## 编制程序
 
-无人驾驶汽车需要自动对交通灯进行识别并做出反应。 First, create a program that will make your robot stop at red lights. 确保机器人仅对红色做出响应。成功后，对机器人进行编程，使其在交通灯由红转绿时继续前进。
+Autonomous cars need to recognize and respond to traffic lights automatically.
+无人驾驶汽车需要自动对交通灯进行识别并做出反应。 First, create a program that will make your robot stop at red lights.
+确保机器人仅对红色做出响应。成功后，对机器人进行编程，使其在交通灯由红转绿时继续前进。
+Once you have succeeded, program your robot to drive forward again when the light changes from red to green.
 
 There are two coding tasks for this lesson:
 
@@ -116,8 +119,6 @@ while (true) {
 }
 ```
 
- 
-
 ### Step 4
 
 Place a `||loops:while||` loop block under the `||motors:steer large B+C||` block.
@@ -198,11 +199,10 @@ while (true) {
 
 ### Step 9
 
-Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.  
-
+Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.
 ## 思考
 
-为了模拟驾驶员在开车时睡着了会发生什么，你的机器人在越线时应当发出警报声音。新式汽车一般都具备这项功能。
+为了模拟驾驶员在开车时睡着了会发生什么，你的机器人在越线时应当发出警报声音。新式汽车一般都具备这项功能。 This feature is often available in new cars.
 
 对机器人进行编程，使其实现这项功能。
 
@@ -230,9 +230,9 @@ while (true) {
 }
 ```
 
-## 拓展
+## Continue
 
-对机器人进行编程，使其沿着给定路线“自动驾驶”。你需要创建一个程序，使机器人可以识别深色线（或白线）并做出反应。你将会创建一个巡线程序，使机器人沿线行进而不偏离。
+对机器人进行编程，使其沿着给定路线“自动驾驶”。你需要创建一个程序，使机器人可以识别深色线（或白线）并做出反应。你将会创建一个巡线程序，使机器人沿线行进而不偏离。 You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
 你需要不断调试程序，以使机器人尽可能流畅地沿线行进。
 
@@ -266,3 +266,8 @@ Consider the following questions:
 7. How could your program be used in real-world scenarios?
 
 Think about what you have learned, then document it. Creatively record and present your ideas, creations, and findings.
+
+
+
+
+

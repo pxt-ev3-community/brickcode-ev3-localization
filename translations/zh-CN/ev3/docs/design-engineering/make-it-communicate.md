@@ -8,19 +8,18 @@
 
 https://www.youtube.com/watch?v=6piMI1JPDQc
 
-* 机器人系统由较小的相关子系统构建而成。观看视频中演示的汽车系统。可以看到哪些子系统？
-* 哪种机器人可以沿路径行进？
-* 你想制作哪种系统？
+- Robotic systems are built from smaller, related subsystems. Look at the automobile system shown in the video. What subsystems can you see?
+- 哪种机器人可以沿路径行进？
+- 你想制作哪种系统？
 
 ### 头脑风暴
 
 围绕该设计纲要讨论不同的解决方案。
 
 请思考：
-
-* 可以使用何种动力装置来控制机器人的移动？
-* 机器人如何感测路径中的位置？
-* 机器人如何传送其位置信息？
+- 可以使用何种动力装置来控制机器人的移动？
+- 机器人如何感测路径中的位置？
+- 机器人如何传送其位置信息？
 
 ![EV3 + 乐高积木](/static/lessons/make-it-communicate/ev3-plus-parts.jpg)
 
@@ -28,7 +27,7 @@ https://www.youtube.com/watch?v=6piMI1JPDQc
 
 ### 搭建
 
-你可以先熟悉一下图画中的乐高组件，然后进行拼搭。
+You can start by tinkering with the LEGO elements in the picture and then build on.
 
 更多搭建创意：
 
@@ -44,15 +43,15 @@ https://www.youtube.com/watch?v=6piMI1JPDQc
 
 ### ~
 
-搭建一条可让机器人跟随的路径。你可以使用粘贴在地板上的电工胶带或者纸张上的标记。可使用物体作为里程碑来指示路径，但该物体需要能够被触动传感器、颜色传感器或超声波传感器探测到。
+Build a path for your robot to follow. You can use electrical tape on a floor, or marker on paper. You can use objects as milestones to indicate a path that can be detected by either the Touch Sensor, Color Sensor, or Ultrasonic Sensor.
 
 ### 编制程序
 
 编制程序之前，请思考：
 
-* 如何对机器人编程以使其沿路径行走？
-* 你如何对机器人编程以使其传送位置信息。
-* 你将使用哪些编程模块？
+- 如何对机器人编程以使其沿路径行走？
+- 你如何对机器人编程以使其传送位置信息。
+- 你将使用哪些编程模块？
 
 ### ~hint
 
@@ -62,15 +61,15 @@ https://www.youtube.com/watch?v=6piMI1JPDQc
 
 ### 解决方案示例
 
-[![视频：EV3 轨道漫游器 (Track Rover)](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d&source=embed&photo%5fid=19857954)
+[![视频：EV3 轨道漫游器 (Track Rover)](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d\&source=embed\&photo%5fid=19857954)
 
-轨道漫游器借助颜色传感器沿路径行进。它通过颜色识别两个位置。
+轨道漫游器借助颜色传感器沿路径行进。它通过颜色识别两个位置。 It identifies two locations by color.
 
 轨道漫游器解决方案包含了以下这些搭建创意：
 
-* EV3 框架
-* 轨道
-* 颜色传感器 2
+- EV3 框架
+- 轨道
+- 颜色传感器 2
 
 搭建“轨道”的两个复制版：一个用于右侧，一个镜像用于左侧。
 
@@ -84,17 +83,17 @@ https://www.youtube.com/watch?v=6piMI1JPDQc
 
 ### 编程解决方案示例
 
-这个程序与轨道漫游器配合使用。如果需要创建另一个机器人，请调整该程序以适合你的解决方案。
+This program works with the Track Rover. If you create a different robot, adjust the program to fit your solution.
 
 程序总结：
 
-* 如果颜色传感器探测到黑色，电机 B 以功率 -50 运行，同时电机 C 关闭。
-* 如果颜色传感器探测到白色，电机 B 关闭，同时电机 C 以功率 -50 运行。
-* 如果颜色传感器发现绿色，则所有电机停止并播放 Green 声音。
-* 机器人等待 1 秒，然后电机向前移动。
-* 如果颜色传感器发现红色，则所有电机停止并播放 Red 声音。
-* 机器人等待 1 秒，然后电机向前移动。
-* 无限循环。
+- 如果颜色传感器探测到黑色，电机 B 以功率 -50 运行，同时电机 C 关闭。
+- 如果颜色传感器探测到白色，电机 B 关闭，同时电机 C 以功率 -50 运行。
+- 如果颜色传感器发现绿色，则所有电机停止并播放 Green 声音。
+- 机器人等待 1 秒，然后电机向前移动。
+- 如果颜色传感器发现红色，则所有电机停止并播放 Red 声音。
+- 机器人等待 1 秒，然后电机向前移动。
+- 无限循环。
 
 ```blocks
 forever(function () {
@@ -118,7 +117,7 @@ forever(function () {
 
 ### 下载并进行测试
 
-点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 思考
 
@@ -136,27 +135,27 @@ forever(function () {
 
 请思考：
 
-* 能否让机器人的移动更准确？
-* 他人通过哪些方式解决了此问题？
+- 能否让机器人的移动更准确？
+- 他人通过哪些方式解决了此问题？
 
 请描述可以改进机器人的两种方式。
 
-## 拓展
+## Continue
 
 ### 请对你的项目进行个性化处理
 
-* 通过增加/移除乐高组件来改进机器人的移动方式。
-* 点击 JavaScript 选项卡，并通过更改程序中的数值进行实验。
-* 通过从程序块或音乐菜单增加模块来添加自定义图像或声音。
+- 通过增加/移除乐高组件来改进机器人的移动方式。
+- 点击 JavaScript 选项卡，并通过更改程序中的数值进行实验。
+- 通过从程序块或音乐菜单增加模块来添加自定义图像或声音。
 
 ## 沟通
 
 下面是一些建议：
 
-* 制作项目视频，尤其是最终展示和机器人性能。
-* 解释软件程序的一些重要功能。
-* 通过在拆解模型时拍摄一系列照片，来为你的模型制作一份搭建指南。
-* 包括一张带注释的程序的图像。
-* 添加一张团队照片！
+- 制作项目视频，尤其是最终展示和机器人性能。
+- 解释软件程序的一些重要功能。
+- 通过在拆解模型时拍摄一系列照片，来为你的模型制作一份搭建指南。
+- 包括一张带注释的程序的图像。
+- 添加一张团队照片！
 
-恭喜！下一步将要设计什么？
+Congratulations! 恭喜！下一步将要设计什么？

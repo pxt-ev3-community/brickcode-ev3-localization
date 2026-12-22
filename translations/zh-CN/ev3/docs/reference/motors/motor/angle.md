@@ -10,7 +10,7 @@ When a motor is started for the first time, or after a reset, it's angle of rota
 
 ## Returns
 
-* a [number](/types/number) which is the current angle of rotation for the motor.
+- a [number](/types/number) which is the current angle of rotation for the motor.
 
 ## 示例
 

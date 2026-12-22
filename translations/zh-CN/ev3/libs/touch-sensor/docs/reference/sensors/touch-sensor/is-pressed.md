@@ -5,10 +5,9 @@ Check to see if a touch sensor is currently pressed or not.
 ```sig
 sensors.touch1.isPressed()
 ```
-
 ## Returns
 
-* a [boolean](/types/boolean) value that is `true` if the sensor is currently pressed. It's `false` if the sensor is not pressed.
+- a [boolean](/types/boolean) value that is `true` if the sensor is currently pressed. It's `false` if the sensor is not pressed.
 
 ## 示例
 

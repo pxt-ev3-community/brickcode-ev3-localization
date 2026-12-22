@@ -12,7 +12,7 @@ Also, you can use the brake to do simple skid steering for your brick.
 
 ## Parameters
 
-* **brake**: a [boolean](/types/boolean) value which is either `true` to set the brake on or `false` to set the brake off.
+- **brake**: a [boolean](/types/boolean) value which is either `true` to set the brake on or `false` to set the brake off.
 
 ## 示例
 

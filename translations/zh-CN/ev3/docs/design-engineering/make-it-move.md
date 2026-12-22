@@ -10,21 +10,21 @@
 
 你的机器人需要：
 
-* 行进至少为 30 厘米
-* 至少使用一个电机
-* 移动时不使用轮子
+- 行进至少为 30 厘米
+- 至少使用一个电机
+- 移动时不使用轮子
 
 ### 头脑风暴
 
-在大自然中，动物会使用各式各样的方式四处行走。然而，没有一种动物是使用轮子的。我们能将动物的运动方式应用到机器人身上吗？借助电机和腿，制作一个不使用任何轮子来移动的机器人。
+In nature, creatures use many methods to get around. None of them, however, use wheels to move. Can we copy the method of animal locomotion with our robot? 在大自然中，动物会使用各式各样的方式四处行走。然而，没有一种动物是使用轮子的。我们能将动物的运动方式应用到机器人身上吗？借助电机和腿，制作一个不使用任何轮子来移动的机器人。
 
 ## 构建
 
 ### 搭建
 
-请考虑一种动物的运动，将其作为启发。你能让机器人行走、爬行、跳跃或摆动吗？你的装置可以拼接在 EV3 程序块上，也可以不拼接。你可以先熟悉一下上面图画中的乐高组件，然后进行拼搭。
+Think about a creature’s movement for inspiration. Will you make the robot walk, crawl, hop, or wiggle?  Your mechanism can be attached or unattached to the EV3 Brick. You can start by tinkering with the LEGO elements in the picture above and then build on.
 
-### 搭建提示
+### Building Hint
 
 如果想获得一些搭建帮助，可以参照这些说明。
 
@@ -42,23 +42,23 @@
 
 编制程序之前，请思考：
 
-* 如何对机器人编程以使其移动？
-* 如何对机器人编程以使其停止？
-* 如何对机器人编程以使其显示移动的距离？
+- 如何对机器人编程以使其移动？
+- 如何对机器人编程以使其停止？
+- 如何对机器人编程以使其显示移动的距离？
 
 你将使用哪些编程模块：
 
-* 打开和关闭一个或多个电机？
-* 显示移动的距离？
+- 打开和关闭一个或多个电机？
+- 显示移动的距离？
 
 ### 程序示例
 
 机器人使用单电机进行无轮移动的程序示例：
 
-* 机器人使用``大型电机 D``移动，电机转速为 ``-100``
-* 机器人移动 ``30000`` 毫秒（30 秒）
-* 机器人停止移动
-* 机器人显示文本 ``“30cm”``
+- 机器人使用`大型电机 D`移动，电机转速为 `-100`
+- 机器人移动 `30000` 毫秒（30 秒）
+- 机器人停止移动
+- 机器人显示文本 `“30cm”`
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -71,7 +71,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### 下载并进行测试
 
-点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 思考
 
@@ -79,27 +79,27 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 请思考：
 
-* 机器人是否使用轮子之外的方式进行移动？跟踪机器人各部分（从电机轴到驱动机构）的运动，其中驱动机构可以驱动机器人向前、向后或向侧面移动。轮子可用来保持机器人稳定，但不能用于驱动。
-* 机器人显示移动的距离了吗？距离是否准确？你如何知道的？
-* 你设计中最出色的一部分是？
-* 你需要做出的一项更改是？
-* 下一步要尝试什么？
+- 机器人是否使用轮子之外的方式进行移动？跟踪机器人各部分（从电机轴到驱动机构）的运动，其中驱动机构可以驱动机器人向前、向后或向侧面移动。轮子可用来保持机器人稳定，但不能用于驱动。 Trace the movement from the motor axle to the mechanism(s) that drives the robot forward, backward or sideways. Wheels can be used to stabilize the robot but not to drive it.
+- 机器人显示移动的距离了吗？距离是否准确？你如何知道的？ Is it accurate? How do you know?
+- 你设计中最出色的一部分是？
+- 你需要做出的一项更改是？
+- 下一步要尝试什么？
 
-## 拓展
+## Continue
 
 ### 请对你的项目进行个性化处理
 
-* 通过增加/移除乐高组件来改进机器人的移动方式。你的机器人可以行走、摆动、跳跃或滑行吗？它移动的更慢、更快，还是更远？
-* 点击 JavaScript 选项卡，并通过更改程序中的数值进行实验。
-* 通过从程序块或音乐菜单增加模块来添加自定义图像或声音。
-* 你的机器人像一个动物吗？将工艺美术材料添加到你的项目中。
+- Add/remove LEGO elements to improve the way your robot moves. Will your robot walk, wiggle, hop, or slither? Will it move slower, faster or farther?
+- 点击 JavaScript 选项卡，并通过更改程序中的数值进行实验。
+- 通过从程序块或音乐菜单增加模块来添加自定义图像或声音。
+- 你的机器人像一个动物吗？将工艺美术材料添加到你的项目中。 Add arts and crafts materials to your project.
 
 ## 沟通
 
-* 制作项目视频，尤其是最终展示和机器人性能。
-* 解释软件程序的一些重要功能。
-* 通过在拆解模型时拍摄一系列照片，来为你的模型制作一份搭建指南。
-* 包括一张带注释的程序的图像。
-* 添加一张团队照片！
+- 制作项目视频，尤其是最终展示和机器人性能。
+- 解释软件程序的一些重要功能。
+- 通过在拆解模型时拍摄一系列照片，来为你的模型制作一份搭建指南。
+- 包括一张带注释的程序的图像。
+- 添加一张团队照片！
 
-恭喜！下一步将要设计什么？
+Congratulations! 恭喜！下一步将要设计什么？

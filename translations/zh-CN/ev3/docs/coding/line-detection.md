@@ -8,19 +8,19 @@
 
 请思考：
 
-* 无人驾驶汽车如何对不同的交通灯信号做出反应？
-* 如果驾驶员在开车时睡着了会发生什么？
-* 我们如何能够探测到驾驶员正在打瞌睡？
+- 无人驾驶汽车如何对不同的交通灯信号做出反应？
+- 如果驾驶员在开车时睡着了会发生什么？
+- 我们如何能够探测到驾驶员正在打瞌睡？
 
 ## 构建
 
 ### 搭建
 
-设计一辆可以防止驾驶员入睡和避免事故的 @boardname@ 汽车。从构建这个模型开始：
+设计一辆可以防止驾驶员入睡和避免事故的 @boardname@ 汽车。从构建这个模型开始： Start by constructing this model:
 
 [![带有颜色传感器的 EV3 机器人](/static/coding/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
 
-搭建一些红色和绿色的“灯”，可让你的机器人去探测。可以使用乐高积木、彩色胶带或白纸上的标记。构建指令：
+搭建一些红色和绿色的“灯”，可让你的机器人去探测。可以使用乐高积木、彩色胶带或白纸上的标记。构建指令： You can use LEGO bricks, colored tape, or marker on white paper. Building instructions:
 
 [![图像：彩色方块](/static/coding/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
 
@@ -34,22 +34,22 @@
 
 编制程序之前，请检查：
 
-* 所有连接线是否从电机正确连接至端口 B 和 C？
-* 机器人的轮子是否正确安装？
-* 机器人的轮子能否自由旋转？
-* * 连接线是否从颜色传感器连接至端口 3？
+- 所有连接线是否从电机正确连接至端口 B 和 C？
+- 机器人的轮子是否正确安装？
+- 机器人的轮子能否自由旋转？
+- 连接线是否从颜色传感器连接至端口 3？
 
 ![EV3 驱动模块](/static/coding/line-detection/ev3-robot-driving-base.jpg)
 
 ### 编制程序
 
-无人驾驶汽车需要自动对交通灯进行识别并做出反应。创建一个程序，使机器人在红灯时停止。确保机器人仅对红色做出响应。成功后，对机器人进行编程，使其在交通灯由红转绿时继续前进。
+Autonomous cars need to recognize and respond to traffic lights automatically. 无人驾驶汽车需要自动对交通灯进行识别并做出反应。创建一个程序，使机器人在红灯时停止。确保机器人仅对红色做出响应。成功后，对机器人进行编程，使其在交通灯由红转绿时继续前进。 Make sure your robot is only responding to the color red. Once you have succeeded, program your robot to drive forward again when the light changes from red to green.
 
 编制程序之前，请思考：
 
-* 如何对机器人编程以使其探测颜色？
-* 如何对机器人编程以使其在一种颜色前停止？
-* 你将使用哪些编程模块？
+- 如何对机器人编程以使其探测颜色？
+- 如何对机器人编程以使其在一种颜色前停止？
+- 你将使用哪些编程模块？
 
 ### ~ hint
 
@@ -85,7 +85,7 @@ loops.forever(function () {
 
 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。
 
-恭喜！机器人可以在红灯处停止了！
+Congratulations! 恭喜！机器人可以在红灯处停止了！
 
 现在，添加程序，使机器人在交通灯由红转绿时继续前进。
 
@@ -112,7 +112,7 @@ loops.forever(function () {
 
 ## 思考
 
-为了模拟驾驶员在开车时睡着了会发生什么，你的机器人在越线时应当发出警报声音。新式汽车一般都具备这项功能。
+为了模拟驾驶员在开车时睡着了会发生什么，你的机器人在越线时应当发出警报声音。新式汽车一般都具备这项功能。 This feature is often available in new cars.
 
 对机器人进行编程，使其实现这项功能。
 
@@ -126,14 +126,13 @@ loops.forever(function () {
 motors.largeBC.steer(0, 50)
 music.playSoundEffect(sounds.systemGeneralAlert)
 ```
-
 ### ~
 
 ### 解决方案示例——在循环中实现线探测
 
 1. 启动电机 `B` 和 `C`（以一定弧度靠近该线）。
 2. 等待颜色传感器探测到黑色。
-3. 播放音效``系统一般警报 (system general alert)``。
+3. 播放音效`系统一般警报 (system general alert)`。
 4. 启动电机 `B` 和 `C`（以一定弧度离开该线）。
 5. 等待颜色传感器探测到白色。
 6. 一直执行循环。
@@ -152,9 +151,9 @@ loops.forever(function () {
 
 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。
 
-#### 分层教学
+#### Differentiation
 
-对机器人进行编程，使其沿着给定路线“自动驾驶”。你需要创建一个程序，使机器人可以识别深色线（或白线）并做出反应。你将会创建一个巡线程序，使机器人沿线行进而不偏离。
+对机器人进行编程，使其沿着给定路线“自动驾驶”。你需要创建一个程序，使机器人可以识别深色线（或白线）并做出反应。你将会创建一个巡线程序，使机器人沿线行进而不偏离。 You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
 你需要不断调试程序，以使机器人尽可能流畅地沿线行进。
 
@@ -203,6 +202,7 @@ forever(function () {
 #### 方法 2
 
 1. 如果颜色传感器探测到黑色，启动电机 `B` 和 `C`（以一定弧度靠近该线）。否则颜色传感器探测到白色，启动电机 `B` 和 `C`（以一定弧度离开该线）。
+Else the Color Sensor detects the color white, start motors `B` and `C` (drive forward with a curve away from the line).
 2. 一直执行循环。
 
 ```blocks
@@ -223,19 +223,19 @@ forever(function () {
 
 请思考：
 
-* 你经历了哪些挑战？
-* 有没有什么惊喜？
-* 你如何能够改进自己的程序？
-* 你的程序可以更流畅些吗？你是否使用了过多模块？
-* 是否存在更有效的程序构建方式？
-* 你的程序如何能够应用到现实生活中？
+- 你经历了哪些挑战？
+- 有没有什么惊喜？
+- 你如何能够改进自己的程序？
+- Can your program be more streamlined? Have you used too many blocks?
+- 是否存在更有效的程序构建方式？
+- 你的程序如何能够应用到现实生活中？
 
 个性化：
 
-* 点击 **JavaScript** 选项卡，并通过更改程序中的数值进行实验。
-* 从 `||brick:Brick||` 或 `||music:Music||` 菜单添加自定义图像或声音。
-* 制作项目视频，尤其是最终展示和机器人性能。解释软件程序的一些重要功能。
-* 包括一张带注释的程序的图像。
-* 添加一张团队照片！
+- 点击 **JavaScript** 选项卡，并通过更改程序中的数值进行实验。
+- 从 `||brick:Brick||` 或 `||music:Music||` 菜单添加自定义图像或声音。
+- Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
+- 包括一张带注释的程序的图像。
+- 添加一张团队照片！
 
-恭喜！下一步将要设计什么？
+Congratulations! 恭喜！下一步将要设计什么？

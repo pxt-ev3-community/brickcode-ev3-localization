@@ -4,7 +4,7 @@
 
 ![将乐符展示在 EV3 程序块上](/static/getting-started/01_EyesOn_Intro.png)
 
-很高兴可以帮助你开始体验 @boardname@。在本项目中，我们将指导你连接自己的 EV3 程序块，编制首段程序，并控制大型电机、触动传感器和颜色传感器。完成这些步骤需要 45 分钟。
+We are excited to help you get started with @boardname@. 很高兴可以帮助你开始体验 @boardname@。在本项目中，我们将指导你连接自己的 EV3 程序块，编制首段程序，并控制大型电机、触动传感器和颜色传感器。完成这些步骤需要 45 分钟。 These steps can take up to 45 minutes.
 
 ## 开启 EV3 程序块
 
@@ -20,7 +20,7 @@
 
 ## 编制并运行你的首段程序
 
-**进行编程：**编制图中所示的程序。
+\*\*进行编程：\*\*编制图中所示的程序。
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -29,22 +29,22 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* 从`||brick:Brick||`工具箱主选单的按钮部分拖出一个 `||brick:on button||` 模块。
-* 将程序块屏幕 `||brick:show mood||` 模块拖进 `||brick:on button||` 模块。
-* 将情绪更改为`中性`。
+- 从`||brick:Brick||`工具箱主选单的按钮部分拖出一个 `||brick:on button||` 模块。
+- 将程序块屏幕 `||brick:show mood||` 模块拖进 `||brick:on button||` 模块。
+- 将情绪更改为`中性`。
 
 ```block
 brick.showMood(moods.neutral)
 ```
 
-* 将音乐 `||music:play sound effect||` 模块拖放在 `||brick:show mood||` 模块下方。
-* 将音效更改为 `communication hello`。
+- 将音乐 `||music:play sound effect||` 模块拖放在 `||brick:show mood||` 模块下方。
+- 将音效更改为 `communication hello`。
 
 ```block
 music.playSoundEffect(sounds.communicationHello)
 ```
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 可以运行吗？
 
@@ -58,7 +58,7 @@ music.playSoundEffect(sounds.communicationHello)
 
 ![EV3 Brick with Try in BrkProg_Save Folder in File Manager](/static/getting-started/try-in-file-manager.png)
 
-Use the Brick Buttons and navigate to the File Manager tab. Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
+Use the Brick Buttons and navigate to the File Manager tab.  Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
 
 ## Connect a Large Motor
 
@@ -70,7 +70,7 @@ Use the Brick Buttons and navigate to the File Manager tab. Open the **BrkProg_S
 
 ## Create and Run This Program
 
-**进行编程：**编制图中所示的程序。
+\*\*进行编程：\*\*编制图中所示的程序。
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -78,13 +78,13 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* 创建一段新程序。
-* 将一个 `||motors:run large A motor||` 模块拖进 `||brick:on button||` 模块。
-* 将`大型电机 A` 更改为 `大型电机 D`。
-* 点击 **(+)** 号。
-* 更改到 `1` 圈。
+- 创建一段新程序。
+- 将一个 `||motors:run large A motor||` 模块拖进 `||brick:on button||` 模块。
+- 将`大型电机 A` 更改为 `大型电机 D`。
+- 点击 **(+)** 号。
+- 更改到 `1` 圈。
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 电机旋转了吗？
 
@@ -113,13 +113,13 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* 将一个 `||sensors:pause until touch 1 pressed||` 传感器模块添加在 `||motors:run large motor D||` 模块上方。
+- 将一个 `||sensors:pause until touch 1 pressed||` 传感器模块添加在 `||motors:run large motor D||` 模块上方。
 
 ```block
 sensors.touch1.pauseUntil(ButtonEvent.Pressed)
 ```
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 按压触动传感器
 
@@ -146,15 +146,15 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* 使用同一段程序，将 `||sensors:pause until touch 1||` 模块替换为一个颜色模块的 `||sensors:pause color sensor 3||` 。
+- 使用同一段程序，将 `||sensors:pause until touch 1||` 模块替换为一个颜色模块的 `||sensors:pause color sensor 3||` 。
 
 ```block
 sensors.color4.pauseUntilColorDetected(ColorSensorColor.Green)
 ```
 
-* 选择想要探测的颜色（如绿色）。
+- 选择想要探测的颜色（如绿色）。
 
-**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。
+**下载：** 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
 
 ## 将一块彩色积木放置在颜色传感器前方
 
@@ -164,7 +164,7 @@ sensors.color4.pauseUntilColorDetected(ColorSensorColor.Green)
 
 为了验证这一点，可根据需要多次下载并运行该程序，或者尝试不同的颜色传感器和大型电机数值。
 
-点击 **JavaScript** 选项卡，并将颜色传感器的探测颜色更改为黑色、蓝色、绿色、黄色、红色、白色或者棕色。将颜色名称的首字母大写。
+点击 **JavaScript** 选项卡，并将颜色传感器的探测颜色更改为黑色、蓝色、绿色、黄色、红色、白色或者棕色。将颜色名称的首字母大写。 Use Title Case for the color names.
 
 ## 好样的！
 
