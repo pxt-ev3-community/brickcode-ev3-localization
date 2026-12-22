@@ -18,14 +18,14 @@ If you decide to use a **value** of rotation distance, you need to choose a type
 
 ## Parameters
 
-* **speedLeft**: a [number](/types/number) that is the percentage of full speed for the motor attached to the left of the brick. A negative value runs the motor in the reverse direction.
-* **speedRight**: a [number](/types/number) that is the percentage of full speed for the motor attached to the right of the brick. A negative value runs the motor in the reverse direction.
-* **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
-* **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
+- **speedLeft**: a [number](/types/number) that is the percentage of full speed for the motor attached to the left of the brick. A negative value runs the motor in the reverse direction.
+- **speedRight**: a [number](/types/number) that is the percentage of full speed for the motor attached to the right of the brick. A negative value runs the motor in the reverse direction.
+- **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
+- **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
 
 ## ~hint
 
-** Reverse is negative speed**
+\*\* Reverse is negative speed\*\*
 
 Tankng the brick in the opposite direction (reverse) is simple. Reverse is just a negative speed setting. To drive the motors in reverse at 75% speed:
 

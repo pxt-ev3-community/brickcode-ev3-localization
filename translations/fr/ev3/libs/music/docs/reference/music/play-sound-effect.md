@@ -6,13 +6,13 @@ Play a sound from one of the built-in sound effects.
 music.playSoundEffect(null)
 ```
 
-There are several sound effects you can play. Use the sounds list in the block to pick the sound you want to play. When the sounds starts, your program continues on and doesn't wait for the sound to finish. This lets your program do other things while your sound plays in the *background*.
+There are several sound effects you can play. Use the sounds list in the block to pick the sound you want to play. When the sounds starts, your program continues on and doesn't wait for the sound to finish. This lets your program do other things while your sound plays in the _background_.
 
 Many of the built-in sound effects make sounds match to the actions that your @boardname@ is doing. For example, you can add the `mechanical motor start` sound to your program to indicate that your motors are running.
 
 ## Paramètres
 
-* **sound**: a built-in sound effect from the list of available sounds.
+- **sound**: a built-in sound effect from the list of available sounds.
 
 ## Exemple
 

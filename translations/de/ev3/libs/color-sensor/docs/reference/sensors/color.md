@@ -10,7 +10,7 @@ Da der Farbsensor einige Grundfarben genau erkennen kann, kann man ihm nicht ein
 
 ## Parameter
 
-* **color**: a color to match with a detectable color. The colors to choose from are:
+- **color**: a color to match with a detectable color. The colors to choose from are:
 
 > * `Blau`
 > * `Grün`
@@ -21,7 +21,7 @@ Da der Farbsensor einige Grundfarben genau erkennen kann, kann man ihm nicht ein
 
 ## Rückgabewert
 
-* a color value that the color sensor can detect. The detectable colors are:
+- a color value that the color sensor can detect. The detectable colors are:
 
 > * `Blau`
 > * `Grün`

@@ -12,9 +12,9 @@ If it's not regulated, your motor can change from the speed that you've set for 
 
 Motor regulation is always set to **ON** when your program first starts or the motor is reset.
 
-## Parameter
+## Paramters
 
-* **value**: a [boolean](/types/boolean) value which means that the motor speed is regulated if `true`. The motor speed is not regulated when this is `false`.
+- **value**: a [boolean](/types/boolean) value which means that the motor speed is regulated if `true`. The motor speed is not regulated when this is `false`.
 
 ## Beispiel
 

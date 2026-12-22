@@ -10,7 +10,7 @@ The amount of reflected light measured is in the range of `0` (darkest) to `100`
 
 ## 返り値
 
-* a [number](/types/number) that is the amount of ambiernt light measured. No light (darkness) is `0` and the brightest light is `100`.
+- a [number](/types/number) that is the amount of ambiernt light measured. No light (darkness) is `0` and the brightest light is `100`.
 
 ## 例
 
@@ -26,6 +26,6 @@ forever(function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [周辺の光](/reference/sensors/color-sensor/ambient-light)

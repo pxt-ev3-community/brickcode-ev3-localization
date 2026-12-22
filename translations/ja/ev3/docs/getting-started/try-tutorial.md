@@ -6,7 +6,7 @@ EV3を使ったプログラミングに親しみましょう。
 
 ![EV3 ブロックのディスプレイと音符のマーク](/static/getting-started/01_EyesOn_Intro.png)
 
-すぐに@boardname@を使いこなせるようになりますよ。このプロジェクトでは、EV3ブロックの接続方法、最初のプログラムの作り方、Lモーター、タッチセンサー、カラーセンサーの制御方法をご紹介します。所要時間は最大45分です。
+We are excited to help you get started with @boardname@. In this project we will guide you through connecting your EV3 Brick, creating your first program, controlling a Large Motor, a Touch Sensor and a Color Sensor. These steps can take up to 45 minutes.
 
 ## Turn on your EV3 Brick @unplugged
 
@@ -32,6 +32,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 ## Change of mood @fullscreen
 
 Brick Screen（ブロック画面）メニューの`||brick:show mood||`（ムードを表示）ブロックを`||brick:on button||`（オンボタン）ブロックの中にドラッグします。モードを`neutral`（ニュートラル）に変更します。
+Change mood to `neutral`.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -50,6 +51,7 @@ Click the center button on the EV3 Brick in the web page. It should display the 
 ## Play some tunes @fullscreen
 
 Music（音楽）メニューの`||music:play sound effect||`（サウンド効果を再生）ブロックを`||brick:show mood||`（ムードを表示）ブロックの下にドラッグします。サウンド効果を`communication hello`（コミュニケーションこんにちは）に変更します。
+Change sound effect to `communication hello`.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -60,7 +62,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Download to your brick @unplugged
 
-**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
 ### うまくいきましたか？
 
@@ -74,11 +76,11 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ![EV3 Brick with Try in BrkProg_Save Folder in File Manager](/static/getting-started/try-in-file-manager.png)
 
-Use the Brick Buttons and navigate to the File Manager tab. Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
+Use the Brick Buttons and navigate to the File Manager tab.  Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
 
 ## Connect a Large Motor @unplugged
 
-次に、Lモーターの操作方法について学びます。
+Now you will learn to control the Large Motor.
 
 ![EV3 ブロックとLモーターをポートDに接続している手](/static/getting-started/06_PlugInLargeMotor.png)
 
@@ -96,6 +98,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Tune your motor @fullscreen
 
+Change `large motor A` to `large motor D`.
 `large motor A`（LモーターA）を`large motor D`（LモーターD）に変更します。 Click on the **(+)** sign and change to `1` rotation.
 
 ```blocks
@@ -106,7 +109,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Download @unplugged
 
-**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
 ### 回転しましたか？
 
@@ -118,7 +121,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Connect a Touch Sensor @unplugged
 
-次に、タッチセンサーを使用してLモーターを制御してみましょう。
+We will now control the Large Motor using a Touch Sensor.
 
 Lモーターを**ポートD**に接続したまま、タッチセンサーをEV3ブロックの**ポート1**に接続します。
 
@@ -126,7 +129,7 @@ Lモーターを**ポートD**に接続したまま、タッチセンサーをEV
 
 ## Modify Your Program @fullscreen
 
-* センサーブロック`||sensors:pause until touch 1 pressed||`（タッチ1を押すまで一時停止）を`||motors:run large motor D||`（L モーターDを起動）ブロックの上に追加します。
+- センサーブロック`||sensors:pause until touch 1 pressed||`（タッチ1を押すまで一時停止）を`||motors:run large motor D||`（L モーターDを起動）ブロックの上に追加します。
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -137,7 +140,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Download @unplugged
 
-**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
 ### タッチセンサーを押す
 
@@ -170,7 +173,7 @@ Don't forget to select the color you want to detect (e.g., green)!
 
 ## Download @unplugged
 
-**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
 ### カラーブロックをカラーセンサーの前に置きます
 
@@ -182,7 +185,7 @@ Don't forget to select the color you want to detect (e.g., green)!
 
 ## JavaScript @fullscreen
 
-**JavaScript**タブをクリックして、カラーセンサーが検出する色をBlack（黒）、Blue（青）、Green（緑）、Yellow（黄色）、Red（赤）、White（白）、Brown（茶色）に変えてみましょう。色の名前は先頭の文字を大文字にします。
+**JavaScript**タブをクリックして、カラーセンサーが検出する色をBlack（黒）、Blue（青）、Green（緑）、Yellow（黄色）、Red（赤）、White（白）、Brown（茶色）に変えてみましょう。色の名前は先頭の文字を大文字にします。 Use Title Case for the color names.
 
 ```typescript
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -191,6 +194,6 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## よくできました！ @unplugged
+## Well Done! @unplugged
 
 これで、EV3の入力と出力の制御方法を学びました。

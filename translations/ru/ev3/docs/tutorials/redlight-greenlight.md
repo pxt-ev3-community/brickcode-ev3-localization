@@ -19,7 +19,7 @@ forever(function () {
 
 ## Шаг 2
 
-In the first `||sensors:pause until color sensor detected||` block, use the second drop-down menu to select the Green color. In the second `||sensors:pause until color sensor detected||` block, use the second drop-down menu to select the Red color.
+In the first `||sensors:pause until color sensor detected||` block, use the second drop-down menu to select the Green color.  In the second `||sensors:pause until color sensor detected||` block, use the second drop-down menu to select the Red color.
 
 ![Color selection dropdown](/static/tutorials/redlight-greenlight/pause-color-sensor-dropdown.png)
 
@@ -59,4 +59,4 @@ forever(function () {
 
 Now, plug your EV3 Brick into the computer with the USB cable, and click the **Download** button at the bottom of your screen. Follow the directions to save your program to the EV3 Brick.
 
-Attach a Color Sensor to Port 3 and attach your EV3 Brick to a driving base with Large Motors attached to Ports B and C. See the building instructions for: *Driving Base with Color Sensor Forward*. Test your program by putting a green or red piece of paper or LEGO brick in front of the Color Sensor.
+Attach a Color Sensor to Port 3 and attach your EV3 Brick to a driving base with Large Motors attached to Ports B and C. See the building instructions for: _Driving Base with Color Sensor Forward_. Test your program by putting a green or red piece of paper or LEGO brick in front of the Color Sensor.

@@ -8,13 +8,13 @@ sensors.color1.onLightDetected(LightIntensityMode.Reflected, Light.Dark, functio
 })
 ```
 
-You can check for a change in either *ambient* or *reflected* light and run some code when it happens. This event happens when the sensor detects light going to `dark` or to `bright`. You choose what condition you will run your code for.
+You can check for a change in either _ambient_ or _reflected_ light and run some code when it happens. This event happens when the sensor detects light going to `dark` or to `bright`. You choose what condition you will run your code for.
 
-## 引数
+## Parameters
 
-* **mode**: lighting mode to use for detection. This is for either `ambient` or `reflected` light.
-* **condition**: the condition that the light changed to: `dark` or `bright`.
-* **handler**: the code you want to run when the light changes.
+- **mode**: lighting mode to use for detection. This is for either `ambient` or `reflected` light.
+- **condition**: the condition that the light changed to: `dark` or `bright`.
+- **handler**: the code you want to run when the light changes.
 
 ## 例
 
@@ -28,6 +28,6 @@ sensors.color1.onLightDetected(LightIntensityMode.Ambient, Light.Dark, function(
 })
 ```
 
-## 関連項目
+## See also
 
 [light](/reference/sensors/color-sensor/light), [on color detected](/reference/sensors/color-sensor/on-color-detected)

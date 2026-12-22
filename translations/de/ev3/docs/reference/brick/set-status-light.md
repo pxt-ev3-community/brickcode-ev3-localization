@@ -5,10 +5,19 @@ Set the light on the brick to a solid or flashing color.
 ```sig
 brick.setStatusLight(StatusLight.Red);
 ```
-
 ## Parameter
 
-* **pattern**: the color or color pattern for the brick light to show. The brick light can have these color patterns: >* `off`: brick light is off >* `green`: solid green >* `red`: solid red >* `orange`: solid orange >* `green flash`: flashing green >* `red flash`: flashing red >* `orange flash`: flashing orange >* `green pulse`: pulsing green >* `red pulse`: pulsing red >* `orange pulse`: pulsing orange
+- **pattern**: the color or color pattern for the brick light to show. The brick light can have these color patterns: >\* `off`: brick light is off >\* `green`: solid green >\* `red`: solid red >\* `orange`: solid orange >\* `green flash`: flashing green >\* `red flash`: flashing red >\* `orange flash`: flashing orange >\* `green pulse`: pulsing green >\* `red pulse`: pulsing red >\* `orange pulse`: pulsing orange
+> * `off`: brick light is off
+> * `green`: solid green
+> * `red`: solid red
+> * `orange`: solid orange
+> * `green flash`: flashing green
+> * `red flash`: flashing red
+> * `orange flash`: flashing orange
+> * `green pulse`: pulsing green
+> * `red pulse`: pulsing red
+> * `orange pulse`: pulsing orange
 
 ## Beispiel
 

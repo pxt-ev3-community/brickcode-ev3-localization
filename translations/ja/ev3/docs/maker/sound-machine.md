@@ -6,91 +6,97 @@
 
 ## Connect（結びつける）
 
-音楽は音と音程、リズムでできています。リズムとは、同じ間隔で起こる動きや、繰り返される動きのパターンを指し、いろいろな使い方があります。機械では、リズムは機械をスムーズに動かすために使われています。また、音楽で様々な音を作るのにも使われています。
+Music is made up of a combination of sounds, notes and rhythm. A rhythm is a regular movement or repeated pattern of movements that can be used in many different ways. In mechanical machines, a rhythm can help keep a machine running smoothly. It can also be used to generate different sounds in music.
 
 ![サウンドマシンのストックフッテージ画像3つ](/static/lessons/make-a-sound-machine/three-stock.jpg)
 
 写真を見て以下について考えてみましょう：
 
-* 何の画像かわかりますか？
-* 新しいデザインが役に立つ場面を見つけられますか？
-* どんな問題が表現されていますか？
-* レゴ ブロックやEV3プログラミングブロック、モーター、センサーをどのように使うことができますか？
+- What do you see?
+- 新しいデザインが役に立つ場面を見つけられますか？
+- どんな問題が表現されていますか？
+- レゴ ブロックやEV3プログラミングブロック、モーター、センサーをどのように使うことができますか？
 
 ### 必要なもの
 
-* [@boardname@ 基本セット](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ 基本セット](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
 
 サウンドマシンに使うそのほかの材料：
 
-* チャイムやベル、小さな太鼓などの小さな楽器
-* 以下のような工作材料： >* 段ボール >* 画用紙 >* モール >* プラスチックコップまたは紙コップ >* 不要品 >* 輪ゴム >* ワイヤー
+- チャイムやベル、小さな太鼓などの小さな楽器
+- Arts and crafts materials such as:
+> * Cardboard
+> * Construction paper
+> * Pipe cleaners
+> * Plastic or paper cups
+> * Recycled materials
+> * Rubber bands
+> * Wire
 
 ### 事前知識
 
-このアクティビティではモーターの回転とセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、モーターやセンサー入力のプログラミングに挑戦してみても構いません。
+このアクティビティではモーターの回転とセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、モーターやセンサー入力のプログラミングに挑戦してみても構いません。 You may want to try the [Use](/getting-started/use) or [Object Detection](/coding/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding motor and sensor inputs on your own.
 
 ## Contemplate（よく考える）
 
-このレッスンでは*Maker デザインプロセス*のステップに従って作業します：
+このレッスンで&#x306F;_&#x4D;aker デザインプロセ&#x30B9;_&#x306E;ステップに従って作業します：
 
-* 問題を明確にする
-* ブレインストーミング
-* デザインの条件を明確にする
-* モデルを制作する
-* デザインの見直しと修正
-* デザインを伝える
+- 問題を明確にする
+- ブレインストーミング
+- デザインの条件を明確にする
+- Go Make
+- Review and Revise Your Solution
+- Communicate Your Solution
 
 ### 問題を明確にする
 
-1. どんな問題を想像しましたか？ 
+1. どんな問題を想像しましたか？
 2. 問題を1つ選んで、パートナーに詳しく説明してください。
 
-### ブレインストーミング
+### Brainstorm
 
 その問題を解決するためのアイデアをできるだけ多く考えてみましょう。
 
 ### ~hint
 
-ブレインストーミングでやること：
+Some things to do while brainstorming:
 
-* レゴセットのブロックを使ってブレインストーミングをしたり、アイデアを紙にスケッチしたりしてみましょう。
-* ブレインストーミングのねらいは、できる限り多くの解決方法を試してみることにあります。下の回答例にある写真をヒントにしてはじめてみてください。
-* * 自分のアイデアをお友だちに話して、みんながどう思うか聞いてみましょう。新しいアイデアが生まれるかもしれませんよ！
+- Use the bricks from the LEGO set to help you brainstorm or sketch your ideas on paper.
+- The goal of brainstorming is to explore as many solutions as possible. You can use the tinkering examples in the Sample Solutions section below as inspiration for getting started.
+- Share your ideas and get some feedback. It may lead to more ideas!
 
 ### ~
 
 ### デザインの条件を明確にする
 
-* これまでにたくさんのアイデアが出たことでしょう。その中から、実際にモデルにするものを1つ選んでください。 
-* 制作するデザインの具体的な条件を2つまたは3つ書きだしましょう。
+- You should have generated a number of ideas. Now select the best one to make.
+- 制作するデザインの具体的な条件を2つまたは3つ書きだしましょう。
 
-### モデルを制作する
+### Go Make
 
-さっそく作品作りに取り掛かりましょう！
+It is time to start making!
 
-* * @boardname@基本セットのパーツとそのほかの材料を組み合わせて、アイデアを形にしましょう。 
-* * 組み立てを進めながら試験や分析を繰り返し、改善した点があればそのつど記録しておきます。 
+- Use the components from the @boardname@ Core Set and additional materials to make your chosen solution.
+- Test and analyze your design as you go and record any improvements that you make.
 
-### デザインの見直しと修正
+### Review and Revise Your Solution
 
-* 問題を解決することができましたか？ 
-* デザイン条件を振り返ってみましょう。あなたのデザインは上手く機能しますか？ 
-* どうすればデザインを改善できますか？
+- 問題を解決することができましたか？
+- デザイン条件を振り返ってみましょう。あなたのデザインは上手く機能しますか？ How well does your solution work?
+- どうすればデザインを改善できますか？
 
-### デザインを伝える
+### Communicate Your Solution
 
-作品が完成したら：
-
-* モデルの写真や動画を撮ったり、スケッチを描いたりする。
-* 最も重要な部分3つにラベルをつけて、その仕組みを説明する。
-* 作品についてみんなに発表する。
+Now that you have finished you can:
+- モデルの写真や動画を撮ったり、スケッチを描いたりする。
+- 最も重要な部分3つにラベルをつけて、その仕組みを説明する。
+- Share your work with others.
 
 ## Continue（さらに続ける）
 
 ### リズムメーカー - 回答例
 
-このサンプルプログラムを実行すると、モデルがアームで物をたたいて音を出し、リズムをきざみます。
+This example program combined with the small model will make a beat and rhythm on any surface when the program is run.
 
 ![サウンドマシン機械いじりの例](/static/lessons/make-a-sound-machine/lego-maker-sound-machine.jpg)
 
@@ -114,7 +120,7 @@ forever(function () {
 })
 ```
 
-**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。
+**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。 Press the `center` button on the EV3 Brick to run the program.
 
 ### カラーセンサーの音 - 回答例
 
@@ -154,4 +160,4 @@ forever(function () {
 })
 ```
 
-**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。
+**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。 Press the `center` button on the EV3 Brick to run the program.

@@ -1,4 +1,4 @@
-# Der erste Versuch
+# Try
 
 Hier erhältst du eine kurze Einführung in das Programmieren mit EV3.
 
@@ -29,16 +29,16 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Ziehe den Block `||brick:on button||` aus dem Abschnitt „Buttons“ im Steinmenü `||brick:Brick||` in die Programmierfläche.
-* Wähle dann im Abschnitt „Screen“ den Block `||brick:show mood||` aus und ziehe ihn in den Block `||brick:on button||`.
-* Stelle die Stimmung auf `neutral`.
+- Ziehe den Block `||brick:on button||` aus dem Abschnitt „Buttons“ im Steinmenü `||brick:Brick||` in die Programmierfläche.
+- Wähle dann im Abschnitt „Screen“ den Block `||brick:show mood||` aus und ziehe ihn in den Block `||brick:on button||`.
+- Stelle die Stimmung auf `neutral`.
 
 ```block
 brick.showMood(moods.neutral)
 ```
 
-* Wähle den Musikblock `||music:play sound effect||` aus und platziere ihn unter dem Block `||brick:show mood||`.
-* Wähle im Block unter „Communication“ den Soundeffekt „`Hello`“.
+- Wähle den Musikblock `||music:play sound effect||` aus und platziere ihn unter dem Block `||brick:show mood||`.
+- Change sound effect to `communication hello`.
 
 ```block
 music.playSoundEffect(sounds.communicationHello)
@@ -58,7 +58,7 @@ music.playSoundEffect(sounds.communicationHello)
 
 ![EV3 Brick with Try in BrkProg_Save Folder in File Manager](/static/getting-started/try-in-file-manager.png)
 
-Use the Brick Buttons and navigate to the File Manager tab. Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
+Use the Brick Buttons and navigate to the File Manager tab.  Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
 
 ## Connect a Large Motor
 
@@ -78,11 +78,11 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Erstelle ein neues Programm.
-* Platziere den Motorblock `||motors:run large A motor||` im Block `||brick:on button||`.
-* Stelle anstatt `large motor A` jetzt `large motor D` ein.
-* Klicke auf das **(+)**-Symbol.
-* Stelle `1` Umdrehung ein.
+- Erstelle ein neues Programm.
+- Platziere den Motorblock `||motors:run large A motor||` im Block `||brick:on button||`.
+- Stelle anstatt `large motor A` jetzt `large motor D` ein.
+- Klicke auf das **(+)**-Symbol.
+- Stelle `1` Umdrehung ein.
 
 **Herunterladen:** Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen. Drücke die Mittlere Taste auf dem EV3 Stein, um das Programm auszuführen.
 
@@ -113,7 +113,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Platziere den Sensorblock `||sensors:pause until touch 1 pressed||` über dem Block `||motors:run large motor D||`.
+- Platziere den Sensorblock `||sensors:pause until touch 1 pressed||` über dem Block `||motors:run large motor D||`.
 
 ```block
 sensors.touch1.pauseUntil(ButtonEvent.Pressed)
@@ -146,13 +146,13 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Verwende das gleiche Programm, aber ersetze den Block `||sensors:pause until touch 1||` mit dem Farbsensor-Block `||sensors:pause color sensor 4||`.
+- Verwende das gleiche Programm, aber ersetze den Block `||sensors:pause until touch 1||` mit dem Farbsensor-Block `||sensors:pause color sensor 4||`.
 
 ```block
 sensors.color4.pauseUntilColorDetected(ColorSensorColor.Green)
 ```
 
-* Achte darauf, dass du die Farbe auswählst, die erkannt werden soll (z. B. Grün).
+- Achte darauf, dass du die Farbe auswählst, die erkannt werden soll (z. B. Grün).
 
 **Herunterladen:** Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen. Drücke die Mittlere Taste auf dem EV3 Stein, um das Programm auszuführen.
 

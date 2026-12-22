@@ -1,4 +1,4 @@
-# Brique
+# Brick
 
 ## Écran
 

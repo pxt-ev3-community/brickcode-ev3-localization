@@ -6,8 +6,8 @@
 
 ## Документация
 
-* [О платформе](/about)
-* [Примеры](/examples)
-* [Блоки](/blocks)
-* [JavaScript](/javascript)
-* [Руководство](/reference)
+- [О платформе](/about)
+- [Примеры](/examples)
+- [Блоки](/blocks)
+- [JavaScript](/javascript)
+- [Руководство](/reference)

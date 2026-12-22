@@ -10,7 +10,7 @@ motors.resetAll();
 
 ## Пример
 
-Независимое управление на контроллере вперёд с половиной скоростью в течении 5 секунд и затем останавливаться.
+Tank the EV3 Brick forward at half speed for 5 seconds and then stop.
 
 ```blocks
 motors.largeAB.tank(50, 50);

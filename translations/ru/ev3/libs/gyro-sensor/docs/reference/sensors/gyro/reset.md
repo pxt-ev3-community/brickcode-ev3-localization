@@ -12,7 +12,7 @@ This function only resets the sensor; if you wish to have progress indication an
 
 ## ~hint
 
-The current position is considered to be the [*horizon*](https://en.wikipedia.org/wiki/Attitude_indicator) or a place that is the *plane of reference* (this is possibly someplace that's flat for a horizontal reference).
+The current position is considered to be the [_horizon_](https://en.wikipedia.org/wiki/Attitude_indicator) or a place that is the _plane of reference_ (this is possibly someplace that's flat for a horizontal reference).
 
 ## ~
 
@@ -25,7 +25,6 @@ To properly reset the gyro, the brick must remain still (undisturbed) while the 
 ## ~
 
 ## Пример
-
 Set the brick on a flat surface. Reset `gyro 2` and tilt the brick slightly. Reset it again while it's still tilted. Lay the brick down flat again and display the angle measurement.
 
 ```blocks

@@ -1,4 +1,4 @@
-# О платформе
+# About
 
 Добро пожаловать в редактор **Microsoft MakeCode** для **@boardname@**!
 
@@ -11,7 +11,6 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
     motors.largeA.run(50)
 })
 ```
-
 ```typescript
 brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
     motors.largeA.run(50)
@@ -44,7 +43,8 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
 
 ## Эмулятор: протестируйсте свой код
 
-Вы можете запустить свой код с помощью эмулятора @boardname@, все одном и том же окне браузера. Эмулятор имеет поддержку экрана контроллера EV3, кнопок, датчиков и двигателей.
+Вы можете запустить свой код с помощью эмулятора @boardname@, все одном и том же окне браузера.
+Эмулятор имеет поддержку экрана контроллера EV3, кнопок, датчиков и двигателей.
 
 ```sim
 brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {

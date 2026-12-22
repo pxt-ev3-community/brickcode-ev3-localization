@@ -73,3 +73,4 @@
 ## См. также
 
 [Getting Started](/getting-started), [Brick Tutorials](/tutorials/brick), [Motor Tutorials](/tutorials/motors), [Touch Sensor Tutorials](/tutorials/touch-sensor), [Color Sensor Tutorials](/tutorials/color-sensor), [Ultrasonic Sensor Tutorials](/tutorials/ultrasonic-sensor), [Gyro Tutorials](/tutorials/gyro), [Infrared Sensor Tutorials](/tutorials/infrared-sensor), [FLL / City Shaper](/tutorials/city-shaper), [Design Engineering](/design-engineering), [Coding](/coding), [Maker](/maker), [Tutorial Videos](/videos)
+

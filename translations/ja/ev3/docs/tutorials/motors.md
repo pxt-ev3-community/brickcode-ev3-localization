@@ -48,6 +48,6 @@
 }]
 ```
 
-## 関連項目
+## See Also
 
 [Run Motors](/tutorials/run-motors), [Spin Turn](/tutorials/spin-turn), [Pivot Turn](/tutorials/pivot-turn), [Smooth Turn](/tutorials/smooth-turn), [Tank ZigZag](/tutorials/tank-zigzag), [Coast Or Brake](/tutorials/coast-or-brake), [Turtle](/tutorials/turtle)

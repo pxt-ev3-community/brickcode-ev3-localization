@@ -1,5 +1,4 @@
 {
-  "music": "Génération de tonalités musicales.",
   "music.changeTempoBy|param|bpm": "La modification au tempo, en temps par minute. Ex. : 20",
   "music.noteFrequency|param|note": "le nom de la note en standard US. Ex. : Note.C (A = La, B = Si, C = Do, [...], G = Sol)",
   "music.playSoundEffect": "Commencer à jouer un son et ne pas attendre qu'il se termine.",

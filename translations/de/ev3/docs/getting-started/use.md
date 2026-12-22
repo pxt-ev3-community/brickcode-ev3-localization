@@ -1,4 +1,4 @@
-# Los geht’s!
+# Use
 
 Baue einen Roboter und tauche in die Welt der Robotik ein!
 
@@ -14,9 +14,9 @@ Was wäre, wenn es in deiner Schule einen Mehrzweck-Roboter gäbe? Wofür würde
 
 Würdest du ihn verwenden, um die Schule aufzuräumen oder Bäume zu pflanzen?
 
-## Dein Fahrgestellmodell bauen
+## Build Your Driving Base Robot
 
-Baue das Fahrgestellmodell:
+Build the robot driving base:
 
 [![EV3 Fahrgestell](/static/lessons/common/ev3-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
 
@@ -38,9 +38,9 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Ziehe den Block `||motors:steer large motors B+C||` in den Block `||brick:on button||`.
-* Klicke auf das **(+)**-Symbol.
-* Stelle `1` Umdrehung ein.
+- Ziehe den Block `||motors:steer large motors B+C||` in den Block `||brick:on button||`.
+- Klicke auf das **(+)**-Symbol.
+- Stelle `1` Umdrehung ein.
 
 ### ~hint
 
@@ -95,10 +95,10 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Platziere einen Motorblock `||motors:tank large motors B+C||` im Block `||brick:on button||`.
-* Platziere den Sensorgrenzwert-Block `||sensors:set ultrasonic 4||` unter dem Motorblock.
-* Platziere den Sensorblock `|sensors:pause until ultrasonic 4||` unter dem Sensorgrenzwert-Block.
-* Platziere den Motorblock `||motors:stop all motors||` unter dem Sensorblock.
+- Platziere einen Motorblock `||motors:tank large motors B+C||` im Block `||brick:on button||`.
+- Platziere den Sensorgrenzwert-Block `||sensors:set ultrasonic 4||` unter dem Motorblock.
+- Platziere den Sensorblock `|sensors:pause until ultrasonic 4||` unter dem Sensorgrenzwert-Block.
+- Platziere den Motorblock `||motors:stop all motors||` unter dem Sensorblock.
 
 ### ~hint
 
@@ -116,4 +116,5 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 
 **Du hast es geschafft!**
 
-Jetzt bist du bereit für die nächsten Projekte. Probiere als Nächstes eine [Konstruktionsaufgabe](/design-engineering), ein [Programmierprojekt]](/coding) oder eine [Maker](/maker)-Übung aus.
+Jetzt bist du bereit für die nächsten Projekte.
+Probiere als Nächstes eine [Konstruktionsaufgabe](/design-engineering), ein [Programmierprojekt]](/coding) oder eine [Maker](/maker)-Übung aus.

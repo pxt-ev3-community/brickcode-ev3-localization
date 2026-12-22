@@ -1,5 +1,4 @@
 {
-  "music": "トーンの再生。",
   "music.beat": "ビートの持続時間（ビートの割合）をミリ秒で返します。",
   "music.beat|param|fraction": "現在のトーンの長さ全体に占める割合、例：BeatFraction.Half（半分）",
   "music.changeTempoBy": "一定のビート数／分（bpm）によってテンポを上下に変更します。",

@@ -1,4 +1,4 @@
-# Руководство
+# Reference
 
 ```namespaces
 music.playSoundEffect(sounds.animalsCatPurr);
@@ -7,7 +7,7 @@ motors.stopAll();
 brick.showMood(moods.sleeping);
 ```
 
-## Дополнительно
+## Advanced
 
 ```namespaces
 console.log("");

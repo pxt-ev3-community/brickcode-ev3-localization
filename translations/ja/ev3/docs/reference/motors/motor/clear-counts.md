@@ -29,6 +29,6 @@ if (tachoCount == motors.largeA.angle()) {
 motors.largeA.stop()
 ```
 
-## 関連項目
+## See also
 
 [angle](/reference/motors/motor/angle), [speed](/reference/motors/motor/speed), [reset](/reference/motors/motor/reset)

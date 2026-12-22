@@ -187,7 +187,7 @@ Hier sind einige lustige Programme für dein @boardname@!
 }]
 ```
 
-## Herumfahren
+## Roaming
 
 ```codecard
 [{
@@ -203,7 +203,7 @@ Hier sind einige lustige Programme für dein @boardname@!
 }]
 ```
 
-## Witziges!
+## Fun stuff
 
 ```codecard
 [

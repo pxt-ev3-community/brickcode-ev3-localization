@@ -2,7 +2,7 @@
 
 # Beispiel #example
 
-Register two events coming from source `22`. Make the brick status light up when the events of `0` and `1` are *raised*.
+Register two events coming from source `22`. Make the brick status light up when the events of `0` and `1` are _raised_.
 
 ```blocks
 const statusLighter = 22;

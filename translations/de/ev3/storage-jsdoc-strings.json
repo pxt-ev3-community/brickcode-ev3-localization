@@ -28,6 +28,5 @@
   "storage.Storage.remove|param|filename": "der Dateiname zum Anhängen von Daten, z. B.: \"data.txt\"",
   "storage.Storage.size": "Gibt die Größe der Datei zurück, oder -1, wenn sie nicht existiert.",
   "storage.Storage.size|param|filename": "der Dateiname zum Anhängen von Daten, z. B.: \"data.txt\"",
-  "storage.permanent": "Dauerhaft im Baustein speichern, muss mit Code gelöscht werden.",
   "storage.temporary": "Temporäre Speicherung im Speicher, wird beim Neustart des Geräts gelöscht."
 }

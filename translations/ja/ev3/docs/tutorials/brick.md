@@ -1,4 +1,4 @@
-# インテリジェントブロックのチュートリアル
+# Brick Tutorials
 
 ## チュートリアル
 
@@ -36,6 +36,6 @@
 }]
 ```
 
-## 関連項目
+## See Also
 
 [Wake Up!](/tutorials/wake-up), [Make An Animation](/tutorials/make-an-animation), [What Animal Am I?](/tutorials/what-animal-am-i), [Music Brick](/tutorials/music-brick),

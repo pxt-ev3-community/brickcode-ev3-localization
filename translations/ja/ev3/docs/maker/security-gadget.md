@@ -6,91 +6,98 @@
 
 ## Connect（結びつける）
 
-どろぼうから持ち物を守るために、これまでにたくさんの道具が発明されてきました。シンプルなアラームからわなまで、その種類は様々です。
+Over time, people have come up with many different ways to help protect their personal belongings from theft. These inventions include simple alarm systems and even traps!
 
 ![セキュリティツールを作るストックフッテージ画像3枚](/static/lessons/make-a-security-gadget/three-stock.jpg)
 
 写真を見て以下について考えてみましょう：
 
-* 何の画像かわかりますか？
-* 新しいデザインが役に立つ場面を見つけられますか？
-* どんな問題が表現されていますか？
-* レゴ ブロックやEV3プログラミングブロック、モーター、センサーをどのように使うことができますか？
+- What do you see?
+- 新しいデザインが役に立つ場面を見つけられますか？
+- どんな問題が表現されていますか？
+- レゴ ブロックやEV3プログラミングブロック、モーター、センサーをどのように使うことができますか？
 
 ### 必要なもの
 
-* [@boardname@ 基本セット](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ 基本セット](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
 
 セキュリティーツールに使うそのほかの材料：
 
-* 糸
-* 以下のような工作材料： >* 段ボール >* 画用紙 >* モール >* プラスチックコップまたは紙コップ >* 不要品 >* 輪ゴム >* ワイヤー
+- String
+- Arts and crafts materials such as:
+> * Cardboard
+> * Construction paper
+> * Pipe cleaners
+> * Plastic or paper cups
+> * Recycled materials
+> * Rubber bands
+> * 糸
 
 ### 事前知識
 
-このアクティビティではセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、センサー入力のプログラミングに挑戦してみても構いません。
+このアクティビティではセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、センサー入力のプログラミングに挑戦してみても構いません。 You may want to try the [Use](/getting-started/use) or [Object Detection](/coding/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
 
 ## Contemplate（よく考える）
 
-このレッスンでは*Maker デザインプロセス*のステップに従って作業します：
+このレッスンで&#x306F;_&#x4D;aker デザインプロセ&#x30B9;_&#x306E;ステップに従って作業します：
 
-* 問題を明確にする
-* ブレインストーミング
-* デザインの条件を明確にする
-* モデルを制作する
-* デザインの見直しと修正
-* デザインを伝える
+- 問題を明確にする
+- ブレインストーミング
+- デザインの条件を明確にする
+- Go Make
+- Review and Revise Your Solution
+- Communicate Your Solution
 
 ### 問題を明確にする
 
-1. どんな問題を想像しましたか？ 
+1. どんな問題を想像しましたか？
 2. 問題を1つ選んで、パートナーに詳しく説明してください。
 
-### ブレインストーミング
+### Brainstorm
 
 その問題を解決するためのアイデアをできるだけ多く考えてみましょう。
 
 ### ~hint
 
-ブレインストーミングでやること：
+Some things to do while brainstorming:
 
-* レゴセットのブロックを使ってブレインストーミングをしたり、アイデアを紙にスケッチしたりしてみましょう。
-* ブレインストーミングのねらいは、できる限り多くの解決方法を試してみることにあります。下の回答例にある写真をヒントにしてはじめてみてください。
-* * 自分のアイデアをお友だちに話して、みんながどう思うか聞いてみましょう。新しいアイデアが生まれるかもしれませんよ！
+- Use the bricks from the LEGO set to help you brainstorm or sketch your ideas on paper.
+- The goal of brainstorming is to explore as many solutions as possible. You can use the tinkering examples in the Sample Solutions section below as inspiration for getting started.
+- Share your ideas and get some feedback. It may lead to more ideas!
 
 ### ~
 
 ### デザインの条件を明確にする
 
-1. これまでにたくさんのアイデアが出たことでしょう。その中から、実際にモデルにするものを1つ選んでください。 
+1. You should have generated a number of ideas. Now select the best one to make.
 2. 制作するデザインの具体的な条件を2つまたは3つ書きだしましょう。
 
-### モデルを制作する
+### Go Make
 
-さっそく作品作りに取り掛かりましょう！
+It is time to start making!
 
-* * @boardname@基本セットのパーツとそのほかの材料を組み合わせて、アイデアを形にしましょう。 
-* * 組み立てを進めながら試験や分析を繰り返し、改善した点があればそのつど記録しておきます。 
+- Use the components from the @boardname@ Core Set and additional materials to make your chosen solution.
+- Test and analyze your design as you go and record any improvements that you make.
 
-### デザインの見直しと修正
+### Review and Revise Your Solution
 
-* 問題を解決することができましたか？ 
-* デザイン条件を振り返ってみましょう。あなたのデザインは上手く機能しますか？ 
-* どうすればデザインを改善できますか？
+- 問題を解決することができましたか？
+- デザイン条件を振り返ってみましょう。あなたのデザインは上手く機能しますか？ How well does your solution work?
+- どうすればデザインを改善できますか？
 
-### デザインを伝える
+### Communicate Your Solution
 
-作品が完成したら：
+Now that you have finished you can:
 
-* モデルの写真や動画を撮ったり、スケッチを描いたりする。
-* 最も重要な部分3つにラベルをつけて、その仕組みを説明する。
-* 作品についてみんなに発表する。
+- モデルの写真や動画を撮ったり、スケッチを描いたりする。
+- 最も重要な部分3つにラベルをつけて、その仕組みを説明する。
+- Share your work with others.
 
 ## Continue（さらに続ける）
 
-### スマホ盗難防止装置 - 回答例
+### Phone Protector - Sample Solution
 
-このプログラムは小さなモデルを動かし、誰かが携帯電話を手に取ると警報を鳴らします。タッチセンサーの上にあるものが持ち上げられるとアラームを有効にする仕組みです。
+This example program combined with the small model will sound an alarm if someone picks it up. The program activates an alarm when an object is lifted from the Touch Sensor.
 
 ![セキュリティツール機械いじりの例 #1 – スマホスタンド](/static/lessons/make-a-security-gadget/lego-maker-security-gadget.jpg)
 
@@ -107,11 +114,11 @@ forever(function () {
 })
 ```
 
-**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。
+**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。 Press the `center` button on the EV3 Brick to run the program.
 
 ### 物体の検出 - 回答例
 
-このプログラムは小さなモデルを動かし、誰か（または何か）が通ると警報を鳴らします！このプログラムは、超音波センサーの前で何かが動くとアラームを有効にします。
+このプログラムは小さなモデルを動かし、誰か（または何か）が通ると警報を鳴らします！このプログラムは、超音波センサーの前で何かが動くとアラームを有効にします。 The program activates an alarm when an object moves in front of the Ultrasonic Sensor.
 
 ![セキュリティツール機械いじりの例 #1 – ネズミ検出器](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
 
@@ -128,4 +135,4 @@ forever(function () {
 })
 ```
 
-**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。
+**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。 Press the `center` button on the EV3 Brick to run the program.

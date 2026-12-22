@@ -10,7 +10,7 @@ The distance value returned is the number of centimeters to the object that the 
 
 ## 返り値
 
-* a [number](/types/number) that is the distance of the object detected by the ultrasonic sensor in centimeters.
+- a [number](/types/number) that is the distance of the object detected by the ultrasonic sensor in centimeters.
 
 ## 例
 
@@ -24,6 +24,6 @@ sensors.ultrasonic4.onEvent(UltrasonicSensorEvent.ObjectNear, function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [on event](/reference/sensors/ultrasonic/on-event), [pause until](/reference/sensors/ultrasonic/pause-until)

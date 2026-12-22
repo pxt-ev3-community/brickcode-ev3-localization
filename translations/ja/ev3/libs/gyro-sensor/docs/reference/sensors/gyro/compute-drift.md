@@ -30,7 +30,7 @@ while (sensors.color3.color() != ColorSensorColor.Blue) {
 motors.stopAll()
 ```
 
-## 関連項目
+## See Also
 
 [rate](/reference/sensors/gyro/rate), [compute drift](/reference/sensors/gyro/compute-drift)
 

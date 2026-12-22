@@ -8,7 +8,7 @@ control.timer1.reset()
 
 A timer starts counting from `0` when your program starts. It's time value always gets larger as your program runs. Maybe you want to meausure how long some task takes to finish or you want to do some action only for a little while. A timer can keep track of the time it takes to do it.
 
-Resetting the timer sets the time value to `0` so the next time you check the time it's exactly the amount of time that has *elapsed*. Otherwise, you need to remember a start time value and then subtract it from the current time.
+Resetting the timer sets the time value to `0` so the next time you check the time it's exactly the amount of time that has _elapsed_. Otherwise, you need to remember a start time value and then subtract it from the current time.
 
 ## サンプル
 

@@ -67,7 +67,6 @@
   "motors.MotorBase.setBrake|param|brake": "ein Wert, der anzeigt, ob der Motor bremsen soll, wenn er ausgeschaltet wird",
   "motors.MotorBase.setInverted": "Kehrt die Polarität des Motors um",
   "motors.MotorBase.setPauseOnRun": "Zeigt an, dass ein Motor für eine bestimmte Distanz oder Dauer pausiert.",
-  "motors.MotorBase.setPauseOnRun|param|value": "wahr, um zu pausieren; falsch, um die Programmausführung fortzuführen",
   "motors.MotorBase.setRegulated": "Zeigt an, ob die Motorgeschwindigkeit reguliert werden sollte. Standardwert ist „wahr“.",
   "motors.MotorBase.setRegulated|param|value": "wahr für geregelter Motor",
   "motors.MotorBase.setRunPhase": "Gibt die Anzahl der Drehungen oder der Zeit für die Beschleunigung\nder Fahrbefehle an.",

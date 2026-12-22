@@ -6,9 +6,12 @@ Causes your program to wait until an event at a button happens.
 brick.buttonEnter.pauseUntil(ButtonEvent.Bumped);
 ```
 
-## 引数
+## Parameters
 
-* **ev**: the button action to wait for. The button actions (events) are: > * `click`: button was clicked (pressed and released) > * `up`: button is released from just being pressed > * `down`: button is just pressed down
+- **ev**: the button action to wait for. The button actions (events) are: > \* `click`: button was clicked (pressed and released) > \* `up`: button is released from just being pressed > \* `down`: button is just pressed down
+> * `click`: button was clicked (pressed and released)
+> * `up`: button is released from just being pressed
+> * `down`: button is just pressed down
 
 ## 例
 
@@ -29,6 +32,6 @@ if (control.millis() - waitTime > 5000) {
 }
 ```
 
-## 関連項目
+## See also
 
 [on event](/reference/brick/button/on-event)

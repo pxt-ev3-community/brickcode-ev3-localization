@@ -8,9 +8,9 @@ Design cars that can park themselves safely without driver intervention.
 
 **Think about:**
 
-* How do autonomous cars work?
-* What would it take to ensure that autonomous cars are safe?
-* What types of movements do autonomous cars need to perform?
+- How do autonomous cars work?
+- What would it take to ensure that autonomous cars are safe?
+- What types of movements do autonomous cars need to perform?
 
 ## Construct
 
@@ -30,9 +30,9 @@ If clicking the above image doesn't open the instructions, right-click on the im
 
 Before you program, check:
 
-* Are all the wires correctly connected from the motors to ports B and C?
-* Are the wheels correctly installed?
-* Are the wheels rotating freely?
+- Are all the wires correctly connected from the motors to ports B and C?
+- Are the wheels correctly installed?
+- Are the wheels rotating freely?
 
 ### Program
 
@@ -40,8 +40,8 @@ Write a program that will make the robot turn three times in various ways.
 
 **Think about:**
 
-* How will you make the robot turn in different ways?
-* How can the robot make a three point turn?
+- How will you make the robot turn in different ways?
+- How can the robot make a three point turn?
 
 ### ~hint
 
@@ -79,9 +79,9 @@ Click Download and follow the instructions to get your code onto your EV3 Brick.
 
 Choose one of the following autonomous driving scenarios and create a program for it:
 
-* Parallel parking
-* Angle parking
-* Perpendicular parking
+- Parallel parking
+- Angle parking
+- Perpendicular parking
 
 ### ~hint
 
@@ -159,19 +159,19 @@ Click Download and follow the instructions to get your code onto your EV3 Brick.
 
 **Think about:**
 
-* What challenged you?
-* Were there any surprises?
-* How can you improve your program?
-* Can your program be more streamlined? Have you used too many blocks?
-* Is there a more efficient way to build your program?
-* How can your program be used in real-world scenarios?
+- What challenged you?
+- Were there any surprises?
+- How can you improve your program?
+- Can your program be more streamlined? Have you used too many blocks?
+- Is there a more efficient way to build your program?
+- How can your program be used in real-world scenarios?
 
 ## Continue
 
-* Click on the JavaScript tab and experiment with changing the values in the code.
-* Add a custom image or sounds from the Brick or Music menus.
-* Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
-* Include an image of your program with comments.
-* Add a team photograph!
+- Click on the JavaScript tab and experiment with changing the values in the code.
+- Add a custom image or sounds from the Brick or Music menus.
+- Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
+- Include an image of your program with comments.
+- Add a team photograph!
 
 Congratulations! What will you design next?

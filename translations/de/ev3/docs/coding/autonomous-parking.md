@@ -8,11 +8,11 @@ Konstruiere Autos, die ohne Eingreifen des Fahrers sicher einparken können.
 
 **Überlege dir Folgendes:**
 
-* Wie funktionieren autonome Fahrzeuge?
-* Was kann autonome Fahrzeuge sicher machen?
-* Welche Arten von Bewegungen müssen autonome Fahrzeuge ausführen?
+- Wie funktionieren autonome Fahrzeuge?
+- Was kann autonome Fahrzeuge sicher machen?
+- Welche Arten von Bewegungen müssen autonome Fahrzeuge ausführen?
 
-## Umsetzen
+## Construct
 
 ### Bauen
 
@@ -30,9 +30,9 @@ Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigte Abbildun
 
 Bevor du mit dem Programmieren beginnst, überprüfe Folgendes:
 
-* Sind alle Kabel zwischen den Motoren und den Anschlüssen B und C richtig angeschlossen?
-* Sind die Räder richtig montiert?
-* Können sich die Räder ungehindert drehen?
+- Sind alle Kabel zwischen den Motoren und den Anschlüssen B und C richtig angeschlossen?
+- Sind die Räder richtig montiert?
+- Können sich die Räder ungehindert drehen?
 
 ### Programmieren
 
@@ -40,8 +40,8 @@ Schreibe ein Programm, mit dem sich das Fahrzeug dreimal auf unterschiedliche We
 
 **Überlege dir Folgendes:**
 
-* Was musst du tun, damit sich das Fahrzeug auf unterschiedliche Weise dreht?
-* Wie kann das Fahrzeug eine Dreipunktwende ausführen?
+- How will you make the robot turn in different ways?
+- Wie kann das Fahrzeug eine Dreipunktwende ausführen?
 
 ### ~hint
 
@@ -77,11 +77,11 @@ Klicke auf „Download“ und befolge die Anweisungen, um deinen Code auf den EV
 
 ## Begreifen
 
-Suche dir eine der folgenden Situationen aus, in denen das autonome Parken zum Einsatz kommt. Erstelle dann ein Programm dafür:
+Choose one of the following autonomous driving scenarios and create a program for it:
 
-* Parallel einparken
-* Vorwärts gerade einparken
-* Vorwärts schräg einparken
+- Parallel einparken
+- Vorwärts gerade einparken
+- Vorwärts schräg einparken
 
 ### ~hint
 
@@ -159,19 +159,19 @@ Klicke auf „Download“ und befolge die Anweisungen, um deinen Code auf den EV
 
 **Überlege dir Folgendes:**
 
-* Welche Schwierigkeiten hattest du?
-* Gab es irgendwelche Überraschungen?
-* Wie kannst du dein Programm verbessern?
-* Kannst du das Programm einfacher machen? Hast du zu viele Blöcke verwendet?
-* Gibt es eine effizientere Möglichkeit, das Programm zu schreiben?
-* Wie könnte man dein Programm im realen Leben nutzen?
+- Welche Schwierigkeiten hattest du?
+- Gab es irgendwelche Überraschungen?
+- Wie kannst du dein Programm verbessern?
+- Kannst du das Programm einfacher machen? Hast du zu viele Blöcke verwendet?
+- Gibt es eine effizientere Möglichkeit, das Programm zu schreiben?
+- Wie könnte man dein Programm im realen Leben nutzen?
 
-## Erweitern
+## Continue
 
-* Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
-* Füge Bilder oder Soundeffekte deiner Wahl aus dem Stein- oder Musik-Menü ein.
-* Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert. Erkläre einige der wichtigsten Merkmale deines Software-Programms.
-* Ergänze deine Kommentare durch ein Bild von deinem Programm.
-* Füge ein Foto von deinem Team ein!
+- Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
+- Füge Bilder oder Soundeffekte deiner Wahl aus dem Stein- oder Musik-Menü ein.
+- Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert. Erkläre einige der wichtigsten Merkmale deines Software-Programms.
+- Ergänze deine Kommentare durch ein Bild von deinem Programm.
+- Füge ein Foto von deinem Team ein!
 
-Du hast es geschafft! Bereit für die nächste Herausforderung?
+Congratulations! What will you design next?

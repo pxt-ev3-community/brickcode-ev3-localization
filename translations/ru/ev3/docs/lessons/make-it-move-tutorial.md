@@ -1,4 +1,4 @@
-# Научите робота двигаться без колёс
+# Make It Move Without Wheels
 
 ## Objective @unplugged
 
@@ -6,9 +6,9 @@ Design, build and program a robot that can move itself:
 
 Ваш робот сможет:
 
-* перемещаться на расстояние не менее 30 см;
-* использовать по меньшей мере один мотор;
-* передвигаться БЕЗ помощи колёс.
+- перемещаться на расстояние не менее 30 см;
+- использовать по меньшей мере один мотор;
+- Use NO wheels for locomotion
 
 ![@boardname@ with parts](/static/lessons/make-it-move/locomotion-no-wheels.jpg)
 
@@ -32,7 +32,6 @@ Start by reading [these](https://le-www-live-s.legocdn.com/sc/media/lessons/mind
 
 ![@boardname@ Walker Bot](/static/lessons/make-it-move/walker-bot.jpg)
 
- 
 
 ## Program 1 @fullscreen
 
@@ -40,7 +39,8 @@ Start by reading [these](https://le-www-live-s.legocdn.com/sc/media/lessons/mind
 
 Place a `||motors:tank large B+C||` block from `||motors:Motors||` under `||loops:on start||`.
 
-Change the speed to `-60%` (for motor B) and `+60%` (for motor C). Change the rotations to `9`.
+Change the speed to `-60%` (for motor B) and `+60%` (for motor C).
+Change the rotations to `9`.
 
 The `||motors:tank large B+C||` block will run for `9` rotations when the **center** button is pressed on the EV3 Brick. The motors are set for the reverse direction because they are mounted upside down in this model.
 
@@ -61,7 +61,8 @@ motors.stopAll()
 
 ## Program 3 @fullscreen
 
-Place a `||brick:show string||` block under `||motors:stop all motors||`. Change the `"Hello World"` text to `"30 cm"`.
+Place a `||brick:show string||` block under `||motors:stop all motors||`.
+Change the `"Hello World"` text to `"30 cm"`.
 
 The `||motors:tank large B+C||` will run for `9` rotations when the **center** button is pressed on the EV3 Brick then stop and display "30 cm" on the EV3 Brick’s screen.
 

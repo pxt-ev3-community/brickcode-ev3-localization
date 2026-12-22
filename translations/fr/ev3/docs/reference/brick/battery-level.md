@@ -8,7 +8,7 @@ brick.batteryLevel();
 
 ## Valeur retournée
 
-* a [number](/types/number) which is the current charge level of the brick's battery. This is a percentage of total charge left in the battery.
+- a [number](/types/number) which is the current charge level of the brick's battery. This is a percentage of total charge left in the battery.
 
 ## Exemple
 

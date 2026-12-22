@@ -10,3 +10,4 @@ sensors.gyro1.reset();
 ## Voir Aussi
 
 [angle](/reference/sensors/gyro/angle), [rate](/reference/sensors/gyro/rate), [reset](/reference/sensors/gyro/calibrate), [reset](/reference/sensors/gyro/reset)
+

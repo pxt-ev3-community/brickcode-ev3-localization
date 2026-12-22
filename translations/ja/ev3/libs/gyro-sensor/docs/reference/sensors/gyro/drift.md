@@ -12,7 +12,8 @@ To counter the effect of drifting, call the `||sensors:compute drift||` block wh
 
 ## 例
 
-This example uses a gyro sensor to drive straight until while color is detected. The robot is stopped, the drift is computed and another movement is done.
+This example uses a gyro sensor to drive straight until while color is detected.
+The robot is stopped, the drift is computed and another movement is done.
 
 ```blocks
 let error = 0
@@ -31,7 +32,7 @@ while (sensors.color3.color() != ColorSensorColor.Blue) {
 motors.stopAll()
 ```
 
-## 関連項目
+## See Also
 
 [rate](/reference/sensors/gyro/rate), [compute drift](/reference/sensors/gyro/compute-drift)
 

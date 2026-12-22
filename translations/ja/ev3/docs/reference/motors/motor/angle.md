@@ -10,7 +10,7 @@ When a motor is started for the first time, or after a reset, it's angle of rota
 
 ## 返り値
 
-* a [number](/types/number) which is the current angle of rotation for the motor.
+- a [number](/types/number) which is the current angle of rotation for the motor.
 
 ## 例
 
@@ -25,6 +25,6 @@ motors.largeA.stop()
 motorAngle = motors.largeA.angle()
 ```
 
-## 関連項目
+## See also
 
 [speed](/reference/motors/motor/speed), [reset](/reference/motors/motor/reset), [clear counts](/reference/motors/motor/clear-counts)

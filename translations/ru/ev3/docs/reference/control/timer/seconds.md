@@ -6,7 +6,7 @@
 
 ## Возвращает
 
-* [число](/types/number), которое представляет собой количество прошедшего времени в секундах с момента запуска или сброса таймера.
+- [число](/types/number), которое представляет собой количество прошедшего времени в секундах с момента запуска или сброса таймера.
 
 ## Пример
 
@@ -22,3 +22,4 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 ## См. также
 
 [millis](/reference/control/timer/millis), [reset](/reference/control/timer/reset)
+

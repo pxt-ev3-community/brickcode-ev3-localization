@@ -1,6 +1,4 @@
 {
-  "brick.PrintStyle.BlackOnWhite|block": "musta valkoisella",
-  "brick.PrintStyle.WhiteOnBlack|block": "valkoinen mustalla",
   "brick.clearLines|block": "tyhjennä rivit $lines",
   "brick.clearLine|block": "tyhjennä rivi $line",
   "brick.clearScreen|block": "tyhjennä näyttö",
@@ -20,8 +18,6 @@
   "{id:category}Helpers": "Avustajat",
   "{id:category}Image": "Kuva",
   "{id:category}Images": "Kuvat",
-  "{id:category}ScreenImage": "Näyttökuva",
   "{id:category}Texteffects": "Tekstitehosteet",
-  "{id:category}_helpers_workaround": "_helpers_workaround",
   "{id:group}Screen": "Näyttö"
 }

@@ -16,16 +16,16 @@ If you use just the **speed** number, the motors run continously and won't stop 
 
 If you decide to use a **value** of rotation distance, you need to choose a type of movement **unit**. Also, if you use a number of milliseconds as movement units, then you don't need to include the unit type. The description in [run](/reference/motors/motor/run) shows how to use different movement units.
 
-## 引数
+## Parameters
 
-* **speedLeft**: a [number](/types/number) that is the percentage of full speed for the motor attached to the left of the brick. A negative value runs the motor in the reverse direction.
-* **speedRight**: a [number](/types/number) that is the percentage of full speed for the motor attached to the right of the brick. A negative value runs the motor in the reverse direction.
-* **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
-* **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
+- **speedLeft**: a [number](/types/number) that is the percentage of full speed for the motor attached to the left of the brick. A negative value runs the motor in the reverse direction.
+- **speedRight**: a [number](/types/number) that is the percentage of full speed for the motor attached to the right of the brick. A negative value runs the motor in the reverse direction.
+- **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
+- **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
 
 ## ~hint
 
-** Reverse is negative speed**
+\*\* Reverse is negative speed\*\*
 
 Tankng the brick in the opposite direction (reverse) is simple. Reverse is just a negative speed setting. To drive the motors in reverse at 75% speed:
 
@@ -127,6 +127,6 @@ brick.buttonLeft.onEvent(ButtonEvent.Pressed, function () {
 updateTank();
 ```
 
-## 関連項目
+## See also
 
 [steer](/reference/motors/synced/steer), [run](/reference/motors/motor/run)

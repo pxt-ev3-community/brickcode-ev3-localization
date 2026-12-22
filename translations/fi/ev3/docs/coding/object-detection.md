@@ -8,9 +8,9 @@ Design ways to avoid accidents between vehicles and objects in the road.
 
 Think about:
 
-* In what driving situations can a car hit an obstacle?
-* What do you need to be aware of to avoid collisions with obstacles?
-* What causes traffic jams in high density areas?
+- In what driving situations can a car hit an obstacle?
+- What do you need to be aware of to avoid collisions with obstacles?
+- What causes traffic jams in high density areas?
 
 ## Construct
 
@@ -34,21 +34,20 @@ If clicking the above images doesn't open the instructions, right-click on the i
 
 Before you program, check:
 
-* Are all the wires correctly connected from the motors to ports B and C?
-* Are the wheels correctly installed?
-* Are the wheels rotating freely?
-* Are the wires connected from the Ultrasonic Sensor to port 4?
+- Are all the wires correctly connected from the motors to ports B and C?
+- Are the wheels correctly installed?
+- Are the wheels rotating freely?
+- Are the wires connected from the Ultrasonic Sensor to port 4?
 
 ### Program
 
-* Program your robot to detect any obstacles that might appear while the robot is moving forward (or backward).
-* Make the robot stop when it detects an object that is less than 20 cm away.
+- Program your robot to detect any obstacles that might appear while the robot is moving forward (or backward).
+- Make the robot stop when it detects an object that is less than 20 cm away.
 
 Before you program, think about:
-
-* How will you program the robot to detect obstacles?
-* How will you program the robot to stop at obstacles?
-* Which programming blocks will you use?
+- How will you program the robot to detect obstacles?
+- How will you program the robot to stop at obstacles?
+- Which programming blocks will you use?
 
 ### ~hint
 
@@ -93,9 +92,9 @@ Program your EV3 Driving Base to do the same.
 
 If the Ultrasonic Sensor:
 
-* Detects an object less than `10` cm away, make the robot stop.
-* Detects an object between `10` and `20` cm away, make the robot slow down.
-* Does not detect any object, continue to move at full speed.
+- Detects an object less than `10` cm away, make the robot stop.
+- Detects an object between `10` and `20` cm away, make the robot slow down.
+- Does not detect any object, continue to move at full speed.
 
 ### ~hint
 
@@ -127,18 +126,18 @@ Click **Download** and follow the instructions to get your code onto your EV3 Br
 
 ## Continue
 
-* Get together with other building teams and make a traffic jam by placing all of your robots in a line with varying amounts of space between them.
-* Have everyone start their robots at the same time and see what happens.
-* Refine your programs so that all of the robots continue driving at the same speed with equal distances between them.
-* Click on the JavaScript tab and experiment with changing the values in the code.
-* Add a custom image or sounds from the Brick or Music menus.
+- Get together with other building teams and make a traffic jam by placing all of your robots in a line with varying amounts of space between them.
+- Have everyone start their robots at the same time and see what happens.
+- Refine your programs so that all of the robots continue driving at the same speed with equal distances between them.
+- Click on the JavaScript tab and experiment with changing the values in the code.
+- Add a custom image or sounds from the Brick or Music menus.
 
 ### Jaa
 
-* Share what you think “efficiency in programming” means.
-* Explore the different solutions other programmers came up with.
-* Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
-* Include an image of your program with comments.
-* Add a team photograph!
+- Share what you think “efficiency in programming” means.
+- Explore the different solutions other programmers came up with.
+- Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
+- Include an image of your program with comments.
+- Add a team photograph!
 
 Congratulations! What will you design next?

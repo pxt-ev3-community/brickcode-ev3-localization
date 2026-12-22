@@ -8,8 +8,8 @@ brick.showString("Hello world", 1)
 
 ## Parameter
 
-* **text**: a [string](/types/string) to show on the brick's screen.
-* **line**: the line [number](/types/number) on the screen where the text is displayed. The line numbers for the screen start with line `1`.
+- **text**: a [string](/types/string) to show on the brick's screen.
+- **line**: the line [number](/types/number) on the screen where the text is displayed. The line numbers for the screen start with line `1`.
 
 ## Beispiel
 

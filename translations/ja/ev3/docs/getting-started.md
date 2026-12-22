@@ -1,4 +1,4 @@
-# はじめましょう
+# Getting Started
 
 ## プロジェクト
 

@@ -2,7 +2,6 @@
 
 A fun interactive program where the user enters a sequence of moves using the buttons and the robot executes it.
 
-
 ```blocks
 /**
 * Run this program with a driving base.

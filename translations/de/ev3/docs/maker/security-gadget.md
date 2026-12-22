@@ -12,81 +12,88 @@ Im Laufe der Zeit gab es schon viele verschiedene Ideen, wie man sein persönlic
 
 Sieh dir die Abbildungen an und überlege dir Folgendes:
 
-* Was siehst du?
-* Welche neuen Konstruktionen könnte man dafür entwickeln?
-* Welche Probleme kannst du erkennen?
-* Wie könntest du dabei die LEGO® Steine, den EV3 Stein, die Motoren und die Sensoren verwenden?
+- Was siehst du?
+- Can you see any new design opportunities?
+- Welche Probleme kannst du erkennen?
+- Wie könntest du dabei die LEGO® Steine, den EV3 Stein, die Motoren und die Sensoren verwenden?
 
-### Das brauchst du für dieses Projekt
+### Things You’ll Need
 
-* [@boardname@ Set](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Set](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
 
 Weitere Materialien, die du für dein Sicherheits-Gadget verwenden kannst:
 
-* Schnur
-* Bastelmaterial, wie zum Beispiel: >* Karton >* Bastelpapier >* Biegeplüsch >* Plastik- oder Pappbecher >* Recycelte Materialien >* Gummibänder >* Draht
+- String
+- Arts and crafts materials such as:
+> * Cardboard
+> * Construction paper
+> * Pipe cleaners
+> * Plastic or paper cups
+> * Recycled materials
+> * Rubber bands
+> * Wire
 
-### Voraussetzungen
+### Prior Knowledge
 
 Bei dieser Ausgabe werden die Sensoreingänge verwendet. Es kann daher hilfreich sein, wenn du zuerst die Projekte „[Los geht’s!](/getting-started/use)“ oder „[Objekterkennung]](/coding/object-detection)“ bearbeitest, bevor du mit diesem beginnst. Du kannst aber auch gleich mit dieser Aufgabe beginnen und durch Ausprobieren selbst herausfinden, wie man die Farbsensoreingänge programmiert.
 
-## Begreifen
+## Präsentieren
 
-Befolge bei dieser Aufgabe den *Maker-Konstruktionsprozess*:
+Befolge bei dieser Aufgabe den _Maker-Konstruktionsprozess_:
 
-* Das Problem bestimmen
-* Ideen sammeln
-* Konstruktionskriterien festlegen
-* Bauen und umsetzen
-* Beurteilen und überarbeiten
-* Präsentieren
+- Das Problem bestimmen
+- Ideen sammeln
+- Konstruktionskriterien festlegen
+- Go Make
+- Review and Revise Your Solution
+- Communicate Your Solution
 
 ### Das Problem bestimmen
 
-1. Welche Probleme sind dir eingefallen? 
+1. Welche Probleme sind dir eingefallen?
 2. Wähle ein Problem aus und erkläre es deinem Partner.
 
 ### Ideen sammeln
 
-Du hast das Problem bereits beschrieben. Sammle jetzt Ideen, wie man dieses Problem lösen könnte.
+Now that you have defined a problem, start to generate ideas for solving it.
 
 ### ~hint
 
 Einige Dinge, die du beim Sammeln von Ideen ausprobieren kannst:
 
-* Verwende die Steine aus dem LEGO Set, um Anregungen zu finden oder deine Ideen auf Papier zu skizzieren.
-* Das Ziel dabei ist, so viele Lösungswege wie möglich zusammenzutragen. Als Einstiegshilfe kannst du die Anregungen zum Experimentieren nutzen, die du unter den Beispiellösungen unten findest.
-* Stelle deine Ideen deinem Partner vor und höre dir an, was er oder sie dazu sagt. Vielleicht fallen euch dadurch noch mehr Ideen ein!
+- Verwende die Steine aus dem LEGO Set, um Anregungen zu finden oder deine Ideen auf Papier zu skizzieren.
+- Das Ziel dabei ist, so viele Lösungswege wie möglich zusammenzutragen. Als Einstiegshilfe kannst du die Anregungen zum Experimentieren nutzen, die du unter den Beispiellösungen unten findest.
+- Stelle deine Ideen deinem Partner vor und höre dir an, was er oder sie dazu sagt. Vielleicht fallen euch dadurch noch mehr Ideen ein!
 
 ### ~
 
 ### Konstruktionskriterien festlegen
 
-1. Du hast jetzt viele Ideen zusammengetragen. Nun musst du entscheiden, welche du bauen willst. 
+1. Du hast jetzt viele Ideen zusammengetragen. Nun musst du entscheiden, welche du bauen willst.
 2. Schreibe zwei oder drei genaue Konstruktionskriterien auf, die das Modell erfüllen muss.
 
-### Bauen und umsetzen
+### Go Make
 
-Jetzt ist es Zeit, die Modelle zu bauen.
+It is time to start making!
 
-* Verwende die Elemente aus dem @boardname@ Set und weitere Bastelmaterialien, um deine Lösung zu bauen. 
-* Teste und analysiere die Konstruktion immer wieder und zeichne alle Verbesserungen auf, die du vornimmst. 
+- Verwende die Elemente aus dem @boardname@ Set und weitere Bastelmaterialien, um deine Lösung zu bauen.
+- Teste und analysiere die Konstruktion immer wieder und zeichne alle Verbesserungen auf, die du vornimmst.
 
-### Beurteilen und überarbeiten
+### Review and Revise Your Solution
 
-* Konntet du das Problem lösen, das du am Anfang bestimmt hast? 
-* Schau dir die Konstruktionskriterien noch einmal an. Wie gut funktioniert deine Lösung? 
-* Wie kannst du deine Konstruktion verbessern?
+- Konntet du das Problem lösen, das du am Anfang bestimmt hast?
+- Schau dir die Konstruktionskriterien noch einmal an. Wie gut funktioniert deine Lösung?
+- Wie kannst du deine Konstruktion verbessern?
 
-### Präsentieren
+### Communicate Your Solution
 
-Wenn du deine Lösung fertiggestellt hast, kannst du Folgendes tun:
+Now that you have finished you can:
 
-* Fertige eine Skizze, ein Foto oder ein Video von deinem Modell an.
-* Markiere die drei wichtigsten Komponenten und erkläre, wie sie funktionieren.
-* Stelle deine Lösung anderen vor.
+- Fertige eine Skizze, ein Foto oder ein Video von deinem Modell an.
+- Markiere die drei wichtigsten Komponenten und erkläre, wie sie funktionieren.
+- Share your work with others.
 
-## Erweitern
+## Continue
 
 ### Beispiellösung – Handy-Diebstahlsicherung
 
@@ -98,7 +105,7 @@ Wenn dieses Beispielprogramm mit dem kleinen Modell kombiniert wird, ertönt ein
 
 1. Platziere den Sensorblock `||sensors:pause until touch||` im Schleifenblock `||loops:forever||`.
 2. Platziere den Musikblock `||music:play sound effect||` unter dem Sensorblock `||sensors:pause until||`.
-3. Wähle den Soundeffekt `mechanische horn1` aus.
+3. Wähle den Soundeffekt `mechanical horn1` aus.
 
 ```blocks
 forever(function () {
@@ -119,7 +126,7 @@ Wenn dieses Beispielprogramm mit dem kleinen Modell kombiniert wird, ertönt ein
 
 1. Platziere den Sensorblock `||sensors:pause until ultrasonic||` im Schleifenblock `||loops:forever||`.
 2. Platziere den Musikblock `||music:play sound effect||` unter dem Sensorblock `||sensors:pause until||`.
-3. Wähle den Soundeffekt `mechanical horn1` aus.
+3. Wähle den Soundeffekt `mechanische horn1` aus.
 
 ```blocks
 forever(function () {

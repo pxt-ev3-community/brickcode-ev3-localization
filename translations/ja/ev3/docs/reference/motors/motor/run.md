@@ -43,15 +43,15 @@ motors.largeA.run(50, 270, MoveUnit.Degrees)
 motors.largeA.run(100, 9, MoveUnit.Rotations);
 ```
 
-## 引数
+## Parameters
 
-* **speed**: a [number](/types/number) that is the percentage of full speed. A negative value runs the motor in the reverse direction.
-* **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
-* **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
+- **speed**: a [number](/types/number) that is the percentage of full speed. A negative value runs the motor in the reverse direction.
+- **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
+- **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
 
 ## ~hint
 
-** Reverse is negative speed**
+\*\* Reverse is negative speed\*\*
 
 Turning the motor in the opposite direction (reverse) is simple. Reverse is just a negative speed setting. To drive the motor in reverse at 25% speed:
 
@@ -99,6 +99,6 @@ Run the motor connected to port **B** for 35 full rotations and then stop.
 motors.largeB.run(50, 35, MoveUnit.Rotations)
 ```
 
-## 関連項目
+## See also
 
 [tank](/reference/motors/synced/tank), [steer](/reference/motors/synced/steer), [stop](/reference/motors/motor/stop)

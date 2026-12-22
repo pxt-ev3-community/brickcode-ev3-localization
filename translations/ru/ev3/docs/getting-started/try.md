@@ -29,16 +29,16 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Перетащите блок `||brick:on button||` из раздела «Кнопки» в секцию инструментов `||brick:Brick||`.
-* Перетащите блок экрана модуля `||brick:show mood||` внутрь блока `||brick:on button||`.
-* Выберите настроение `neutral` (нейтральное).
+- Перетащите блок `||brick:on button||` из раздела «Кнопки» в секцию инструментов `||brick:Brick||`.
+- Перетащите блок экрана модуля `||brick:show mood||` внутрь блока `||brick:on button||`.
+- Change mood to `neutral`.
 
 ```block
 brick.showMood(moods.neutral)
 ```
 
-* Перетащите музыкальный блок `||music:play sound effect||` под блок `||brick:show mood||`.
-* Выберите звуковой эффект `communication hello` («Скажи привет»).
+- Перетащите музыкальный блок `||music:play sound effect||` под блок `||brick:show mood||`.
+- Выберите звуковой эффект `communication hello` («Скажи привет»).
 
 ```block
 music.playSoundEffect(sounds.communicationHello)
@@ -58,7 +58,7 @@ music.playSoundEffect(sounds.communicationHello)
 
 ![Программа Try в папке BrkProg_Save в файловом менеджере на контроллере EV3 ](/static/getting-started/try-in-file-manager.png)
 
-Используйте кнопки на модуле и перейдите на вкладку Файловый Менеджер. Откройте папку **BrkProg_SAVE**, выберите **Попробуйте** и нажмите кнопку центра для повторного запуска.
+Используйте кнопки на модуле и перейдите на вкладку Файловый Менеджер.  Откройте папку **BrkProg_SAVE**, выберите **Попробуйте** и нажмите кнопку центра для повторного запуска.
 
 ## Подключите большой мотор
 
@@ -78,15 +78,15 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Создайте новую программу.
-* Перетащите блок `||motors:run large A motor||` внутрь блока `||brick:on button||`.
-* Измените значение `large motor A` на `large motor D`.
-* Нажмите на значок **(+)**.
-* Установите значение количества оборотов мотора равное `1`.
+- Создайте новую программу.
+- Перетащите блок `||motors:run large A motor||` внутрь блока `||brick:on button||`.
+- Измените значение `large motor A` на `large motor D`.
+- Нажмите на значок **(+)**.
+- Change to `1` rotation.
 
 **Загрузка.** Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
 
-## Мотор вращается?
+## Did It Rotate?
 
 Убедитесь, что мотор выполнил один оборот с мощностью 50 и затем прекратил работу.
 
@@ -113,7 +113,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Добавьте блок датчика `||sensors:pause until touch 1 pressed||` на блок `||motors:run large motor D||`.
+- Добавьте блок датчика `||sensors:pause until touch 1 pressed||` на блок `||motors:run large motor D||`.
 
 ```block
 sensors.touch1.pauseUntil(ButtonEvent.Pressed)
@@ -146,17 +146,17 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Используйте ту же программу: просто замените блок `||sensors:pause until touch 1||` на блок цвета `||sensors:pause color sensor 3||`.
+- Используйте ту же программу: просто замените блок `||sensors:pause until touch 1||` на блок цвета `||sensors:pause color sensor 3||`.
 
 ```block
 sensors.color4.pauseUntilColorDetected(ColorSensorColor.Green)
 ```
 
-* Выберите цвет, который нужно определить (например, зелёный).
+- Выберите цвет, который нужно определить (например, зелёный).
 
 **Загрузка.** Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
 
-## Распознавание цвета
+## Place a Colored Brick in Front of the Color Sensor
 
 ![Изображение: цветные кубики перед датчиком цвета, руки человека, модуль EV3](/static/getting-started/14_ColorSensorWorking.png)
 

@@ -1,4 +1,4 @@
-# Entferungsmesser
+# Distance Measurer
 
 ```blocks
 let distance = 0

@@ -1,4 +1,4 @@
-# Моторы
+# Motors
 
 ## Motion
 
@@ -14,8 +14,7 @@ motors.largeA.stop()
 motors.largeA.reset()
 motors.stopAll()
 ```
-
-## Энкодеры
+## Counters
 
 ```cards
 motors.largeA.speed()

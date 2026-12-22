@@ -10,7 +10,7 @@ When a the motor is stopped and brake is applied, it can still wiggle for a litt
 
 ## Parameter
 
-* **time**: a [number](/types/number) value which represents the number of milliseconds to wait after braking.
+- **time**: a [number](/types/number) value which represents the number of milliseconds to wait after braking.
 
 ## Beispiel
 

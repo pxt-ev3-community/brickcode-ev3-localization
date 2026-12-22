@@ -6,9 +6,12 @@ Make your program wait until an event at a touch sensor happens.
 sensors.touch1.pauseUntil(ButtonEvent.Bumped);
 ```
 
-## 引数
+## Parameters
 
-* **ev**: the touch sensor action to wait for. The touch actions (events) are: > * `pressed`: the sensor was pressed, or pressed and released > * `bumped`: the sensor was just bumped > * `released`: the sensor was just released
+- **ev**: the touch sensor action to wait for. The touch actions (events) are: > \* `pressed`: the sensor was pressed, or pressed and released > \* `bumped`: the sensor was just bumped > \* `released`: the sensor was just released
+> * `pressed`: the sensor was pressed, or pressed and released
+> * `bumped`: the sensor was just bumped
+> * `released`: the sensor was just released
 
 ## 例
 
@@ -29,6 +32,6 @@ if (control.millis() - waitTime > 5000) {
 }
 ```
 
-## 関連項目
+## See also
 
 [on event](/reference/sensors/touch-sensor/on-event)

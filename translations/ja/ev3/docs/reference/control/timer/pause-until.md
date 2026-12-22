@@ -10,9 +10,9 @@ When code in a block comes to a **pauseUntil**, it will wait until the timer cou
 
 The time number you give is the number of milliseconds past the running timer count. If the timer is currently at `25000` milliseconds and you want to pause for `10` seconds, then use a pause time of `35000`. If you want your pause time number to match the actual wait time, then [reset](/reference/control/timer/reset) the timer first.
 
-## 引数
+## Parameters
 
-* **ms**: the [number](/types/number) of milliseconds that you want the timer to count up to. For seconds, convert to milliseconds: 100 milliseconds = 1/10 second and 1000 milliseconds = 1 second.
+- **ms**: the [number](/types/number) of milliseconds that you want the timer to count up to. For seconds, convert to milliseconds: 100 milliseconds = 1/10 second and 1000 milliseconds = 1 second.
 
 ## 例
 
@@ -27,6 +27,6 @@ control.timer1.pauseUntil(startTime + 5000)
 brick.showValue("EndTime", control.timer1.millis() - startTime, 4)
 ```
 
-## 関連項目
+## See also
 
 [millis](/reference/control/timer/millis), [reset](/reference/control/timer/reset)

@@ -6,13 +6,13 @@ Return the information about the battery
 brick.batteryInfo(BatteryProperty.Level)
 ```
 
-## 引数
+## Parameters
 
-* property: the kind of information
+- property: the kind of information
 
 ## 返り値
 
-* a [number](/types/number) which represents the value of the property requested.
+- a [number](/types/number) which represents the value of the property requested.
 
 ## 例
 

@@ -5,7 +5,6 @@ Show an image on the brick's display.
 ```sig
 brick.showImage(images.expressionsBigSmile);
 ```
-
 You can choose one of several images to show on the display.
 
 ## Paramètres

@@ -8,19 +8,18 @@ Design, build and program a robotic system that follows a path and communicates 
 
 https://www.youtube.com/watch?v=6piMI1JPDQc
 
-* Robotic systems are built from smaller, related subsystems. Look at the automobile system shown in the video. What subsystems can you see?
-* What kinds of robots follow a path?
-* What kind of system do you want to make?
+- Robotic systems are built from smaller, related subsystems. Look at the automobile system shown in the video. What subsystems can you see?
+- What kinds of robots follow a path?
+- What kind of system do you want to make?
 
 ### Brainstorm
 
 Discuss different solutions to the design brief.
 
 Think about:
-
-* What kind of motorized mechanism can be used to control the movements of a robot?
-* How can the robot sense where it is along the path?
-* How can the robot communicate its position?
+- What kind of motorized mechanism can be used to control the movements of a robot?
+- How can the robot sense where it is along the path?
+- How can the robot communicate its position?
 
 ![EV3 + LEGO Bricks](/static/lessons/make-it-communicate/ev3-plus-parts.jpg)
 
@@ -50,9 +49,9 @@ Build a path for your robot to follow. You can use electrical tape on a floor, o
 
 Before you program, think about:
 
-* How will you program the robot to follow a path?
-* How will you program the robot to communicate its position?
-* Which programming blocks will you use?
+- How will you program the robot to follow a path?
+- How will you program the robot to communicate its position?
+- Which programming blocks will you use?
 
 ### ~indice
 
@@ -62,15 +61,15 @@ Explore the different Motor and Sensor blocks in the programming menu.
 
 ### Sample Solution
 
-[![Video: EV3 Track Rover](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d&source=embed&photo%5fid=19857954)
+[![Video: EV3 Track Rover](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d\&source=embed\&photo%5fid=19857954)
 
 The Track Rover follows a path using the color sensor. It identifies two locations by color.
 
 Track Rover solution combines these building ideas:
 
-* EV3 frames
-* Tracks
-* Color sensor 2
+- EV3 frames
+- Tracks
+- Color sensor 2
 
 Two copies of the tracks are built: one for the right side and a mirror image for the left side.
 
@@ -88,13 +87,13 @@ This program works with the Track Rover. If you create a different robot, adjust
 
 Program summary:
 
-* If the Color Sensor sees black, Motor B runs at -50 power and Motor C turns off.
-* If the Color Sensor sees white, Motor B turns off and Motor C runs at -50 power.
-* If the Color Sensor sees green, all motors stop and the green sound plays.
-* The robot waits one second, then motors move forward.
-* If the Color Sensor sees red, all motors stop, and the red sound plays.
-* The robot waits one second, then motors move forward.
-* Loops unlimited.
+- If the Color Sensor sees black, Motor B runs at -50 power and Motor C turns off.
+- If the Color Sensor sees white, Motor B turns off and Motor C runs at -50 power.
+- If the Color Sensor sees green, all motors stop and the green sound plays.
+- The robot waits one second, then motors move forward.
+- If the Color Sensor sees red, all motors stop, and the red sound plays.
+- The robot waits one second, then motors move forward.
+- Loops unlimited.
 
 ```blocks
 forever(function () {
@@ -136,8 +135,8 @@ Take a moment to reflect on your robot solution.
 
 Think about:
 
-* Can the robot’s movement be more accurate?
-* What are some ways that others have solved the problem?
+- Can the robot’s movement be more accurate?
+- What are some ways that others have solved the problem?
 
 Describe two ways you could improve your robot.
 
@@ -145,18 +144,18 @@ Describe two ways you could improve your robot.
 
 ### Personalize your project
 
-* Add/remove LEGO elements to improve the way your robot moves.
-* Click on the JavaScript tab and experiment with changing the values in the code.
-* Add a custom image or sounds by adding blocks from the Brick or Music menus.
+- Add/remove LEGO elements to improve the way your robot moves.
+- Click on the JavaScript tab and experiment with changing the values in the code.
+- Add a custom image or sounds by adding blocks from the Brick or Music menus.
 
 ## Communicate
 
 Here are some ideas:
 
-* Create a video of your project, especially your final presentation and your robot’s performance.
-* Explain some important features of your software program.
-* Produce a building guide for your model by taking a series of photographs as you deconstruct it.
-* Include an image of your program with comments.
-* Add a team photograph!
+- Create a video of your project, especially your final presentation and your robot’s performance.
+- Explain some important features of your software program.
+- Produce a building guide for your model by taking a series of photographs as you deconstruct it.
+- Include an image of your program with comments.
+- Add a team photograph!
 
 Congratulations! What will you design next?

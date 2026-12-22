@@ -10,9 +10,9 @@
 
 Make sure that you can answer the following questions:
 
-* Can autonomous cars react to different traffic light signals?
-* Что может произойти, если водитель заснёт за рулём?
-* Как обнаружить, что водитель засыпает?
+- Can autonomous cars react to different traffic light signals?
+- Что может произойти, если водитель заснёт за рулём?
+- Как обнаружить, что водитель засыпает?
 
 Think about what you have learned, then document it. Describe the problem in your own words. Creatively record your ideas and findings.
 
@@ -30,7 +30,10 @@ Start by constructing this model. Read the building instructions [here](https://
 
 ## Программа
 
-Автономные автомобили должны автоматически распознавать сигналы светофора и реагировать на них. First, create a program that will make your robot stop at red lights. Убедитесь, что ваш робот реагирует только на красный цвет. После того как программа будет готова и успешно пройдёт испытания, запрограммируйте робота продолжить движение, когда снова включится зелёный сигнал светофора.
+Автономные автомобили должны автоматически распознавать сигналы светофора и реагировать на них.
+First, create a program that will make your robot stop at red lights.
+Убедитесь, что ваш робот реагирует только на красный цвет.
+После того как программа будет готова и успешно пройдёт испытания, запрограммируйте робота продолжить движение, когда снова включится зелёный сигнал светофора.
 
 There are two coding tasks for this lesson:
 
@@ -116,8 +119,6 @@ while (true) {
 }
 ```
 
- 
-
 ### Шаг 4
 
 Place a `||loops:while||` loop block under the `||motors:steer large B+C||` block.
@@ -198,9 +199,8 @@ while (true) {
 
 ### Step 9
 
-Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.  
-
-## Совместное обсуждение
+Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.
+## Contemplate
 
 Чтобы сымитировать ситуацию, которая может произойти, если водитель заснул за рулём, ваш робот может подавать аварийный звуковой сигнал при пересечении линии. Такая функция предусмотрена на современных новых автомобилях.
 
@@ -232,7 +232,7 @@ while (true) {
 
 ## Продолжить
 
-Запрограммируйте робота двигаться по заданному пути в режиме автопилота. Вам необходимо написать программу, которая позволяет роботу распознавать тёмную или светлую линии и реагировать на них определённым образом. Напишите программу движения вдоль линии. Ваш робот должен двигаться вдоль линии, не теряя контакт с ней.
+Запрограммируйте робота двигаться по заданному пути в режиме автопилота. Вам необходимо написать программу, которая позволяет роботу распознавать тёмную или светлую линии и реагировать на них определённым образом. Ваш робот должен двигаться вдоль линии, не теряя контакт с ней.
 
 Вам будет необходимо постоянно совершенствовать свою программу, чтобы робот двигался вдоль линии настолько плавно, насколько это возможно.
 
@@ -266,3 +266,8 @@ Consider the following questions:
 7. How could your program be used in real-world scenarios?
 
 Think about what you have learned, then document it. Creatively record and present your ideas, creations, and findings.
+
+
+
+
+

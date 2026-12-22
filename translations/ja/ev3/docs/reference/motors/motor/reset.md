@@ -25,6 +25,6 @@ brick.showString("Angle count:", 4)
 brick.showNumber(motors.largeA.angle(), 5)
 ```
 
-## 関連項目
+## See also
 
 [stop](/reference/motors/motor/stop), [clear counts](/reference/motors/motor/clear-counts)

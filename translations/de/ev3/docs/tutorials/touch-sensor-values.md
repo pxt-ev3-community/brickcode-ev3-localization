@@ -52,7 +52,7 @@ forever(function () {
 
 ## Schritt 5
 
-Öffne den `||music:Musik||` Werkzeugkasten. Ziehe einen `||music:spiele Soundeffekt||` Block in den Arbeitsbereich und lasse ihn unter den `||logic:wenn dann|` Block fallen.
+Öffne den `||music:Musik||` Werkzeugkasten.  Ziehe einen `||music:spiele Soundeffekt||` Block in den Arbeitsbereich und lasse ihn unter den `||logic:wenn dann|` Block fallen.
 
 ```blocks
 forever(function () {

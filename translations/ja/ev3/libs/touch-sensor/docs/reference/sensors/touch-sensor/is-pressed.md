@@ -5,10 +5,9 @@ Check to see if a touch sensor is currently pressed or not.
 ```sig
 sensors.touch1.isPressed()
 ```
-
 ## 返り値
 
-* a [boolean](/types/boolean) value that is `true` if the sensor is currently pressed. It's `false` if the sensor is not pressed.
+- a [boolean](/types/boolean) value that is `true` if the sensor is currently pressed. It's `false` if the sensor is not pressed.
 
 ## 例
 
@@ -24,6 +23,6 @@ forever(function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [was pressed](/reference/sensors/touch-sensor/was-pressed), [on event](/reference/sensors/touch-sensor/on-event)

@@ -8,9 +8,9 @@ sensors.color(ColorSensorColor.Blue)
 
 Since the color sensor can accurately detect some basic colors, you can't just tell it to look for any color. The sensor may recoginze some color component of the color you ask for. So, you can get a simple color that matches some of your color and tell the sensor to look for that.
 
-## 引数
+## Parameters
 
-* **color**: a color to match with a detectable color. The colors to choose from are:
+- **color**: a color to match with a detectable color. The colors to choose from are:
 
 > * `青`
 > * `緑`
@@ -21,7 +21,7 @@ Since the color sensor can accurately detect some basic colors, you can't just t
 
 ## 返り値
 
-* a color value that the color sensor can detect. The detectable colors are:
+- a color value that the color sensor can detect. The detectable colors are:
 
 > * `青`
 > * `緑`
@@ -50,6 +50,6 @@ forever(function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [色](/reference/sensors/color-sensor/color)

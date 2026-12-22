@@ -6,9 +6,9 @@ Design, build and program a robot that can move itself:
 
 ロボットの条件：
 
-* 30cm以上の距離を進む
-* モーターを1つ以上使う
-* 車輪を使わずに動く
+- 30cm以上の距離を進む
+- モーターを1つ以上使う
+- 車輪を使わずに動く
 
 ![@boardname@ with parts](/static/lessons/make-it-move/locomotion-no-wheels.jpg)
 
@@ -32,15 +32,15 @@ Start by reading [these](https://le-www-live-s.legocdn.com/sc/media/lessons/mind
 
 ![@boardname@ Walker Bot](/static/lessons/make-it-move/walker-bot.jpg)
 
- 
 
 ## Program 1 @fullscreen
 
-生き物が動く仕組みについて考えてデザインのヒントにしましょう。ですが車輪を使って移動する生き物は1つもありません。ロボットで生き物たちの動作を再現することはできるでしょうか？ Using motors and legs, make the robot move without using any wheels.
+In nature, creatures use many methods to get around. None of them, however, use wheels to move. 生き物が動く仕組みについて考えてデザインのヒントにしましょう。ですが車輪を使って移動する生き物は1つもありません。ロボットで生き物たちの動作を再現することはできるでしょうか？ Using motors and legs, make the robot move without using any wheels. Using motors and legs, make the robot move without using any wheels.
 
 Place a `||motors:tank large B+C||` block from `||motors:Motors||` under `||loops:on start||`.
 
-Change the speed to `-60%` (for motor B) and `+60%` (for motor C). Change the rotations to `9`.
+Change the speed to `-60%` (for motor B) and `+60%` (for motor C).
+Change the rotations to `9`.
 
 The `||motors:tank large B+C||` block will run for `9` rotations when the **center** button is pressed on the EV3 Brick. The motors are set for the reverse direction because they are mounted upside down in this model.
 
@@ -61,7 +61,8 @@ motors.stopAll()
 
 ## Program 3 @fullscreen
 
-Place a `||brick:show string||` block under `||motors:stop all motors||`. Change the `"Hello World"` text to `"30 cm"`.
+Place a `||brick:show string||` block under `||motors:stop all motors||`.
+Change the `"Hello World"` text to `"30 cm"`.
 
 The `||motors:tank large B+C||` will run for `9` rotations when the **center** button is pressed on the EV3 Brick then stop and display "30 cm" on the EV3 Brick’s screen.
 

@@ -8,7 +8,10 @@ sensors.touch1.pauseUntil(ButtonEvent.Bumped);
 
 ## Paramètres
 
-* **ev**: the touch sensor action to wait for. The touch actions (events) are: > * `pressed`: the sensor was pressed, or pressed and released > * `bumped`: the sensor was just bumped > * `released`: the sensor was just released
+- **ev**: the touch sensor action to wait for. The touch actions (events) are: > \* `pressed`: the sensor was pressed, or pressed and released > \* `bumped`: the sensor was just bumped > \* `released`: the sensor was just released
+> * `pressed`: the sensor was pressed, or pressed and released
+> * `bumped`: the sensor was just bumped
+> * `released`: the sensor was just released
 
 ## Exemple
 

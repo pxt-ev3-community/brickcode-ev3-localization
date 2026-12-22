@@ -45,13 +45,13 @@ motors.largeA.run(100, 9, MoveUnit.Rotations);
 
 ## Parameter
 
-* **speed**: a [number](/types/number) that is the percentage of full speed. A negative value runs the motor in the reverse direction.
-* **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
-* **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
+- **speed**: a [number](/types/number) that is the percentage of full speed. A negative value runs the motor in the reverse direction.
+- **value**: the [number](/types/number) of movement units to rotate for. A value of `0` means run the motor continuously.
+- **unit**: the movement unit of rotation. This can be `milliseconds`, `seconds`, `degrees`, or `rotations`. If the number for **value** is `0`, this parameter isn't used.
 
 ## ~hint
 
-** Reverse is negative speed**
+\*\* Reverse is negative speed\*\*
 
 Turning the motor in the opposite direction (reverse) is simple. Reverse is just a negative speed setting. To drive the motor in reverse at 25% speed:
 

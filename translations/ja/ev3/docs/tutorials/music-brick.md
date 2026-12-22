@@ -50,7 +50,7 @@ brick.showString("Press my buttons!", 1)
 
 ## ステップ 5
 
-In the `||music:play tone||` blocks, use the drop-down menu to select a note to play for each block. You can also set the duration to play each note for.
+In the `||music:play tone||` blocks, use the drop-down menu to select a note to play for each block.  You can also set the duration to play each note for.
 
 ![Tone selector keyboard](/static/tutorials/music-brick/play-tone-dropdown.png)
 

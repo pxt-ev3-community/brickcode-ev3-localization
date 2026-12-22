@@ -6,15 +6,24 @@
 sensors.nxtLight1.light(NXTLightIntensityMode.Reflected)
 ```
 
-Датчик освещенности настраивается для более точного измерения света в зависимости от источника света. Вы сами решаете, хотите ли вы измерить окружающее освещение (свет вокруг или прямой свет) или вы хотите узнать, сколько света отражается от поверхности. Измеренное значения света находится в диапазоне от `0` (тёмное) до `100` (яркое).
+The light sensor can measure either **ambient** light (light from the surrounding environment) or **reflected** light (light reflected from a surface illuminated by the sensor's built-in LED).
+
+For each measurement type, you can choose between:
+
+- Измеренное значения света находится в диапазоне от `0` (тёмное) до `100` (яркое). The normalization range can be adjusted using the sensor calibration methods.
+- **Raw** mode, which returns the unprocessed analog sensor reading in the range of approximately `0` to `4095`.
 
 ## Параметры
 
 - **mode**: тип измерения освещенности. Это либо `окружающий`, либо `отраженный` свет.
+    - `Reflected` – normalized reflected light (`0`–`100`)
+    - `ReflectedRaw` – raw reflected light (`0`–`4095`)
+    - `Ambient` – normalized ambient light (`0`–`100`)
+    - `AmbientRaw` – raw ambient light (`0`–`4095`)
 
 ## Возвращает
 
-- число, которое представляет собой величину измеренного света. Отсутствие света (темноты) составляет `0`, а самый яркий свет равен `100`.
+- число, которое представляет собой величину измеренного света. The returned range depends on the selected mode.
 
 ## Пример
 
@@ -29,3 +38,8 @@ forever(function () {
     }
 })
 ```
+
+## See Also
+
+[set reflected range](/reference/sensors/nxt-light-sensor/set-reflected-range),
+[set ambient range](/reference/sensors/nxt-light-sensor/set-ambient-range)

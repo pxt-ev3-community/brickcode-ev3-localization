@@ -36,7 +36,7 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 
 ## Schritt 3
 
-Öffne das Steinmenü `||motors:Motoren||`. Ziehe **2** `||motors:run||` Blöcke in den Arbeitsbereich und ziehe einen davon jeweils in den `||brick:wenn Taste||` ein.
+Öffne das Steinmenü `||motors:Motoren||`. Drag out **2** `||motors:laufen lassen||` blocks onto the Workspace, and drop one of them each into the `||brick:wenn Taste nach links||` and `||brick:wenn Taste nach rechts||` blocks.
 
 ```blocks
 brick.buttonUp.onEvent(ButtonEvent.Pressed, function () {
@@ -85,7 +85,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 
 ## Schritt 6
 
-Öffne das Steinmenü `||motors:Motoren||`. Drag out **2** `||motors:laufen lassen||` blocks onto the Workspace, and drop one of them each into the `||brick:wenn Taste nach links||` and `||brick:wenn Taste nach rechts||` blocks.
+Öffne das `||motors:Motoren||`-Fach. Ziehe einen `||motors:alle Motoren abschalten||`-Block auf die Arbeitsfläche und lasse ihn im Block `||brick:wenn Taste Enter||` fallen.
 
 ```blocks
 brick.buttonUp.onEvent(ButtonEvent.Pressed, function () {
@@ -106,7 +106,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 
 Für die `||motors:run||` Blöcke, die sich in den `||brick:wenn linke Taste||` und `||brick:wenn rechte Taste||` befinden, verwende das Dropdown-Menü um einen `medium motor` auf Port `D` auswählen.
 
-![Motortyp-Dropdown-Liste auswählen](/static/tutorials/run-motors/run-motor-dropdown.png)   
+![Motortyp-Dropdown-Liste auswählen](/static/tutorials/run-motors/run-motor-dropdown.png)  
 ![Wähle ein Motor-Port-Dropdown](/static/tutorials/run-motors/motor-port-dropdown.png)
 
 ```blocks
@@ -205,7 +205,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Schritt 12
 
-Öffne das `||motors:Motoren||`-Fach. Ziehe einen `||motors:alle Motoren abschalten||`-Block auf die Arbeitsfläche und lasse ihn im Block `||brick:wenn Taste Enter||` fallen.
+Öffne das Steinmenü `||motors:Motoren||`. Ziehe **2** `||motors:run||` Blöcke in den Arbeitsbereich und ziehe einen davon jeweils in den `||brick:wenn Taste||` ein.
 
 ```blocks
 brick.buttonUp.onEvent(ButtonEvent.Pressed, function () { 

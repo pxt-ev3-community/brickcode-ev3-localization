@@ -19,6 +19,6 @@ motors.stopAll();
 motors.resetAll();
 ```
 
-## 関連項目
+## See also
 
 [stop all](/reference/motors/motor/stop-all), [reset](/reference/motors/motor/reset)

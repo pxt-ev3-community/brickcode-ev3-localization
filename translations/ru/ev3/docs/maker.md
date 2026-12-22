@@ -1,6 +1,6 @@
 # Задания Maker
 
-## Задания
+## Activites
 
 ```codecard
 [

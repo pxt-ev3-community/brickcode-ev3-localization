@@ -10,8 +10,11 @@ sensors.touch1.onEvent(ButtonEvent.Bumped, function () {
 
 ## Параметры
 
-* **ev**: the touch sensor action to run some code for. The touch actions (events) are: > * `pressed`: the sensor was pressed, or pressed and released > * `bumped`: the sensor was just bumped > * `released`: the sensor was just released
-* **body**: the code you want to run when something happens to the touch sensor.
+- **ev**: the touch sensor action to run some code for. The touch actions (events) are: > \* `pressed`: the sensor was pressed, or pressed and released > \* `bumped`: the sensor was just bumped > \* `released`: the sensor was just released
+> * `pressed`: the sensor was pressed, or pressed and released
+> * `bumped`: the sensor was just bumped
+> * `released`: the sensor was just released
+- **body**: the code you want to run when something happens to the touch sensor.
 
 ## Пример
 

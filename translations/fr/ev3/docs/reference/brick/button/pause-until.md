@@ -8,7 +8,10 @@ brick.buttonEnter.pauseUntil(ButtonEvent.Bumped);
 
 ## Paramètres
 
-* **ev**: the button action to wait for. The button actions (events) are: > * `click`: button was clicked (pressed and released) > * `up`: button is released from just being pressed > * `down`: button is just pressed down
+- **ev**: the button action to wait for. The button actions (events) are: > \* `click`: button was clicked (pressed and released) > \* `up`: button is released from just being pressed > \* `down`: button is just pressed down
+> * `click`: button was clicked (pressed and released)
+> * `up`: button is released from just being pressed
+> * `down`: button is just pressed down
 
 ## Exemple
 

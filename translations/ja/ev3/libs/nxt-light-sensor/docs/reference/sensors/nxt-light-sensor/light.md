@@ -6,15 +6,24 @@ Get the amount of ambient or reflected light measured by the sensor.
 sensors.nxtLight1.light(NXTLightIntensityMode.Reflected)
 ```
 
-The light sensor adjusts itself to more accurately measure light depending on the source of the light. You decide if you want to measure _ambient_ light (light all around or direct light) or if you want to know how much light is reflected from a surface. The amount of light measured is in the range of `0` (darkest) to `100` (brightest).
+The light sensor adjusts itself to more accurately measure light depending on the source of the light. You decide if you want to measure _ambient_ light (light all around or direct light) or if you want to know how much light is reflected from a surface.
 
-## 引数
+For each measurement type, you can choose between:
+
+- **Normalized** mode, which returns a value from `0` (darkest) to `100` (brightest). The normalization range can be adjusted using the sensor calibration methods.
+- **Raw** mode, which returns the unprocessed analog sensor reading in the range of approximately `0` to `4095`.
+
+## Parameters
 
 - **mode**: the type of measurement for light. This is either `ambient` or `reflected` light.
+    - `Reflected` – normalized reflected light (`0`–`100`)
+    - `ReflectedRaw` – raw reflected light (`0`–`4095`)
+    - `Ambient` – normalized ambient light (`0`–`100`)
+    - `AmbientRaw` – raw ambient light (`0`–`4095`)
 
 ## 返り値
 
-- a number that is the amount of light measured. No light (darkness) is `0` and the brightest light is `100`.
+- a number that is the amount of light measured. The returned range depends on the selected mode.
 
 ## 例
 
@@ -29,3 +38,8 @@ forever(function () {
     }
 })
 ```
+
+## See Also
+
+[set reflected range](/reference/sensors/nxt-light-sensor/set-reflected-range),
+[set ambient range](/reference/sensors/nxt-light-sensor/set-ambient-range)

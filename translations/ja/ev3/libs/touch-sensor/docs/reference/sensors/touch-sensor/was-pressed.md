@@ -10,7 +10,7 @@ If a touch sensor was pressed, then that event is remembered. Once you check if 
 
 ## 返り値
 
-* a [boolean](/types/boolean) value that is `true` if the sensor was pressed before. It's `false` if the sensor was not pressed.
+- a [boolean](/types/boolean) value that is `true` if the sensor was pressed before. It's `false` if the sensor was not pressed.
 
 ## 例
 
@@ -27,6 +27,6 @@ forever(function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [is pressed](/reference/sensors/touch-sensor/is-pressed), [on event](/reference/sensors/touch-sensor/on-event)

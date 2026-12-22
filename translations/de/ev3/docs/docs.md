@@ -6,8 +6,8 @@ Willkommen in der Dokumentation des Microsoft MakeCode Editors für den @boardna
 
 ## Dokumentation
 
-* [Über](/about)
-* [Beispiele](/examples)
-* [Blöcke](/blocks)
-* [JavaScript](/javascript)
-* [Referenz](/reference)
+- [Über](/about)
+- [Beispiele](/examples)
+- [Blöcke](/blocks)
+- [JavaScript](/javascript)
+- [Referenz](/reference)

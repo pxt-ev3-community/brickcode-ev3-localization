@@ -6,7 +6,7 @@ This guide helps users who are used to working with @boardname@ become familiar 
 
 Just like in LabView, blocks in the MakeCode editor can be dragged from the cabinet and snapped together to create a sequence of program instructions.
 
-Wirf einen Blick auf das LabView-Programm unten: Es **startet,**schaltet Motor A ein, wartet eine Sekunde und stoppt schließlich Motor A.
+Wirf einen Blick auf das LabView-Programm unten: Es \*\*startet,\*\*schaltet Motor A ein, wartet eine Sekunde und stoppt schließlich Motor A.
 
 ![Blocksequenz](/static/labview/sequencing.png)
 
@@ -66,7 +66,7 @@ The **turn ratio range is -200, 200** unlike LabView who used -100,100.
 
 ### ~
 
-## Kettenfahrzeug
+## Tank
 
 The **tank** blocks control the speed of two motors. These are commonly used for a differential drive robot. The blocks can also specify the duration, angle, or number of rotations.
 
@@ -109,7 +109,7 @@ By default, the speed of motors is regulated. This means that if your robot goes
 motors.largeA.setRegulated(false);
 ```
 
-## Stein
+## Brick
 
 The **Brick** category has a number of blocks to display graphics on the brick screen.
 
@@ -204,7 +204,7 @@ forever(function () {
 
 ## Konkurrierende Schleifen
 
-You can start up multiple `||loops:forever||` loops that run at the same time. Actually, only the code in just one of the loops is really running at any exact moment in time. Each loop, though, gets a turn to run all of its code and this makes them run [*concurrently*](https://en.wikipedia.org/wiki/Concurrent_computing).
+You can start up multiple `||loops:forever||` loops that run at the same time. Actually, only the code in just one of the loops is really running at any exact moment in time. Each loop, though, gets a turn to run all of its code and this makes them run [_concurrently_](https://en.wikipedia.org/wiki/Concurrent_computing).
 
 ![Multiple loops running at the same time](/static/labview/multipleloops.png)
 

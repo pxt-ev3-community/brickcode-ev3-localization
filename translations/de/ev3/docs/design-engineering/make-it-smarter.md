@@ -2,33 +2,33 @@
 
 ## Verbinden
 
-### Konstruktionsaufgabe
+### Design Brief
 
 Konstruiere, baue und programmiere einen Roboter, der sein Umfeld wahrnehmen und auf diese Wahrnehmungen reagieren kann.
 
 https://www.youtube.com/watch?v=y9-A_C_08KY
 
-* Was ist erforderlich, damit die Roboter im Video wahrnehmen, vorausplanen und reagieren können?
-* Welche Sinne besitzen wir Menschen und warum sind sie für uns so wichtig?
-* Welche menschenähnlichen Sinne erkennst du bei den Robotern?
+- Was ist erforderlich, damit die Roboter im Video wahrnehmen, vorausplanen und reagieren können?
+- Welche Sinne besitzen wir Menschen und warum sind sie für uns so wichtig?
+- Welche menschenähnlichen Sinne erkennst du bei den Robotern?
 
 ### Ideen sammeln
 
-Diskutiert im Team über verschiedene Möglichkeiten, wie man diese Konstruktionsaufgabe lösen kann.
+Discuss different solutions to the design brief.
 
 Überlege dir Folgendes:
 
-* Welchem Lebewesen könnte dein Roboter ähneln?
-* Wie bewegt sich dieses Lebewesen fort?
-* Welche Dinge muss es wahrnehmen, damit es geschützt ist, Nahrung findet und warm (oder kalt) bleibt?
-* Sucht das Lebewesen nach Nahrung, einem sicheren Versteck oder einem Ort für ein Sonnenbad?
-* Muss es sich langsam oder schnell bewegen können?
-* Muss es sich umdrehen können?
-* Muss es sich rückwärts bewegen können?
+- What kind of creature can it be?
+- How can it move?
+- Welche Dinge muss es wahrnehmen, damit es geschützt ist, Nahrung findet und warm (oder kalt) bleibt?
+- Sucht das Lebewesen nach Nahrung, einem sicheren Versteck oder einem Ort für ein Sonnenbad?
+- Muss es sich langsam oder schnell bewegen können?
+- Muss es sich umdrehen können?
+- Muss es sich rückwärts bewegen können?
 
 ![EV3 und Steine](/static/lessons/make-it-smarter/bricks.png)
 
-## Umsetzen
+## Konstruktionsaufgabe
 
 ### Bauen
 
@@ -36,15 +36,15 @@ Diskutiert im Team über verschiedene Möglichkeiten, wie man diese Konstruktion
 
 Weitere Ideen zum Bauen:
 
-* [EV3 Gestelle](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
-* [Farbsensor 1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)
-* [Kreiselsensor](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/gyro%20sensor-6f0fdbd82ae45fe0effa0ebf3f460f3d.pdf)
-* [Ultraschallsensor](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf)
-* [Berührungssensor](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf)
-* [Kiefer](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/jaw-ee93e8f3243e4d30cd34b0c337c33653.pdf)
-* [Bein 1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%201-c14624046ea3a95148820ed404f5ac65.pdf) 
-* [Bein 2](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf)
-* [Bein 3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)
+- [EV3 Frames]
+- [Color Sensor 1]
+- [Gyro Sensor]
+- [Ultrasonic Sensor]
+- [Touch Sensor]
+- [Jaw]
+- [Leg 1]
+- [Leg 2]
+- [Leg 3]
 
 ### ~hint
 
@@ -56,9 +56,9 @@ Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigten Links k
 
 Bevor du mit dem Programmieren beginnst, überlege dir Folgendes:
 
-* Wie lässt sich der Roboter so programmieren, dass er Dinge wahrnimmt?
-* Wie lässt sich der Roboter so programmieren, dass er reagiert?
-* Welche Programmierblöcke wirst du verwenden?
+- Wie lässt sich der Roboter so programmieren, dass er Dinge wahrnimmt?
+- Wie lässt sich der Roboter so programmieren, dass er reagiert?
+- Welche Programmierblöcke wirst du verwenden?
 
 ### ~hint
 
@@ -70,13 +70,13 @@ Bevor du mit dem Programmieren beginnst, überlege dir Folgendes:
 
 Der Insekt-Roboter nutzt seinen Ultraschallsensor, um Gefahren wahrzunehmen und vor einer Gefahrenquelle zu fliehen.
 
-https://www.youtube.com/watch?v=PoeYoiXHHE4   
+https://www.youtube.com/watch?v=PoeYoiXHHE4  
 Bei diesem Insekt-Roboter wurden die folgenden Bauideen kombiniert:
 
-* [EV3 Gestelle](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
-* [Bein 2](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf)
-* [Bein 3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)
-* [Ultraschallsensor](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf)
+- [EV3 Frames]
+- [Leg 2]
+- [Leg 3]
+- [Ultrasonic Sensor]
 
 Bein 3 wird viermal gebaut: ein linkes Vorderbein, ein rechtes Hinterbein und ein gespiegeltes Vorder- und Hinterbein für die jeweils andere Seite.
 
@@ -128,39 +128,48 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 ### Ausprobieren und Analysieren
 
 Während du deine Lösung weiter verbessert:
-
 1. Beschreibe einen Aspekt deiner Konstruktion, der besonders gut funktioniert.
 2. Beschreibe eine Änderung, die du an deiner Konstruktion vornehmen musstest.
 3. Überlege dir, was du als Nächstes ausprobieren möchtest?
 
 ### Beurteilen und Verbessern
 
-Nimm dir einen Moment Zeit, um deine Lösung noch einmal zu durchdenken.
+Take a moment to reflect on your robot solution.
 
 Überlege dir Folgendes:
 
-* Bewegt sich dein Roboter, wenn der Sensor aktiviert wird?
-* Falls nicht, was wirst du verändern, um besser zu demonstrieren, dass dein Roboter Dinge wahrnehmen und darauf reagieren kann?
-* Welche anderen Verhaltensweisen kannst du deinen Roboter ausführen lassen, um ihn noch realistischer zu gestalten?
+- Bewegt sich dein Roboter, wenn der Sensor aktiviert wird?
+- Falls nicht, was wirst du verändern, um besser zu demonstrieren, dass dein Roboter Dinge wahrnehmen und darauf reagieren kann?
+- Welche anderen Verhaltensweisen kannst du deinen Roboter ausführen lassen, um ihn noch realistischer zu gestalten?
 
 Beschreibe mindestens zwei Möglichkeiten, wie du deinen Roboter verbessern könntest.
 
-## Erweitern
+## Continue
 
 Passe dein Projekt individuell an:
 
-* Füge LEGO Elemente hinzu oder entferne Elemente, um die Bewegungen des Roboters zu verbessern.
-* Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
-* Füge Bilder oder Soundeffekte deiner Wahl hinzu, indem du Blöcke aus dem Stein- oder Musik-Menü einfügst.
-* Ähnelt dein Roboter einem Lebewesen? Du kannst dein Projekt mithilfe von Bastelmaterial zusätzlich erweitern.
+- Füge LEGO Elemente hinzu oder entferne Elemente, um die Bewegungen des Roboters zu verbessern.
+- Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
+- Füge Bilder oder Soundeffekte deiner Wahl hinzu, indem du Blöcke aus dem Stein- oder Musik-Menü einfügst.
+- Ähnelt dein Roboter einem Lebewesen? Du kannst dein Projekt mithilfe von Bastelmaterial zusätzlich erweitern.
 
-## Ergebnisse vorstellen
+## Communicate
 
 Hier sind einige Ideen, wie du deine Lösung vorstellen kannst:
 
-* Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert. Erkläre einige der wichtigsten Merkmale deines Software-Programms.
-* Fertige eine Bauanleitung für dein Modell an. Nimm dazu eine Reihe von Fotos auf, während du das Modell auseinanderbaust.
-* Ergänze deine Kommentare durch ein Bild von deinem Programm.
-* Füge ein Foto von deinem Team ein!
+- Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert. Erkläre einige der wichtigsten Merkmale deines Software-Programms.
+- Fertige eine Bauanleitung für dein Modell an.
+- Ergänze deine Kommentare durch ein Bild von deinem Programm.
+- Füge ein Foto von deinem Team ein!
 
-Du hast es geschafft! Bereit für die nächste Herausforderung?
+Congratulations! What will you design next?
+
+[EV3 Frames]: [Bein 3]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf\)
+[Color Sensor 1]: [Farbsensor 1]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf\)
+[Gyro Sensor]: [Kreiselsensor]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/gyro%20sensor-6f0fdbd82ae45fe0effa0ebf3f460f3d.pdf\)
+[Ultrasonic Sensor]: [Ultraschallsensor]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf\)
+[Touch Sensor]: [Berührungssensor]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf\)
+[Jaw]: [Kiefer]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/jaw-ee93e8f3243e4d30cd34b0c337c33653.pdf\)
+[Leg 1]: [Bein 1]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%201-c14624046ea3a95148820ed404f5ac65.pdf\)
+[Leg 2]: [Bein 2]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf\)
+[Leg 3]: [Bein 3]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf\)

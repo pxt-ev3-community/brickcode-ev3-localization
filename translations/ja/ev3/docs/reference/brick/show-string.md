@@ -6,10 +6,10 @@ Show some text on a the screen at the line you select.
 brick.showString("Hello world", 1)
 ```
 
-## 引数
+## Parameters
 
-* **text**: a [string](/types/string) to show on the brick's screen.
-* **line**: the line [number](/types/number) on the screen where the text is displayed. The line numbers for the screen start with line `1`.
+- **text**: a [string](/types/string) to show on the brick's screen.
+- **line**: the line [number](/types/number) on the screen where the text is displayed. The line numbers for the screen start with line `1`.
 
 ## 例
 
@@ -24,6 +24,6 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, function () {
 });
 ```
 
-## 関連項目
+## See also
 
 [show number](/reference/brick/show-number)

@@ -26,8 +26,11 @@ Read about [touch sensors](/reference/sensors/touch-sensor) and using them as to
 
 ## Paramètres
 
-* **ev**: the button action to run some code for. The button actions (events) are: > * `click`: button was clicked (pressed and released) > * `up`: button is released from just being pressed > * `down`: button is just pressed down
-* **body**: the code you want to run when something happens with a button
+- **ev**: the button action to run some code for. The button actions (events) are: > \* `click`: button was clicked (pressed and released) > \* `up`: button is released from just being pressed > \* `down`: button is just pressed down
+> * `click`: button was clicked (pressed and released)
+> * `up`: button is released from just being pressed
+> * `down`: button is just pressed down
+- **body**: the code you want to run when something happens with a button
 
 ## Exemple
 

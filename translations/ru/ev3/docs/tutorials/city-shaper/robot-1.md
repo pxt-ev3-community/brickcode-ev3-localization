@@ -4,8 +4,8 @@
 
 Build the medium motor robot driving base:
 
-* [Driving base](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
-* [Medium motor driving base](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-medium-motor-driving-base-e66e2fc0d917485ef1aa023e8358e7a7.pdf)
+- [Driving base](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
+- [Medium motor driving base](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-medium-motor-driving-base-e66e2fc0d917485ef1aa023e8358e7a7.pdf)
 
 Если при нажатии на изображение выше не открывается инструкция, щелкните правой кнопкой мыши на изображении и выберите "Сохранить ссылку как..." для загрузки PDF.
 
@@ -32,7 +32,8 @@ brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
 
 ## Step 5 - Steer motors @fullscreen
 
-Drag a `||motors:steer motors||` block from the **MOTORS** toolbox drawer and snap it in under `||brick:show mood||`. Click on the **(+)** symbol and make sure to tell your motors to turn **1** rotation.
+Drag a `||motors:steer motors||` block from the **MOTORS** toolbox drawer and snap it in under `||brick:show mood||`.
+Click on the **(+)** symbol and make sure to tell your motors to turn **1** rotation.
 
 ```blocks
 brick.showMood(moods.sleeping)
@@ -43,6 +44,7 @@ motors.largeBC.steer(0, 50, 1, MoveUnit.Rotations)
 
 ## Step 6 - Try your code @fullscreen
 
-Всякий раз, когда вы вносите изменения в код, эмулятор перезапускается, чтобы вы могли видеть, что будет делать ваше последнее изменение. When you are ready, click **DOWNLOAD** and follow the instructions to transfer the code into your brick.
+Всякий раз, когда вы вносите изменения в код, эмулятор перезапускается, чтобы вы могли видеть, что будет делать ваше последнее изменение.
+When you are ready, click **DOWNLOAD** and follow the instructions to transfer the code into your brick.
 
 **Remember**: Take the driving base apart at the end of the session so that another group can build their robot too.

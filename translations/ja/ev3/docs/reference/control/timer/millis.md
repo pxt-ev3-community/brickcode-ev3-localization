@@ -6,7 +6,7 @@ The timer count begins from `0` when you program starts or is [reset](/reference
 
 ## 返り値
 
-* a [number](/types/number) that is the amount of time elapsed, in milliseconds, since the timer was started or reset.
+- a [number](/types/number) that is the amount of time elapsed, in milliseconds, since the timer was started or reset.
 
 ## 例
 
@@ -19,6 +19,7 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [seconds](/reference/control/timer/seconds), [reset](/reference/control/timer/reset)
+

@@ -10,10 +10,10 @@ Infrared sensors determine proximity of an object by measuring the intensity of 
 
 If you want a proximity value of `32` to mean that a detected object is near, then the `near` threshold is set to that value. If you want any object within a proximity of `95` to cause a detection event, then the `detected` threshold is set to `95`.
 
-## 引数
+## Parameters
 
-* **condition**: the threshold condition to use this proximity. These are: `near` and `detected`.
-* **value**: a proximity [number](/types/number) to set the threshold for.
+- **condition**: the threshold condition to use this proximity. These are: `near` and `detected`.
+- **value**: a proximity [number](/types/number) to set the threshold for.
 
 ## 例
 
@@ -30,6 +30,6 @@ for (let i = 0; i < 10; i++) {
 }
 ```
 
-## 関連項目
+## See also
 
 [proximity threshold](/reference/sensors/infrared/proximity-threshold)

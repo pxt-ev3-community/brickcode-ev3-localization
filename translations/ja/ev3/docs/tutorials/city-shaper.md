@@ -47,7 +47,7 @@
 }]
 ```
 
-## 関連項目
+## See Also
 
 [Robot 1](/tutorials/city-shaper/robot-1), [Robot 2](/tutorials/city-shaper/robot-2)
 

@@ -69,7 +69,7 @@ forever(function () {
 
 ## Step 6
 
-Go get a `||brick:show value||` block from the `||brick:Brick||` Toolbox drawer and put it inside the `||logic:if then||`. Set the string in the first slot to `"Distance (cm)"`. Get another `||variables:nearness||` and drop it into the second slot.
+Go get a `||brick:show value||` block from the `||brick:Brick||` Toolbox drawer and put it  inside the `||logic:if then||`. Set the string in the first slot to `"Distance (cm)"`. Get another `||variables:nearness||` and drop it into the second slot.
 
 ```blocks
 let nearness = 0

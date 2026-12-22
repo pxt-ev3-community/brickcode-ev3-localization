@@ -10,7 +10,9 @@ Once the run phase is specified on a motor (or pair of motors), it will be autom
 
 ## Time vs Rotation
 
-The phases specified for time units (seconds, milliseconds) only apply to run with time moves. Similarly, the phases specified for rotation units (# rotation, degrees) only apply to run with rotation units.
+The phases specified for time units (seconds, milliseconds) only apply to run with time
+moves. Similarly, the phases specified for rotation units (# rotation, degrees) only
+apply to run with rotation units.
 
 ## Esimerkkejä
 

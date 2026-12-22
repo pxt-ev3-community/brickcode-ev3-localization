@@ -1,4 +1,4 @@
-# Der erste Versuch
+# Try
 
 ## Anleitung @unplugged
 
@@ -31,7 +31,8 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Stimmung ändern @fullscreen
 
-Wähle dann im Abschnitt „Display“ den Block `||brick:zeige Stimmung||` aus und ziehe ihn in den Block `||brick:wenn Taste||`. Stelle die Stimmung auf `neutral`.
+Wähle dann im Abschnitt „Display“ den Block `||brick:zeige Stimmung||` aus und ziehe ihn in den Block `||brick:wenn Taste||`.
+Stelle die Stimmung auf `neutral`.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -49,7 +50,8 @@ Drücke die Mittlere Taste auf dem EV3 Stein, um das Programm auszuführen. Es 
 
 ## Töne abspielen @fullscreen
 
-Wähle den Musikblock `||music:spiele Soundeffect||` aus und platziere ihn unter dem Block `||brick:zeige Stimmung||`. Wähle im Block unter „Communication“ den Soundeffekt „`Hello`“.
+Wähle den Musikblock `||music:spiele Soundeffect||` aus und platziere ihn unter dem Block `||brick:zeige Stimmung||`.
+Wähle im Block unter „Communication“ den Soundeffekt „`Hello`“.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -74,7 +76,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ![EV3 Brick with Try in BrkProg_Save Folder in File Manager](/static/getting-started/try-in-file-manager.png)
 
-Use the Brick Buttons and navigate to the File Manager tab. Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
+Use the Brick Buttons and navigate to the File Manager tab.  Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
 
 ## Connect a Large Motor @unplugged
 
@@ -96,7 +98,8 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Tune your motor @fullscreen
 
-Stelle anstatt `large motor A` jetzt `large motor D` ein. Click on the **(+)** sign and change to `1` rotation.
+Stelle anstatt `large motor A` jetzt `large motor D` ein.
+Click on the **(+)** sign and change to `1` rotation.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -126,7 +129,7 @@ Der große Motor bleibt an **Anschluss D** angeschlossen. Schließe zudem den B
 
 ## Modify Your Program @fullscreen
 
-* Platziere den Sensorblock `||sensors:pause until touch 1 pressed||` über dem Block `||motors:run large motor D||`.
+- Platziere den Sensorblock `||sensors:pause until touch 1 pressed||` über dem Block `||motors:run large motor D||`.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {

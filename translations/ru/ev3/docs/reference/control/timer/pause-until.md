@@ -1,4 +1,4 @@
-# пауза до
+# pauseUntil
 
 Пауза подсчета таймера до количества миллисекунд.
 
@@ -12,7 +12,7 @@ The time number you give is the number of milliseconds past the running timer co
 
 ## Параметры
 
-* **ms**: the [number](/types/number) of milliseconds that you want the timer to count up to. For seconds, convert to milliseconds: 100 milliseconds = 1/10 second and 1000 milliseconds = 1 second.
+- **ms**: the [number](/types/number) of milliseconds that you want the timer to count up to. For seconds, convert to milliseconds: 100 milliseconds = 1/10 second and 1000 milliseconds = 1 second.
 
 ## Пример
 

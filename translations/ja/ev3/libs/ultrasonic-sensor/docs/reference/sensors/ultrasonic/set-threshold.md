@@ -8,14 +8,14 @@ sensors.ultrasonic1.setThreshold(UltrasonicSensorEvent.ObjectDetected, 0)
 
 Whether something is near or far away really depends on the situation. A object moving towards you is "near" at further distance than something that isn't moving due to the time necessary to move out of its way. So, in certain situations you may want change which distances mean near or far.
 
-You can change the distances for near and far by setting their *thresholds*. A threshold is a boundary or a limit. If you wanted near to mean anything that's closer that 20 centimeters, then that is your threshold for `near`.
+You can change the distances for near and far by setting their _thresholds_. A threshold is a boundary or a limit. If you wanted near to mean anything that's closer that 20 centimeters, then that is your threshold for `near`.
 
 Similarly, if you are just concerned about knowing that something has moved within a distance from you, then you set that distance as the threshold for `detected`.
 
-## 引数
+## Parameters
 
-* **condition**: the threshold condition to set a distance for. These are: `near` and `detected`.
-* **value**: a [number](/types/number) that the distance in centimeters to set the threshold for.
+- **condition**: the threshold condition to set a distance for. These are: `near` and `detected`.
+- **value**: a [number](/types/number) that the distance in centimeters to set the threshold for.
 
 ## 例
 
@@ -32,6 +32,6 @@ for (let i = 0; i < 10; i++) {
 }
 ```
 
-## 関連項目
+## See also
 
 [threshold](/reference/sensors/ultrasonic/threshold)

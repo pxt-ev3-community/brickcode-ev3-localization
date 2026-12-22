@@ -18,6 +18,6 @@ pause(5000);
 motors.stopAll();
 ```
 
-## 関連項目
+## See also
 
 [stop](/reference/motors/motor/stop), [reset](/reference/motors/motor/reset), [reset-all](/reference/motors/motor/reset-all), [set brake](/reference/motors/motor/set-brake)

@@ -1,7 +1,6 @@
 {
   "Sound.buffer": "Gibt das zugrunde liegende Puffer-Objekt aus.",
   "Sound.play": "Klang abspielen.",
-  "music": "Ausgabe von Tönen.",
   "music.beat": "Die Dauer eines Takts in Millisekunden ausgeben (Taktbruchteil).",
   "music.beat|param|fraction": "der Bruchteil der aktuellen ganzen Note, z. B.: BeatFraction.Half",
   "music.changeTempoBy": "Das Tempo um einige Taktschläge (bpm) erhöhen oder verringern.",

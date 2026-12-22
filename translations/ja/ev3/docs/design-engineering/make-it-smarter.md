@@ -2,29 +2,29 @@
 
 ## Connect（結びつける）
 
-### 課題設定
+### Design Brief
 
 周囲の環境を感知し、それに合わせて移動するロボットアニマルのデザイン、組み立て、プログラミングに挑戦します。
 
 https://www.youtube.com/watch?v=y9-A_C_08KY
 
-* 動画のロボットは何を検知し、計画し、実行しなければならないでしょうか？
-* 人間にはどのような感覚がありますか？それらはなぜ重要なのでしょうか？
-* ロボットが実行することができる人間に近い感知機能にはどのようなものがありますか？
+- 動画のロボットは何を検知し、計画し、実行しなければならないでしょうか？
+- 人間にはどのような感覚がありますか？それらはなぜ重要なのでしょうか？
+- ロボットが実行することができる人間に近い感知機能にはどのようなものがありますか？
 
-### ブレインストーミング
+### Brainstorm
 
-課題に対する色々な解決方法について話し合ってください。
+Discuss different solutions to the design brief.
 
 考えてみましょう：
 
-* どんな動物にしますか？
-* どのような動きにしますか？
-* 危険を避け、十分な食べ物を確保し、体を暖かく（または涼しく）保つにはどのようなことを感知する能力が必要でしょうか？
-* 食べ物や安全な隠れ場所、日光浴ができる暖かい場所を探す動作のうちどれを再現しますか？
-* 素早い動きとゆっくりした動きのどちらが適していますか？
-* 回転機能は必要ですか？
-* 後退機能は必要ですか？
+- What kind of creature can it be?
+- How can it move?
+- 危険を避け、十分な食べ物を確保し、体を暖かく（または涼しく）保つにはどのようなことを感知する能力が必要でしょうか？
+- 食べ物や安全な隠れ場所、日光浴ができる暖かい場所を探す動作のうちどれを再現しますか？
+- 素早い動きとゆっくりした動きのどちらが適していますか？
+- 回転機能は必要ですか？
+- 後退機能は必要ですか？
 
 ![EV3とブロック](/static/lessons/make-it-smarter/bricks.png)
 
@@ -32,19 +32,19 @@ https://www.youtube.com/watch?v=y9-A_C_08KY
 
 ### 組み立て
 
-生き物が動く仕組みについて考えてデザインのヒントにしましょう。ロボットを動かすメカニズムはEV3 ブロックに取り付けても取り付けなくてもよいこととします。写真のレゴパーツで遊んでから組み立てに進んでも構いません。
+Think about a creature’s movement for inspiration. Your mechanism can be attached or unattached to the EV3 Brick. You can start by tinkering with the LEGO elements in the picture add then build on.
 
 そのほかの組み立てのアイデア：
 
-* [EV3 フレーム]](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
-* [カラー センサー1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)
-* [ジャイロセンサー](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/gyro%20sensor-6f0fdbd82ae45fe0effa0ebf3f460f3d.pdf)
-* [超音波センサー](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf)
-* [タッチセンサー](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf)
-* [顎](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/jaw-ee93e8f3243e4d30cd34b0c337c33653.pdf)
-* [脚1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%201-c14624046ea3a95148820ed404f5ac65.pdf) 
-* [脚2](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf)
-* [脚3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)
+- [EV3 Frames]
+- [Color Sensor 1]
+- [Gyro Sensor]
+- [Ultrasonic Sensor]
+- [Touch Sensor]
+- [Jaw]
+- [Leg 1]
+- [Leg 2]
+- [Leg 3]
 
 ### ~hint
 
@@ -56,9 +56,9 @@ https://www.youtube.com/watch?v=y9-A_C_08KY
 
 プログラムに取りかかる前に考えてみましょう：
 
-* どうすればロボットが周囲の環境を感知するようにプログラムできますか？
-* どうすればロボットが周囲の環境に反応するようにプログラムできますか？
-* どのプログラミングブロックを使いますか？
+- どうすればロボットが周囲の環境を感知するようにプログラムできますか？
+- どうすればロボットが周囲の環境に反応するようにプログラムできますか？
+- どのプログラミングブロックを使いますか？
 
 ### ~hint
 
@@ -66,21 +66,21 @@ https://www.youtube.com/watch?v=y9-A_C_08KY
 
 ### ~
 
-### 回答例
+### Sample Solution
 
 この昆虫ロボットは超音波センサーを使って危険を察知し、危険から離れます。
 
-https://www.youtube.com/watch?v=PoeYoiXHHE4   
+https://www.youtube.com/watch?v=PoeYoiXHHE4  
 昆虫ロボットは以下の組み立てアイデアを組み合わせて作られています：
 
-* [EV3 フレーム]](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
-* [脚2](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf)
-* [脚3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)
-* [超音波センサー](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf)
+- [EV3 Frames]
+- [Leg 2]
+- [Leg 3]
+- [Ultrasonic Sensor]
 
-脚3は、左前脚、右後ろ脚、そしてこの2本と線対称の右前脚と左後ろ足の合計4本を作ります。
+Four copies of Leg 3 are built: one for the front left, one for the back right, and two mirror copies for the front right and back left.
 
-組み立て方：
+Building Instructions:
 
 [![昆虫ロボット](/static/lessons/make-it-smarter/insect-bot.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/insect-94b8a46f0dc5082c9d78ddb734626dc9.pdf)
 
@@ -90,7 +90,7 @@ https://www.youtube.com/watch?v=PoeYoiXHHE4
 
 ### ~
 
-### 回答例
+### Sample Solution
 
 超音波センサーで近くにあるものを検出するプログラムです。
 
@@ -100,7 +100,7 @@ https://www.youtube.com/watch?v=PoeYoiXHHE4
 2. 超音波センサーが物体を検出するまで待機します。
 3. モーター`A`と`D`を逆方向に回転させます。
 4. Wait for one and a half seconds (`1500` milli seconds).
-5. 5. モーター`A`と`D`の回転する方向を反転させます。
+5. モーター`A`と`D`の回転する方向を反転させます。
 6. Wait for one and a half seconds.
 7. 両方のモーターを停止します。
 8. 昆虫ロボットの鳴き声を再生します。
@@ -121,16 +121,15 @@ forever(function () {
 
 ### ダウンロードして実行
 
-**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
 ## Contemplate（よく考える）
 
 ### テストと分析
 
-制作中に記録しましょう：
-
-1. デザインの中で、特に上手く機能した部分。
-2. デザインの中で、変更しなければならなかった部分。
+As you work on your solution:
+1. Describe one part of your design that worked especially well.
+2. Describe one design change that you had to make.
 3. 次に何を試したいですか？
 
 ### 見直しと修正
@@ -139,9 +138,9 @@ forever(function () {
 
 考えてみましょう：
 
-* センサーが有効になるとロボットが動きますか？
-* * そうでない場合は、ロボットが物体の存在を検出し、反応しやすくするために何を変えればよいでしょう？
-* ロボットをより動物に近づけるにはこのほかにどのような動作を追加すればよいでしょう？
+- センサーが有効になるとロボットが動きますか？
+- そうでない場合は、ロボットが物体の存在を検出し、反応しやすくするために何を変えればよいでしょう？
+- ロボットをより動物に近づけるにはこのほかにどのような動作を追加すればよいでしょう？
 
 ロボットを改善する方法を2つ考えてください。
 
@@ -149,18 +148,28 @@ forever(function () {
 
 プロジェクトをカスタマイズする：
 
-* ロボットの動きを改善するためにレゴパーツを追加したり減らしたりしてみましょう。
-* JavaScriptのタブをクリックして、コードに使われている数値を変えてみてください。
-* Brick（ブロック）メニューやMusic（音楽）メニューからブロックを追加して自分で作った画像やサウンドを追加してみましょう。
-* 動きが似ている動物はありますか？工作の材料を使ってロボットをデコレーションしましょう。
+- ロボットの動きを改善するためにレゴパーツを追加したり減らしたりしてみましょう。
+- JavaScriptのタブをクリックして、コードに使われている数値を変えてみてください。
+- Brick（ブロック）メニューやMusic（音楽）メニューからブロックを追加して自分で作った画像やサウンドを追加してみましょう。
+- Does your robot resemble a creature? Maybe add more craft materials to your project.
 
-## 伝える
+## Communicate
 
 下のアイデアを参考にしてください：
 
-* 最後のプレゼンテーションやロボットの性能を中心にプロジェクトの成果をまとめる動画を制作しましょう。制作したソフトウェアプログラムの重要なポイントを説明します。
-* モデルを解体しながら各ステージで写真を撮って、組み立て説明書を作りましょう。
-* プログラムの画像をつけてコメントを添えてください。
-* チーム全員で撮った写真をつけましょう！
+- 最後のプレゼンテーションやロボットの性能を中心にプロジェクトの成果をまとめる動画を制作しましょう。制作したソフトウェアプログラムの重要なポイントを説明します。 Explain some important features of your software program.
+- モデルを解体しながら各ステージで写真を撮って、組み立て説明書を作りましょう。
+- プログラムの画像をつけてコメントを添えてください。
+- チーム全員で撮った写真をつけましょう！
 
-おめでとうございます！次は何をデザインしたいですか？
+Congratulations! おめでとうございます！次は何をデザインしたいですか？
+
+[EV3 Frames]: <[EV3 フレーム]](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)>
+[Color Sensor 1]: <[カラー センサー1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)>
+[Gyro Sensor]: [ジャイロセンサー]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/gyro%20sensor-6f0fdbd82ae45fe0effa0ebf3f460f3d.pdf\)
+[Ultrasonic Sensor]: [超音波センサー]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf\)
+[Touch Sensor]: [タッチセンサー]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf\)
+[Jaw]: [脚3]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf\)
+[Leg 1]: [脚1]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%201-c14624046ea3a95148820ed404f5ac65.pdf\)
+[Leg 2]: [脚2]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf\)
+[Leg 3]: [脚3]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf\)

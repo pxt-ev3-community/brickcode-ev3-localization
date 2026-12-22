@@ -44,17 +44,17 @@
 
 #### #undoredo-images
 
-|                                               |  |                                               |
-| --------------------------------------------- |  | --------------------------------------------- |
-| ![Undo button](/static/about/undo-button.png) |  | ![Redo button](/static/about/redo-button.png) |
-| Undo Button                                   |  | Redo Button                                   |
+|                                               |   |                                               |
+| --------------------------------------------- | - | --------------------------------------------- |
+| ![Undo button](/static/about/undo-button.png) |   | ![Redo button](/static/about/redo-button.png) |
+| Undo Button                                   |   | Redo Button                                   |
 
 #### #zoom-images
 
-|                                              |  |                                                |
-| -------------------------------------------- |  | ---------------------------------------------- |
-| ![Zoom in button](/static/about/zoom-in.png) |  | ![Zoom out button](/static/about/zoom-out.png) |
-| Lähennä                                      |  | Loitonna                                       |
+|                                              |   |                                                |
+| -------------------------------------------- | - | ---------------------------------------------- |
+| ![Zoom in button](/static/about/zoom-in.png) |   | ![Zoom out button](/static/about/zoom-out.png) |
+| Zoom In                                      |   | Zoom Out                                       |
 
 #### #saveproject-images
 

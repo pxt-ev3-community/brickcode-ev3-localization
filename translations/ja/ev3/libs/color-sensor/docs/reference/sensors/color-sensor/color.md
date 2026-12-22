@@ -10,7 +10,7 @@ The [color](/reference/sensors/color) value returned is one of the colors that t
 
 ## 返り値
 
-* a color value for the current color detected by the color sensor. The colors detected are:
+- a color value for the current color detected by the color sensor. The colors detected are:
 
 > * `none`: no color is detected.
 > * `青`
@@ -34,6 +34,6 @@ forever(function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [色](/reference/sensors/color-sensor/color)

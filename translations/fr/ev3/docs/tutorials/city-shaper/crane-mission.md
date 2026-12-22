@@ -2,7 +2,7 @@
 
 The [Crane Mission Lessons](https://firstinspiresst01.blob.core.windows.net/fll/2020/fll-ev3-overview.pdf) adapted for MakeCode.
 
-## Leçons
+## Lessons
 
 ```codecard
 [

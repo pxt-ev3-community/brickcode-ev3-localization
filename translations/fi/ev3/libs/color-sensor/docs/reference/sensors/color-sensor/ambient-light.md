@@ -10,7 +10,7 @@ The amount of ambient light measured is in the range of `0` (darkest) to `100` (
 
 ## Returns
 
-* a [number](/types/number) that is the amount of ambiernt light measured. No light (darkness) is `0` and the brightest light is `100`.
+- a [number](/types/number) that is the amount of ambiernt light measured. No light (darkness) is `0` and the brightest light is `100`.
 
 ## Example
 

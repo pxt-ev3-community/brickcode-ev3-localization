@@ -10,9 +10,9 @@ Design ways to improve driving safety by helping to prevent drivers from falling
 
 Make sure that you can answer the following questions:
 
-* Can autonomous cars react to different traffic light signals?
-* What can happen if a driver falls asleep while driving?
-* How can we detect when a driver is falling asleep?
+- Can autonomous cars react to different traffic light signals?
+- What can happen if a driver falls asleep while driving?
+- How can we detect when a driver is falling asleep?
 
 Think about what you have learned, then document it. Describe the problem in your own words. Creatively record your ideas and findings.
 
@@ -30,7 +30,10 @@ If clicking the above image doesn't open the instructions, right-click on the im
 
 ## Program
 
-Autonomous cars need to recognize and respond to traffic lights automatically. First, create a program that will make your robot stop at red lights. Make sure your robot is only responding to the color red. Once you have succeeded, program your robot to drive forward again when the light changes from red to green.
+Autonomous cars need to recognize and respond to traffic lights automatically.
+First, create a program that will make your robot stop at red lights.
+Make sure your robot is only responding to the color red.
+Once you have succeeded, program your robot to drive forward again when the light changes from red to green.
 
 There are two coding tasks for this lesson:
 
@@ -116,8 +119,6 @@ while (true) {
 }
 ```
 
- 
-
 ### Step 4
 
 Place a `||loops:while||` loop block under the `||motors:steer large B+C||` block.
@@ -198,8 +199,7 @@ while (true) {
 
 ### Step 9
 
-Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.  
-
+Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.
 ## Contemplate
 
 To simulate what could happen if a driver falls asleep while driving, your robot could sound an alarm signal when it crosses the line. This feature is often available in new cars.
@@ -266,3 +266,8 @@ Consider the following questions:
 7. How could your program be used in real-world scenarios?
 
 Think about what you have learned, then document it. Creatively record and present your ideas, creations, and findings.
+
+
+
+
+

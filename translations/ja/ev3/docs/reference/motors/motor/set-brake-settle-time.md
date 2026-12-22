@@ -8,9 +8,9 @@ motors.largeA.setBrakeSettleTime(200)
 
 When a the motor is stopped and brake is applied, it can still wiggle for a little while. You can use the settle time to automatically way after stopping and let the robot settle.
 
-## 引数
+## Parameters
 
-* **time**: a [number](/types/number) value which represents the number of milliseconds to wait after braking.
+- **time**: a [number](/types/number) value which represents the number of milliseconds to wait after braking.
 
 ## 例
 
@@ -24,6 +24,6 @@ pause(2000)
 motors.largeA.stop()
 ```
 
-## 関連項目
+## See also
 
 [停止](/reference/motors/motor/stop)

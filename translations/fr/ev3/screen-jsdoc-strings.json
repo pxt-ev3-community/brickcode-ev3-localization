@@ -1,5 +1,4 @@
 {
-  "Image.blitRow": "Mettre à l'échelle et copier une ligne de pixels à partir d'une texture.",
   "Image.clone": "Renvoie une copie de l'image actuelle",
   "Image.copyFrom": "Définit les pixels de l'image en cours à partir de l'autre image, qui doit être de la même taille et avoir le même nombre de bpp.",
   "Image.doubled": "Étire l'image dans les deux sens de 100%",
@@ -28,8 +27,6 @@
   "Image.setRows": "Copier la/les ligne(s) de pixel depuis le tampon vers l'image.",
   "Image.transposed": "Retourne une image transposée (avec X/Y inversé)",
   "Image.width": "Obtient la largeur de l'image",
-  "ScreenImage.brightness": "Obtient la luminosité actuelle du rétroéclairage de l'écran (0-100)",
-  "ScreenImage.setBrightness": "Définit la luminosité du rétroéclairage de l'écran (10-100)",
   "brick.clearScreen": "Efface l'écran",
   "brick.lineCount": "Nombre de lignes",
   "brick.lineHeight": "Obtient la hauteur de la ligne de texte",

@@ -1,6 +1,7 @@
 # set Brake Settle Time
 
-Set the time to wait after a motor stopped to allow it settle when brake is enabled. Default is 10ms.
+Set the time to wait after a motor stopped to allow it settle
+when brake is enabled. Default is 10ms.
 
 ```sig
 motors.largeA.setBrakeSettleTime(200)
@@ -10,7 +11,7 @@ When a the motor is stopped and brake is applied, it can still wiggle for a litt
 
 ## Parameters
 
-* **time**: a [number](/types/number) value which represents the number of milliseconds to wait after braking.
+- **time**: a [number](/types/number) value which represents the number of milliseconds to wait after braking.
 
 ## Example
 

@@ -6,7 +6,7 @@
 brick.buttonEnter.wasPressed()
 ```
 
-Был ли тот факт, что ранее нажата кнопка. Once **was pressed** is used, this fact is forgotten and the result is `false` the next time you check with **was pressed** button *state* is reset). But, if you press the button again before you check with **was pressed**, it will tell you `true`.
+Был ли тот факт, что ранее нажата кнопка. Once **was pressed** is used, this fact is forgotten and the result is `false` the next time you check with **was pressed** button _state_ is reset). But, if you press the button again before you check with **was pressed**, it will tell you `true`.
 
 ## ~hint
 
@@ -26,7 +26,7 @@ Read about [touch sensors](/reference/sensors/touch-sensor) and using them as to
 
 ## Возвращает
 
-* a [boolean](types/boolean): `true` if the button was pressed before, `false` if the button was not pressed before
+- a [boolean](types/boolean): `true` if the button was pressed before, `false` if the button was not pressed before
 
 ## Пример
 

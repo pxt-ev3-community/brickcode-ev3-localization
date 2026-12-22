@@ -5,10 +5,9 @@ Show an image on the brick's display.
 ```sig
 brick.showImage(images.expressionsBigSmile);
 ```
-
 You can choose one of several images to show on the display.
 
-## 引数
+## Parameters
 
 **image**: A image to show on the brick's display. Use the image picker to choose the image you want to show.
 
@@ -20,6 +19,6 @@ Show a sleeping image on the brick's display.
 brick.showImage(images.expressionsZzz)
 ```
 
-## 関連項目
+## See also
 
 [show image](/reference/brick/show-mood)

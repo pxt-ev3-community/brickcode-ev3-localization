@@ -24,6 +24,6 @@
 }]
 ```
 
-## 関連項目
+## See Also
 
 [Touch to Run](/tutorials/touch-to-run), [Touch Sensor Values](/tutorials/touch-sensor-values), [Stop At Object](/tutorials/stop-at-object)

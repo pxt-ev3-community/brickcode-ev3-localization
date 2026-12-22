@@ -19,6 +19,6 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [show string](/reference/brick/show-string), [show value](/reference/brick/show-value)

@@ -42,6 +42,6 @@
 }]
 ```
 
-## 関連項目
+## See Also
 
 [What Color?](/tutorials/what-color), [Line Following](/tutorials/line-following), [Red Light, Green Light](/tutorials/redlight-greenlight),

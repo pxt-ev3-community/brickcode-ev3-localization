@@ -1,4 +1,4 @@
-# MakeCode for *FIRST* LEGO League
+# MakeCode for _FIRST_ LEGO League
 
 ![FIRST LEGO League logo](/static/fll/fll-logo.png)
 
@@ -6,7 +6,7 @@
 
 We’ve compiled a list of resources and information that we hope will be helpful for you.
 
-* **Got a question? Post it on the forums** at https://forum.makecode.com/
+- **Got a question? Post it on the forums** at https://forum.makecode.com/
 
 ## FAQ
 
@@ -16,10 +16,10 @@ If you found a bug, please try if it hasn't been fixed yet! Go to https://makeco
 
 ### How do I use MakeCode with my EV3?
 
-* You will need to install the latest EV3 firmware on your brick. Instructions on how to do that are located here: https://makecode.mindstorms.com/troubleshoot.
-* You will need a computer with a USB port to connect to the EV3 in order to download your programs.
-* You will need internet access and a browser on your computer to get to https://makecode.mindstorms.com.
-* You can [install the app](/offline-app) to use the editor offline.
+- You will need to install the latest EV3 firmware on your brick. Instructions on how to do that are located here: https://makecode.mindstorms.com/troubleshoot.
+- You will need a computer with a USB port to connect to the EV3 in order to download your programs.
+- You will need internet access and a browser on your computer to get to https://makecode.mindstorms.com.
+- You can [install the app](/offline-app) to use the editor offline.
 
 ### I know LabView, how is MakeCode different?
 
@@ -39,7 +39,7 @@ Yes.
 
 ![EV3 Brick with Try in BrkProg_Save Folder in File Manager](/static/getting-started/try-in-file-manager.png)
 
-Use the Brick Buttons and navigate to the File Manager tab. Open the **BrkProg_SAVE** folder, select your program and click the center button to run it again.
+Use the Brick Buttons and navigate to the File Manager tab.  Open the **BrkProg_SAVE** folder, select your program and click the center button to run it again.
 
 ### Does it work without internet?
 
@@ -79,18 +79,18 @@ See the video [Block-based Coding and Simulation](https://legoeducation.videomar
 
 MakeCode will automatically save your recent projects in the browser. However, you can also save a copy of your project as a file on your computer:
 
-* From the **Settings** menu, select **Save Project**
-* This will download your program from the browser as a *lego-myproject.uf2* file
+- From the **Settings** menu, select **Save Project**
+- This will download your program from the browser as a _lego-myproject.uf2_ file
 
 ![Save project menu selection](/static/fll/save-project.jpg)
 
-* You can import your saved projects by clicking the Import button on the Home Page
+- You can import your saved projects by clicking the Import button on the Home Page
 
 ![Import button on home screen](/static/fll/import-button.jpg)
 
 ### How do I share my programs?
 
-You can share your projects by clicking on the **share** button in the top left of the screen. This will create a URL which you can send others to open and view your project.
+You can share your projects by clicking on the **share** button in the top left of the screen.  This will create a URL which you can send others to open and view your project.
 
 ![Share button in editor](/static/fll/share-button.jpg)
 
@@ -112,13 +112,18 @@ https://youtu.be/-AirqwC9DL4
 
 ## Do you have examples of program used in competitions?
 
-The MakeCode team ran a team with friends and family in South Seattle and scored 175 points. The programs used for the crane, swing, red blocks and ramp are at https://github.com/lego-marshmallows (the robot build is not detailled).
+The MakeCode team ran a team with friends and family in South Seattle and scored 175 points.
+The programs used for the crane, swing, red blocks and ramp are at https://github.com/lego-marshmallows (the robot build is not detailled).
 
-### Why can't I delete my program (*.uf2) files from the Brick?
+### Why can't I delete my program (\*.uf2) files from the Brick?
 
 There's a bug in the firmware which prevents you from deleting the programs (`*.uf2` files) from your EV3 Brick. There isn't a firmware update to fix this yet.
 
-We have prepared a special program that lets you delete UF2 files from the brick. Download [these PDF instructions](/file-manager.pdf) and drop the PDF on the brick drive. This will present you with an menu for deleting files.
+We have prepared a special program that lets you delete UF2 files from the brick.
+Download [these PDF instructions](/file-manager.pdf) and drop the PDF on the brick drive.
+This will present you with an menu for deleting files.
+
+This updated version of File Manager (v2.0) can delete both programs and other files (`.rtf`, `.csv`, `.txt`, etc.), and can even delete itself from the brick (required for competitions when all extra programs must be removed).
 
 For other common questions, try the FAQ page https://makecode.mindstorms.com/faq.
 
@@ -126,5 +131,5 @@ For other common questions, try the FAQ page https://makecode.mindstorms.com/faq
 
 1. Deleting Programs from the EV3 brick
 
-> * Description: Unable to delete program files from the EV3 brick after downloading them
-> * Status: LEGO Education team is working on a fix, no estimated date yet
+> - Description: Unable to delete program files from the EV3 brick after downloading them
+> - Status: LEGO Education team is working on a fix, no estimated date yet

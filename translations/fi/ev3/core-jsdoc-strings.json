@@ -52,7 +52,6 @@
   "motors.MotorBase.setBrake|param|brake": "totuusarvo, joka määrää jarruttaako moottori kun se on pysäytetty",
   "motors.MotorBase.setInverted": "Kääntää moottorin pyörimissuunnan",
   "motors.MotorBase.setPauseOnRun": "Aseta, odotetaanko moottorille annetun komennon päättymistä, ennen kuin ohjelma jatkaa seuraavaan käskyyn.",
-  "motors.MotorBase.setPauseOnRun|param|value": "jos päällä, odotetaan; jos ei päällä, ohjelma jatkuu heti",
   "motors.MotorBase.setRegulated": "Aseta, säädetäänkö moottorin (moottorien) nopeutta mitatun nopeuden perusteella. Oletuksena päällä.",
   "motors.MotorBase.setRegulated|param|value": "jos päällä, moottorin nopeutta säädetään",
   "motors.MotorBase.setRunPhase": "Asettaa kiihdytyksen keston kun moottori käynnistetään.",

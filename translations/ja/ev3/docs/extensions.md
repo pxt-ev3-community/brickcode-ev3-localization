@@ -4,7 +4,8 @@
 
 ## Using Extensions
 
-In the web editor, click on `Settings` then `Extensions` to search and add extensions to the project. The Blocks and JavaScript definitions will be automatically loaded in the editor.
+In the web editor, click on `Settings` then `Extensions` to search and add extensions to the project.
+The Blocks and JavaScript definitions will be automatically loaded in the editor.
 
 ## Custom extensions
 

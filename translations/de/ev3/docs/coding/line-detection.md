@@ -8,11 +8,11 @@ Entwickle Möglichkeiten, die Sicherheit im Straßenverkehr zu verbessern: Sie s
 
 Überlege dir Folgendes:
 
-* Wie können autonome Fahrzeuge auf unterschiedliche Ampelsignale reagieren?
-* Was kann geschehen, wenn ein Fahrer beim Fahren einschläft?
-* Wie kann man erkennen, ob ein Fahrer gerade einschläft?
+- Wie können autonome Fahrzeuge auf unterschiedliche Ampelsignale reagieren?
+- Was kann geschehen, wenn ein Fahrer beim Fahren einschläft?
+- Wie kann man erkennen, ob ein Fahrer gerade einschläft?
 
-## Umsetzen
+## Construct
 
 ### Bauen
 
@@ -34,10 +34,10 @@ Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigten Abbildu
 
 Bevor du mit dem Programmieren beginnst, überprüfe Folgendes:
 
-* Sind alle Kabel zwischen den Motoren und den Anschlüssen B und C richtig angeschlossen?
-* Sind die Räder richtig montiert?
-* Können sich die Räder ungehindert drehen?
-* Sind die Kabel zwischen Farbsensor und Anschluss 3 richtig angeschlossen?
+- Sind alle Kabel zwischen den Motoren und den Anschlüssen B und C richtig angeschlossen?
+- Sind die Räder richtig montiert?
+- Können sich die Räder ungehindert drehen?
+- Sind die Kabel zwischen Farbsensor und Anschluss 3 richtig angeschlossen?
 
 ![EV3 Fahrgestell](/static/coding/line-detection/ev3-robot-driving-base.jpg)
 
@@ -47,9 +47,9 @@ Autonome Fahrzeuge müssen Ampelsignale automatisch erkennen und darauf reagiere
 
 Bevor du mit dem Programmieren beginnst, überlege dir Folgendes:
 
-* Wie lässt sich der Roboter so programmieren, dass er eine Farbe erkennt?
-* Wie kannst du das Fahrgestell so programmieren, dass es bei einer bestimmten Farbe anhält?
-* Welche Programmierblöcke wirst du verwenden?
+- Wie lässt sich der Roboter so programmieren, dass er eine Farbe erkennt?
+- Wie kannst du das Fahrgestell so programmieren, dass es bei einer bestimmten Farbe anhält?
+- Welche Programmierblöcke wirst du verwenden?
 
 ### ~ hint
 
@@ -114,9 +114,9 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 
 Um eine Situation zu simulieren, in der ein Fahrer beim Fahren einschläft, könnte dein Fahrgestell einen Alarm ausgeben, wenn das Fahrzeug die Linie überfährt. Diese Funktion kommt in modernen Fahrzeugen bereits zum Einsatz.
 
-Programmieren dein Fahrgestell so, dass es diese Funktion ausführt.
+Program your robot to perform this function.
 
-Bereite eine dunkle Linie vor, die dein Fahrgestell überfahren soll. Verwende dazu farbiges Klebeband oder einen Buntstift.
+Draw a dark line with tape or marker for your robot to cross.
 
 ### ~hint
 
@@ -126,7 +126,6 @@ Bereite eine dunkle Linie vor, die dein Fahrgestell überfahren soll. Verwende d
 motors.largeBC.steer(0, 50)
 music.playSoundEffect(sounds.systemGeneralAlert)
 ```
-
 ### ~
 
 ### Beispiellösung – Wiederholt eine Linie erkennen
@@ -154,9 +153,9 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 
 #### Differenzierung
 
-Programmiere dein Fahrgestell so, dass es selbstständig einen vorgegebenen Weg entlangfährt. Dazu musst du ein Programm erstellen, mit dem das Fahrzeug eine dunkle Linie (oder eine weiße Linie) erkennt und darauf reagiert. Erstelle ein Programm, mit dem das Fahrzeug einer Linie folgt. Das Fahrzeug muss dabei entlang der Linie fahren und darf den Kontakt zur Linie nicht verlieren.
+Programmiere dein Fahrgestell so, dass es selbstständig einen vorgegebenen Weg entlangfährt. You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
-Du musst immer wieder nach Fehlern in deinem Programm suchen und sie beheben, damit dein Fahrgestell so reibungslos wie möglich an der Linie entlang fährt.
+You will need to constantly debug your program in order to make your robot travel as smoothly as possible along the line.
 
 ### ~hint
 
@@ -183,7 +182,7 @@ if (true) {
 
 ### Beispiellösung – Wiederholt einer Linie folgen
 
-#### 1\. Möglichkeit
+#### Method 1
 
 1. Während der Farbsensor die Farbe Schwarz erkennt, Motoren `B` und `C` starten (vorwärts fahren und dabei eine Kurve in Richtung Linie machen).
 2. Während der Farbsensor die Farbe Weiß erkennt, Motoren `B` und `C` starten (vorwärts fahren und dabei eine Kurve in Richtung Linie machen).
@@ -200,9 +199,10 @@ forever(function () {
 })
 ```
 
-#### 2\. Möglichkeit
+#### Method 2
 
-1. Wenn der Farbsensor die Farbe Schwarz erkennt, Motoren `B` und `C` starten (vorwärts fahren und dabei eine Kurve in Richtung Linie machen). Sobald der Farbsensor die Farbe Weiß erkennt, Motoren `B` und `C` starten (vorwärts fahren und dabei eine Kurve in Richtung Linie machen).
+1. Wenn der Farbsensor die Farbe Schwarz erkennt, Motoren `B` und `C` starten (vorwärts fahren und dabei eine Kurve in Richtung Linie machen).
+Sobald der Farbsensor die Farbe Weiß erkennt, Motoren `B` und `C` starten (vorwärts fahren und dabei eine Kurve in Richtung Linie machen).
 2. Endlosschleife.
 
 ```blocks
@@ -223,19 +223,19 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 
 Überlege dir Folgendes:
 
-* Welche Schwierigkeiten hattest du?
-* Gab es irgendwelche Überraschungen?
-* Wie kannst du dein Programm verbessern?
-* Kannst du das Programm einfacher machen? Hast du zu viele Blöcke verwendet?
-* Gibt es eine effizientere Möglichkeit, das Programm zu schreiben?
-* Wie könnte man dein Programm im realen Leben nutzen?
+- Welche Schwierigkeiten hattest du?
+- Gab es irgendwelche Überraschungen?
+- Wie kannst du dein Programm verbessern?
+- Kannst du das Programm einfacher machen? Hast du zu viele Blöcke verwendet?
+- Gibt es eine effizientere Möglichkeit, das Programm zu schreiben?
+- Wie könnte man dein Programm im realen Leben nutzen?
 
 Individuell anpassen:
 
-* Klicke oben auf die Schaltfläche „**JavaScript**“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
-* Füge Bilder oder Soundeffekte deiner Wahl aus den Menüs `||brick:Brick||` oder `||music:Music||` ein.
-* Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert. Erkläre einige der wichtigsten Merkmale deines Software-Programms.
-* Ergänze deine Kommentare durch ein Bild von deinem Programm.
-* Füge ein Foto von deinem Team ein!
+- Klicke oben auf die Schaltfläche „**JavaScript**“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
+- Füge Bilder oder Soundeffekte deiner Wahl aus den Menüs `||brick:Brick||` oder `||music:Music||` ein.
+- Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert. Erkläre einige der wichtigsten Merkmale deines Software-Programms.
+- Ergänze deine Kommentare durch ein Bild von deinem Programm.
+- Füge ein Foto von deinem Team ein!
 
-Du hast es geschafft! Bereit für die nächste Herausforderung?
+Congratulations! What will you design next?

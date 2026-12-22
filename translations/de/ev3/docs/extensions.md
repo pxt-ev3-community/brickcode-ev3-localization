@@ -4,7 +4,8 @@
 
 ## Erweiterungen verwenden
 
-Klicke im Webeditor auf `Einstellungen` und `Erweiterungen` um Erweiterungen zu suchen und dem Projekt hinzuzufügen. Die Blöcke und JavaScript-Definitionen werden automatisch in den Editor geladen.
+Klicke im Webeditor auf `Einstellungen` und `Erweiterungen` um Erweiterungen zu suchen und dem Projekt hinzuzufügen.
+Die Blöcke und JavaScript-Definitionen werden automatisch in den Editor geladen.
 
 ## Benutzerdefinierte Erweiterungen
 

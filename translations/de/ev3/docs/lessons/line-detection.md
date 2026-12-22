@@ -10,13 +10,13 @@ Entwickle Möglichkeiten, die Sicherheit im Straßenverkehr zu verbessern: Sie s
 
 Stelle sicher, dass Du die folgenden Fragen beantworten kannst:
 
-* Können autonome Fahrzeuge auf unterschiedliche Ampelsignale reagieren?
-* Was kann geschehen, wenn ein Fahrer beim Fahren einschläft?
-* Wie kann man erkennen, ob ein Fahrer gerade einschläft?
+- Können autonome Fahrzeuge auf unterschiedliche Ampelsignale reagieren?
+- Was kann geschehen, wenn ein Fahrer beim Fahren einschläft?
+- Wie kann man erkennen, ob ein Fahrer gerade einschläft?
 
 Denke daran, was Du gelernt hast, dann dokumentiere es. Beschreibe das Problem in Deinen eigenen Worten. Erfasse kreativ Deine Ideen und Ergebnisse.
 
-## Umsetzen
+## Construct
 
 Baue zunächst dieses Modell. Lies zuerst die Bauanleitung [hier](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf) durch.
 
@@ -30,7 +30,10 @@ Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigte Abbildun
 
 ## Programmieren
 
-Autonome Fahrzeuge müssen Ampelsignale automatisch erkennen und darauf reagieren. Erstelle zuerst ein Programm, mit dem dein Fahrzeug an einer roten Ampel anhält. Dabei ist es wichtig, dass das Fahrzeug nur auf die rote Farbe reagiert. Wenn du das geschafft hast, programmiere dein Fahrzeug so, dass es weiter fährt, sobald die Ampel von rot auf grün umschaltet.
+Autonome Fahrzeuge müssen Ampelsignale automatisch erkennen und darauf reagieren.
+Erstelle zuerst ein Programm, mit dem dein Fahrzeug an einer roten Ampel anhält.
+Dabei ist es wichtig, dass das Fahrzeug nur auf die rote Farbe reagiert.
+Wenn du das geschafft hast, programmiere dein Fahrzeug so, dass es weiter fährt, sobald die Ampel von rot auf grün umschaltet.
 
 Es gibt zwei Programmieraufgaben für diese Lektion:
 
@@ -116,8 +119,6 @@ while (true) {
 }
 ```
 
- 
-
 ### Schritt 4
 
 Platziere einen `||loops:while||` Schleifenblock unter `||motors:Lenkung B+C||`.
@@ -198,13 +199,12 @@ while (true) {
 
 ### Schritt 9
 
-Klicke auf `|Herunterladen|` und folge den Anweisungen um Dein Programm auf Deinen EV3 Stein zu übertragen. Drücke die **mittlere** Taste am EV3 Stein, um das Programm auszuführen.  
-
+Klicke auf `|Herunterladen|` und folge den Anweisungen um Dein Programm auf Deinen EV3 Stein zu übertragen. Drücke die **mittlere** Taste am EV3 Stein, um das Programm auszuführen.
 ## Begreifen
 
 Um eine Situation zu simulieren, in der ein Fahrer beim Fahren einschläft, könnte dein Fahrgestell einen Alarm ausgeben, wenn das Fahrzeug die Linie überfährt. Diese Funktion kommt in modernen Fahrzeugen bereits zum Einsatz.
 
-Programmieren dein Fahrgestell so, dass es diese Funktion ausführt.
+Program your robot to perform this function.
 
 Denke daran, was Du gelernt hast, dann dokumentiere es. Beschreiben Deinen Pseudocode für diese Aufgabe. Erfasse kreativ Deine Ideen und Ergebnisse.
 
@@ -230,11 +230,11 @@ while (true) {
 }
 ```
 
-## Erweitern
+## Continue
 
-Programmiere dein Fahrgestell so, dass es selbstständig einen vorgegebenen Weg entlangfährt. Dazu musst du ein Programm erstellen, mit dem das Fahrzeug eine dunkle Linie (oder eine weiße Linie) erkennt und darauf reagiert. Erstelle ein Programm, mit dem das Fahrzeug einer Linie folgt. Das Fahrzeug muss dabei entlang der Linie fahren und darf den Kontakt zur Linie nicht verlieren.
+Programmiere dein Fahrgestell so, dass es selbstständig einen vorgegebenen Weg entlangfährt. You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
-Du musst immer wieder nach Fehlern in deinem Programm suchen und sie beheben, damit dein Fahrgestell so reibungslos wie möglich an der Linie entlang fährt.
+You will need to constantly debug your program in order to make your robot travel as smoothly as possible along the line.
 
 ### Programmierhinweis
 
@@ -260,9 +260,14 @@ Berücksichtige die folgenden Fragen:
 1. Welche Schwierigkeiten hattest du?
 2. Gab es irgendwelche Überraschungen?
 3. Wie kannst du dein Programm verbessern?
-4. Kannst du das Programm einfacher machen?
+4. Could your program have been more streamlined?
 5. Hast du zu viele Blöcke verwendet?
 6. Gibt es eine effizientere Möglichkeit, das Programm zu schreiben?
 7. Wie könnte man dein Programm im realen Leben nutzen?
 
 Denke daran, was Du gelernt hast, dann dokumentiere es. Nehme Deine Ideen, Kreationen und Erkenntnisse kreativ auf und präsentiere sie.
+
+
+
+
+

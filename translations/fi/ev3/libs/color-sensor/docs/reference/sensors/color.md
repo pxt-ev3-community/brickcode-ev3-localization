@@ -10,7 +10,7 @@ Since the color sensor can accurately detect some basic colors, you can't just t
 
 ## Parameters
 
-* **color**: a color to match with a detectable color. The colors to choose from are:
+- **color**: a color to match with a detectable color. The colors to choose from are:
 
 > * `blue`
 > * `green`
@@ -21,7 +21,7 @@ Since the color sensor can accurately detect some basic colors, you can't just t
 
 ## Returns
 
-* a color value that the color sensor can detect. The detectable colors are:
+- a color value that the color sensor can detect. The detectable colors are:
 
 > * `blue`
 > * `green`

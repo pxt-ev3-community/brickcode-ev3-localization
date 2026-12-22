@@ -31,7 +31,8 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Change of mood @fullscreen
 
-Перетащите блок экрана модуля `||brick:show mood||` внутрь блока `||brick:on button||`. Выберите настроение `neutral` (нейтральное).
+Перетащите блок экрана модуля `||brick:show mood||` внутрь блока `||brick:on button||`.
+Выберите настроение `neutral` (нейтральное).
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -49,7 +50,8 @@ Click the center button on the EV3 Brick in the web page. It should display the 
 
 ## Play some tunes @fullscreen
 
-Перетащите музыкальный блок `||music:play sound effect||` под блок `||brick:show mood||`. Выберите звуковой эффект `communication hello` («Скажи привет»).
+Перетащите музыкальный блок `||music:play sound effect||` под блок `||brick:show mood||`.
+Выберите звуковой эффект `communication hello` («Скажи привет»).
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -74,7 +76,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ![Программа Try в папке BrkProg_Save в файловом менеджере на контроллере EV3 ](/static/getting-started/try-in-file-manager.png)
 
-Используйте кнопки на модуле и перейдите на вкладку Файловый Менеджер. Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
+Используйте кнопки на модуле и перейдите на вкладку Файловый Менеджер.  Open the **BrkProg_SAVE** folder, select **Try** and click the center button to run it again.
 
 ## Connect a Large Motor @unplugged
 
@@ -96,7 +98,8 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Tune your motor @fullscreen
 
-Измените значение `large motor A` на `large motor D`. Click on the **(+)** sign and change to `1` rotation.
+Измените значение `large motor A` на `large motor D`.
+Click on the **(+)** sign and change to `1` rotation.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -108,7 +111,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 **Загрузка.** Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
 
-### Мотор вращается?
+### Did It Rotate?
 
 Убедитесь, что мотор выполнил один оборот с мощностью 50 и затем прекратил работу.
 
@@ -126,7 +129,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ## Modify Your Program @fullscreen
 
-* Добавьте блок датчика `||sensors:pause until touch 1 pressed||` на блок `||motors:run large motor D||`.
+- Добавьте блок датчика `||sensors:pause until touch 1 pressed||` на блок `||motors:run large motor D||`.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -172,7 +175,7 @@ Don't forget to select the color you want to detect (e.g., green)!
 
 **Загрузка.** Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
 
-### Распознавание цвета
+### Place a Colored Brick in Front of the Color Sensor
 
 Убедитесь, что большой мотор совершил один оборот ПОСЛЕ того, как датчик цвета обнаружил цветной кубик.
 

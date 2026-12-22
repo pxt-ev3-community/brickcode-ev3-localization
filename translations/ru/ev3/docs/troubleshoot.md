@@ -55,13 +55,17 @@
 
 Убедитесь, что один конец USB-кабеля плотно вставлен в USB-порт компьютера, а другой конец подключен к контроллеру EV3. Если вы по-прежнему не видите **@drivename@**, попробуйте другой порт своего компьютера. Если проблема не устранена, возможно, кабель неисправен или вам необходимо перезапустить EV3.
 
-## Почему я не могу удалить программы (*.uf2) с контроллера? #deletefiles
+## Почему я не могу удалить программы (\*.uf2) с контроллера? #deletefiles
 
 В прошивке есть ошибка, которая не позволяет вам удалить программы (`*.uf2` файлы) из вашего EV3. Пока нет обновления прошивки, которое бы исправляло эту проблему.
 
-Мы подготовили специальную программу, которая позволяет удалять файлы UF2 из контроллера. Скачайте [эту PDF-инструкцию](/file-manager.pdf) и перетащите её на накопитель контроллера. Это предоставит вам программу с меню для удаления файлов.
+Мы подготовили специальную программу, которая позволяет удалять файлы UF2 из контроллера.
+Скачайте [эту PDF-инструкцию](/file-manager.pdf) и перетащите её на накопитель контроллера.
+Это предоставит вам программу с меню для удаления файлов.
 
-Другие часто задаваемые вопросы можно найти на странице часто задаваемых вопросов (FAQ) https://makecode.mindstorms.com/faq.
+This updated version of File Manager (v2.0) can delete both programs and other files (`.rtf`, `.csv`, `.txt`, etc.), and can even delete itself from the brick (required for competitions when all extra programs must be removed).
+
+For other common questions, try the [FAQ](/faq) page.
 
 ## Как сбросить настройки моего EV3?
 
@@ -76,6 +80,6 @@
 
 ## Техподдержка LEGO®
 
-Если вы всё проверили, но устройство **@drivename@** не отображается на вашем компьютере, или если вы не можете сбросить свой контроллер EV3 или вашу программу невозможно загрузить, ознакомьтесь с разделом [Пошаговое руководство по устранению неисправностей](https://www.lego.com/en-us/service/help/products/themes-sets/mindstorms/lego-mindstorms-ev3-troubleshooting-walkthrough-408100000009798).
-
 Также вы можете обратиться в [Техподдержку LEGO](https://www.lego.com/en-us/mindstorms/support).
+
+You can also find more help at [LEGO Education EV3 FAQs](https://education.lego.com/en-us/product-resources/mindstorms-ev3/troubleshooting/faqs/).

@@ -5,26 +5,24 @@ Eine Stimmung auf dem Stein anzeigen. A mood will have a image on the display al
 ```sig
 brick.showMood(moods.sleeping)
 ```
-
 You can choose one of several moods to show on the display. Use a mood to help show what your @boardname@ is doing at the moment.
 
 ## Parameter
 
 **mood**: Eine Stimmung, die auf dem Baustein angezeigt wird. Wähle eine dieser Stimmungen aus:
 
-> * `schläft`
-
-* `wach`
-* `müde`
-* `wütend`
-* `traurig`
-* `dizzy`
-* `knockedOut`
-* `middleLeft`
-* `middleRight`
-* `love`
-* `winking`
-* `neutral`
+- `schläft`
+- `wach`
+- `müde`
+- `wütend`
+- `traurig`
+- `dizzy`
+- `knockedOut`
+- `middleLeft`
+- `middleRight`
+- `love`
+- `winking`
+- `neutral`
 
 ## Beispiel
 

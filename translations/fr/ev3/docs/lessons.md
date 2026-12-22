@@ -1,4 +1,4 @@
-# Leçons
+# Lessons
 
 Learning activities for @boardname@ with MakeCode.
 

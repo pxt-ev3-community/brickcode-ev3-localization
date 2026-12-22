@@ -20,6 +20,6 @@ pause(2000)
 motors.largeA.run(50)
 ```
 
-## 関連項目
+## See also
 
 [set brake](/reference/motors/motor/set-brake), [reset](/reference/motors/motor/reset),

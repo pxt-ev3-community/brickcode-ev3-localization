@@ -43,6 +43,6 @@ Step by step guides to coding your @boardname@.
 }]
 ```
 
-## 関連項目
+## See Also
 
 [Brick tutorials](/tutorials/brick), [Motors tutorials](/tutorials/motors), [Touch sensor tutorials](/tutorials/touch-sensor), [Color sensor tutorials](/tutorials/color-sensor), [Infrared sensor tutorials](/tutorials/infrared-sensor)

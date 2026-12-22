@@ -1,6 +1,4 @@
 {
-  "brick.PrintStyle.BlackOnWhite|block": "白地に黒",
-  "brick.PrintStyle.WhiteOnBlack|block": "黒地に白",
   "brick.clearLines|block": "$lines行目の表示を消す",
   "brick.clearLine|block": "$line 行をクリア",
   "brick.clearScreen|block": "表示を消す",

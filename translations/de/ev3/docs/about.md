@@ -11,7 +11,6 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
     motors.largeA.run(50)
 })
 ```
-
 ```typescript
 brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
     motors.largeA.run(50)
@@ -44,7 +43,8 @@ Die Kompilierung zum Maschinencode von [Blocks](/blocks) oder [JavaScript](/java
 
 ## Simulator: Teste deinen Code
 
-You can run your code using the @boardname@ simulator, all inside the same browser window. The simulator has support for the EV3 Brick screen, buttons, sensors, and motors.
+You can run your code using the @boardname@ simulator, all inside the same browser window.
+The simulator has support for the EV3 Brick screen, buttons, sensors, and motors.
 
 ```sim
 brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {

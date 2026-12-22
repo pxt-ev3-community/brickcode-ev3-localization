@@ -10,8 +10,8 @@ The [color](/reference/sensors/color) you choose to look for is one of the color
 
 ## Параметры
 
-* **color**: the [color](/reference/sensors/color) to watch for.
-* **handler**: the code you want to run when the color is detected.
+- **color**: the [color](/reference/sensors/color) to watch for.
+- **handler**: the code you want to run when the color is detected.
 
 ## Пример
 
@@ -22,7 +22,6 @@ sensors.color1.onColorDetected(ColorSensorColor.Blue, function () {
     brick.showImage(images.expressionsSick)
 })
 ```
-
 ## См. также
 
 [pause until color detected](/reference/sensors/color-sensor/pause-until-color-detected), [color](/reference/sensors/color)

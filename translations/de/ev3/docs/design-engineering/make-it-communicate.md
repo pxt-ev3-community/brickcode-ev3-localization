@@ -2,29 +2,28 @@
 
 ## Verknüpfen
 
-### Konstruktionsaufgabe
+### Design Brief
 
 Konstruiere, baue und programmiere ein Robotersystem, das einem bestimmten Weg folgt und seine Position mindestens zweimal meldet (kommuniziert), während es diese Strecke zurücklegt.
 
 https://www.youtube.com/watch?v=6piMI1JPDQc
 
-* Robotersysteme werden aus kleineren zusammengehörigen Teilsystemen aufgebaut. Sieh dir das in dem Video gezeigte System aus der Automobilherstellung an. Welche Teilsysteme kannst du erkennen?
-* Welche Arten von Robotern folgen einem vorgegebenen Weg?
-* Welche Art von Robotersystem möchtest du bauen?
+- Robotersysteme werden aus kleineren zusammengehörigen Teilsystemen aufgebaut. Sieh dir das in dem Video gezeigte System aus der Automobilherstellung an. Welche Teilsysteme kannst du erkennen?
+- Welche Arten von Robotern folgen einem vorgegebenen Weg?
+- Welche Art von Robotersystem möchtest du bauen?
 
 ### Ideen sammeln
 
-Diskutiert im Team über verschiedene Möglichkeiten, wie man diese Konstruktionsaufgabe lösen kann.
+Discuss different solutions to the design brief.
 
 Überlege dir Folgendes:
-
-* Welche Art von motorisiertem Mechanismus kann verwendet werden, um die Bewegungen eines Roboters zu steuern?
-* Wie kann der Roboter wahrnehmen, ob er sich auf dem richtigen Weg befindet?
-* Wie kann der Roboter seine Position melden (kommunizieren)?
+- Welche Art von motorisiertem Mechanismus kann verwendet werden, um die Bewegungen eines Roboters zu steuern?
+- Wie kann der Roboter wahrnehmen, ob er sich auf dem richtigen Weg befindet?
+- Wie kann der Roboter seine Position melden (kommunizieren)?
 
 ![EV3 + LEGO Steine](/static/lessons/make-it-communicate/ev3-plus-parts.jpg)
 
-## Umsetzen
+## Konstruktionsaufgabe
 
 ### Bauen
 
@@ -50,9 +49,9 @@ Baue einen Weg, dem dein Roboter folgen soll. Verwende dazu Isolierband, das du 
 
 Bevor du mit dem Programmieren beginnst, überlege dir Folgendes:
 
-* Wie lässt sich der Roboter so programmieren, dass er einem vorgegebenen Weg folgt?
-* Wie lässt sich der Roboter so programmieren, dass er seine Position meldet?
-* Welche Programmierblöcke wirst du verwenden?
+- Wie lässt sich der Roboter so programmieren, dass er einem vorgegebenen Weg folgt?
+- Wie lässt sich der Roboter so programmieren, dass er seine Position meldet?
+- Welche Programmierblöcke wirst du verwenden?
 
 ### ~hint
 
@@ -62,17 +61,17 @@ Mache dich mit den verschiedenen Motor- und Sensor-Blöcken im Programmiermenü 
 
 ### Beispiellösung
 
-[![Video: EV3 Kettenfahrzeug](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d&source=embed&photo%5fid=19857954)
+[![Video: EV3 Kettenfahrzeug](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d\&source=embed\&photo%5fid=19857954)
 
 Das Kettenfahrzeug nutzt den Farbsensor, um dem Weg zu folgen. Es erkennt zwei Markierungen anhand ihrer Farbe.
 
-Bei diesem Kettenfahrzeug wurden die folgenden Bauideen kombiniert:
+Track Rover solution combines these building ideas:
 
-* EV3 Gestelle
-* Ketten
-* Farbsensor 2
+- EV3 Gestelle
+- Tracks
+- Farbsensor 2
 
-Es werden zwei Ketten gebaut: eine für die rechte Seite und eine seitenverkehrte Kette für die linke Seite.
+Two copies of the tracks are built: one for the right side and a mirror image for the left side.
 
 [![Zusammengebautes Kettenfahrzeug](/static/lessons/make-it-communicate/ev3-track-rover2.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/ev3-dep/building%20instructions/track-rover-bi-6aadb1b053df0c58a0dea108b5ce0eea.pdf)
 
@@ -88,13 +87,13 @@ Das Programm wurde für das Kettenfahrzeug geschrieben. Wenn du ein anderes Robo
 
 Zusammenfassung des Programms:
 
-* Wenn der Farbsensor die Farbe Schwarz erkennt, Motor B mit einer Leistung von -50 laufen lassen und Motor C abschalten.
-* Wenn der Farbsensor die Farbe Weiß erkennt, Motor B abschalten und Motor C mit einer Leistung von -50 laufen lassen.
-* Wenn der Farbsensor die Farbe Grün erkennt, alle Motoren abschalten und den Soundeffekt „Green“ abspielen.
-* 1 Sekunde lang warten und dann vorwärts fahren.
-* Wenn der Farbsensor die Farbe Rot erkennt, alle Motoren abschalten und den Soundeffekt „Red“ abspielen.
-* 1 Sekunde lang warten und dann vorwärts fahren.
-* Endlosschleife.
+- Wenn der Farbsensor die Farbe Schwarz erkennt, Motor B mit einer Leistung von -50 laufen lassen und Motor C abschalten.
+- Wenn der Farbsensor die Farbe Weiß erkennt, Motor B abschalten und Motor C mit einer Leistung von -50 laufen lassen.
+- Wenn der Farbsensor die Farbe Grün erkennt, alle Motoren abschalten und den Soundeffekt „Green“ abspielen.
+- The robot waits one second, then motors move forward.
+- Wenn der Farbsensor die Farbe Rot erkennt, alle Motoren abschalten und den Soundeffekt „Red“ abspielen.
+- The robot waits one second, then motors move forward.
+- Endlosschleife.
 
 ```blocks
 forever(function () {
@@ -132,31 +131,31 @@ Während du deine Lösung weiter verbessert:
 
 ### Beurteilen und Verbessern
 
-Nimm dir einen Moment Zeit, um deine Lösung noch einmal zu durchdenken.
+Take a moment to reflect on your robot solution.
 
 Überlege dir Folgendes:
 
-* Lässt sich die Bewegung des Roboters noch präziser gestalten?
-* Wie haben andere Teams das Problem gelöst?
+- Lässt sich die Bewegung des Roboters noch präziser gestalten?
+- Wie haben andere Teams das Problem gelöst?
 
 Beschreibe mindestens zwei Möglichkeiten, wie du deinen Roboter verbessern könntest.
 
-## Erweitern
+## Continue
 
 ### Passe dein Projekt individuell an
 
-* Füge LEGO Elemente hinzu oder entferne Elemente, um die Bewegungen des Roboters zu verbessern.
-* Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
-* Füge Bilder oder Soundeffekte deiner Wahl hinzu, indem du Blöcke aus dem Stein- oder Musik-Menü einfügst.
+- Füge LEGO Elemente hinzu oder entferne Elemente, um die Bewegungen des Roboters zu verbessern.
+- Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
+- Füge Bilder oder Soundeffekte deiner Wahl hinzu, indem du Blöcke aus dem Stein- oder Musik-Menü einfügst.
 
-## Ergebnisse vorstellen
+## Communicate
 
 Hier sind einige Ideen, wie du deine Lösung vorstellen kannst:
 
-* Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert.
-* Erkläre einige der wichtigsten Merkmale deines Software-Programms.
-* Fertige eine Bauanleitung für dein Modell an. Nimm dazu eine Reihe von Fotos auf, während du das Modell auseinanderbaust.
-* Ergänze deine Kommentare durch ein Bild von deinem Programm.
-* Füge ein Foto von deinem Team ein!
+- Create a video of your project, especially your final presentation and your robot’s performance.
+- Erkläre einige der wichtigsten Merkmale deines Software-Programms.
+- Fertige eine Bauanleitung für dein Modell an.
+- Ergänze deine Kommentare durch ein Bild von deinem Programm.
+- Füge ein Foto von deinem Team ein!
 
-Du hast es geschafft! Bereit für die nächste Herausforderung?
+Congratulations! What will you design next?

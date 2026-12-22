@@ -26,7 +26,7 @@
 
 ### ~
 
-## Научите робота двигаться
+## Make It Move
 
 **Запрограммируйте:** создайте программу, которая заставит приводную платформу двигаться вперёд и остановиться на финишной линии, которая находится на расстоянии `1` метра от старта.
 
@@ -38,9 +38,9 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Перетащите блок `||motors:steer large motors B+C||` внутрь блока `||brick:on button||`.
-* Нажмите на значок **(+)**.
-* Установите значение количества оборотов мотора равное `1`.
+- Перетащите блок `||motors:steer large motors B+C||` внутрь блока `||brick:on button||`.
+- Нажмите на значок **(+)**.
+- Change to `1` rotation.
 
 ### ~hint
 
@@ -95,10 +95,10 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* Перетащите блок мотора `||motors:tank large motors B+C||` внутрь блока `||brick:on button||`.
-* Перетащите блок ультразвукового датчика `||sensors:set ultrasonic 4||` и поместите его под блоком мотора.
-* Перетащите блок `|sensors:pause until ultrasonic 4||` и поместите его под блоком ультразвукового датчика.
-* Перетащите блок `||motors:stop all motors||` и поместите его под блоком датчика.
+- Перетащите блок мотора `||motors:tank large motors B+C||` внутрь блока `||brick:on button||`.
+- Перетащите блок ультразвукового датчика `||sensors:set ultrasonic 4||` и поместите его под блоком мотора.
+- Перетащите блок `|sensors:pause until ultrasonic 4||` и поместите его под блоком ультразвукового датчика.
+- Перетащите блок `||motors:stop all motors||` и поместите его под блоком датчика.
 
 ### ~hint
 
@@ -116,4 +116,5 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 
 **Поздравляем!**
 
-Можно двигаться дальше! Попробуйте выполнить задания разделов [«Инженерное искусство»](/design-engineering), [«Программирование»](/coding) или [Maker](/maker).
+Можно двигаться дальше!
+Попробуйте выполнить задания разделов [«Инженерное искусство»](/design-engineering), [«Программирование»](/coding) или [Maker](/maker).

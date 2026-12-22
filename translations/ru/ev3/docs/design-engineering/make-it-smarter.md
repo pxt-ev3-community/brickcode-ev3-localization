@@ -2,15 +2,15 @@
 
 ## Установление взаимосвязей
 
-### Упражнение на проектирование
+### Design Brief
 
 Спроектируйте, постройте и запрограммируйте роботизированное существо, которое может воспринимать окружающую среду и реагировать следующим образом:
 
 https://www.youtube.com/watch?v=y9-A_C_08KY
 
-* Что необходимо роботам, показанным в этом видео, чтобы воспринимать окружающую среду, планировать и реагировать соответствующим образом?
-* Какие органы чувств есть у людей и почему они важны для нас?
-* Сколько органов чувств, подобных человеческим, демонстрируют роботы?
+- Что необходимо роботам, показанным в этом видео, чтобы воспринимать окружающую среду, планировать и реагировать соответствующим образом?
+- Какие органы чувств есть у людей и почему они важны для нас?
+- Сколько органов чувств, подобных человеческим, демонстрируют роботы?
 
 ### Мозговой штурм
 
@@ -18,33 +18,33 @@ https://www.youtube.com/watch?v=y9-A_C_08KY
 
 Подумайте над этим:
 
-* Какое это может быть существо?
-* Как оно может двигаться?
-* Что оно должно знать, чтобы быть в безопасности, в тепле (или прохладе) и иметь достаточно пищи?
-* Ищет ли оно пищу, безопасное укрытие или тёплое место, чтобы погреться на солнышке?
-* Ему нужно двигаться быстро или медленно?
-* Нужно ли ему поворачиваться?
-* Нужно ли ему двигаться спиной вперёд?
+- Какое это может быть существо?
+- Как оно может двигаться?
+- Что оно должно знать, чтобы быть в безопасности, в тепле (или прохладе) и иметь достаточно пищи?
+- Ищет ли оно пищу, безопасное укрытие или тёплое место, чтобы погреться на солнышке?
+- Ему нужно двигаться быстро или медленно?
+- Нужно ли ему поворачиваться?
+- Нужно ли ему двигаться спиной вперёд?
 
 ![Модуль EV3 и кубики](/static/lessons/make-it-smarter/bricks.png)
 
 ## Конструирование
 
-### Соберите
+### Build
 
 Чтобы найти идеи для вдохновения, вспомните, как перемещаются различные животные. Собранный вами механизм может быть подключён или не подключён к модулю EV3. Для создания своей модели вы можете использовать элементы LEGO, изображённые на рисунке, а затем добавить другие элементы.
 
 Другие конструкторские идеи
 
-* [Рамки EV3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
-* [Датчик цвета 1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)
-* [Гироскопический датчик](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/gyro%20sensor-6f0fdbd82ae45fe0effa0ebf3f460f3d.pdf)
-* [Ультразвуковой датчик](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf)
-* [Датчик касания](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf)
-* [Челюсть](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/jaw-ee93e8f3243e4d30cd34b0c337c33653.pdf)
-* [Нога 1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%201-c14624046ea3a95148820ed404f5ac65.pdf) 
-* [Нога 2](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf)
-* [Нога 3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)
+- [EV3 Frames]
+- [Color Sensor 1]
+- [Gyro Sensor]
+- [Ultrasonic Sensor]
+- [Touch Sensor]
+- [Jaw]
+- [Leg 1]
+- [Leg 2]
+- [Leg 3]
 
 ### ~hint
 
@@ -56,9 +56,9 @@ https://www.youtube.com/watch?v=y9-A_C_08KY
 
 Перед тем как начать программировать, ответьте на следующие вопросы:
 
-* Как вы запрограммируете способность робота чувствовать?
-* Как вы запрограммируете способность робота реагировать на окружающую среду?
-* Какие программные блоки вы будете использовать?
+- Как вы запрограммируете способность робота чувствовать?
+- Как вы запрограммируете способность робота реагировать на окружающую среду?
+- Какие программные блоки вы будете использовать?
 
 ### ~hint
 
@@ -70,13 +70,13 @@ https://www.youtube.com/watch?v=y9-A_C_08KY
 
 Это насекомое использует ультразвуковой датчик, чтобы обнаружить опасность и вовремя убежать от неё.
 
-https://www.youtube.com/watch?v=PoeYoiXHHE4   
-Для создания этого насекомого были использованы следующие элементы:
+https://www.youtube.com/watch?v=PoeYoiXHHE4 <br/>
+The Insect solution combines these building ideas:
 
-* [Рамки EV3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
-* [Нога 2](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf)
-* [Нога 3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)
-* [Ультразвуковой датчик](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf)
+- [EV3 Frames]
+- [Leg 2]
+- [Leg 3]
+- [Ultrasonic Sensor]
 
 Были собраны четыре копии ноги 3: передняя левая, задняя правая и две их зеркальные копии для передней правой и задней левой ноги.
 
@@ -103,7 +103,7 @@ https://www.youtube.com/watch?v=PoeYoiXHHE4
 5. Изменение направления вращения моторов `A` и `D`.
 6. Подождите полторы секунды.
 7. Выключить все моторы.
-8. Настройка стрекочущего звука робота-насекомого.
+8. Make an insect chirping sound.
 9. Создание бесконечного цикла, чтобы ультразвуковой датчик обнаруживал объекты, пока ваш робот-насекомое ползает вокруг.
 
 ```blocks
@@ -123,25 +123,24 @@ forever(function () {
 
 Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
 
-## Совместное обсуждение
+## Contemplate
 
-### Испытайте и проанализируйте
+### Test and Analyze
 
-В процессе разработки решения:
-
+As you work on your solution:
 1. опишите какую-либо часть своей модели, которая работает особенно хорошо;
 2. опишите какое-либо изменение конструкции, которое вы должны были сделать;
-3. расскажите о своих дальнейших действиях.
+3. What will you try next?
 
-### Пересмотрите и измените модель
+### Review and Revise
 
-Проанализируйте свою работу.
+Take a moment to reflect on your robot solution.
 
 Подумайте над этим:
 
-* Двигается ли робот, когда датчик включён?
-* Если нет, что необходимо изменить, чтобы сделать более наглядной способность робота ощущать и реагировать?
-* Какие другие действия можно добавить, чтобы сделать робота более реалистичным?
+- Двигается ли робот, когда датчик включён?
+- Если нет, что необходимо изменить, чтобы сделать более наглядной способность робота ощущать и реагировать?
+- Какие другие действия можно добавить, чтобы сделать робота более реалистичным?
 
 Укажите два способа, с помощью которых можно улучшить вашего робота.
 
@@ -149,18 +148,28 @@ forever(function () {
 
 Персонализируйте свой проект:
 
-* Добавьте/удалите детали LEGO, чтобы сделать движения робота более точными.
-* Перейдите на вкладку JavaScript и попробуйте поменять значения различных переменных, используемых в программе.
-* Добавьте любые изображения и звуки, выбрав соответствующие программные блоки из меню «Модуль» или «Музыка».
-* Ваш робот напоминает какое-нибудь животное? Возможно, стоит использовать какие-нибудь дополнительные материалы для вашего проекта?
+- Добавьте/удалите детали LEGO, чтобы сделать движения робота более точными.
+- Перейдите на вкладку JavaScript и попробуйте поменять значения различных переменных, используемых в программе.
+- Добавьте любые изображения и звуки, выбрав соответствующие программные блоки из меню «Модуль» или «Музыка».
+- Ваш робот напоминает какое-нибудь животное? Возможно, стоит использовать какие-нибудь дополнительные материалы для вашего проекта?
 
 ## Общение
 
 Вот несколько идей.
 
-* Сделайте видеозапись своего проекта, в особенности его итоговой презентации и функционирования робота. Объясните некоторые важные функции вашей программы.
-* Составьте инструкцию по сборке вашей модели, сделав серию фотографий в процессе её разборки.
-* Приложите изображение вашей программы с комментариями.
-* Добавьте фото вашей рабочей группы!
+- Сделайте видеозапись своего проекта, в особенности его итоговой презентации и функционирования робота. Объясните некоторые важные функции вашей программы.
+- Составьте инструкцию по сборке вашей модели, сделав серию фотографий в процессе её разборки.
+- Приложите изображение вашей программы с комментариями.
+- Добавьте фото вашей рабочей группы!
 
 Поздравляем! Что вы будете проектировать дальше?
+
+[EV3 Frames]: <[Рамки EV3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)>
+[Color Sensor 1]: <[Датчик цвета 1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)>
+[Gyro Sensor]: <[Гироскопический датчик](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/gyro%20sensor-6f0fdbd82ae45fe0effa0ebf3f460f3d.pdf)>
+[Ultrasonic Sensor]: <[Ультразвуковой датчик](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf)>
+[Touch Sensor]: <[Датчик касания](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf)>
+[Jaw]: [Челюсть]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/jaw-ee93e8f3243e4d30cd34b0c337c33653.pdf\)
+[Leg 1]: <[Нога 1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%201-c14624046ea3a95148820ed404f5ac65.pdf)>
+[Leg 2]: <[Нога 3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)>
+[Leg 3]: <[Нога 3](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf)>

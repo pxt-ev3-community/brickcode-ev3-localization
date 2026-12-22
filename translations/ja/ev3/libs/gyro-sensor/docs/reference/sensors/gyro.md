@@ -7,6 +7,7 @@ sensors.gyro1.calibrate();
 sensors.gyro1.reset();
 ```
 
-## 関連項目
+## See Also
 
 [angle](/reference/sensors/gyro/angle), [rate](/reference/sensors/gyro/rate), [reset](/reference/sensors/gyro/calibrate), [reset](/reference/sensors/gyro/reset)
+

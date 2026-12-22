@@ -21,7 +21,7 @@ sensors.touch1.isPressed()
 sensors.touch1.wasPressed()
 ```
 
-## Гироскоп
+## Gyro
 
 ```cards
 sensors.gyro1.angle();

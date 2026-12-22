@@ -4,7 +4,8 @@
 
 ## Using Extensions
 
-Dans l'éditeur Web, cliquez sur `paramètres` puis sur `Extensions` pour rechercher et ajouter des extensions au projet. Les blocs et les définitions JavaScript seront automatiquement chargés dans l'éditeur.
+Dans l'éditeur Web, cliquez sur `paramètres` puis sur `Extensions` pour rechercher et ajouter des extensions au projet.
+Les blocs et les définitions JavaScript seront automatiquement chargés dans l'éditeur.
 
 ## Custom extensions
 

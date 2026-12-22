@@ -10,9 +10,9 @@ There are several sound effects you can play. Use the sounds list in the block t
 
 Many of the built-in sound effects make sounds match to the actions that your @boardname@ is doing. For example, you can add the `mechanical motor start` sound your program to indicate that your motors are running.
 
-## 引数
+## Parameters
 
-* **sound**: a built-in sound effect from the list of available sounds.
+- **sound**: a built-in sound effect from the list of available sounds.
 
 ## 例
 
@@ -49,6 +49,6 @@ forever(function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [play sound effect](/reference/music/play-sound-effect), [stop all sounds](/reference/music/stop-all-sounds)

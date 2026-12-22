@@ -8,11 +8,11 @@ brick.showValue("item", 0, 1);
 
 Name-value-pairs are used to report data values to the screen. If you want to show the current temperature on the screen, you might use `"temp"` as the data name for the the value.
 
-## 引数
+## Parameters
 
-* **name**: a [string](/types/string) which is the name of the data value.
-* **value**: a [number](/types/number) to show on the brick's screen.
-* **line**: The line number on the screen where the value is displayed. The line numbers for the screen start with line `1`.
+- **name**: a [string](/types/string) which is the name of the data value.
+- **value**: a [number](/types/number) to show on the brick's screen.
+- **line**: The line number on the screen where the value is displayed. The line numbers for the screen start with line `1`.
 
 ## 例
 
@@ -24,6 +24,6 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, function () {
 })
 ```
 
-## 関連項目
+## See also
 
 [show number](/reference/brick/show-number)

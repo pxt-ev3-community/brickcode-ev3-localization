@@ -9,7 +9,6 @@
   "storage.Storage.read|block": "Speicher %source| lese %filename|als String",
   "storage.Storage.remove|block": "Speicher %source|entferne %filename",
   "storage.Storage.size|block": "Speicher %source|%filename|Größe",
-  "storage.permanent|block": "dauerhaft",
   "storage.temporary|block": "temporär",
   "storage|block": "Speicher",
   "{id:category}Storage": "Speicher"

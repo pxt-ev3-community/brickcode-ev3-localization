@@ -1,6 +1,4 @@
 {
-  "brick.PrintStyle.BlackOnWhite|block": "чёрным на белом",
-  "brick.PrintStyle.WhiteOnBlack|block": "белым на чёрном",
   "brick.clearLines|block": "очистить строки $lines",
   "brick.clearLine|block": "очистить строку $line",
   "brick.clearScreen|block": "очистить экран",
@@ -20,8 +18,6 @@
   "{id:category}Helpers": "Помощники",
   "{id:category}Image": "Изображение",
   "{id:category}Images": "Изображения",
-  "{id:category}ScreenImage": "ЭкранноеИзображение",
   "{id:category}Texteffects": "Текстэффекты",
-  "{id:category}_helpers_workaround": "_помощники_обходные",
   "{id:group}Screen": "Экран"
 }

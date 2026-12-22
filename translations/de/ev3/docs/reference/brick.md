@@ -1,4 +1,4 @@
-# Stein
+# Brick
 
 ## Bildschirm
 
@@ -24,7 +24,7 @@ brick.setStatusLight(StatusLight.Red);
 brick.buttonEnter.wasPressed()
 ```
 
-## Mehr
+## Other
 
 ```cards
 brick.batteryLevel()

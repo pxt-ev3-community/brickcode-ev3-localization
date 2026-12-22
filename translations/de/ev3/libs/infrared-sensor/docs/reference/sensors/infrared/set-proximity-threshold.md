@@ -12,8 +12,8 @@ If you want a proximity value of `32` to mean that a detected object is near, th
 
 ## Parameter
 
-* **condition**: the threshold condition to use this proximity. These are: `near` and `detected`.
-* **value**: a proximity [number](/types/number) to set the threshold for.
+- **condition**: the threshold condition to use this proximity. These are: `near` and `detected`.
+- **value**: a proximity [number](/types/number) to set the threshold for.
 
 ## Beispiel
 

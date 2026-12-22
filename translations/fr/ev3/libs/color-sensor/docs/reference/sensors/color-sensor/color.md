@@ -10,12 +10,12 @@ The [color](/reference/sensors/color) value returned is one of the colors that t
 
 ## Valeur retournée
 
-* a color value for the current color detected by the color sensor. The colors detected are:
+- a color value for the current color detected by the color sensor. The colors detected are:
 
 > * `none`: no color is detected.
 > * `bleu`
-> * `vert`
-> * `jaune`
+> * `green`
+> * `yellow`
 > * `rouge`
 > * `blanc`
 > * `marron`

@@ -8,7 +8,7 @@ control.timer1.reset()
 
 Таймер начинается с `0` при запуске программы. It's time value always gets larger as your program runs. Maybe you want to meausure how long some task takes to finish or you want to do some action only for a little while. A timer can keep track of the time it takes to do it.
 
-Сброс таймера устанавливает значение времени на `0` так что при следующем этапе вы проверяете время, которое точно составляет *истекшее*. Otherwise, you need to remember a start time value and then subtract it from the current time.
+Сброс таймера устанавливает значение времени на `0` так что при следующем этапе вы проверяете время, которое точно составляет _истекшее_. Otherwise, you need to remember a start time value and then subtract it from the current time.
 
 ## Примеры
 

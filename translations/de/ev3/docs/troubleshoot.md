@@ -55,11 +55,15 @@ Vergewissere dich, dass dein EV3 Stein aufgeladen und eingeschaltet ist. Wenn er
 
 Vergewissere dich, dass ein Ende des USB-Kabels fest in den USB-Anschluss deines Computers und das andere Ende in den EV3 Stein gesteckt ist. Wenn dein **@drivename@** Laufwerk danach noch immer nicht angezeigt wird, probiere einen anderen USB-Anschluss am Computer aus. Wenn auch das nicht funktioniert, ist möglicherweise dein Kabel defekt oder du musst den EV3 Stein zurücksetzen.
 
-## Why can't I delete my program (*.uf2) files from the Brick? #deletefiles
+## Why can't I delete my program (\*.uf2) files from the Brick? #deletefiles
 
 There's a bug in the firmware which prevents you from deleting the programs (`*.uf2` files) from your EV3 Brick. There isn't a firmware update to fix this yet.
 
-We have prepared a special program that lets you delete UF2 files from the brick. Download [these PDF instructions](/file-manager.pdf) and drop the PDF on the brick drive. This will present you with an menu for deleting files.
+We have prepared a special program that lets you delete UF2 files from the brick.
+Download [these PDF instructions](/file-manager.pdf) and drop the PDF on the brick drive.
+This will present you with an menu for deleting files.
+
+This updated version of File Manager (v2.0) can delete both programs and other files (`.rtf`, `.csv`, `.txt`, etc.), and can even delete itself from the brick (required for competitions when all extra programs must be removed).
 
 For other common questions, try the FAQ page https://makecode.mindstorms.com/faq.
 

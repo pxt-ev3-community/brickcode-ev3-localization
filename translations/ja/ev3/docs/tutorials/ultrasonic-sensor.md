@@ -18,6 +18,6 @@
 }]
 ```
 
-## 関連項目
+## See Also
 
 [Object Near?](/tutorials/object-near), [Wall Follower](/tutorials/wall-follower)

@@ -1,5 +1,4 @@
 {
-  "Image.blitRow": "Skaliert und kopiert eine Reihe von Pixeln aus einer Textur.",
   "Image.clone": "Eine Kopie des aktuellen Bildes ausgeben.",
   "Image.copyFrom": "Setzt alle Pixel des aktuellen Bildes aus dem anderen Bild, das die gleiche Größe und\nBpp haben muss.",
   "Image.doubled": "Streckt das Bild in beide Richtungen um 100 %.",
@@ -28,8 +27,6 @@
   "Image.setRows": "Kopiere Zeile(n) von Pixeln aus dem Puffer in das Bild.",
   "Image.transposed": "Gibt ein überarbeitetes Bild zurück (mit X/Y getauscht)",
   "Image.width": "Breite des Bilds erfassen.",
-  "ScreenImage.brightness": "Ruft die aktuelle Hintergrundbeleuchtung des Bildschirms (0-100) ab",
-  "ScreenImage.setBrightness": "Legt die Hintergrundbeleuchtung des Bildschirms fest (10-100)",
   "brick.clearScreen": "Display leeren.",
   "brick.lineCount": "Anzahl an Zeilen",
   "brick.lineHeight": "Höhe der Textzeile erfassen.",

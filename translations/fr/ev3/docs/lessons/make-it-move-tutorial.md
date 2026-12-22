@@ -6,9 +6,9 @@ Design, build and program a robot that can move itself:
 
 Your robot will:
 
-* Go a distance of at least 30cm
-* Use at least one motor
-* Use NO wheels for locomotion
+- Go a distance of at least 30cm
+- Use at least one motor
+- Use NO wheels for locomotion
 
 ![@boardname@ with parts](/static/lessons/make-it-move/locomotion-no-wheels.jpg)
 
@@ -32,7 +32,6 @@ If clicking the above image doesn't open the instructions, right-click on the im
 
 ![@boardname@ Walker Bot](/static/lessons/make-it-move/walker-bot.jpg)
 
- 
 
 ## Program 1 @fullscreen
 
@@ -40,7 +39,8 @@ In nature, creatures use many methods to get around. None of them, however, use 
 
 Place a `||motors:tank large B+C||` block from `||motors:Motors||` under `||loops:on start||`.
 
-Change the speed to `-60%` (for motor B) and `+60%` (for motor C). Change the rotations to `9`.
+Change the speed to `-60%` (for motor B) and `+60%` (for motor C).
+Change the rotations to `9`.
 
 The `||motors:tank large B+C||` block will run for `9` rotations when the **center** button is pressed on the EV3 Brick. The motors are set for the reverse direction because they are mounted upside down in this model.
 
@@ -61,7 +61,8 @@ motors.stopAll()
 
 ## Program 3 @fullscreen
 
-Place a `||brick:show string||` block under `||motors:stop all motors||`. Change the `"Hello World"` text to `"30 cm"`.
+Place a `||brick:show string||` block under `||motors:stop all motors||`.
+Change the `"Hello World"` text to `"30 cm"`.
 
 The `||motors:tank large B+C||` will run for `9` rotations when the **center** button is pressed on the EV3 Brick then stop and display "30 cm" on the EV3 Brick’s screen.
 

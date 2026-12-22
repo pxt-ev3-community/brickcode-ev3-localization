@@ -1,4 +1,4 @@
-# Рулевое управление
+# steer
 
 Рулевое управление использует коэффициент поворота между двумя моторами.
 
@@ -8,9 +8,9 @@ motors.largeAB.steer(0, 0)
 
 A brick driving with two motors can steer itself by changing the speed of one motor compared to the speed of the other. To make a slow turn to the left, you might make the right motor run slightly faster than the left one. To make a fast, or sharp, turn to the right, the left motor could run at least twice as fast as the right one.
 
-The EV3 Brick steers by using a percentage value of *follow* for one of the motors. This means that the motor in the turn direction will rotate slower than the other. It is the *follower* motor and the other motor is the *drive* motor. The drive motor runs at a percentage of full speed set in **speed**. The follower motor runs at a percentage of speed of the drive motor. So, it runs at a percentage of a percentage of full speed.
+The EV3 Brick steers by using a percentage value of _follow_ for one of the motors. This means that the motor in the turn direction will rotate slower than the other. It is the _follower_ motor and the other motor is the _drive_ motor. The drive motor runs at a percentage of full speed set in **speed**. The follower motor runs at a percentage of speed of the drive motor. So, it runs at a percentage of a percentage of full speed.
 
-To make the turn happen you give a *turn ratio* which is a percentage value of steer to the left or right. If you want to steer to the left at 30% of the of the drive motor speed, use the value of `-30` for **turnRatio**. Left turns use negative values and right turns use positive values. A really sharp turn to the right might use a turn ratio value of `80`.
+To make the turn happen you give a _turn ratio_ which is a percentage value of steer to the left or right. If you want to steer to the left at 30% of the of the drive motor speed, use the value of `-30` for **turnRatio**. Left turns use negative values and right turns use positive values. A really sharp turn to the right might use a turn ratio value of `80`.
 
 ## Скорость и расстояние
 
@@ -22,14 +22,14 @@ If you use just the **speed** number, the motors run continously and won't stop 
 
 ## Параметры
 
-* **turnRatio**: a [number](/types/number) that is the percentage of speed of the drive motor. The follower motor runs at this speed. A negative number steers to the left and a positive number steers to the right. This is a number between `-200` and `200`.
-* **скорость**: [число](/types/number) это процент полной скорости. A negative value runs the motors in the reverse direction. This is the speed that the drive motor runs at.
-* **значение**: [число](/types/number) значение движения, для вращения. Значение `0` означает, что двигатель работает непрерывно.
-* **единица**: единица вращения мотора. Это может быть `миллисекунды`, `секунды`, `градусы`, или `обороты`. Если число **значение** равно `0`, то этот параметр не используется.
+- **turnRatio**: a [number](/types/number) that is the percentage of speed of the drive motor. The follower motor runs at this speed. A negative number steers to the left and a positive number steers to the right. This is a number between `-200` and `200`.
+- **скорость**: [число](/types/number) это процент полной скорости. A negative value runs the motors in the reverse direction. This is the speed that the drive motor runs at.
+- **значение**: [число](/types/number) значение движения, для вращения. Значение `0` означает, что двигатель работает непрерывно.
+- **единица**: единица вращения мотора. Это может быть `миллисекунды`, `секунды`, `градусы`, или `обороты`. Если число **значение** равно `0`, то этот параметр не используется.
 
 ## ~hint
 
-** Обратный отрицательный оборот**
+\*\* Обратный отрицательный оборот\*\*
 
 Steering the brick backwards (in reverse) is simple. Обратный - это просто отрицательная настройка скорости. To steer the brick to the left in reverse at 75% speed:
 

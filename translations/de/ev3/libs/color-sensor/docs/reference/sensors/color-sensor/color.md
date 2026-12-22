@@ -10,7 +10,7 @@ The [color](/reference/sensors/color) value returned is one of the colors that t
 
 ## Rückgabewert
 
-* a color value for the current color detected by the color sensor. The colors detected are:
+- a color value for the current color detected by the color sensor. The colors detected are:
 
 > * `none`: no color is detected.
 > * `Blau`

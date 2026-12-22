@@ -4,11 +4,11 @@
 
 ![フル装備のEV3駆動ベースと立方体ブロック](/static/getting-started/EV3_GettingStarted_13.jpg)
 
-このプロジェクトでは、駆動ベースロボットの組み立て方法と、ロボットに直線運動と曲線運動を実行させるプログラミング方法をご紹介します。また、物体検出モジュールを組み立てて、物体を検出するようにプログラミングします。[やってみよう](/getting-started/try)を先に完了しておくとよいでしょう。
+このプロジェクトでは、駆動ベースロボットの組み立て方法と、ロボットに直線運動と曲線運動を実行させるプログラミング方法をご紹介します。また、物体検出モジュールを組み立てて、物体を検出するようにプログラミングします。[やってみよう](/getting-started/try)を先に完了しておくとよいでしょう。 You will also build and Object Detector Module, and program it to detect an object. It’s a good idea to have done the [Try](/getting-started/try) sequence first.
 
 ## Connect（結びつける）
 
-学校に多目的ロボットがあったら、どうしますか？どのように使いますか？
+学校に多目的ロボットがあったら、どうしますか？どのように使いますか？ How would you use it?
 
 ![リンゴ狩りロボット](/static/getting-started/02_ApplePickerRobot.jpg)
 
@@ -38,9 +38,9 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* `||motors:steer large motors B+C||`（L モーターB+Cを操作）ブロックを`||brick:on button||`（オンボタン）ブロックの中にドラッグします。
-* **(+)**マークをクリックしてください。
-* 回転速度を`1`にします。
+- `||motors:steer large motors B+C||`（L モーターB+Cを操作）ブロックを`||brick:on button||`（オンボタン）ブロックの中にドラッグします。
+- \*\*(+)\*\*マークをクリックしてください。
+- 回転速度を`1`にします。
 
 ### ~hint
 
@@ -48,7 +48,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### ~
 
-**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
 ## 回転させる
 
@@ -66,7 +66,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### ~
 
-**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
 ## 超音波センサーを駆動ベースに追加する
 
@@ -95,10 +95,10 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-* `||motors:tank large motors B+C||`（タンクL モーターB+C）モーターブロックを`||brick:on button||`（オンボタン）ブロックの中にドラッグします。
-* 超音波センサーのしきい値`||sensors:set ultrasonic 4||`（超音波4設定）ブロックをドラッグしてモーターブロックの下に配置します。
-* `||sensors:pause until ultrasonic 4||`（超音波4まで一時停止）ブロックをドラッグしてしきい値ブロックの下に配置します。
-* `||motors:stop all motors||`（すべてのモーターを停止）ブロックをドラッグしてセンサーブロックの下に配置します。
+- `||motors:tank large motors B+C||`（タンクL モーターB+C）モーターブロックを`||brick:on button||`（オンボタン）ブロックの中にドラッグします。
+- 超音波センサーのしきい値`||sensors:set ultrasonic 4||`（超音波4設定）ブロックをドラッグしてモーターブロックの下に配置します。
+- `||sensors:pause until ultrasonic 4||`（超音波4まで一時停止）ブロックをドラッグしてしきい値ブロックの下に配置します。
+- `||motors:stop all motors||`（すべてのモーターを停止）ブロックをドラッグしてセンサーブロックの下に配置します。
 
 ### ~hint
 
@@ -106,9 +106,10 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### ~
 
-**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。
+**ダウンロード：** **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
 
-**JavaScript**タブをクリックします。超音波センサーの数値を色々と変更して反応を試してみましょう。
+Click on the **JavaScript** tab. Change and test the number value of the Ultrasonic
+Sensor.
 
 ```typescript
 sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
@@ -116,4 +117,5 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 
 **おめでとうございます！**
 
+You are ready to move on to the next steps.
 これで次のステップに進む準備ができました。[デザイン エンジニアリング](/design-engineering)や[プログラミング](/coding)、[Maker](/maker)のアクティビティを試してみてください。

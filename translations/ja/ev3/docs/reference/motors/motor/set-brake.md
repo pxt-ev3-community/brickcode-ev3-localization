@@ -10,9 +10,9 @@ When a the motor is stopped, it can still rotate if an external force is applied
 
 Also, you can use the brake to do simple skid steering for your brick.
 
-## 引数
+## Parameters
 
-* **brake**: a [boolean](/types/boolean) value which is either `true` to set the brake on or `false` to set the brake off.
+- **brake**: a [boolean](/types/boolean) value which is either `true` to set the brake on or `false` to set the brake off.
 
 ## 例
 
@@ -25,6 +25,6 @@ pause(2000)
 motors.largeA.stop()
 ```
 
-## 関連項目
+## See also
 
 [停止](/reference/motors/motor/stop)

@@ -50,7 +50,7 @@ brick.showString("Drück meine Knöpfe!", 1)
 
 ## Schritt 5
 
-Verwende in den `||music:spiele Ton||`Blöcken das Dropdown-Menü, um eine Note für jeden Block auzuwählen. Du kannst auch die Dauer festlegen, wie lange jede Note abgespielt werden soll.
+Verwende in den `||music:spiele Ton||`Blöcken das Dropdown-Menü, um eine Note für jeden Block auzuwählen.  Du kannst auch die Dauer festlegen, wie lange jede Note abgespielt werden soll.
 
 ![Tonwahltastatur](/static/tutorials/music-brick/play-tone-dropdown.png)
 

@@ -2,7 +2,7 @@
 
 ## Verknüpfen
 
-### Konstruktionsaufgabe
+### Design Brief
 
 Entwickle, baue und programmiere einen Roboter, der sich ohne Räder selbst bewegt.
 
@@ -10,19 +10,19 @@ Entwickle, baue und programmiere einen Roboter, der sich ohne Räder selbst bewe
 
 Dein Roboter wird:
 
-* Eine Strecke von mindestens 30 cm zurücklegen
-* Mindestens einen Motor nutzen
-* KEINE Räder verwenden
+- Eine Strecke von mindestens 30 cm zurücklegen
+- Mindestens einen Motor nutzen
+- KEINE Räder verwenden
 
 ### Ideen sammeln
 
 In der Natur nutzen Lebewesen ganz verschiedene Fortbewegungsarten. Allerdings benutzt kein Lebewesen Räder. Können wir die Fortbewegungsart eines Tiers mit unserem Roboter nachahmen? Baue einen Roboter mit Motoren und Beinen, der sich ohne Räder fortbewegen kann.
 
-## Umsetzen
+## Konstruktionsaufgabe
 
 ### Bauen
 
-Überlege, wie sich verschiedene Lebewesen fortbewegen. Soll dein Roboter laufen, kriechen, hüpfen oder watscheln? Der Mechanismus, den du entwickelst, kann an den EV3 Stein montiert werden oder davon getrennt sein. Probiere zunächst die oben abgebildeten LEGO Elemente aus und nutze sie dann für deinen Roboter.
+Überlege, wie sich verschiedene Lebewesen fortbewegen. Soll dein Roboter laufen, kriechen, hüpfen oder watscheln?  Der Mechanismus, den du entwickelst, kann an den EV3 Stein montiert werden oder davon getrennt sein. Probiere zunächst die oben abgebildeten LEGO Elemente aus und nutze sie dann für deinen Roboter.
 
 ### Tipp zum Bauen
 
@@ -42,23 +42,23 @@ Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigte Abbildun
 
 Bevor du mit dem Programmieren beginnst, überlege dir Folgendes:
 
-* Wie lässt sich der Roboter so programmieren, dass er sich bewegt?
-* Wie lässt sich der Roboter so programmieren, dass er anhält?
-* Wie lässt sich der Roboter so programmieren, dass er die zurückgelegte Entfernung anzeigt?
+- Wie lässt sich der Roboter so programmieren, dass er sich bewegt?
+- Wie lässt sich der Roboter so programmieren, dass er anhält?
+- Wie lässt sich der Roboter so programmieren, dass er die zurückgelegte Entfernung anzeigt?
 
 Welche Programmierblöcke wirst du verwenden:
 
-* Um den Motor oder die Motoren ein- und auszuschalten?
-* Um die zurückgelegte Entfernung anzuzeigen?
+- Um den Motor oder die Motoren ein- und auszuschalten?
+- Um die zurückgelegte Entfernung anzuzeigen?
 
 ### Beispiel-Code
 
 Beispiel-Code eines Roboters, der sich mit einem Motor, aber ohne Räder fortbewegt:
 
-* Der `Große Motor D` des Roboters dreht sich mit einer Drehzahl von `-100`
-* Der Roboter bewegt sich `30000` Millisekunden (30 Sekunden) vorwärts
-* Der Roboter hält an
-* Der Roboter zeigt „`30 cm`“ an
+- Der `Große Motor D` des Roboters dreht sich mit einer Drehzahl von `-100`
+- Der Roboter bewegt sich `30000` Millisekunden (30 Sekunden) vorwärts
+- Der Roboter hält an
+- Der Roboter zeigt „`30 cm`“ an
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -79,27 +79,27 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 
 Überlege dir Folgendes:
 
-* Benutzt der Roboter etwas anderes als Räder, um sich fortzubewegen? Verfolge die Bewegung von der Motorwelle zu der oder den Vorrichtung(en), die den Roboter vorwärts, rückwärts oder seitwärts bewegen. Räder dürfen nur zur Stabilisierung des Roboters verwendet werden – nicht jedoch zum Fahren!
-* Zeigt der Roboter die zurückgelegte Entfernung an? Ist die angezeigte Zahl präzise? Woher weißt du das?
-* Welcher Aspekt deiner Konstruktion hat besonders gut funktioniert?
-* Welche Veränderungen musstest du vornehmen?
-* Überlege dir, was du als Nächstes ausprobieren möchtest?
+- Benutzt der Roboter etwas anderes als Räder, um sich fortzubewegen? Verfolge die Bewegung von der Motorwelle zu der oder den Vorrichtung(en), die den Roboter vorwärts, rückwärts oder seitwärts bewegen. Räder dürfen nur zur Stabilisierung des Roboters verwendet werden – nicht jedoch zum Fahren!
+- Zeigt der Roboter die zurückgelegte Entfernung an? Ist die angezeigte Zahl präzise? Woher weißt du das?
+- Welcher Aspekt deiner Konstruktion hat besonders gut funktioniert?
+- Welche Veränderungen musstest du vornehmen?
+- Überlege dir, was du als Nächstes ausprobieren möchtest?
 
-## Erweitern
+## Continue
 
 ### Passe dein Projekt individuell an
 
-* Füge LEGO Elemente hinzu oder entferne Elemente, um die Bewegungen des Roboters zu verbessern. Wird dein Roboter laufen, kriechen, hüpfen oder watscheln? Wird er sich langsamer, schneller oder weiter weg bewegen?
-* Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
-* Füge Bilder oder Soundeffekte deiner Wahl hinzu, indem du Blöcke aus dem Stein- oder Musik-Menü einfügst.
-* Ähnelt dein Roboter einem Lebewesen? Verwende Bastelmaterial, um dein Projekt zu erweitern.
+- Füge LEGO Elemente hinzu oder entferne Elemente, um die Bewegungen des Roboters zu verbessern. Wird dein Roboter laufen, kriechen, hüpfen oder watscheln? Wird er sich langsamer, schneller oder weiter weg bewegen?
+- Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
+- Füge Bilder oder Soundeffekte deiner Wahl hinzu, indem du Blöcke aus dem Stein- oder Musik-Menü einfügst.
+- Ähnelt dein Roboter einem Lebewesen? Verwende Bastelmaterial, um dein Projekt zu erweitern.
 
-## Ergebnisse vorstellen
+## Communicate
 
-* Erstelle ein Video von deinem Projekt, in dem du vor allem dein finales Fahrgestell vorstellst und vorführst, wie es funktioniert.
-* Erkläre einige der wichtigsten Merkmale deines Software-Programms.
-* Fertige eine Bauanleitung für dein Modell an. Nimm dazu eine Reihe von Fotos auf, während du das Modell auseinanderbaust.
-* Ergänze deine Kommentare durch ein Bild von deinem Programm.
-* Füge ein Foto von deinem Team ein!
+- Create a video of your project, especially your final presentation and your robot’s performance.
+- Erkläre einige der wichtigsten Merkmale deines Software-Programms.
+- Fertige eine Bauanleitung für dein Modell an.
+- Ergänze deine Kommentare durch ein Bild von deinem Programm.
+- Füge ein Foto von deinem Team ein!
 
-Du hast es geschafft! Bereit für die nächste Herausforderung?
+Congratulations! What will you design next?

@@ -1,4 +1,4 @@
-# 車線逸脱警報システム
+# Line Detection
 
 運転手の居眠りによる事故の防止に貢献し安全性を向上させる仕組みをデザインします。
 
@@ -8,19 +8,19 @@
 
 考えてみましょう：
 
-* 自動運転車はどうやって信号の色に反応しているのでしょう？
-* 運転中に運転手が眠ってしまった場合はどうなりますか？
-* どうすれば運転手が眠ってしまったことを検出できますか？
+- 自動運転車はどうやって信号の色に反応しているのでしょう？
+- 運転中に運転手が眠ってしまった場合はどうなりますか？
+- どうすれば運転手が眠ってしまったことを検出できますか？
 
 ## Construct（組み立てる）
 
 ### 組み立て
 
-運転手の居眠りによる事故を防止できる@boardname@ビークルをデザインします。まずはこのモデルを組み立てます：
+運転手の居眠りによる事故を防止できる@boardname@ビークルをデザインします。まずはこのモデルを組み立てます： Start by constructing this model:
 
-[![[カラーセンサーを備えたEV3 ロボット](/static/coding/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
+[![カラーセンサーを備えたEV3 ロボット](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
 
-ロボットが検出できる赤と緑の「信号」を組み立てます。レゴブロックやカラーテープ、白い紙をマーカーで塗ったものでも構いません。組み立て方：
+ロボットが検出できる赤と緑の「信号」を組み立てます。レゴブロックやカラーテープ、白い紙をマーカーで塗ったものでも構いません。組み立て方： You can use LEGO bricks, colored tape, or marker on white paper. Building instructions:
 
 [![画像：四角形の色ブロック](/static/coding/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
 
@@ -34,22 +34,22 @@
 
 プログラムに取りかかる前にチェックしましょう：
 
-* モーターからポートBとCの間は正しく配線されていますか？
-* 車輪は正しく取りつけられていますか?
-* 車輪は自由に回転していますか
-* カラーセンサーとポート3の間は配線されていますか？
+- モーターからポートBとCの間は正しく配線されていますか？
+- 車輪は正しく取りつけられていますか?
+- 車輪は自由に回転していますか
+- カラーセンサーとポート3の間は配線されていますか？
 
 ![EV3 駆動ベース](/static/coding/line-detection/ev3-robot-driving-base.jpg)
 
 ### プログラム
 
-自動運転車は信号を認識し、その色に応じて異なる反応をする機能が必要です。赤い信号でロボットを停止させるプログラムを作りましょう。ロボットが赤以外の色に反応しないようにしてください。ここまで成功したら、今度は信号が赤から緑に変わるとロボットがまた前進するようプログラムします
+Autonomous cars need to recognize and respond to traffic lights automatically. Create a program that will make your robot stop at red lights. Make sure your robot is only responding to the color red. 自動運転車は信号を認識し、その色に応じて異なる反応をする機能が必要です。赤い信号でロボットを停止させるプログラムを作りましょう。ロボットが赤以外の色に反応しないようにしてください。ここまで成功したら、今度は信号が赤から緑に変わるとロボットがまた前進するようプログラムします
 
 プログラムに取りかかる前に考えてみましょう：
 
-* どうすればロボットが特定の色を検出するようにプログラムできますか？
-* どうすればロボットが特定の色を検出したら停止するようにプログラムできますか？
-* どのプログラミングブロックを使いますか？
+- どうすればロボットが特定の色を検出するようにプログラムできますか？
+- どうすればロボットが特定の色を検出したら停止するようにプログラムできますか？
+- どのプログラミングブロックを使いますか？
 
 ### ~ hint
 
@@ -85,7 +85,7 @@ loops.forever(function () {
 
 **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。
 
-おめでとうございます！これでロボットが赤信号で停止できるようになりました。
+Congratulations! おめでとうございます！これでロボットが赤信号で停止できるようになりました。
 
 今度は信号が赤から緑に変わるとロボットがまた前進するようプログラムを拡張します。
 
@@ -112,7 +112,7 @@ loops.forever(function () {
 
 ## Contemplate（よく考える）
 
-運転中に運転手が眠ってしまった場合に起こることを再現するために、ロボットが線を超えるとアラームが鳴る機能を作ってみましょう。この機能は、多くの最新車に搭載されています。
+運転中に運転手が眠ってしまった場合に起こることを再現するために、ロボットが線を超えるとアラームが鳴る機能を作ってみましょう。この機能は、多くの最新車に搭載されています。 This feature is often available in new cars.
 
 ロボットがこの機能を実行できるようプログラムしてください。
 
@@ -126,14 +126,13 @@ loops.forever(function () {
 motors.largeBC.steer(0, 50)
 music.playSoundEffect(sounds.systemGeneralAlert)
 ```
-
 ### ~
 
 ### 回答例 - 線の検出のループ
 
 1. モーター`B`とC`C`を起動します（線に向かって曲線で前進）。
 2. カラーセンサーが黒を検出するまで待機します。
-3. 3. サウンド`system general alert`を再生します。
+3. サウンド`system general alert`を再生します。
 4. モーター`B`と`C`を起動します（線とは逆の方向に曲線で前進）。
 5. カラーセンサーが白を検出するまで待機します。
 6. 永久にループにします。
@@ -152,9 +151,9 @@ loops.forever(function () {
 
 **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。
 
-#### 発展
+#### Differentiation
 
-ロボットが特定のルートを「自動操縦」で走行するようにプログラムしましょう。暗い線（または白い線）を認識してそれに反応するプログラムが必要です。ロボットが線から離れることなく線に沿って移動するプログラムを作成してください。
+ロボットが特定のルートを「自動操縦」で走行するようにプログラムしましょう。暗い線（または白い線）を認識してそれに反応するプログラムが必要です。ロボットが線から離れることなく線に沿って移動するプログラムを作成してください。 You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
 ロボットが線に沿ってできる限りスムーズに走行するよう、継続的にデバッグをしてください。
 
@@ -181,7 +180,7 @@ if (true) {
 
 ### ~
 
-### 回答例 - 線に沿った動きのループ
+### Sample Solutions - Line Following in Loop
 
 #### 方法 1
 
@@ -203,6 +202,7 @@ forever(function () {
 #### 方法 2
 
 1. カラーセンサーが黒を検出したらモーター`B`と`C`を起動します（線に向かって曲線で前進）。またはカラーセンサーが白を検出したらモーター`B`と`C`を起動します（線とは逆の方向に曲線で前進）。
+Else the Color Sensor detects the color white, start motors `B` and `C` (drive forward with a curve away from the line).
 2. 永久にループにします。
 
 ```blocks
@@ -223,19 +223,19 @@ forever(function () {
 
 考えてみましょう：
 
-* どこが難しかったですか？
-* 何か驚いたことはありましたか？
-* どうすればプログラムを改善できますか？
-* プログラムをもっと合理化することはできますか？もっと少ないブロックで同じものが作れますか？
-* もっと効率的にプログラムを作る方法はありませんか？
-* 実生活でこのプログラムをどのように使うことができますか？
+- どこが難しかったですか？
+- 何か驚いたことはありましたか？
+- どうすればプログラムを改善できますか？
+- プログラムをもっと合理化することはできますか？もっと少ないブロックで同じものが作れますか？ Have you used too many blocks?
+- もっと効率的にプログラムを作る方法はありませんか？
+- 実生活でこのプログラムをどのように使うことができますか？
 
 カスタマイズ：
 
-* **JavaScript**のタブをクリックして、コードに使われている数値を変えてみてください。
-* 自分で作った画像や`||brick:Brick||`（ブロック）や`||music:Music||`（音楽）メニューからサウンドを追加してみましょう。
-* 最後のプレゼンテーションやロボットの性能を中心にプロジェクトの成果をまとめる動画を制作しましょう。制作したソフトウェアプログラムの重要なポイントを説明します。
-* プログラムの画像をつけてコメントを添えてください。
-* チーム全員で撮った写真をつけましょう！
+- **JavaScript**のタブをクリックして、コードに使われている数値を変えてみてください。
+- 自分で作った画像や`||brick:Brick||`（ブロック）や`||music:Music||`（音楽）メニューからサウンドを追加してみましょう。
+- 最後のプレゼンテーションやロボットの性能を中心にプロジェクトの成果をまとめる動画を制作しましょう。制作したソフトウェアプログラムの重要なポイントを説明します。 Explain some important features of your software program.
+- プログラムの画像をつけてコメントを添えてください。
+- チーム全員で撮った写真をつけましょう！
 
-おめでとうございます！次は何をデザインしたいですか？
+Congratulations! おめでとうございます！次は何をデザインしたいですか？

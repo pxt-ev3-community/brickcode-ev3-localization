@@ -24,7 +24,7 @@ Read about [touch sensors](/reference/sensors/touch-sensor) and using them as to
 
 ## 返り値
 
-* a [boolean](types/boolean): `true` if the button is pressed, `false` if the button is not pressed
+- a [boolean](types/boolean): `true` if the button is pressed, `false` if the button is not pressed
 
 ## 例
 
@@ -45,7 +45,7 @@ forever(function() {
 })
 ```
 
-## 関連項目
+## See also
 
 [was pressed](/reference/brick/button/was-pressed), [on event](/reference/brick/button/on-event)
 

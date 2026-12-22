@@ -92,7 +92,7 @@ forever(function () {
 
 ## Schritt 7
 
-Ändere die Geschwindigkeit der Motoren im zweiten Block `||motors:steuere Motoren||` im Zweig `||logic:ansonsten||` von `50%`, `50%` auf `15%`, `5%`. Dies verlangsamt den Roboter und er lenkt nach rechts (Motor **B** dreht sich schneller als Motor **C**).
+Ändere die Geschwindigkeit der Motoren im zweiten Block `||motors:steuere Motoren||` im Zweig `||logic:ansonsten||` von `50%`, `50%` auf `15%`, `5%`.  Dies verlangsamt den Roboter und er lenkt nach rechts (Motor **B** dreht sich schneller als Motor **C**).
 
 ```blocks
 forever(function () {
@@ -116,4 +116,4 @@ Bewege den Schieberegler unter dem Farbsensor, um die reflektierte Lichtintensit
 
 Verbinde deinen EV3-Stein über ein USB-Kabel mit dem Computer und klicke am unteren Bildschirmrand auf **Download**. Folge den Anweisungen um das Programm auf deinen EV3-Stein zu speichern.
 
-Verbinde einen Farbsensor mit Anschluss 3 deines EV3-Steins und baue deinen Stein mit einem Fahrgestell mit großen Motoren zusammen, die über Anschluss B and C verbunden sind. Sieh dir die Anleitung zum Bau eines *Fahrgestells mit Farbsensor* an. Teste dein Programm, indem du deinen Roboter rechts von einer dicken schwarzen Linie platzierst und ihn fahren lässt!
+Verbinde einen Farbsensor mit Anschluss 3 deines EV3-Steins und baue deinen Stein mit einem Fahrgestell mit großen Motoren zusammen, die über Anschluss B and C verbunden sind. Teste dein Programm, indem du deinen Roboter rechts von einer dicken schwarzen Linie platzierst und ihn fahren lässt!

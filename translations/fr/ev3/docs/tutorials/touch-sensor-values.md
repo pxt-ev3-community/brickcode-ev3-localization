@@ -52,7 +52,7 @@ forever(function () {
 
 ## Step 5
 
-Open the `||music:Music||` Toolbox drawer. Drag out a `||music:play sound effect||` block onto the Workspace, and drop it under the `||logic:if then||` block.
+Open the `||music:Music||` Toolbox drawer.  Drag out a `||music:play sound effect||` block onto the Workspace, and drop it under the `||logic:if then||` block.
 
 ```blocks
 forever(function () {

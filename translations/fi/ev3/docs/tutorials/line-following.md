@@ -92,7 +92,7 @@ forever(function () {
 
 ## Step 7
 
-In the second `||motors:tank motors||` block in the `||logic:else||` clause, change the speed values of the motors from `50%`, `50%` to `15%`, `5%`. This slows down the robot and steers it to the right (because the **B** motor is driving faster than the **C** motor).
+In the second `||motors:tank motors||` block in the `||logic:else||` clause, change the speed values of the motors from `50%`, `50%` to `15%`, `5%`.  This slows down the robot and steers it to the right (because the **B** motor is driving faster than the **C** motor).
 
 ```blocks
 forever(function () {
@@ -116,4 +116,4 @@ Move the slider under the Color Sensor to change the reflected light intensity a
 
 Plug your EV3 Brick into the computer with the USB cable, and click the **Download** button at the bottom of your screen. Follow the directions to save your program to the EV3 Brick.
 
-Attach a Color Sensor to Port 3 of your EV3 Brick, and attach your brick to a driving base with large motors attached to Ports B and C. See the instructions for building a *Driving Base with Color Sensor Down*. Test your program by positioning your robot to the right of a dark, thick line and then let it drive!
+Attach a Color Sensor to Port 3 of your EV3 Brick, and attach your brick to a driving base with large motors attached to Ports B and C. See the instructions for building a _Driving Base with Color Sensor Down_. Test your program by positioning your robot to the right of a dark, thick line and then let it drive!

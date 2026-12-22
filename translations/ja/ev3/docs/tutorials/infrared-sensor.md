@@ -12,6 +12,6 @@
 }]
 ```
 
-## 関連項目
+## See Also
 
 [Security Alert](/tutorials/security-alert)

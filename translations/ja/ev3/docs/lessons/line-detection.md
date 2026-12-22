@@ -1,4 +1,4 @@
-# 車線逸脱警報システム
+# Line Detection
 
 ## 目的
 
@@ -10,9 +10,9 @@
 
 Make sure that you can answer the following questions:
 
-* Can autonomous cars react to different traffic light signals?
-* 運転中に運転手が眠ってしまった場合はどうなりますか？
-* どうすれば運転手が眠ってしまったことを検出できますか？
+- Can autonomous cars react to different traffic light signals?
+- 運転中に運転手が眠ってしまった場合はどうなりますか？
+- どうすれば運転手が眠ってしまったことを検出できますか？
 
 Think about what you have learned, then document it. Describe the problem in your own words. Creatively record your ideas and findings.
 
@@ -30,7 +30,10 @@ Start by constructing this model. Read the building instructions [here](https://
 
 ## プログラム
 
-自動運転車は信号を認識し、その色に応じて異なる反応をする機能が必要です。 First, create a program that will make your robot stop at red lights. ロボットが赤以外の色に反応しないようにしてください。ここまで成功したら、今度は信号が赤から緑に変わるとロボットがまた前進するようプログラムします
+Autonomous cars need to recognize and respond to traffic lights automatically.
+自動運転車は信号を認識し、その色に応じて異なる反応をする機能が必要です。 First, create a program that will make your robot stop at red lights.
+Make sure your robot is only responding to the color red.
+ロボットが赤以外の色に反応しないようにしてください。ここまで成功したら、今度は信号が赤から緑に変わるとロボットがまた前進するようプログラムします
 
 There are two coding tasks for this lesson:
 
@@ -116,8 +119,6 @@ while (true) {
 }
 ```
 
- 
-
 ### ステップ 4
 
 Place a `||loops:while||` loop block under the `||motors:steer large B+C||` block.
@@ -198,11 +199,10 @@ while (true) {
 
 ### ステップ 9
 
-Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.  
-
+Click `|Download|` and follow the instructions to get your code onto your EV3 Brick. Press the **center** button on the EV3 Brick to run the program.
 ## Contemplate（よく考える）
 
-運転中に運転手が眠ってしまった場合に起こることを再現するために、ロボットが線を超えるとアラームが鳴る機能を作ってみましょう。この機能は、多くの最新車に搭載されています。
+運転中に運転手が眠ってしまった場合に起こることを再現するために、ロボットが線を超えるとアラームが鳴る機能を作ってみましょう。この機能は、多くの最新車に搭載されています。 This feature is often available in new cars.
 
 ロボットがこの機能を実行できるようプログラムしてください。
 
@@ -232,7 +232,7 @@ while (true) {
 
 ## Continue（さらに続ける）
 
-ロボットが特定のルートを「自動操縦」で走行するようにプログラムしましょう。暗い線（または白い線）を認識してそれに反応するプログラムが必要です。ロボットが線から離れることなく線に沿って移動するプログラムを作成してください。
+ロボットが特定のルートを「自動操縦」で走行するようにプログラムしましょう。暗い線（または白い線）を認識してそれに反応するプログラムが必要です。ロボットが線から離れることなく線に沿って移動するプログラムを作成してください。 You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
 ロボットが線に沿ってできる限りスムーズに走行するよう、継続的にデバッグをしてください。
 
@@ -266,3 +266,8 @@ Consider the following questions:
 7. How could your program be used in real-world scenarios?
 
 Think about what you have learned, then document it. Creatively record and present your ideas, creations, and findings.
+
+
+
+
+

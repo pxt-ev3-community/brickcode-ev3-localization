@@ -56,6 +56,6 @@ while (!powerCheck) {
 motors.stopAll()
 ```
 
-## См. также #seealso
+## также #seealso
 
 [постоянно](/reference/loops/forever)

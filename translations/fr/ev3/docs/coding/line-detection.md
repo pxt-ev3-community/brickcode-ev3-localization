@@ -8,9 +8,9 @@ Design ways to improve driving safety by helping to prevent drivers from falling
 
 Think about:
 
-* How can autonomous cars react to different traffic light signals?
-* What can happen if a driver falls asleep while driving?
-* How can we detect when a driver is falling asleep?
+- How can autonomous cars react to different traffic light signals?
+- What can happen if a driver falls asleep while driving?
+- How can we detect when a driver is falling asleep?
 
 ## Construct
 
@@ -34,10 +34,10 @@ If clicking the above images doesn't open the instructions, right-click on the i
 
 Before you program, check:
 
-* Are all the wires correctly connected from the motors to ports B and C?
-* Are the wheels correctly installed?
-* Are the wheels rotating freely?
-* Are the wires connected from the Color Sensor to port 3?
+- Are all the wires correctly connected from the motors to ports B and C?
+- Are the wheels correctly installed?
+- Are the wheels rotating freely?
+- Are the wires connected from the Color Sensor to port 3?
 
 ![EV3 Driving Base](/static/coding/line-detection/ev3-robot-driving-base.jpg)
 
@@ -47,9 +47,9 @@ Autonomous cars need to recognize and respond to traffic lights automatically. C
 
 Before you program, think about:
 
-* How will you program the robot to detect a color?
-* How will you program the robot to stop at a color?
-* Which programming blocks will you use?
+- How will you program the robot to detect a color?
+- How will you program the robot to stop at a color?
+- Which programming blocks will you use?
 
 ### ~ indice
 
@@ -126,7 +126,6 @@ Consider using these blocks in your solution:
 motors.largeBC.steer(0, 50)
 music.playSoundEffect(sounds.systemGeneralAlert)
 ```
-
 ### ~
 
 ### Sample Solution - Line detection in a loop
@@ -202,7 +201,8 @@ forever(function () {
 
 #### Method 2
 
-1. If the Color Sensor detects the color black, start motors `B` and `C` (drive forward with a curve toward the line). Else the Color Sensor detects the color white, start motors `B` and `C` (drive forward with a curve away from the line).
+1. If the Color Sensor detects the color black, start motors `B` and `C` (drive forward with a curve toward the line).
+Else the Color Sensor detects the color white, start motors `B` and `C` (drive forward with a curve away from the line).
 2. Loop forever.
 
 ```blocks
@@ -223,19 +223,19 @@ Click **Download** and follow the instructions to get your code onto your EV3 Br
 
 Think about:
 
-* What challenged you?
-* Were there any surprises?
-* How can you improve your program?
-* Can your program be more streamlined? Have you used too many blocks?
-* Is there a more efficient way to build your program?
-* How can your program be used in real-world scenarios?
+- What challenged you?
+- Were there any surprises?
+- How can you improve your program?
+- Can your program be more streamlined? Have you used too many blocks?
+- Is there a more efficient way to build your program?
+- How can your program be used in real-world scenarios?
 
 Personalize:
 
-* Click on the **JavaScript** tab and experiment with changing the values in the code.
-* Add a custom image or sounds from the `||brick:Brick||` or `||music:Music||` menus.
-* Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
-* Include an image of your program with comments.
-* Add a team photograph!
+- Click on the **JavaScript** tab and experiment with changing the values in the code.
+- Add a custom image or sounds from the `||brick:Brick||` or `||music:Music||` menus.
+- Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
+- Include an image of your program with comments.
+- Add a team photograph!
 
 Congratulations! What will you design next?

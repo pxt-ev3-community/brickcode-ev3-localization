@@ -10,7 +10,7 @@ The distance value returned is the number of centimeters to the object that the 
 
 ## Rückgabewert
 
-* a [number](/types/number) that is the distance of the object detected by the ultrasonic sensor in centimeters.
+- a [number](/types/number) that is the distance of the object detected by the ultrasonic sensor in centimeters.
 
 ## Beispiel
 

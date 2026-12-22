@@ -8,7 +8,7 @@ Der digitale Ultraschallsensor erzeugt Schallwellen und liest ihre Echos aus, um
 
 ## Schritt 1
 
-Öffne das `||variables:Variablen||`-Fach. Klicke auf "erstelle eine Variable" und erstelle eine Variable. Ziehen einen `||variables:setze Variable auf||` auf den Arbeitsbereich und lege sie in den `||Schleifen:dauerhaft||` Block.
+Öffne das `||variables:Variablen||`-Fach. Ziehen einen `||variables:setze Variable auf||` auf den Arbeitsbereich und lege sie in den `||Schleifen:dauerhaft||` Block.
 
 ```blocks
 let item = 0

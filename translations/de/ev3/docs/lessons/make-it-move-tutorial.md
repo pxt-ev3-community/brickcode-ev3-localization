@@ -6,9 +6,9 @@ Einen Roboter, der sich selbst bewegen kann, entwerfen, erstellen und programmie
 
 Dein Roboter wird:
 
-* Eine Strecke von mindestens 30 cm zurücklegen
-* Mindestens einen Motor nutzen
-* KEINE Räder verwenden
+- Eine Strecke von mindestens 30 cm zurücklegen
+- Mindestens einen Motor nutzen
+- KEINE Räder verwenden
 
 ![@boardname@ mit Teilen](/static/lessons/make-it-move/locomotion-no-wheels.jpg)
 
@@ -32,7 +32,6 @@ Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigte Abbildun
 
 ![@boardname@ Walker Bot](/static/lessons/make-it-move/walker-bot.jpg)
 
- 
 
 ## Programm 1 @fullscreen
 
@@ -40,7 +39,8 @@ In der Natur nutzen Lebewesen ganz verschiedene Fortbewegungsarten. Allerdings b
 
 Platziere einen `||motors:Kettenfahrzeug B+C||` Block aus `||motors:Motoren||` unter `||loops:beim Start||`.
 
-Ändere die Geschwindigkeit auf `-60%` (für Motor B) und `+60%` (für Motor C). Stelle die Umdrehungen auf `9` ein.
+Ändere die Geschwindigkeit auf `-60%` (für Motor B) und `+60%` (für Motor C).
+Stelle die Umdrehungen auf `9` ein.
 
 `Der ||motors:Kettenfahzeug B+C||` Block wird für `9` Rotationen ausgeführt, wenn die **Mittlere** Taste auf dem EV3 Baustein gedrückt wird. Die Motoren sind auf die umgekehrte Richtung eingestellt, da sie in diesem Modell nach unten montiert sind.
 
@@ -61,7 +61,8 @@ motors.stopAll()
 
 ## Programm 3 @fullscreen
 
-Platzieren sie ein `||brick:zeige Text||` Block unter `||motors:stoppen ale Motoren||`. Ändere den `"Hallo Welt"` Text auf `"30 cm"`.
+Platzieren sie ein `||brick:zeige Text||` Block unter `||motors:stoppen ale Motoren||`.
+Ändere den `"Hallo Welt"` Text auf `"30 cm"`.
 
 `Der ||motors:Kettenfahzeug B+C||` Block wird für `9` Rotationen ausgeführt, wenn die **Mittlere** Taste auf dem EV3 Baustein gedrückt wird, stoppt dann und zeigt dann "30 cm" auf dem Display des EV3-Steins an.
 

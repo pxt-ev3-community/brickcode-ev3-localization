@@ -12,7 +12,7 @@ Many of the built-in sound effects make sounds match to the actions that your @b
 
 ## Параметры
 
-* **sound**: a built-in sound effect from the list of available sounds.
+- **sound**: a built-in sound effect from the list of available sounds.
 
 ## Пример
 

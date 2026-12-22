@@ -10,22 +10,22 @@ Since the color sensor can accurately detect some basic colors, you can't just t
 
 ## Paramètres
 
-* **color**: a color to match with a detectable color. The colors to choose from are:
+- **color**: a color to match with a detectable color. The colors to choose from are:
 
 > * `bleu`
-> * `vert`
-> * `jaune`
+> * `green`
+> * `yellow`
 > * `rouge`
 > * `blanc`
 > * `marron`
 
 ## Valeur retournée
 
-* a color value that the color sensor can detect. The detectable colors are:
+- a color value that the color sensor can detect. The detectable colors are:
 
 > * `bleu`
-> * `vert`
-> * `jaune`
+> * `green`
+> * `yellow`
 > * `rouge`
 > * `blanc`
 > * `marron`

@@ -19,7 +19,7 @@ forever(function () {
 
 ## Schritt 2
 
-Im ersten `||sensors:warte, bis Farbsensor Farbe erkennt||` Block, verwendest Du das zweite Dropdown-Menü, um die grüne Farbe auszuwählen. Im zweiten `||sensors:warte, bis Farbsensor Farbe erkennt||` Block, verwende das zweite Dropdown-Menü, um die rote Farbe auszuwählen.
+Im ersten `||sensors:warte, bis Farbsensor Farbe erkennt||` Block, verwendest Du das zweite Dropdown-Menü, um die grüne Farbe auszuwählen.  Im zweiten `||sensors:warte, bis Farbsensor Farbe erkennt||` Block, verwende das zweite Dropdown-Menü, um die rote Farbe auszuwählen.
 
 ![Farbauswahl-Dropdown](/static/tutorials/redlight-greenlight/pause-color-sensor-dropdown.png)
 
@@ -59,4 +59,4 @@ forever(function () {
 
 Verbinde deinen EV3-Stein jetzt über ein USB-Kabel mit dem Computer und klicke am unteren Bildschirmrand auf den **Download**-Knopf. Folge den Anweisungen um das Programm auf deinen EV3-Stein zu speichern.
 
-Verbinde einen Farbsensor mit Anschluss 3 deines EV3-Steins und baue deinen Stein mit einem Fahrgestell mit großen Motoren zusammen, die über Anschluss B and C verbunden sind. Sieh dir die Anleitung zum Bau eines *Fahrgestells mit Farbsensor* an. Teste dein Programm; halte dazu rotes, grünes und gelbes Papier oder Legosteine vor den Farbsensor.
+Verbinde einen Farbsensor mit Anschluss 3 deines EV3-Steins und baue deinen Stein mit einem Fahrgestell mit großen Motoren zusammen, die über Anschluss B and C verbunden sind. Teste dein Programm; halte dazu rotes, grünes und gelbes Papier oder Legosteine vor den Farbsensor.
