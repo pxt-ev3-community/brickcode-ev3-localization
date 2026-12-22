@@ -14,8 +14,22 @@ files:
   - source: /translations/en/ev3/*.json
     dest: /ev3/%original_file_name%
     translation: /translations/%locale%/ev3/%original_file_name%
+    languages_mapping:
+      locale:
+        de: de
+        fi: fi
+        fr: fr
+        ja: ja
+        ru: ru
 
   # EV3 documentation, tutorials, and block reference Markdown files
   - source: /translations/en/ev3/**/*.md
     dest: /ev3/**/%original_file_name%
     translation: /translations/%locale%/ev3/**/%original_file_name%
+    languages_mapping:
+      locale:
+        de: de
+        fi: fi
+        fr: fr
+        ja: ja
+        ru: ru
