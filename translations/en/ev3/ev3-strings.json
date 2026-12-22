@@ -1,0 +1,14 @@
+{
+  "brick.exitProgram|block": "exit program",
+  "brick.showMood|block": "show mood %mood=mood_image_picker",
+  "brick|block": "brick",
+  "console.sendToScreen|block": "send console to screen",
+  "console|block": "console",
+  "moods|block": "moods",
+  "{id:category}Brick": "Brick",
+  "{id:category}Console": "Console",
+  "{id:category}Images": "Images",
+  "{id:category}Moods": "Moods",
+  "{id:group}Program": "Program",
+  "{id:group}Screen": "Screen"
+}

@@ -1,0 +1,10 @@
+{
+  "broadcast": "Message broadcasting.",
+  "broadcast.onMessageReceived": "Register code to run when a message is received.",
+  "broadcast.onMessageReceived|param|body": "code to run when the message is received",
+  "broadcast.onMessageReceived|param|message": "message ID to listen for, eg: 0",
+  "broadcast.sendMessage": "Sends a message to activate code.",
+  "broadcast.sendMessageAndPause": "Sends a message and pauses until the handler finishes.",
+  "broadcast.sendMessageAndPause|param|message": "message ID to send, eg: 0",
+  "broadcast.sendMessage|param|message": "message ID to send, eg: 0"
+}

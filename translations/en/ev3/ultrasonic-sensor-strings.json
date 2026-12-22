@@ -1,0 +1,15 @@
+{
+  "UltrasonicSensorEvent.ObjectDetected|block": "object detected",
+  "UltrasonicSensorEvent.ObjectNear|block": "object near",
+  "sensors.UltraSonicSensor.distance|block": "**ultrasonic** %this|distance",
+  "sensors.UltraSonicSensor.onEvent|block": "on **ultrasonic** %this|%event",
+  "sensors.UltraSonicSensor.pauseUntil|block": "pause until **ultrasonic** %this| %event",
+  "sensors.UltraSonicSensor.setThreshold|block": "set **ultrasonic** %this|%condition|to %value",
+  "sensors.UltraSonicSensor.threshold|block": "**ultrasonic** %this|%condition",
+  "sensors.ultrasonic1|block": "1",
+  "sensors.ultrasonic2|block": "2",
+  "sensors.ultrasonic3|block": "3",
+  "sensors.ultrasonic4|block": "4",
+  "{id:category}Sensors": "Sensors",
+  "{id:group}Ultrasonic Sensor": "Ultrasonic Sensor"
+}

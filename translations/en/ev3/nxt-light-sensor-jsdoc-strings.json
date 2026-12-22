@@ -1,0 +1,15 @@
+{
+  "sensors.NXTLightSensor.ambientLight": "Gets the normalize ambient light value.",
+  "sensors.NXTLightSensor.ambientLightRaw": "Gets the raw ambient light value.",
+  "sensors.NXTLightSensor.light": "Measure the ambient or reflected light value from 0 (darkest) to 100 (brightest). For raw reflection values, the range can be from 0 to 4095.",
+  "sensors.NXTLightSensor.lightMode": "Gets the current light mode.",
+  "sensors.NXTLightSensor.light|param|mode": "the color sensor mode, eg: NXTLightIntensityMode.Reflected",
+  "sensors.NXTLightSensor.reflectedLight": "Gets the normalize reflection light value.",
+  "sensors.NXTLightSensor.reflectedLightRaw": "Gets the raw reflection light value.",
+  "sensors.NXTLightSensor.setAmbientLightRange": "Set the value range for dark and light detection in ambient light mode. This must be done so that the ambient light mode determines the value in the range from 0 to 100 percent.",
+  "sensors.NXTLightSensor.setAmbientLightRange|param|bright": "the value of bright, eg: 633",
+  "sensors.NXTLightSensor.setAmbientLightRange|param|dark": "the value of dark, eg: 3411",
+  "sensors.NXTLightSensor.setReflectedLightRange": "Set the range of values for determining dark and light in light reflection mode. This must be done so that the reflection mode defines a value in the range from 0 to 100 percent.",
+  "sensors.NXTLightSensor.setReflectedLightRange|param|bright": "the value of bright, eg: 445",
+  "sensors.NXTLightSensor.setReflectedLightRange|param|dark": "the value of dark, eg: 3372"
+}

@@ -1,0 +1,12 @@
+{
+  "sensors.TouchSensor.isPressed|block": "**touch** %this|is pressed",
+  "sensors.TouchSensor.onEvent|block": "on **touch** %this|%event",
+  "sensors.TouchSensor.pauseUntil|block": "pause until **touch** %this|%event",
+  "sensors.TouchSensor.wasPressed|block": "**touch** %this|was pressed",
+  "sensors.touch1|block": "1",
+  "sensors.touch2|block": "2",
+  "sensors.touch3|block": "3",
+  "sensors.touch4|block": "4",
+  "{id:category}Sensors": "Sensors",
+  "{id:group}Touch Sensor": "Touch Sensor"
+}

@@ -1,0 +1,5 @@
+# Temporary / build cache & compiled outputs
+.cache/
+locales/
+node_modules/
+*.log

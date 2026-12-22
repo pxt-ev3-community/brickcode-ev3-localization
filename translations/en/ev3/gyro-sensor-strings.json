@@ -1,0 +1,16 @@
+{
+  "sensors.GyroSensor.angle|block": "**gyro** %this|angle",
+  "sensors.GyroSensor.calibrate|block": "calibrate **gyro** %this|",
+  "sensors.GyroSensor.computeDrift|block": "compute **gyro** %this|drift",
+  "sensors.GyroSensor.drift|block": "**gyro** %this|drift",
+  "sensors.GyroSensor.pauseUntilRotated|block": "pause until **gyro** %this|rotated %degrees=rotationPicker|degrees",
+  "sensors.GyroSensor.rate|block": "**gyro** %this|rate",
+  "sensors.GyroSensor.reset|block": "reset **gyro** %this|",
+  "sensors.gyro1|block": "1",
+  "sensors.gyro2|block": "2",
+  "sensors.gyro3|block": "3",
+  "sensors.gyro4|block": "4",
+  "sensors|block": "sensors",
+  "{id:category}Sensors": "Sensors",
+  "{id:group}Gyro Sensor": "Gyro Sensor"
+}

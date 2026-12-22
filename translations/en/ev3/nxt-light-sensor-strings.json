@@ -1,0 +1,20 @@
+{
+  "NXTLightIntensityMode.AmbientRaw|block": "ambient light (raw)",
+  "NXTLightIntensityMode.Ambient|block": "ambient light",
+  "NXTLightIntensityMode.ReflectedRaw|block": "reflected light (raw)",
+  "NXTLightIntensityMode.Reflected|block": "reflected light",
+  "NXTLightSensorMode.AmbientLightRaw|block": "ambient light (raw)",
+  "NXTLightSensorMode.AmbientLight|block": "ambient light",
+  "NXTLightSensorMode.ReflectedLightRaw|block": "reflected light (raw)",
+  "NXTLightSensorMode.ReflectedLight|block": "reflected light",
+  "sensors.NXTLightSensor.light|block": "**nxt light sensor** $this|$mode",
+  "sensors.NXTLightSensor.setAmbientLightRange|block": "**nxt light sensor** $this|set ambient range dark $dark|bright $bright",
+  "sensors.NXTLightSensor.setReflectedLightRange|block": "**nxt light sensor** $this|set reflected range dark $dark|bright $bright",
+  "sensors.nxtLight1|block": "1",
+  "sensors.nxtLight2|block": "2",
+  "sensors.nxtLight3|block": "3",
+  "sensors.nxtLight4|block": "4",
+  "{id:category}Sensors": "Sensors",
+  "{id:group}Light Sensor": "Light Sensor",
+  "{id:subcategory}NXT": "NXT"
+}

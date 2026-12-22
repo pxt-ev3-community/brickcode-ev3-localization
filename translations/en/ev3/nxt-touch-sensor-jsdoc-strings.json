@@ -1,0 +1,7 @@
+{
+  "sensors.NXTTouchSensor.isPressed": "Check if the NXT touch sensor is currently pressed.\n@returns true if the sensor is pressed, false otherwise",
+  "sensors.NXTTouchSensor.onEvent": "Run some code when the NXT touch sensor is pressed, released, or bumped.",
+  "sensors.NXTTouchSensor.onEvent|param|body": "the code to run when the event occurs",
+  "sensors.NXTTouchSensor.pauseUntil": "Wait until the NXT touch sensor is touched.",
+  "sensors.NXTTouchSensor.wasPressed": "Check if NXT touch sensor is touched since it was last checked."
+}

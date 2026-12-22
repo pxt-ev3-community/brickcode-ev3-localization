@@ -1,0 +1,16 @@
+# Crowdin configuration file for BrickCode Localization
+# Documentation: https://support.crowdin.com/configuration-file/
+
+project_id_env: CROWDIN_PROJECT_ID
+api_token_env: CROWDIN_PERSONAL_TOKEN
+base_path: "."
+base_url: "https://api.crowdin.com"
+
+preserve_hierarchy: true
+
+files:
+  # EV3 Target & bundled library strings (target-strings.json, sim-strings.json, *-strings.json, *-jsdoc-strings.json)
+  # Core strings (strings.json, webstrings.json) are not kept here - they are fetched automatically from upstream MakeCode.
+  - source: /translations/en/ev3/*.json
+    dest: /ev3/%original_file_name%
+    translation: /translations/%locale%/ev3/%original_file_name%

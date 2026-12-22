@@ -1,0 +1,12 @@
+{
+  "sensors.NXTSoundSensor.setDbARange": "Set the value range for silence and loud detection in dBA mode. This must be done so that the dBA mode determines the value in the range from 0 to 100 percent.",
+  "sensors.NXTSoundSensor.setDbARange|param|loud": "the raw value of loud, eg: 0",
+  "sensors.NXTSoundSensor.setDbARange|param|silent": "the raw value of silence, eg: 4095",
+  "sensors.NXTSoundSensor.setDbRange": "Set the range of values for determining silence and loud in dB mode. This must be done so that the dB mode defines a value in the range from 0 to 100 percent.",
+  "sensors.NXTSoundSensor.setDbRange|param|loud": "the raw value of loud, eg: 0",
+  "sensors.NXTSoundSensor.setDbRange|param|silent": "the raw value of silence, eg: 4095",
+  "sensors.NXTSoundSensor.soundLevel": "Get the current sound level measured by the NXT sound sensor.\nReturns a number between 0 and 100 representing the sound volume.",
+  "sensors.NXTSoundSensor.soundLevelRaw": "Get the raw ADC value from the NXT sound sensor.\nReturns a number between 0 and 4095 (Note: 4095 = silence, 0 = very loud).",
+  "sensors.NXTSoundSensor.soundLevelRaw|param|mode": "mode dB (raw volume, all frequencies) or dBA (human ear sensitivity), eg: NXTSoundSensorMode.dBA",
+  "sensors.NXTSoundSensor.soundLevel|param|mode": "mode dB (raw volume, all frequencies) or dBA (human ear sensitivity), eg: NXTSoundSensorMode.dBA"
+}

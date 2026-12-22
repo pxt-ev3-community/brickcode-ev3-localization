@@ -1,0 +1,13 @@
+{
+  "sensors.NXTTouchSensor.isPressed|block": "**nxt touch sensor** %this|is pressed",
+  "sensors.NXTTouchSensor.onEvent|block": "on **nxt touch sensor** %this|%event",
+  "sensors.NXTTouchSensor.pauseUntil|block": "pause until **nxt touch sensor** %this|%event",
+  "sensors.NXTTouchSensor.wasPressed|block": "**nxt touch sensor** %this|was pressed",
+  "sensors.nxtTouch1|block": "1",
+  "sensors.nxtTouch2|block": "2",
+  "sensors.nxtTouch3|block": "3",
+  "sensors.nxtTouch4|block": "4",
+  "{id:category}Sensors": "Sensors",
+  "{id:group}Touch Sensor": "Touch Sensor",
+  "{id:subcategory}NXT": "NXT"
+}

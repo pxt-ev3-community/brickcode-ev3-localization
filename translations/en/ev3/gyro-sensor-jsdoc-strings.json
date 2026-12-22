@@ -1,0 +1,10 @@
+{
+  "sensors.GyroSensor.angle": "Get the current angle from the gyroscope.",
+  "sensors.GyroSensor.calibrate": "Detects if calibration is necessary and performs a full reset, drift computation.\nMust be called when the sensor is completely still.",
+  "sensors.GyroSensor.computeDrift": "Computes the current sensor drift when using rate measurements.",
+  "sensors.GyroSensor.drift": "Gets the computed rate drift",
+  "sensors.GyroSensor.pauseUntilRotated": "Pauses the program until the gyro detected\nthat the angle changed by the desired amount of degrees.",
+  "sensors.GyroSensor.pauseUntilRotated|param|degrees": "the degrees to turn",
+  "sensors.GyroSensor.rate": "Get the current rotation rate from the gyroscope.",
+  "sensors.GyroSensor.reset": "Forces a calibration of the gyro. Must be called when the sensor is completely still."
+}

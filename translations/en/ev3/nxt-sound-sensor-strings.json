@@ -1,0 +1,15 @@
+{
+  "NXTSoundSensorMode.DbA|block": "dBA",
+  "NXTSoundSensorMode.Db|block": "dB",
+  "sensors.NXTSoundSensor.setDbARange|block": "**nxt sound sensor** %this|set dBA range silent $silent|loud $loud",
+  "sensors.NXTSoundSensor.setDbRange|block": "**nxt sound sensor** %this|set dB range silent $silent|loud $loud",
+  "sensors.NXTSoundSensor.soundLevelRaw|block": "**nxt sound sensor** %this|sound level (raw) $mode",
+  "sensors.NXTSoundSensor.soundLevel|block": "**nxt sound sensor** %this|sound level $mode",
+  "sensors.nxtSound1|block": "1",
+  "sensors.nxtSound2|block": "2",
+  "sensors.nxtSound3|block": "3",
+  "sensors.nxtSound4|block": "4",
+  "{id:category}Sensors": "Sensors",
+  "{id:group}Sound Sensor": "Sound Sensor",
+  "{id:subcategory}NXT": "NXT"
+}

@@ -1,0 +1,7 @@
+{
+  "broadcast.onMessageReceived|block": "on $message|received",
+  "broadcast.sendMessageAndPause|block": "send $message|and pause",
+  "broadcast.sendMessage|block": "send $message",
+  "broadcast|block": "Broadcast",
+  "{id:category}Broadcast": "Broadcast"
+}
