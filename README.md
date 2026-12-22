@@ -1,115 +1,93 @@
-# BrickCode Localization (Crowdin)
+# BrickCode EV3 Localization
 
-Файлы локализации и строковые ресурсы для [BrickCode (MakeCode for LEGO MINDSTORMS EV3)](https://github.com/pxt-ev3-community/pxt-ev3).
+Localization source files and community translations for [BrickCode (MakeCode for LEGO® MINDSTORMS® Education EV3)](https://github.com/pxt-ev3-community/pxt-ev3).
 
----
-
-## 🎯 Архитектурный принцип
-
-1. **Единая структура языков:**
-   * Все языки, включая исходный английский (`en`), хранятся симметрично внутри папки `translations/`.
-   * **`translations/en/ev3/`** — исходные оригинальные файлы для перевода (Source для Crowdin).
-   * **`translations/<код>/ev3/`** — переводы на другие языки (Target в Crowdin).
-2. **Только наш таргет:**
-   * В Crowdin загружаются **только файлы BrickCode/EV3** (моторы, датчики, экран, специфичный UI — 34 файла, ~1 712 ключей).
-   * Файлы ядра MakeCode (`strings.json`, `webstrings.json`, `skillmap-strings.json`) в Crowdin **не загружаются** — они автоматически подтягиваются скриптом `compile` из официального апстрима MakeCode при сборке.
+Translations are managed on Crowdin: [https://crowdin.com/project/brickcode](https://crowdin.com/project/brickcode)
 
 ---
 
-## 📁 Структура репозитория
+## Architecture
+
+1. **Unified directory structure:**
+   * All languages, including English (`en`), are stored symmetrically under `translations/`.
+   * **`translations/en/ev3/`** — English source files for translation (`Source` in Crowdin).
+   * **`translations/<locale>/ev3/`** — Translated files per language (`de`, `fi`, `fr`, `ja`, `ru`, `zh-CN`, etc.).
+2. **Target-only translations:**
+   * Only **BrickCode / EV3 target** string files are managed in this Crowdin project (34 files, 1,712 keys: `target-strings.json`, `sim-strings.json`, and bundled library `*-strings.json` / `*-jsdoc-strings.json` files).
+   * MakeCode core UI strings (`strings.json`, `webstrings.json`, `skillmap-strings.json`) are **not** stored here — they are fetched automatically from upstream MakeCode during compilation.
+
+---
+
+## Repository Structure
 
 ```text
 brickcode-ev3-localization/
-├── translations/                   # Все языковые ресурсы
-│   ├── en/ev3/                     # Исходный оригинал (Source в Crowdin - 34 файла)
-│   │   ├── target-strings.json     # Кастомный интерфейс EV3
-│   │   ├── sim-strings.json        # Строки симулятора
-│   │   ├── base-strings.json       # Тексты блоков базовой библиотеки
-│   │   ├── base-jsdoc-strings.json # Описания и подсказки блоков
-│   │   └── ... (файлы библиотек моторов, сенсоров и экрана)
+├── translations/                   # Language directories
+│   ├── en/ev3/                     # English source files (34 files)
+│   │   ├── target-strings.json     # Custom EV3 editor UI strings
+│   │   ├── sim-strings.json        # Simulator strings
+│   │   ├── base-strings.json       # Base library block labels
+│   │   ├── base-jsdoc-strings.json # Base library block tooltips / docs
+│   │   └── ...                     # Motor, sensor, screen, and storage libraries
 │   │
-│   ├── ru/ev3/                     # Русский
-│   ├── de/ev3/                     # Немецкий
-│   ├── ja/ev3/                     # Японский
-│   ├── fr/ev3/                     # Французский
-│   ├── fi/ev3/                     # Финский
-│   └── zh-CN/ev3/                  # Китайский (упрощенный)
+│   ├── de/ev3/                     # German
+│   ├── fi/ev3/                     # Finnish
+│   ├── fr/ev3/                     # French
+│   ├── ja/ev3/                     # Japanese
+│   ├── ru/ev3/                     # Russian
+│   └── zh-CN/ev3/                  # Chinese Simplified
 │
-├── locales/                        # Генерируется локально (.gitignore) для сборки редактора
-│   ├── ru/                         # (strings.json [upstream] + target-strings.json + bundled-strings.json)
-│   ├── de/
-│   └── ...
-│
-├── crowdin.yml                     # Конфигурационный файл для Crowdin CLI
-├── loc-tools.js                    # Утилита управления и синхронизации локализаций
+├── locales/                        # Generated locally (.gitignore) for staticpkg builds
+├── crowdin.yml                     # Crowdin CLI / GitHub integration configuration
+├── loc-tools.js                    # Localization export, sync, and build utility
+├── LICENSE
 └── README.md
 ```
 
 ---
 
-## 🌐 Интеграция с Crowdin
+## Crowdin Integration
 
-### Вариант А: Через веб-интерфейс Crowdin
-1. Создайте проект на [Crowdin](https://crowdin.com/):
-   * **Source Language**: `English`
-   * **Target Languages**: `Russian`, `German`, `French` и др.
-2. В разделе **Files** (Файлы) загрузите папку `ev3` из каталога:
-   `translations/en/ev3/`
-   *(В проекте появится папка `ev3` с 32 английскими файлами).*
-3. Для добавления уже существующих переводов (например, русского):
-   * Откройте язык **Russian** в проекте.
-   * Нажмите `...` вверху справа → **Upload Translations**.
-   * Выберите файлы из `translations/ru/ev3/`.
+### GitHub Integration (Recommended)
+1. In the [BrickCode Crowdin project](https://crowdin.com/project/brickcode), connect **Integrations → GitHub** to `pxt-ev3-community/brickcode-ev3-localization` (`main` branch).
+2. [`crowdin.yml`](crowdin.yml) maps:
+   * Source files: `/translations/en/ev3/*.json` → `/ev3/%original_file_name%` on Crowdin
+   * Translations: `/translations/%locale%/ev3/%original_file_name%`
 
-### Вариант Б: Через Crowdin GitHub App (Рекомендуется)
-1. В настройках проекта [BrickCode на Crowdin](https://crowdin.com/project/brickcode) подключите **Integrations → GitHub** и выберите репозиторий `pxt-ev3-community/brickcode-ev3-localization`.
-2. Благодаря `crowdin.yml` Crowdin автоматически сопоставит:
-   * Источник в репозитории: `/translations/en/ev3/*.json` → `/ev3/%original_file_name%` на Crowdin
-   * Переводы: `/translations/%locale%/ev3/%original_file_name%`
-
----
-
-## 🛠 Утилита `loc-tools.js`
-
-Команды управления:
+### CLI / API Sync (`loc-tools.js`)
 
 ```powershell
-# Показать текущий статус и процент перевода таргета EV3
+# Show target translation coverage
 node loc-tools.js status
 
-# Повторно выгрузить актуальные английские строки EV3 из ../pxt-ev3 (при изменении блоков)
+# Re-export latest English EV3 source strings from ../pxt-ev3
 node loc-tools.js export
 
-# Загрузить исходники и существующие переводы в ваш проект Crowdin (требуется CROWDIN_PERSONAL_TOKEN)
+# Push sources and existing translations to Crowdin (requires CROWDIN_PERSONAL_TOKEN)
 node loc-tools.js crowdin-push
 
-# Показать прогресс перевода на Crowdin
+# Check translation progress on Crowdin
 node loc-tools.js crowdin-status
 
-# Скачать официальные переводы таргета с MakeCode API (например, для испанского и итальянского)
+# Download official EV3 target translations from MakeCode API (e.g. it, es-ES)
 node loc-tools.js download it es-ES
 
-# Скомпилировать переводы в ./locales:
-# (Объединяет библиотеки в bundled-strings.json + автоматически скачивает свежий strings.json ядра)
+# Compile target translations + fetch upstream MakeCode core strings into ./locales
 node loc-tools.js compile
 
-# Принудительно обновить кэш официальных переводов ядра (strings.json):
+# Force refresh cached upstream MakeCode core translations
 node loc-tools.js compile --refresh-core
 
-# Скопировать скомпилированные локали в ../pxt-ev3/sim/public/locales (для локального pxt serve)
+# Copy compiled locales into ../pxt-ev3/sim/public/locales for local pxt serve
 node loc-tools.js compile --to-sim
 ```
 
 ---
 
-## 🏗 Использование при сборке BrickCode
+## Using with BrickCode Build
 
-При сборке статического пакета BrickCode из репозитория `pxt-ev3`:
+From `pxt-ev3`:
 
 ```powershell
-# 1. В brickcode-ev3-localization собираем локали:
-node loc-tools.js compile
-
-# 2. В pxt-ev3 собираем статический сайт:
 npx pxt staticpkg --locs --locs-src ../brickcode-ev3-localization/locales
 ```
