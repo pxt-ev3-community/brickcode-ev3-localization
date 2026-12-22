@@ -446,25 +446,33 @@ function getCrowdinConfig() {
 
 async function crowdinApi(method, urlPath, body, token) {
     for (let attempt = 1; attempt <= 6; attempt++) {
-        const res = await fetch(`https://api.crowdin.com/api/v2${urlPath}`, {
-            method,
-            headers: {
-                Authorization: `Bearer ${token}`,
-                'Content-Type': 'application/json'
-            },
-            body: body ? JSON.stringify(body) : undefined
-        });
-        if ((res.status === 429 || res.status >= 500) && attempt < 6) {
-            await new Promise(r => setTimeout(r, 2000 * attempt));
-            continue;
+        try {
+            const res = await fetch(`https://api.crowdin.com/api/v2${urlPath}`, {
+                method,
+                headers: {
+                    Authorization: `Bearer ${token}`,
+                    'Content-Type': 'application/json'
+                },
+                body: body ? JSON.stringify(body) : undefined
+            });
+            if ((res.status === 429 || res.status >= 500) && attempt < 6) {
+                await new Promise(r => setTimeout(r, 2000 * attempt));
+                continue;
+            }
+            const text = await res.text();
+            let data;
+            try { data = JSON.parse(text); } catch { data = text; }
+            if (!res.ok) {
+                throw new Error(`Crowdin ${method} ${urlPath} -> ${res.status}: ${text}`);
+            }
+            return data;
+        } catch (err) {
+            if (attempt < 6 && (err.message === 'fetch failed' || err.code === 'ECONNRESET' || err.code === 'ETIMEDOUT')) {
+                await new Promise(r => setTimeout(r, 2000 * attempt));
+                continue;
+            }
+            throw err;
         }
-        const text = await res.text();
-        let data;
-        try { data = JSON.parse(text); } catch { data = text; }
-        if (!res.ok) {
-            throw new Error(`Crowdin ${method} ${urlPath} -> ${res.status}: ${text}`);
-        }
-        return data;
     }
 }
 
@@ -485,24 +493,32 @@ async function crowdinApiListAll(urlPath, token) {
 
 async function crowdinAddStorage(fileName, content, token) {
     for (let attempt = 1; attempt <= 6; attempt++) {
-        const res = await fetch('https://api.crowdin.com/api/v2/storages', {
-            method: 'POST',
-            headers: {
-                Authorization: `Bearer ${token}`,
-                'Crowdin-API-FileName': fileName,
-                'Content-Type': 'application/octet-stream'
-            },
-            body: content
-        });
-        if ((res.status === 429 || res.status >= 500) && attempt < 6) {
-            await new Promise(r => setTimeout(r, 2000 * attempt));
-            continue;
+        try {
+            const res = await fetch('https://api.crowdin.com/api/v2/storages', {
+                method: 'POST',
+                headers: {
+                    Authorization: `Bearer ${token}`,
+                    'Crowdin-API-FileName': fileName,
+                    'Content-Type': 'application/octet-stream'
+                },
+                body: content
+            });
+            if ((res.status === 429 || res.status >= 500) && attempt < 6) {
+                await new Promise(r => setTimeout(r, 2000 * attempt));
+                continue;
+            }
+            const data = await res.json();
+            if (!res.ok) {
+                throw new Error(`Crowdin POST /storages (${fileName}) -> ${res.status}: ${JSON.stringify(data)}`);
+            }
+            return data.data.id;
+        } catch (err) {
+            if (attempt < 6 && (err.message === 'fetch failed' || err.code === 'ECONNRESET' || err.code === 'ETIMEDOUT')) {
+                await new Promise(r => setTimeout(r, 2000 * attempt));
+                continue;
+            }
+            throw err;
         }
-        const data = await res.json();
-        if (!res.ok) {
-            throw new Error(`Crowdin POST /storages (${fileName}) -> ${res.status}: ${JSON.stringify(data)}`);
-        }
-        return data.data.id;
     }
 }
 
