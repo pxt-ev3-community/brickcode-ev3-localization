@@ -2,6 +2,6 @@
   "broadcast.onMessageReceived|block": "когда %id=msg_enum_shim|получено",
   "broadcast.sendMessageAndPause|block": "отправить %id=msg_enum_shim| и ждать",
   "broadcast.sendMessage|block": "отправить %id=msg_enum_shim",
-  "broadcast|block": "трансляция",
+  "broadcast|block": "Трансляция",
   "{id:category}Broadcast": "Трансляция"
 }
