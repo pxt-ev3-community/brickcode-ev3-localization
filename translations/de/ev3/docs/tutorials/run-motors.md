@@ -8,20 +8,7 @@ Verwende die Tasten, um den großen Motor und den mittleren Motor zu starten und
 
 ## Schritt 1
 
-Öffne das `||brick:Stein||`-Fach. Ziehe **2** `||brick:wenn Taste||`-Blöcke irgendwo auf die Arbeitsfläche.
-
-```blocks
-brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
-
-})
-brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
-
-})
-```
-
-## Schritt 2
-
-Verwende in den `||brick:wenn Taste||` Blöcken das drop-down Menü um `nach oben` und `nach unten`-Tasten auszuwählen.
+Öffne das `||brick:Stein||`-Fach. Ziehe **2** `||brick:wenn Taste||`-Blöcke irgendwo auf die Arbeitsfläche. Verwende in den `||brick:wenn Taste||` Blöcken das drop-down Menü um `nach oben` und `nach unten`-Tasten auszuwählen.
 
 ![Button-Dropdown-Auswahl](/static/tutorials/run-motors/on-button-dropdown.png)
 
@@ -34,7 +21,7 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 3
+## Schritt 2
 
 Öffne das Steinmenü `||motors:Motoren||`. Drag out **2** `||motors:laufen lassen||` blocks onto the Workspace, and drop one of them each into the `||brick:wenn Taste nach links||` and `||brick:wenn Taste nach rechts||` blocks.
 
@@ -47,7 +34,7 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 4
+## Schritt 3
 
 Die `||motors:laufen lassen||` Blöcke legen fest, welche Motorart ausgeführt werden soll (Großer Motor oder mittlerer Motor), und an welchem Port der Motor angeschlossen ist (Ports A, B, C oder D). Die Standardeinstellung ist, den großen Motor, der an Anschluss A angeschlossen ist, mit einer Geschwindigkeit von 50 % laufen zu lassen.
 
@@ -64,9 +51,9 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 5
+## Schritt 4
 
-Öffne den`||brick:Stein||` Werkzeugkasten und hole **2** `||brick:wenn Taste||`-Block heraus. Verwende in den `||brick:wenn Taste||` Blöcken das drop-down Menü um `nach links` und `nach rechts`-Tasten auszuwählen.
+Open the `||brick:Brick||` Toolbox drawer and drag out **2** `||brick:on button||` blocks. Verwende in den `||brick:wenn Taste||` Blöcken das drop-down Menü um `nach links` und `nach rechts`-Tasten auszuwählen.
 
 ```blocks
 brick.buttonUp.onEvent(ButtonEvent.Pressed, function () {
@@ -83,7 +70,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 6
+## Schritt 5
 
 Öffne das `||motors:Motoren||`-Fach. Ziehe einen `||motors:alle Motoren abschalten||`-Block auf die Arbeitsfläche und lasse ihn im Block `||brick:wenn Taste Enter||` fallen.
 
@@ -102,7 +89,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 7
+## Schritt 6
 
 Für die `||motors:run||` Blöcke, die sich in den `||brick:wenn linke Taste||` und `||brick:wenn rechte Taste||` befinden, verwende das Dropdown-Menü um einen `medium motor` auf Port `D` auswählen.
 
@@ -124,7 +111,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 8
+## Schritt 7
 
 In den Blöcken `||motors:run medium motor||` klicke auf das Plus-Symbol **(+)** um die Blöcke zu erweitern. Ändern Sie die Anzahl der Drehungen von `0` auf `5`.
 
@@ -143,7 +130,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 9
+## Schritt 8
 
 Lass uns auch die Geschwindigkeit ändern, mit der unser Mittlere Motor läuft. Ändere im `||motors:Mittleren Motor laufen lassen||` Block, der sich im `||brick:wenn Taste nach links||`-Block befindet, die Geschwindigkeit von `50%` auf `10%`.
 
@@ -162,7 +149,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 10
+## Schritt 9
 
 Im `||motors:Mittleren Motor laufen lassen||`-Block der sich im `||brick:wenn Taste nach rechts||`-Block befindet, ändere die Geschwindigkeit von `50%` auf `100%`.
 
@@ -181,7 +168,7 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Schritt 11
+## Schritt 10
 
 Schließlich fügen wir noch eine Möglichkeit hinzu, alle unsere Motoren anzuhalten. Öffne das `||brick:Stein||`-Fach. Ziehe einen `||brick:wenn Taste||`-Block auf die Arbeitsfläche.
 
@@ -199,11 +186,11 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
     motors.mediumD.run(100, 5, MoveUnit.Rotations) 
 }) 
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () { 
-     
+    
 })
 ```
 
-## Schritt 12
+## Schritt 11
 
 Öffne das Steinmenü `||motors:Motoren||`. Ziehe **2** `||motors:run||` Blöcke in den Arbeitsbereich und ziehe einen davon jeweils in den `||brick:wenn Taste||` ein.
 
@@ -225,7 +212,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 }) 
 ```
 
-## Schritt 13
+## Schritt 12
 
 Verbinde deinen EV3-Stein jetzt über ein USB-Kabel mit dem Computer und klicke am unteren Bildschirmrand auf den **Download**-Knopf. Folge den Anweisungen um dein Programm auf dem EV3-Stein zu speichern.
 

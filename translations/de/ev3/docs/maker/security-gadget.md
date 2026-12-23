@@ -2,15 +2,17 @@
 
 Entwickle ein Sicherheits-Gadget, das dein Hab und Gut schützt, indem es dich warnt.
 
-![Abbildung: Maker – Sicherheits-Gadget](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+**Duration:** 45–90 min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+
+![Maker – Make a Security Gadget Main Image](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 ## Verknüpfen
 
 Im Laufe der Zeit gab es schon viele verschiedene Ideen, wie man sein persönliches Hab und Gut vor Dieben schützen kann. Beispiele für solche Erfindungen sind einfache Alarmanlagen oder sogar Fallen!
 
-![3 Stock-Footage-Bilder: Sicherheits-Gadget](/static/lessons/make-a-security-gadget/three-stock.jpg)
+![Make a Security Gadget 3 Stock Footage Images](/static/lessons/maker/make-a-security-gadget/three-stock.jpg)
 
-Sieh dir die Abbildungen an und überlege dir Folgendes:
+**Look at the photos and think about:**
 
 - Was siehst du?
 - Can you see any new design opportunities?
@@ -19,7 +21,7 @@ Sieh dir die Abbildungen an und überlege dir Folgendes:
 
 ### Things You’ll Need
 
-- [@boardname@ Set](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
 Weitere Materialien, die du für dein Sicherheits-Gadget verwenden kannst:
 
@@ -35,7 +37,7 @@ Weitere Materialien, die du für dein Sicherheits-Gadget verwenden kannst:
 
 ### Prior Knowledge
 
-Bei dieser Ausgabe werden die Sensoreingänge verwendet. Es kann daher hilfreich sein, wenn du zuerst die Projekte „[Los geht’s!](/getting-started/use)“ oder „[Objekterkennung]](/coding/object-detection)“ bearbeitest, bevor du mit diesem beginnst. Du kannst aber auch gleich mit dieser Aufgabe beginnen und durch Ausprobieren selbst herausfinden, wie man die Farbsensoreingänge programmiert.
+Bei dieser Ausgabe werden die Sensoreingänge verwendet. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Du kannst aber auch gleich mit dieser Aufgabe beginnen und durch Ausprobieren selbst herausfinden, wie man die Farbsensoreingänge programmiert.
 
 ## Präsentieren
 
@@ -53,7 +55,7 @@ Befolge bei dieser Aufgabe den _Maker-Konstruktionsprozess_:
 1. Welche Probleme sind dir eingefallen?
 2. Wähle ein Problem aus und erkläre es deinem Partner.
 
-### Ideen sammeln
+### Brainstorm
 
 Now that you have defined a problem, start to generate ideas for solving it.
 
@@ -69,8 +71,8 @@ Einige Dinge, die du beim Sammeln von Ideen ausprobieren kannst:
 
 ### Konstruktionskriterien festlegen
 
-1. Du hast jetzt viele Ideen zusammengetragen. Nun musst du entscheiden, welche du bauen willst.
-2. Schreibe zwei oder drei genaue Konstruktionskriterien auf, die das Modell erfüllen muss.
+- Du hast jetzt viele Ideen zusammengetragen. Nun musst du entscheiden, welche du bauen willst.
+- Schreibe zwei oder drei genaue Konstruktionskriterien auf, die das Modell erfüllen muss.
 
 ### Go Make
 
@@ -99,28 +101,29 @@ Now that you have finished you can:
 
 Wenn dieses Beispielprogramm mit dem kleinen Modell kombiniert wird, ertönt ein Alarm, sobald jemand das Modell anhebt. Dieses Programm aktiviert einen Alarm, wenn ein Objekt vom Berührungssensor genommen wird.
 
-![Beispiel Nr. 1 für Sicherheits-Gadget – Handy-Diebstahlsicherung](/static/lessons/make-a-security-gadget/lego-maker-security-gadget.jpg)
+![Security Gadget Tinkering Example #1 – Phone Stand](/static/lessons/maker/make-a-security-gadget/lego-maker-security-gadget.jpg)
 
 #### Programmieren
 
 1. Platziere den Sensorblock `||sensors:pause until touch||` im Schleifenblock `||loops:forever||`.
-2. Platziere den Musikblock `||music:play sound effect||` unter dem Sensorblock `||sensors:pause until||`.
-3. Wähle den Soundeffekt `mechanical horn1` aus.
+2. Change the event to `released` so the alarm triggers when the object is lifted off Touch Sensor `1`.
+3. Platziere den Musikblock `||music:play sound effect||` unter dem Sensorblock `||sensors:pause until||`.
+4. Wähle den Soundeffekt `mechanical horn1` aus.
 
 ```blocks
 forever(function () {
-    sensors.touch1.pauseUntil(ButtonEvent.Pressed)
+    sensors.touch1.pauseUntil(ButtonEvent.Released)
     music.playSoundEffect(sounds.mechanicalHorn1)
 })
 ```
 
-Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen. Drücke die `Mittlere` Taste auf dem EV3 Stein, um das Programm auszuführen.
+Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen. Press the `center` button on the EV3 Brick to run the program.
 
 ### Beispiellösung – Objekterkennung
 
 Wenn dieses Beispielprogramm mit dem kleinen Modell kombiniert wird, ertönt ein Alarm, sobald jemand (oder etwas) am Modell vorbeiläuft. Dieses Programm aktiviert einen Alarm, wenn sich ein Objekt vor dem Ultraschallsensor bewegt.
 
-![Beispiel Nr. 2 für Sicherheits-Gadget – Bewegungsmelder](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+![Security Gadget Tinkering Example #2 – Mouse detector](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 #### Programmieren
 
@@ -135,4 +138,8 @@ forever(function () {
 })
 ```
 
-Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen. Drücke die `Mittlere` Taste auf dem EV3 Stein, um das Programm auszuführen.
+Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen. Press the `center` button on the EV3 Brick to run the program.
+
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Security Gadget](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-security-gadget/).

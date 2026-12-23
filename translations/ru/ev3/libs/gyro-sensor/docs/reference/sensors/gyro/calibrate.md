@@ -8,7 +8,7 @@ sensors.gyro2.calibrate()
 
 Для того чтобы угол поворота гироскопа из текущего положения робота был восстановлен. That is, the brick's current position is set to `0` degrees and rotation angle measurements start from there.
 
-This function adds a few pauses to ensure that the robot is still. If you only want to reset the sensor, use  [reset](/reference/gyro-sensor/reset).
+This function adds a few pauses to ensure that the robot is still. If you only want to reset the sensor, use [reset](/reference/sensors/gyro/reset).
 
 ## ~hint
 

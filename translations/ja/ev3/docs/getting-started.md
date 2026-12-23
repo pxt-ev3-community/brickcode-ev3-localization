@@ -5,12 +5,12 @@
 ```codecard
 [
 {
-    "name": "準備",
+    "name": "Prepare",
     "imageUrl": "/static/lessons/firmware.png",
-    "description": "Microsoft MakeCode をお使いのEV3ブロックで使用するには、最新の LEGO® MINDSTORMS® Education EV3ファームウェアのインストールが必要です。",
-    "label": "はじめての Start Here!",
+    "description": "To use Microsoft MakeCode with your EV3 Brick, you will need to install the latest LEGO® MINDSTORMS® Education EV3 firmware.",
+    "label": "New? Start Here!",
     "labelClass": "red ribbon large",
-    "url": "https://makecode.mindstorms.com/troubleshoot"
+    "url": "/troubleshoot"
 },
 {
     "name": "Try",
@@ -29,7 +29,7 @@
 {
     "name": "First LEGO League",
     "imageUrl": "/static/fll/fll-big.png",
-    "description": "Information about using MakeCode in FLL competitions",
+    "description": "Information about using MakeCode in FLL competitions.",
     "url": "/fll"
 }
 ]

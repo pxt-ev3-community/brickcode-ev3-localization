@@ -10,4 +10,6 @@ sensors.touch1.wasPressed();
 
 ## Siehe auch
 
-[on Event](/reference/sensors/touch-sensor/on-event), [is pressed](reference/sensors/touch-sensor/is-pressed), [was pressed](reference/sensors/touch-sensor/was-pressed)
+[on Event](/reference/sensors/touch-sensor/on-event),
+[is pressed](/reference/sensors/touch-sensor/is-pressed),
+[was pressed](/reference/sensors/touch-sensor/was-pressed)

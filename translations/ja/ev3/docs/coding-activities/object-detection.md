@@ -2,27 +2,29 @@
 
 車両と道路上にあるものとの衝突事故を防止する仕組みをデザインします。
 
-![道路に立つ鹿](/static/coding/object-detection/road-deer.jpg)
+**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-## Connect（結びつける）
+![Deer in the road](/static/lessons/coding-activities/object-detection/road-deer.jpg)
 
-考えてみましょう：
+## Connect _(5 min.)_
+
+**Think about:**
 
 - 車が障害物にぶつかる状況にはどのようなものが考えられますか？
 - 障害物と衝突しないようにするにはどのようなことに注意する必要がありますか？
 - 人口の多い地域で交通渋滞の原因となるのはどんなことでしょうか？
 
-## Construct（組み立てる）
+## Construct _(15–30 min.)_
 
 ### 組み立て
 
 車両と道路上にあるものとの衝突事故を防止できる@boardname@ビークルを作ります。まずはこのモデルを組み立てます： Start by constructing this model:
 
-[![EV3 ロボット駆動ベース](/static/coding/object-detection/ev3-robot-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-ultrasonic-sensor-driving-base-61ffdfa461aee2470b8ddbeab16e2070.pdf)
+[![EV3 Ultrasonic Sensor Driving Base](/static/lessons/common/ev3-ultrasonic-sensor-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-ultrasonic-sensor-driving-base-61ffdfa461aee2470b8ddbeab16e2070.pdf)
 
 Build an obstacle for your robot to detect. You can build the **cuboid model** out of LEGO bricks or an obstacle of your choice.
 
-[![立方体ブロック](/static/coding/object-detection/ev3-cuboid.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-cuboid-dc93b2e60bed2981e76b3bac9ea04558.pdf)
+[![Cuboid block](/static/lessons/coding-activities/object-detection/ev3-cuboid.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-cuboid-dc93b2e60bed2981e76b3bac9ea04558.pdf)
 
 ### ~hint
 
@@ -34,17 +36,18 @@ Build an obstacle for your robot to detect. You can build the **cuboid model** o
 
 プログラムに取りかかる前にチェックしましょう：
 
-- モーターからポートBとCの間は正しく配線されていますか？
+- Are all the wires correctly connected from the motors to ports `B` and `C`?
 - 車輪は正しく取りつけられていますか?
 - 車輪は自由に回転していますか
-- 超音波センサーとポート4の間は配線されていますか？
+- Are the wires connected from the Ultrasonic Sensor to port `4`?
 
 ### プログラム
 
 - 車輪つきロボットが前進（または後退）している際に道にある障害物を検出できるようなプログラムを作りましょう。
 - 20 cm 未満の距離に障害物を検出したら、ロボットが停止するようにします。
 
-プログラムに取りかかる前に考えてみましょう：
+**Before you program, think about:**
+
 - どうすればロボットが障害物を検出するようにプログラムできますか？
 - どうすればロボットが障害物を検出したときに停止するようにプログラムできますか？
 - どのプログラミングブロックを使いますか？
@@ -70,7 +73,7 @@ motors.stopAll()
 1. EV3の`enter`ボタンを押すとプログラムを開始します。
 2. モーター`B`と`C`を速度`50`で起動します。
 3. 超音波センサーが`20`cm未満の距離に障害物を検出するまで待機します。
-4. Stops all motors.
+4. Stop all motors.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -84,9 +87,9 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。 Press the `center` button on the EV3 Brick to run the program.
 
-## Contemplate（よく考える）
+## Contemplate _(35 min.)_
 
-道路で車を運転しているとき、運転手は道に障害物を見つけると速度を落として完全に停車します。
+On the road, when a driver sees an object, they slow their car down before coming to a full stop.
 
 EV3駆動ベースが同じ動きをするようにプログラムしましょう。
 
@@ -107,15 +110,21 @@ if (true) {
 
 ### ~
 
-### Sample Solution
+### Sample Solution - Detect Objects and React
+
+1. Loop forever.
+2. If the Ultrasonic Sensor detects an object less than `10` cm away, stop all motors.
+3. Otherwise, if it detects an object less than `20` cm away, slow down to speed `10`.
+4. Otherwise, turn motors `B` and `C` on at speed `50`.
 
 ```blocks
 loops.forever(function () {
-    motors.largeBC.steer(0, 50)
     if (sensors.ultrasonic4.distance() < 10) {
         motors.stopAll()
     } else if (sensors.ultrasonic4.distance() < 20) {
         motors.largeBC.steer(0, 10)
+    } else {
+        motors.largeBC.steer(0, 50)
     }
 })
 ```
@@ -124,20 +133,27 @@ loops.forever(function () {
 
 **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。 Press the `center` button on the EV3 Brick to run the program.
 
-## Continue（さらに続ける）
+### Differentiation
 
 - ほかのグループと集まって、作ったロボットをランダムな間隔をあけて一列に並べ、渋滞している車の列を再現します。
 - 同時にロボットを起動して、何が起こるかを観察しましょう。
 - すべてのロボットが同じ速度で前進し、車間距離を保つようにプログラムを調整してください。
-- JavaScriptのタブをクリックして、コードに使われている数値を変えてみてください。
-- 自分で作った画像やBrick（ブロック）メニューやMusic（音楽）メニューのサウンドを追加してみましょう。
 
 ### 共有
 
+**Think about:**
+
 - 「プログラミングにおける効率性」とは何を意味するのか、あなたの考えを発表しましょう。
 - Explore the different solutions other programmers came up with.
+
+## Continue _(45 min.)_
+
+- Click on the **JavaScript** tab and experiment with changing the values in the code.
+- Add a custom image or sounds from the `||brick:Brick||` or `||music:Music||` menus.
 - 最後のプレゼンテーションやロボットの性能を中心にプロジェクトの成果をまとめる動画を制作しましょう。制作したソフトウェアプログラムの重要なポイントを説明します。 Explain some important features of your software program.
 - プログラムの画像をつけてコメントを添えてください。
 - チーム全員で撮った写真をつけましょう！
 
-Congratulations! おめでとうございます！次は何をデザインしたいですか？
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Object Detection](https://education.lego.com/en-us/lessons/mindstorms-ev3/object-detection/).

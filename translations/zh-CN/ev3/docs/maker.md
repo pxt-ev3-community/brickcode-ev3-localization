@@ -1,24 +1,29 @@
-# 创客活动
+# Maker
 
-## 活动
+## Activities
 
 ```codecard
 [
 {
-  "name": "制作一个音响设备",
-  "description": "制作一个音响设备，可以播放一些节奏、音乐或仅仅是一些喧闹的声音！",
+  "name": "Make a Sound Machine",
+  "description": "Make a Sound Machine that can play a rhythm, music or just noise!",
   "url":"/maker/sound-machine",
-  "cardType": "example",
-  "imageUrl": "/static/lessons/make-a-sound-machine.png",
-  "cardType": "side"  
+  "imageUrl": "/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-1.jpg",
+  "cardType": "side"
 },
 {
-  "name": "制作一件防护装置",
-  "description": "发明一件防护装置，其可通过警告的方式保护你的物品！",
+  "name": "Make a Puppet",
+  "description": "Use your imagination to make a Puppet that can be used for a play or tell a story!",
+  "url":"/maker/puppet",
+  "imageUrl": "/static/lessons/maker/make-a-puppet/lego-maker-puppet.jpg",
+  "cardType": "side"
+},
+{
+  "name": "Make a Security Gadget",
+  "description": "Invent a Security Gadget that will protect your belongings by warning you!",
   "url":"/maker/security-gadget",
-  "cardType": "example",
-  "imageUrl": "/static/lessons/make-a-security-device.png",
-  "cardType": "side"  
+  "imageUrl": "/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg",
+  "cardType": "side"
 }
 ]
 ```

@@ -2,15 +2,17 @@
 
 Создайте охранное устройство, которое смогло бы защитить ваши вещи, подав сигнал тревоги!
 
-![Maker: основное изображение охранного устройства](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+**Duration:** 45–90 min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+
+![Maker – Make a Security Gadget Main Image](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 ## Установление взаимосвязей
 
 В течение многих лет люди разрабатывали различные способы защиты своих вещей от кражи. Они изобретали простые системы сигнализации и даже ловушки!
 
-![3 изображения различных охранных устройств](/static/lessons/make-a-security-gadget/three-stock.jpg)
+![Make a Security Gadget 3 Stock Footage Images](/static/lessons/maker/make-a-security-gadget/three-stock.jpg)
 
-Look at the photos and think about:
+**Look at the photos and think about:**
 
 - What do you see?
 - Видите ли вы возможности для конструирования?
@@ -19,7 +21,7 @@ Look at the photos and think about:
 
 ### Вам потребуется
 
-- [Базовый набор @boardname@](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
 Дополнительные материалы для охранного устройства:
 
@@ -35,7 +37,7 @@ Look at the photos and think about:
 
 ### Необходимые знания
 
-Для выполнения этого задания вам потребуется использовать датчики. Прежде чем выполнять это задание, вы можете попробовать выполнить задания разделов [«Применение»](/getting-started/use) или [«Обнаружение предмета»](/coding/object-detection). Вы также можете начать выполнять это задание и изучить работу датчиков самостоятельно.
+Для выполнения этого задания вам потребуется использовать датчики. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Вы также можете начать выполнять это задание и изучить работу датчиков самостоятельно.
 
 ## Contemplate
 
@@ -53,7 +55,7 @@ Look at the photos and think about:
 1. Какие проблемы вы можете себе представить?
 2. Выберите одну проблему и объясните партнёру, в чём она заключается.
 
-### Мозговой штурм
+### Brainstorm
 
 После того как вы определили проблему, вы можете начинать искать способы её решения.
 
@@ -69,8 +71,8 @@ Some things to do while brainstorming:
 
 ### Определение критериев оценки проекта
 
-1. Необходимо предложить несколько идей. Теперь выберите лучшую идею для конструирования.
-2. Запишите два-три конкретных критерия, которым должен соответствовать ваш проект.
+- Необходимо предложить несколько идей. Теперь выберите лучшую идею для конструирования.
+- Запишите два-три конкретных критерия, которым должен соответствовать ваш проект.
 
 ### Go Make
 
@@ -99,28 +101,29 @@ It is time to start making!
 
 Данный пример программы был создан для небольшой модели, которая подаёт звуковой сигнал, если кто-то её поднимает. Эта программа активирует сигнализацию, если объект будет поднят перед датчиком касания.
 
-![Пример охранного устройства № 1: «Держатель для телефона»](/static/lessons/make-a-security-gadget/lego-maker-security-gadget.jpg)
+![Security Gadget Tinkering Example #1 – Phone Stand](/static/lessons/maker/make-a-security-gadget/lego-maker-security-gadget.jpg)
 
 #### Программирование
 
 1. Перетащите блок `||sensors:pause until touch||` и поместите его внутрь цикла `||loops:постоянно||`.
-2. Перетащите блок `||music:play sound effect||` и поместите его под блоком `||sensors:pause until||`.
-3. Выберите звук `mechanical horn1` («Механический сигнал 1»).
+2. Change the event to `released` so the alarm triggers when the object is lifted off Touch Sensor `1`.
+3. Перетащите блок `||music:play sound effect||` и поместите его под блоком `||sensors:pause until||`.
+4. Выберите звук `mechanical horn1` («Механический сигнал 1»).
 
 ```blocks
 forever(function () {
-    sensors.touch1.pauseUntil(ButtonEvent.Pressed)
+    sensors.touch1.pauseUntil(ButtonEvent.Released)
     music.playSoundEffect(sounds.mechanicalHorn1)
 })
 ```
 
-Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите `центральную` кнопку на модуле EV3.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Press the `center` button on the EV3 Brick to run the program.
 
 ### Пример решения: «Обнаружение объекта»
 
 Данный пример программы был создан для небольшой модели, которая подаёт звуковой сигнал, если кто-то (или что-то) встречается на её пути. Эта программа активирует сигнализацию, если объект окажется перед ультразвуковым датчиком.
 
-![Пример охранного устройства № 1: «Устройство обнаружения мышей»](Перетащите блок <0>||sensors:pause until ultrasonic||</0> и поместите его внутрь цикла <0>||loops:постоянно||</0>.)
+![Security Gadget Tinkering Example #2 – Mouse detector](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 #### Программирование
 
@@ -135,4 +138,8 @@ forever(function () {
 })
 ```
 
-Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите `центральную` кнопку на модуле EV3.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Press the `center` button on the EV3 Brick to run the program.
+
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Security Gadget](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-security-gadget/).

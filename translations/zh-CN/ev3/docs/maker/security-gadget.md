@@ -2,15 +2,17 @@
 
 发明一件防护装置，其可通过警告的方式保护你的物品！
 
-![创客——制作一件防护装置主图像](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+**Duration:** 45–90 min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+
+![Maker – Make a Security Gadget Main Image](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 ## 联系
 
 Over time, people have come up with many different ways to help protect their personal belongings from theft. These inventions include simple alarm systems and even traps!
 
-![制作一件防护装置 3 库存资料片图像](/static/lessons/make-a-security-gadget/three-stock.jpg)
+![Make a Security Gadget 3 Stock Footage Images](/static/lessons/maker/make-a-security-gadget/three-stock.jpg)
 
-观看这些照片并思考：
+**Look at the photos and think about:**
 
 - 你们看到什么？
 - 你们能否发现任何新的设计机会？
@@ -19,7 +21,7 @@ Over time, people have come up with many different ways to help protect their pe
 
 ### Things You’ll Need
 
-- [@boardname@ 核心套装]](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
 安全装置的附加材料：
 
@@ -35,7 +37,7 @@ Over time, people have come up with many different ways to help protect their pe
 
 ### 先备知识
 
-This activity uses sensor inputs. 这项活动需要使用传感器的输入。你可能想在这项活动之前尝试[使用](/getting-started/use)或者 [物体探测](/coding/object-detection)活动。或者，你想从这项活动着手，亲自尝试对传感器输入进行编程。 Or, you can start out with this activity and tinker with coding sensor inputs on your own.
+This activity uses sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
 
 ## 思考
 
@@ -53,7 +55,7 @@ This activity uses sensor inputs. 这项活动需要使用传感器的输入。�
 1. 你想到了什么问题？
 2. 选出一个问题，并向合作伙伴解释。
 
-### 头脑风暴
+### Brainstorm
 
 既然你已经确定了问题，那请开始构思解决方案吧。
 
@@ -69,8 +71,8 @@ Some things to do while brainstorming:
 
 ### 确定设计标准
 
-1. You should have generated a number of ideas. Now select the best one to make.
-2. 写出设计必须满足的两到三项具体设计标准。
+- You should have generated a number of ideas. Now select the best one to make.
+- 写出设计必须满足的两到三项具体设计标准。
 
 ### Go Make
 
@@ -99,17 +101,18 @@ Some things to do while brainstorming:
 
 如果有人拿起它，这段与小模型组合的示例程序会发出警报。当物体被拿离触动传感器时，该程序会激活警报。 The program activates an alarm when an object is lifted from the Touch Sensor.
 
-![安全装置尝试示例 #1——手机支架](/static/lessons/make-a-security-gadget/lego-maker-security-gadget.jpg)
+![Security Gadget Tinkering Example #1 – Phone Stand](/static/lessons/maker/make-a-security-gadget/lego-maker-security-gadget.jpg)
 
 #### 编程
 
 1. 拖动一个 `||sensors:pause until touch||` 模块并把它放进 `||loops:forever||` 循环。
-2. 拖动一个 `||music:play sound effect||` 模块并将它放在 `||sensors:pause until||` 模块下方。
-3. 将音效更改为 `mechanical horn1`。
+2. Change the event to `released` so the alarm triggers when the object is lifted off Touch Sensor `1`.
+3. 拖动一个 `||music:play sound effect||` 模块并将它放在 `||sensors:pause until||` 模块下方。
+4. 将音效更改为 `mechanical horn1`。
 
 ```blocks
 forever(function () {
-    sensors.touch1.pauseUntil(ButtonEvent.Pressed)
+    sensors.touch1.pauseUntil(ButtonEvent.Released)
     music.playSoundEffect(sounds.mechanicalHorn1)
 })
 ```
@@ -120,7 +123,7 @@ forever(function () {
 
 如果有人（或物体）经过它的路径，这段与小模型组合的示例程序会发出警报。当物体移动至超声波传感器前方时，该程序激活警报。 The program activates an alarm when an object moves in front of the Ultrasonic Sensor.
 
-![安全装置尝试示例 #1——老鼠探测器](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+![Security Gadget Tinkering Example #2 – Mouse detector](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 #### 编程
 
@@ -136,3 +139,7 @@ forever(function () {
 ```
 
 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的`中`按钮以运行程序。 Press the `center` button on the EV3 Brick to run the program.
+
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Security Gadget](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-security-gadget/).

@@ -12,22 +12,22 @@ We’ve compiled a list of resources and information that we hope will be helpfu
 
 ### I found a bug what do I do?
 
-If you found a bug, please try if it hasn't been fixed yet! Go to https://makecode.mindstorms.com/beta and try if the bug is corrected. Otherwise, please tell us at https://forum.makecode.com/.
+If you found a bug, please try if it hasn't been fixed yet! Go to https://beta.brickcode.org/ and try if the bug is corrected. Otherwise, please tell us at https://github.com/orgs/pxt-ev3-community/discussions or https://forum.makecode.com/.
 
 ### How do I use MakeCode with my EV3?
 
-- You will need to install the latest EV3 firmware on your brick. Instructions on how to do that are located here: https://makecode.mindstorms.com/troubleshoot.
+- You will need to install the latest EV3 firmware on your brick. See the [Troubleshoot](/troubleshoot) page for instructions on how to do that.
 - You will need a computer with a USB port to connect to the EV3 in order to download your programs.
-- You will need internet access and a browser on your computer to get to https://makecode.mindstorms.com.
-- Du kannst [die App](/offline-app) installieren, um den Editor offline zu verwenden.
+- You will need internet access and a browser on your computer to get to https://brickcode.org/.
+- You can also [use the editor offline](/offline) when an internet connection is unavailable.
 
 ### I know LabView, how is MakeCode different?
 
-We have compiled a guide for EV3 LabView users at https://makecode.mindstorms.com/labview.
+We have compiled a [guide for EV3 LabView users](/labview).
 
 ### What’s the best way to get started with MakeCode?
 
-Go to https://makecode.mindstorms.com. The home screen is filled with videos, tutorials and examples that might be relevant for your missions.
+Go to https://brickcode.org/. The home screen is filled with videos, tutorials and examples that might be relevant for your missions.
 
 On the home page, scroll down to the **FLL / City Shaper** section for specific lessons related to Mission 2.
 
@@ -43,7 +43,7 @@ Use the Brick Buttons and navigate to the File Manager tab.  Open the **BrkProg_
 
 ### Does it work without internet?
 
-No, the editor is cached in your browser cache. Du kannst die [Offline-App jedoch auch herunterladen](/offline-app) falls diese auf einem Computer installiert werden muss.
+No, the editor is cached in your browser cache. See the [offline guide](/offline) for details on using MakeCode without internet access.
 
 ### How do I figure out what a block does?
 
@@ -126,10 +126,3 @@ This will present you with an menu for deleting files.
 This updated version of File Manager (v2.0) can delete both programs and other files (`.rtf`, `.csv`, `.txt`, etc.), and can even delete itself from the brick (required for competitions when all extra programs must be removed).
 
 For other common questions, try the FAQ page https://makecode.mindstorms.com/faq.
-
-## Workarounds
-
-1. Deleting Programs from the EV3 brick
-
-> - Description: Unable to delete program files from the EV3 brick after downloading them
-> - Status: LEGO Education team is working on a fix, no estimated date yet

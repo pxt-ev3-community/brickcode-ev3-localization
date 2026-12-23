@@ -8,20 +8,7 @@ Use the Touch Sensor to run a motor.
 
 ## Шаг 1
 
-Open the `||sensors:Sensors||` Toolbox drawer. Drag out **2** `||sensors:on touch||` blocks anywhere onto the Workspace.
-
-```blocks
-sensors.touch1.onEvent(ButtonEvent.Pressed, function () {
-
-})
-sensors.touch1.onEvent(ButtonEvent.Pressed, function () {
-
-})
-```
-
-## Шаг 2
-
-In one of the `||sensors:on touch||` blocks, use the second drop-down menu to change from `pressed` to `released`.
+Open the `||sensors:Sensors||` Toolbox drawer. Drag out **2** `||sensors:on touch||` blocks anywhere onto the Workspace. In one of the `||sensors:on touch||` blocks, use the second drop-down menu to change from `pressed` to `released`.
 
 ![Touch sensor action dropdown](/static/tutorials/touch-to-run/on-touch-dropdown.png)
 
@@ -34,7 +21,7 @@ sensors.touch1.onEvent(ButtonEvent.Released, function () {
 })
 ```
 
-## Шаг 3
+## Шаг 2
 
 Open the `||motors:Motors||` Toolbox drawer. Drag out a `||motors:run||` block onto the Workspace, and drop it into the `||sensors:on touch pressed||` block.
 
@@ -47,7 +34,7 @@ sensors.touch1.onEvent(ButtonEvent.Released, function () {
 })
 ```
 
-## Шаг 4
+## Шаг 3
 
 Open the `||motors:Motors||` Toolbox drawer. Drag out a `||motors:stop||` block onto the Workspace, and drop it into the `||sensors:on touch released||` block.
 
@@ -60,7 +47,7 @@ sensors.touch1.onEvent(ButtonEvent.Released, function () {
 })
 ```
 
-## Step 5
+## Шаг 4
 
 Now, plug your EV3 Brick into the computer with the USB cable, and click the **Download** button at the bottom of your screen. Follow the directions to save your program to the EV3 Brick.
 

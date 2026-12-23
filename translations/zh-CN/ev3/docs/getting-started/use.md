@@ -97,7 +97,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 - 将一个 `||motors:tank large motors B+C||` 电机模块拖进 `||brick:on button||` 模块。
 - 拖动超声波传感器阈值 `||sensors:set ultrasonic 4||` 模块并将它放在电机模块下方。
-- 拖动一个 `||sensors:pause until ultrasonic 4||` 模块并将它放在阈值模块下方。
+- Drag a `||sensors:pause until ultrasonic 4||` block and place it under the threshold block.
 - 拖动一个 `||motors:stop all motors||` 模块并将它放在传感器模块下方。
 
 ### ~hint
@@ -118,4 +118,4 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 **恭喜！**
 
 You are ready to move on to the next steps.
-你已经准备好进入下一步了。可尝试一项[设计工程](/design-engineering)、[编程](/coding)或 [创客](/maker)活动。
+Try a [Design Engineering](/design-engineering), [Coding Activities](/coding-activities), or [Maker](/maker) activity.

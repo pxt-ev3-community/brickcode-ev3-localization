@@ -97,7 +97,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 - `||motors:tank large motors B+C||`（タンクL モーターB+C）モーターブロックを`||brick:on button||`（オンボタン）ブロックの中にドラッグします。
 - 超音波センサーのしきい値`||sensors:set ultrasonic 4||`（超音波4設定）ブロックをドラッグしてモーターブロックの下に配置します。
-- `||sensors:pause until ultrasonic 4||`（超音波4まで一時停止）ブロックをドラッグしてしきい値ブロックの下に配置します。
+- Drag a `||sensors:pause until ultrasonic 4||` block and place it under the threshold block.
 - `||motors:stop all motors||`（すべてのモーターを停止）ブロックをドラッグしてセンサーブロックの下に配置します。
 
 ### ~hint
@@ -118,4 +118,4 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 **おめでとうございます！**
 
 You are ready to move on to the next steps.
-これで次のステップに進む準備ができました。[デザイン エンジニアリング](/design-engineering)や[プログラミング](/coding)、[Maker](/maker)のアクティビティを試してみてください。
+Try a [Design Engineering](/design-engineering), [Coding Activities](/coding-activities), or [Maker](/maker) activity.

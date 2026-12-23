@@ -6,22 +6,22 @@ Lernaktivitäten für @boardname@ mit MakeCode.
 
 ```codecard
 [{
-    "name": "Lass ihn sich bewegen",
-    "imageUrl":"/static/lessons/make-it-move.jpg",
+    "name": "Make it Move",
+    "imageUrl":"/static/lessons/make-it-move-without-wheels.png",
     "url": "/lessons/make-it-move",
     "cardType": "project",
-    "description": "Baue einen Roboter, der sich selbst ohne Räder bewegt."
+    "description": "Make a robot that moves itself without wheels."
 }, {
-    "name": "Lass ihn sich bewegen ANLEITUNG",
-    "imageUrl":"/static/lessons/make-it-move.jpg",
+    "name": "Make it Move TUTORIAL",
+    "imageUrl":"/static/lessons/make-it-move-without-wheels.png",
     "url": "/lessons/make-it-move-tutorial",
     "cardType": "tutorial",
-    "description": "Baue einen Roboter, der sich selbst ohne Räder bewegt."
+    "description": "Make a robot that moves itself without wheels."
 }, {
-    "name": "Linienerkennung",
-    "imageUrl":"/static/lessons/line-detection.jpg",
+    "name": "Line Detection",
+    "imageUrl":"/static/lessons/coding-activities/line-detection/car-road-line.jpg",
     "url": "/lessons/line-detection",
     "cardType": "project",
-    "description": "Lass Deinen Roboter alleine den Linien folgen."
+    "description": "Make your robot drive itself by following lines."
 }]
 ```

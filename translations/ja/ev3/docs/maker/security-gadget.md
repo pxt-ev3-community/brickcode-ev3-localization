@@ -2,15 +2,17 @@
 
 警告を発して、あなたの持ち物を守ってくれるセキュリティツールを発明しましょう！
 
-![Maker – セキュリティツールを作るメイン画像](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+**Duration:** 45–90 min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+
+![Maker – Make a Security Gadget Main Image](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 ## Connect（結びつける）
 
 Over time, people have come up with many different ways to help protect their personal belongings from theft. These inventions include simple alarm systems and even traps!
 
-![セキュリティツールを作るストックフッテージ画像3枚](/static/lessons/make-a-security-gadget/three-stock.jpg)
+![Make a Security Gadget 3 Stock Footage Images](/static/lessons/maker/make-a-security-gadget/three-stock.jpg)
 
-写真を見て以下について考えてみましょう：
+**Look at the photos and think about:**
 
 - What do you see?
 - 新しいデザインが役に立つ場面を見つけられますか？
@@ -19,7 +21,7 @@ Over time, people have come up with many different ways to help protect their pe
 
 ### 必要なもの
 
-- [@boardname@ 基本セット](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
 セキュリティーツールに使うそのほかの材料：
 
@@ -35,14 +37,14 @@ Over time, people have come up with many different ways to help protect their pe
 
 ### 事前知識
 
-このアクティビティではセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、センサー入力のプログラミングに挑戦してみても構いません。 You may want to try the [Use](/getting-started/use) or [Object Detection](/coding/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
+このアクティビティではセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、センサー入力のプログラミングに挑戦してみても構いません。 You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
 
 ## Contemplate（よく考える）
 
 このレッスンで&#x306F;_&#x4D;aker デザインプロセ&#x30B9;_&#x306E;ステップに従って作業します：
 
 - 問題を明確にする
-- ブレインストーミング
+- Brainstorm
 - デザインの条件を明確にする
 - Go Make
 - Review and Revise Your Solution
@@ -69,8 +71,8 @@ Some things to do while brainstorming:
 
 ### デザインの条件を明確にする
 
-1. You should have generated a number of ideas. Now select the best one to make.
-2. 制作するデザインの具体的な条件を2つまたは3つ書きだしましょう。
+- You should have generated a number of ideas. Now select the best one to make.
+- 制作するデザインの具体的な条件を2つまたは3つ書きだしましょう。
 
 ### Go Make
 
@@ -99,17 +101,18 @@ Now that you have finished you can:
 
 This example program combined with the small model will sound an alarm if someone picks it up. The program activates an alarm when an object is lifted from the Touch Sensor.
 
-![セキュリティツール機械いじりの例 #1 – スマホスタンド](/static/lessons/make-a-security-gadget/lego-maker-security-gadget.jpg)
+![Security Gadget Tinkering Example #1 – Phone Stand](/static/lessons/maker/make-a-security-gadget/lego-maker-security-gadget.jpg)
 
 #### プログラミング
 
 1. `||sensors:pause until touch||`（タッチまで一時停止）ブロックをドラッグして`||loops:forever||`（永久）ループの中に入れます。
-2. `||music:play sound effect||`（サウンド効果を再生）ブロックをドラッグして`||sensors:pause until||`（～まで一時停止）ブロックの中に入れます。
-3. サウンド効果を`mechanical horn1`に変更します。
+2. Change the event to `released` so the alarm triggers when the object is lifted off Touch Sensor `1`.
+3. `||music:play sound effect||`（サウンド効果を再生）ブロックをドラッグして`||sensors:pause until||`（～まで一時停止）ブロックの中に入れます。
+4. サウンド効果を`mechanical horn1`に変更します。
 
 ```blocks
 forever(function () {
-    sensors.touch1.pauseUntil(ButtonEvent.Pressed)
+    sensors.touch1.pauseUntil(ButtonEvent.Released)
     music.playSoundEffect(sounds.mechanicalHorn1)
 })
 ```
@@ -120,7 +123,7 @@ forever(function () {
 
 このプログラムは小さなモデルを動かし、誰か（または何か）が通ると警報を鳴らします！このプログラムは、超音波センサーの前で何かが動くとアラームを有効にします。 The program activates an alarm when an object moves in front of the Ultrasonic Sensor.
 
-![セキュリティツール機械いじりの例 #1 – ネズミ検出器](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+![Security Gadget Tinkering Example #2 – Mouse detector](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 #### プログラミング
 
@@ -136,3 +139,7 @@ forever(function () {
 ```
 
 **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの`中央`ボタンを押してプログラムを実行します。 Press the `center` button on the EV3 Brick to run the program.
+
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Security Gadget](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-security-gadget/).

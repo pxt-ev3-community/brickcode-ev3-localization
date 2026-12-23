@@ -2,9 +2,13 @@
 
 设计可自动安全泊车且无需驾驶员的汽车。
 
-![自动泊车图解](/static/coding/autonomous-parking/auto-parking-connect.jpg)
+**Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
 
-## 联系
+[![Autonomous parking — click to watch Connect video](/static/lessons/coding-activities/autonomous-parking/auto-parking-connect.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=2a6bac3258214b3af3ba77d2c1dfe44b\&source=embed\&photo%5fid=19280101)
+
+## Connect _(5 min.)_
+
+Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=2a6bac3258214b3af3ba77d2c1dfe44b&source=embed&photo%5fid=19280101)) to watch the intro video.
 
 **请思考：**
 
@@ -12,13 +16,13 @@
 - 怎样才能确保无人驾驶汽车的安全性？
 - 无人驾驶汽车需要做出哪类动作？
 
-## 构建
+## Construct _(15–30 min.)_
 
 ### 搭建
 
 搭建一辆可以自动安全泊车且无需驾驶员的 @boardname@ 汽车。从构建这个模型开始： Start by constructing this model:
 
-[![EV3—机器人驱动模块 (Driving Base)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
+[![EV3 Robot Driving Base](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
 
 ### ~hint
 
@@ -30,7 +34,7 @@
 
 编制程序之前，请检查：
 
-- 所有连接线是否从电机正确连接至端口 B 和 C？
+- Are all the wires correctly connected from the motors to ports `B` and `C`?
 - 机器人的轮子是否正确安装？
 - 机器人的轮子能否自由旋转？
 
@@ -45,37 +49,33 @@
 
 ### ~hint
 
-考虑将这些模块应用于你的解决方案：
+考虑将这个模块应用于你的解决方案：
 
 ```block
-motors.largeBC.tank(50, 50)
-pause(500)
+motors.largeBC.tank(50, 50, 1, MoveUnit.Seconds)
 ```
 
 ### ~
 
 ### 解决方案示例——三点调头
 
-1. 当程序块按钮被按压时，驱动模块右转并在 1.5 秒后停止。
-2. 使驱动模块向左转向并在 1 秒后停止。
+1. When the brick button is pressed, turn the driving base right for 1.5 seconds.
+2. Turn the driving base left for 1 second.
 3. 使驱动模块向前移动 3 秒。
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
-    motors.largeBC.tank(75, 30)
-    loops.pause(1500)
-    motors.largeBC.tank(-30, -75)
-    loops.pause(1000)
-    motors.largeBC.tank(50, 50)
-    loops.pause(3000)
+    motors.largeBC.tank(75, 30, 1.5, MoveUnit.Seconds)
+    motors.largeBC.tank(-30, -75, 1, MoveUnit.Seconds)
+    motors.largeBC.tank(50, 50, 3, MoveUnit.Seconds)
 })
 ```
 
 ### 下载并进行测试
 
-点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
+Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
 
-## 思考
+## Contemplate _(35 min.)_
 
 从下列无人驾驶情境选择一种，并对其进行编程：
 
@@ -96,22 +96,22 @@ Document pseudocode for your program before choosing programming blocks.
 3. 反转电机，同时转动 1.5 圈。
 4. 反转电机，同时向另一个方向转动 1.5 圈。
 5. 向前直线行驶 0.5 圈。
-6. 向前直线行驶 0.5 圈。
+6. Drive forward in a straight line for 1 rotation.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
     motors.largeBC.steer(0, 50, 3, MoveUnit.Rotations)
     pause(1000)
-motors.largeBC.steer(-50, -50, 1.5, MoveUnit.Rotations)
+    motors.largeBC.steer(-50, -50, 1.5, MoveUnit.Rotations)
     motors.largeBC.steer(50, -50, 1.5, MoveUnit.Rotations)
     motors.largeBC.steer(0, -50, 0.5, MoveUnit.Rotations)
-    motors.largeBC.steer(0, 50, 0.5, MoveUnit.Rotations)
+    motors.largeBC.steer(0, 50, 1, MoveUnit.Rotations)
 })
 ```
 
 ### 下载并进行测试
 
-点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
+Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
 
 ### Differentiation
 
@@ -119,7 +119,7 @@ motors.largeBC.steer(-50, -50, 1.5, MoveUnit.Rotations)
 
 ### ~hint
 
-考虑将这个模块应用于你的解决方案：
+Consider using this block in your solution:
 
 ```block
 brick.setStatusLight(StatusLight.OrangeFlash)
@@ -136,7 +136,7 @@ brick.setStatusLight(StatusLight.OrangeFlash)
 5. 反转电机，同时向另一个方向转动 1.5 圈。
 6. 向前直线行驶 0.5 圈。
 7. 将程序块状态灯关闭。
-8. 向前直线行驶 0.5 圈。
+8. Drive forward in a straight line for 1 rotation.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -147,13 +147,13 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
     motors.largeBC.steer(50, -50, 1.5, MoveUnit.Rotations)
     motors.largeBC.steer(0, -50, 0.5, MoveUnit.Rotations)
     brick.setStatusLight(StatusLight.Off)
-    motors.largeBC.steer(0, 50, 0.5, MoveUnit.Rotations)
+    motors.largeBC.steer(0, 50, 1, MoveUnit.Rotations)
 })
 ```
 
 ### 下载并进行测试
 
-点击下载，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的中按钮以运行程序。 Press the center button on the EV3 Brick to run the program.
+Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
 
 ### 分享
 
@@ -166,12 +166,14 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 - 是否存在更有效的程序构建方式？
 - 你的程序如何能够应用到现实生活中？
 
-## Continue
+## Continue _(45 min.)_
 
-- 点击 JavaScript 选项卡，并通过更改程序中的数值进行实验。
-- 从程序块或音乐菜单添加自定义图像或声音。
+- Click on the **JavaScript** tab and experiment with changing the values in the code.
+- Add a custom image or sounds from the `||brick:Brick||` or `||music:Music||` menus.
 - Create a video of your project, especially your final presentation and your robot’s performance. Explain some important features of your software program.
 - 包括一张带注释的程序的图像。
 - 添加一张团队照片！
 
-Congratulations! 恭喜！下一步将要设计什么？
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Autonomous Parking](https://education.lego.com/en-us/lessons/mindstorms-ev3/autonomous-parking/).

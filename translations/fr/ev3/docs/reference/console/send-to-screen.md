@@ -23,4 +23,4 @@ for (let index = 0; index <= 20; index++) {
 
 ## Voir aussi
 
-[log](reference/console/log), [log value](/reference/console/log-value)
+[log](/reference/console/log), [log value](/reference/console/log-value)

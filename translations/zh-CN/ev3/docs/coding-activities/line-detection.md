@@ -2,27 +2,31 @@
 
 设计一些防止驾驶员入睡的方法，以提高驾驶安全性，避免事故。
 
-![汽车在公路上沿线行驶](/static/coding/line-detection/car-road-line.jpg)
+**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-## 联系
+[![Car following the line on the road — click to watch Connect video](/static/lessons/coding-activities/line-detection/car-road-line.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756\&source=embed\&photo%5fid=19837734)
 
-请思考：
+## Connect _(5 min.)_
+
+Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756&source=embed&photo%5fid=19837734)) to watch the intro video.
+
+**Think about:**
 
 - 无人驾驶汽车如何对不同的交通灯信号做出反应？
 - 如果驾驶员在开车时睡着了会发生什么？
 - 我们如何能够探测到驾驶员正在打瞌睡？
 
-## 构建
+## Construct _(15–30 min.)_
 
 ### 搭建
 
 设计一辆可以防止驾驶员入睡和避免事故的 @boardname@ 汽车。从构建这个模型开始： Start by constructing this model:
 
-[![带有颜色传感器的 EV3 机器人](/static/coding/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
+[![EV3 robot with color sensor](/static/lessons/coding-activities/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
 
 搭建一些红色和绿色的“灯”，可让你的机器人去探测。可以使用乐高积木、彩色胶带或白纸上的标记。构建指令： You can use LEGO bricks, colored tape, or marker on white paper. Building instructions:
 
-[![图像：彩色方块](/static/coding/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
+[![Color Squares](/static/lessons/coding-activities/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
 
 ### ~hint
 
@@ -34,24 +38,24 @@
 
 编制程序之前，请检查：
 
-- 所有连接线是否从电机正确连接至端口 B 和 C？
+- Are all the wires correctly connected from the motors to ports `B` and `C`?
 - 机器人的轮子是否正确安装？
 - 机器人的轮子能否自由旋转？
-- 连接线是否从颜色传感器连接至端口 3？
+- Are the wires connected from the Color Sensor to port `3`?
 
-![EV3 驱动模块](/static/coding/line-detection/ev3-robot-driving-base.jpg)
+![EV3 Driving Base](/static/lessons/coding-activities/line-detection/ev3-robot-driving-base.jpg)
 
 ### 编制程序
 
 Autonomous cars need to recognize and respond to traffic lights automatically. 无人驾驶汽车需要自动对交通灯进行识别并做出反应。创建一个程序，使机器人在红灯时停止。确保机器人仅对红色做出响应。成功后，对机器人进行编程，使其在交通灯由红转绿时继续前进。 Make sure your robot is only responding to the color red. Once you have succeeded, program your robot to drive forward again when the light changes from red to green.
 
-编制程序之前，请思考：
+**Before you program, think about:**
 
 - 如何对机器人编程以使其探测颜色？
 - 如何对机器人编程以使其在一种颜色前停止？
 - 你将使用哪些编程模块？
 
-### ~ hint
+### ~hint
 
 考虑将这些模块应用于你的解决方案：
 
@@ -87,7 +91,7 @@ loops.forever(function () {
 
 Congratulations! 恭喜！机器人可以在红灯处停止了！
 
-现在，添加程序，使机器人在交通灯由红转绿时继续前进。
+Now add to your program and have your robot drive forward again when the light changes from red to green.
 
 ### 解决方案示例——在循环中实现红绿灯探测
 
@@ -110,7 +114,7 @@ loops.forever(function () {
 
 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。
 
-## 思考
+## Contemplate _(35 min.)_
 
 为了模拟驾驶员在开车时睡着了会发生什么，你的机器人在越线时应当发出警报声音。新式汽车一般都具备这项功能。 This feature is often available in new cars.
 
@@ -147,11 +151,11 @@ loops.forever(function () {
 })
 ```
 
-#### 下载并进行测试
+### 下载并进行测试
 
 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。
 
-#### Differentiation
+### Differentiation
 
 对机器人进行编程，使其沿着给定路线“自动驾驶”。你需要创建一个程序，使机器人可以识别深色线（或白线）并做出反应。你将会创建一个巡线程序，使机器人沿线行进而不偏离。 You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
@@ -221,7 +225,7 @@ forever(function () {
 
 ### 分享
 
-请思考：
+**Think about:**
 
 - 你经历了哪些挑战？
 - 有没有什么惊喜？
@@ -230,7 +234,7 @@ forever(function () {
 - 是否存在更有效的程序构建方式？
 - 你的程序如何能够应用到现实生活中？
 
-个性化：
+## Continue _(45 min.)_
 
 - 点击 **JavaScript** 选项卡，并通过更改程序中的数值进行实验。
 - 从 `||brick:Brick||` 或 `||music:Music||` 菜单添加自定义图像或声音。
@@ -238,4 +242,6 @@ forever(function () {
 - 包括一张带注释的程序的图像。
 - 添加一张团队照片！
 
-Congratulations! 恭喜！下一步将要设计什么？
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Line Detection](https://education.lego.com/en-us/lessons/mindstorms-ev3/line-detection/).

@@ -2,15 +2,17 @@
 
 Сконструируйте проигрыватель, который мог бы воспроизводить ритм, музыку или просто шум!
 
-![Maker: основное изображение темы «Создание проигрывателя»](/static/lessons/make-a-sound-machine/lego-maker-sound-machine-1.jpg)
+**Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
+
+![Maker – Make a Sound Machine Main Image](/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-1.jpg)
 
 ## Установление взаимосвязей
 
 Музыка — сочетание звуков, нот и ритма. Ритм — повторяющееся движение или набор движений, которые можно использовать разными способами. В различных механизмах ритм используется для обеспечения плавности хода. В музыке его также можно использовать для воспроизведения различных звуков.
 
-![3 изображения различных проигрывателей](/static/lessons/make-a-sound-machine/three-stock.jpg)
+![Sound Machine 3 Stock Footage Images](/static/lessons/maker/make-a-sound-machine/three-stock.jpg)
 
-Look at the photos and think about:
+**Look at the photos and think about:**
 
 - What do you see?
 - Видите ли вы возможности для конструирования?
@@ -19,7 +21,7 @@ Look at the photos and think about:
 
 ### Вам потребуется
 
-- [Базовый набор @boardname@](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
 Дополнительные материалы для проигрывателя:
 
@@ -35,7 +37,7 @@ Look at the photos and think about:
 
 ### Необходимые знания
 
-Для выполнения данного задания необходимо использовать датчики и различные значения вращения мотора. Прежде чем выполнять это задание, вы можете попробовать выполнить задания разделов [«Применение»](/getting-started/use) или [«Обнаружение предмета»](/coding/object-detection). Вы также можете начать выполнять это задание и изучить работу датчиков и моторов самостоятельно.
+Для выполнения данного задания необходимо использовать датчики и различные значения вращения мотора. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Вы также можете начать выполнять это задание и изучить работу датчиков и моторов самостоятельно.
 
 ## Contemplate
 
@@ -53,7 +55,7 @@ Look at the photos and think about:
 1. Какие проблемы вы можете себе представить?
 2. Выберите одну проблему и объясните партнёру, в чём она заключается.
 
-### Мозговой штурм
+### Brainstorm
 
 После того как вы определили проблему, вы можете начинать искать способы её решения.
 
@@ -88,6 +90,7 @@ It is time to start making!
 ### Communicate Your Solution
 
 После того как ваше решение будет готово, вы можете:
+
 - сделать набросок, фото или видео своей модели;
 - обозначить три самые важные части модели и объяснить, как они работают;
 - поделиться результатами своей работы с другими учащимися.
@@ -98,7 +101,7 @@ It is time to start making!
 
 Эта программа была создана для небольшой модели, которая может выстукивать бит и ритм на любой поверхности.
 
-![Пример проигрывателя](/static/lessons/make-a-sound-machine/lego-maker-sound-machine.jpg)
+![Sound Machine Tinkering Example](/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine.jpg)
 
 #### Программирование
 
@@ -120,44 +123,38 @@ forever(function () {
 })
 ```
 
-Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите `центральную` кнопку на модуле EV3.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Press the `center` button on the EV3 Brick to run the program.
 
 ### Пример решения: «Мелодия датчика цвета»
 
 Вы можете также провести несколько экспериментов с использованием датчиков.
 
-![Использование датчика цвета в качестве проигрывателя](/static/lessons/make-a-sound-machine/lego-maker-sound-machine-color-sensor.jpg)
+![Sound Machine Color Sensor](/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-color-sensor.jpg)
 
 #### Программирование
 
 1. Перетащите блок логики `||logic:if else||` и поместите его внутрь цикла `||loops:постоянно||`.
-2. Перетащите блок `||sensors:pause color sensor||` и поместите его внутрь блока `||logic:if true then||`.
-3. Выберите значение цвета `blue` (синий).
-4. Перетащите блок `||music:play tone||` и поместите его под блоком датчика.
-5. Выберите звук `Middle G` (392 Гц).
-6. Перетащите блок `||sensors:pause color sensor||` и поместите его внутрь блока `||logic:иначе||`.
-7. Выберите значение цвета `red` (красный).
-8. Перетащите блок `||music:play tone||` и поместите его под новым блоком датчика.
-9. Выберите звук `High C` (523 Гц).
-10. Нажмите кнопку **(+)**.
-11. Перетащите блок `||sensors:pause color sensor||` и поместите его внутрь блока `||logic:иначе если||`.
-12. Выберите значение цвета `green` (зелёный).
-13. Перетащите блок `||music:play tone||` и поместите его под новым блоком датчика.
-14. Выберите звук `High D` (587 Гц).
+2. Add a comparison checking if `||sensors:color sensor 3 color||` equals `blue`.
+3. Drag a `||music:play tone||` block inside the `||logic:if||` branch and set the tone to `Middle G` (`392` Hz) for `1` beat.
+4. Press **(+)** on `||logic:if else||` to add an `||logic:else if||` branch checking if `||sensors:color sensor 3 color||` equals `red`.
+5. Inside it, play `High C` (`523` Hz) for `1/2` beat.
+6. Press **(+)** again to add another `||logic:else if||` branch checking if `||sensors:color sensor 3 color||` equals `green`.
+7. Inside it, play `High D` (`587` Hz) for `1/2` beat.
 
 ```blocks
 forever(function () {
-    if (true) {
-        sensors.color3.pauseUntilColorDetected(ColorSensorColor.Blue)
+    if (sensors.color3.color() == ColorSensorColor.Blue) {
         music.playTone(392, music.beat(BeatFraction.Whole))
-    } else if (false) {
-        sensors.color3.pauseUntilColorDetected(ColorSensorColor.Red)
+    } else if (sensors.color3.color() == ColorSensorColor.Red) {
         music.playTone(523, music.beat(BeatFraction.Half))
-    } else {
-        sensors.color3.pauseUntilColorDetected(ColorSensorColor.Green)
+    } else if (sensors.color3.color() == ColorSensorColor.Green) {
         music.playTone(587, music.beat(BeatFraction.Half))
     }
 })
 ```
 
-Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите `центральную` кнопку на модуле EV3.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Press the `center` button on the EV3 Brick to run the program.
+
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Sound Machine](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-sound-machine/).

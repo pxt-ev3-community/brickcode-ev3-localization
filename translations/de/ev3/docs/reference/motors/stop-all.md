@@ -20,4 +20,7 @@ motors.stopAll();
 
 ## Siehe auch
 
-[stop](/reference/motors/motor/stop), [reset](/reference/motors/motor/reset), [reset-all](/reference/motors/motor/reset-all), [set brake](/reference/motors/motor/set-brake)
+[stop](/reference/motors/motor/stop),
+[reset](/reference/motors/motor/reset),
+[reset-all](/reference/motors/reset-all),
+[set brake](/reference/motors/motor/set-brake)

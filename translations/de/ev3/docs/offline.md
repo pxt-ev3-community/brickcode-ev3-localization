@@ -2,4 +2,4 @@
 
 ## Offline-App #target-App
 
-Der MakeCode-Editor ist als App verfügbar, die du auf einem Computer mit Windows oder Mac OS installieren kannst. Nach der Installation kannst du mit der **[MakeCode Offline-App](/offline-app)** Projekte erstellen, ausführen und auf deinen @boardname@ herunterladen. Diese funktioniert genauso wie die Webanwendung im Browser, aber es ist eine eigenständige Anwendung, die selbst dann funktioniert, wenn die Internetverbindung eingeschränkt oder nicht verfügbar ist.
+The MakeCode editor is available as an app which you can install on a computer with Windows or Mac OS. Once installed, the **MakeCode Offline App** lets you create, run, and download your projects to the @boardname@. Diese funktioniert genauso wie die Webanwendung im Browser, aber es ist eine eigenständige Anwendung, die selbst dann funktioniert, wenn die Internetverbindung eingeschränkt oder nicht verfügbar ist.

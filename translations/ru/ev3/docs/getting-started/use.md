@@ -97,7 +97,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 - Перетащите блок мотора `||motors:tank large motors B+C||` внутрь блока `||brick:on button||`.
 - Перетащите блок ультразвукового датчика `||sensors:set ultrasonic 4||` и поместите его под блоком мотора.
-- Перетащите блок `|sensors:pause until ultrasonic 4||` и поместите его под блоком ультразвукового датчика.
+- Drag a `||sensors:pause until ultrasonic 4||` block and place it under the threshold block.
 - Перетащите блок `||motors:stop all motors||` и поместите его под блоком датчика.
 
 ### ~hint
@@ -117,4 +117,4 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 **Поздравляем!**
 
 Можно двигаться дальше!
-Попробуйте выполнить задания разделов [«Инженерное искусство»](/design-engineering), [«Программирование»](/coding) или [Maker](/maker).
+Try a [Design Engineering](/design-engineering), [Coding Activities](/coding-activities), or [Maker](/maker) activity.

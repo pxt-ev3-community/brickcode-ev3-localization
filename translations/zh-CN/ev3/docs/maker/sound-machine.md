@@ -2,15 +2,17 @@
 
 制作一个音响设备，可以播放一些节奏、音乐或仅仅是一些喧闹的声音！
 
-![创客——制作一个音响设备主图像](/static/lessons/make-a-sound-machine/lego-maker-sound-machine-1.jpg)
+**Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
+
+![Maker – Make a Sound Machine Main Image](/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-1.jpg)
 
 ## 联系
 
 Music is made up of a combination of sounds, notes and rhythm. A rhythm is a regular movement or repeated pattern of movements that can be used in many different ways. In mechanical machines, a rhythm can help keep a machine running smoothly. It can also be used to generate different sounds in music.
 
-![音响设备 3 库存资料片图像](/static/lessons/make-a-sound-machine/three-stock.jpg)
+![Sound Machine 3 Stock Footage Images](/static/lessons/maker/make-a-sound-machine/three-stock.jpg)
 
-观看这些照片并思考：
+**Look at the photos and think about:**
 
 - 你们看到什么？
 - 你们能否发现任何新的设计机会？
@@ -19,7 +21,7 @@ Music is made up of a combination of sounds, notes and rhythm. A rhythm is a reg
 
 ### Things You’ll Need
 
-- [@boardname@ 核心套装]](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
 音响设备的附加材料：
 
@@ -35,7 +37,7 @@ Music is made up of a combination of sounds, notes and rhythm. A rhythm is a reg
 
 ### 先备知识
 
-This activity uses motor rotations and sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding/object-detection) activity before this one. 这项活动会用到电机旋转圈数和传感器输入。你可能想在这项活动之前尝试[使用](/getting-started/use)或者 [物体探测](/coding/object-detection)活动。或者，你想从这项活动着手，亲自尝试对电机和传感器的输入进行编程。
+This activity uses motor rotations and sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. 这项活动会用到电机旋转圈数和传感器输入。你可能想在这项活动之前尝试[使用](/getting-started/use)或者 [物体探测](/coding/object-detection)活动。或者，你想从这项活动着手，亲自尝试对电机和传感器的输入进行编程。
 
 ## 思考
 
@@ -53,7 +55,7 @@ This activity uses motor rotations and sensor inputs. You may want to try the [U
 1. 你想到了什么问题？
 2. 选出一个问题，并向合作伙伴解释。
 
-### 头脑风暴
+### Brainstorm
 
 既然你已经确定了问题，那请开始构思解决方案吧。
 
@@ -88,6 +90,7 @@ Some things to do while brainstorming:
 ### 沟通解决方案
 
 既然你已经完成了，可以：
+
 - 对你的模型进行速写，或者为它拍照片或视频。
 - 把三个最重要的部分标记出来，并解释它们如何工作。
 - 与他人分享你的工作。
@@ -98,7 +101,7 @@ Some things to do while brainstorming:
 
 这段与小模型组合的示例程序会在程序运行时让该模型在任何表面上击打出节拍和韵律。
 
-![音响设备尝试示例](/static/lessons/make-a-sound-machine/lego-maker-sound-machine.jpg)
+![Sound Machine Tinkering Example](/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine.jpg)
 
 #### 编程
 
@@ -126,38 +129,32 @@ forever(function () {
 
 你还可以改变传感器的应用方式。
 
-![音响设备颜色传感器](/static/lessons/make-a-sound-machine/lego-maker-sound-machine-color-sensor.jpg)
+![Sound Machine Color Sensor](/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-color-sensor.jpg)
 
 #### 编程
 
 1. 拖动一个 `||logic:if else||` 逻辑模块并把它放进 `||loops:forever||` 循环。
-2. 拖动一个 `||sensors:pause color sensor||` 模块并把它放进 `||logic:if true then||` 模块。
-3. 将颜色更改为`蓝色`。
-4. 拖动一个 `||music:play tone||` 模块并将它放在传感器模块下方。
-5. 将音调更改为 `Middle G` (392 Hz)。
-6. 拖动一个 `||sensors:pause color sensor||` 模块并把它放进 `||logic:else||` 模块。
-7. 将颜色更改为`红色`。
-8. 拖动一个 `||music:play tone||` 模块并将它放在新传感器模块下方。
-9. 将音调更改为 `High C` (523 Hz)。
-10. 按压 **(+)** 号。
-11. 拖动一个 `||sensors:pause color sensor||` 模块并把它放进 `||logic:else if||` 模块。
-12. 将颜色更改为`绿色`。
-13. 拖动一个 `||music:play tone||` 模块并将它放在新传感器模块下方。
-14. 将音调更改为 `High D` (587 Hz)。
+2. Add a comparison checking if `||sensors:color sensor 3 color||` equals `blue`.
+3. Drag a `||music:play tone||` block inside the `||logic:if||` branch and set the tone to `Middle G` (`392` Hz) for `1` beat.
+4. Press **(+)** on `||logic:if else||` to add an `||logic:else if||` branch checking if `||sensors:color sensor 3 color||` equals `red`.
+5. Inside it, play `High C` (`523` Hz) for `1/2` beat.
+6. Press **(+)** again to add another `||logic:else if||` branch checking if `||sensors:color sensor 3 color||` equals `green`.
+7. Inside it, play `High D` (`587` Hz) for `1/2` beat.
 
 ```blocks
 forever(function () {
-    if (true) {
-        sensors.color3.pauseUntilColorDetected(ColorSensorColor.Blue)
+    if (sensors.color3.color() == ColorSensorColor.Blue) {
         music.playTone(392, music.beat(BeatFraction.Whole))
-    } else if (false) {
-        sensors.color3.pauseUntilColorDetected(ColorSensorColor.Red)
+    } else if (sensors.color3.color() == ColorSensorColor.Red) {
         music.playTone(523, music.beat(BeatFraction.Half))
-    } else {
-        sensors.color3.pauseUntilColorDetected(ColorSensorColor.Green)
+    } else if (sensors.color3.color() == ColorSensorColor.Green) {
         music.playTone(587, music.beat(BeatFraction.Half))
     }
 })
 ```
 
 点击**下载**，并按照说明将程序输入到你的 EV3 程序块中。按压 EV3 程序块上的`中`按钮以运行程序。 Press the `center` button on the EV3 Brick to run the program.
+
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Sound Machine](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-sound-machine/).

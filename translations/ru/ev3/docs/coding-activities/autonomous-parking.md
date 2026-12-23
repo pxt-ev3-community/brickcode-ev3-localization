@@ -2,9 +2,13 @@
 
 Спроектируйте автомобиль, который может безопасно припарковаться без вмешательства водителя.
 
-![Схема автономной парковки](/static/coding/autonomous-parking/auto-parking-connect.jpg)
+**Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
 
-## Установление взаимосвязей
+[![Autonomous parking — click to watch Connect video](/static/lessons/coding-activities/autonomous-parking/auto-parking-connect.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=2a6bac3258214b3af3ba77d2c1dfe44b\&source=embed\&photo%5fid=19280101)
+
+## Connect _(5 min.)_
+
+Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=2a6bac3258214b3af3ba77d2c1dfe44b&source=embed&photo%5fid=19280101)) to watch the intro video.
 
 **Подумайте над этим:**
 
@@ -12,13 +16,13 @@
 - Как обеспечить безопасность автономных автомобилей?
 - Какие движения должны уметь выполнять автономные автомобили?
 
-## Конструирование
+## Construct _(15–30 min.)_
 
 ### Build
 
 Сконструируйте автомобиль @boardname@, который может безопасно припарковаться без вмешательства водителя. Начните со сборки следующей модели:
 
-[![Роботизированная приводная платформа EV3](/static/coding/autonomous-parking/ev3-robot-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
+[![EV3 Robot Driving Base](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf)
 
 ### ~hint
 
@@ -30,7 +34,7 @@
 
 Перед тем как начать программировать, проверьте:
 
-- Все ли провода моторов правильно подключены к портам B и C?
+- Are all the wires correctly connected from the motors to ports `B` and `C`?
 - Правильно ли установлены колёса?
 - Свободно ли вращаются колёса?
 
@@ -45,37 +49,33 @@
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Consider using this block in your solution:
 
 ```block
-motors.largeBC.tank(50, 50)
-pause(500)
+motors.largeBC.tank(50, 50, 1, MoveUnit.Seconds)
 ```
 
 ### ~
 
 ### Пример решения: «Разворот в три приёма»
 
-1. После нажатия на кнопку модуля поворачивать приводную платформу вправо в течение 1,5 секунды и остановиться.
-2. Поворачивать приводную платформу влево в течение 1 секунды и затем остановить её.
+1. When the brick button is pressed, turn the driving base right for 1.5 seconds.
+2. Turn the driving base left for 1 second.
 3. Перемещать приводную платформу вперёд в течение 3 секунд.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
-    motors.largeBC.tank(75, 30)
-    loops.pause(1500)
-    motors.largeBC.tank(-30, -75)
-    loops.pause(1000)
-    motors.largeBC.tank(50, 50)
-    loops.pause(3000)
+    motors.largeBC.tank(75, 30, 1.5, MoveUnit.Seconds)
+    motors.largeBC.tank(-30, -75, 1, MoveUnit.Seconds)
+    motors.largeBC.tank(50, 50, 3, MoveUnit.Seconds)
 })
 ```
 
 ### Загрузите и испытайте
 
-Нажмите на кнопку «Загрузить» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
+Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
 
-## Contemplate
+## Contemplate _(35 min.)_
 
 Выберите один из следующих сценариев автономного движения и создайте соответствующую программу:
 
@@ -96,22 +96,22 @@ Document pseudocode for your program before choosing programming blocks.
 3. Выполнить поворот в течение 1,5 оборота мотора, изменив при этом направление вращения мотора.
 4. Выполнить поворот в другую сторону в течение 1,5 оборота мотора, изменив при этом направление вращения мотора.
 5. Двигаться задним ходом вдоль прямой линии в течение 0,5 оборота мотора.
-6. Двигаться вперёд вдоль прямой линии в течение 0,5 оборота мотора.
+6. Drive forward in a straight line for 1 rotation.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
     motors.largeBC.steer(0, 50, 3, MoveUnit.Rotations)
     pause(1000)
-motors.largeBC.steer(-50, -50, 1.5, MoveUnit.Rotations)
+    motors.largeBC.steer(-50, -50, 1.5, MoveUnit.Rotations)
     motors.largeBC.steer(50, -50, 1.5, MoveUnit.Rotations)
     motors.largeBC.steer(0, -50, 0.5, MoveUnit.Rotations)
-    motors.largeBC.steer(0, 50, 0.5, MoveUnit.Rotations)
+    motors.largeBC.steer(0, 50, 1, MoveUnit.Rotations)
 })
 ```
 
 ### Загрузите и испытайте
 
-Нажмите на кнопку «Загрузить» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
+Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
 
 ### Differentiation
 
@@ -136,7 +136,7 @@ brick.setStatusLight(StatusLight.OrangeFlash)
 5. Выполнить поворот в другую сторону в течение 1,5 оборота мотора, изменив при этом направление вращения мотора.
 6. Двигаться задним ходом вдоль прямой линии в течение 0,5 оборота мотора.
 7. Отключить световой индикатор состояния модуля.
-8. Двигаться вперёд вдоль прямой линии в течение 0,5 оборота мотора.
+8. Drive forward in a straight line for 1 rotation.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -147,13 +147,13 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
     motors.largeBC.steer(50, -50, 1.5, MoveUnit.Rotations)
     motors.largeBC.steer(0, -50, 0.5, MoveUnit.Rotations)
     brick.setStatusLight(StatusLight.Off)
-    motors.largeBC.steer(0, 50, 0.5, MoveUnit.Rotations)
+    motors.largeBC.steer(0, 50, 1, MoveUnit.Rotations)
 })
 ```
 
 ### Загрузите и испытайте
 
-Нажмите на кнопку «Загрузить» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
+Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
 
 ### Поделиться
 
@@ -166,12 +166,14 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 - Существует ли более эффективный способ написания программы?
 - Как можно использовать вашу программу в реальном мире?
 
-## Продолжить
+## Continue _(45 min.)_
 
-- Перейдите на вкладку JavaScript и попробуйте поменять значения различных переменных, используемых в программе.
-- Добавьте любые изображения и звуки из меню «Модуль» или «Музыка».
+- Click on the **JavaScript** tab and experiment with changing the values in the code.
+- Add a custom image or sounds from the `||brick:Brick||` or `||music:Music||` menus.
 - Сделайте видеозапись своего проекта, в особенности его итоговой презентации и функционирования робота. Объясните некоторые важные функции вашей программы.
 - Приложите изображение вашей программы с комментариями.
 - Добавьте фото вашей рабочей группы!
 
-Поздравляем! Что вы будете проектировать дальше?
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Autonomous Parking](https://education.lego.com/en-us/lessons/mindstorms-ev3/autonomous-parking/).

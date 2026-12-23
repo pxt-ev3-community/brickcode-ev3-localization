@@ -12,22 +12,22 @@
 
 ### Я нашел баг, что мне делать?
 
-Если вы нашли ошибку, попробуйте, если она еще не исправлена! Перейдите на https://makecode.mindstorms.com/beta и попробуйте в бета версии, возможно она уже исправлена. Иначе сообщите нам на https://forum.makecode.com/.
+Если вы нашли ошибку, попробуйте, если она еще не исправлена! Go to https://beta.brickcode.org/ and try if the bug is corrected. Otherwise, please tell us at https://github.com/orgs/pxt-ev3-community/discussions or https://forum.makecode.com/.
 
 ### Как использовать MakeCode с EV3?
 
-- Вам нужно установить последнюю прошивку на свой EV3. Инструкции о том, как это сделать, находятся здесь: https://makecode.mindstorms.com/troubleshoot.
+- Вам нужно установить последнюю прошивку на свой EV3. See the [Troubleshoot](/troubleshoot) page for instructions on how to do that.
 - Для загрузки программ необходимо соединить компьютер через USB с EV3.
-- Для перехода на https://makecode.mindstorms.com вам понадобится доступ в интернет и браузер на компьютере.
-- Вы можете [установить приложение](/offline-app), чтобы использовать редактор в автономном режиме.
+- You will need internet access and a browser on your computer to get to https://brickcode.org/.
+- You can also [use the editor offline](/offline) when an internet connection is unavailable.
 
 ### Я знаю LabView, а чем MakeCode отличается от него?
 
-Мы составили руководство для пользователей EV3 LabView на https://makecode.mindstorms.com/labview.
+We have compiled a [guide for EV3 LabView users](/labview).
 
 ### Какой лучший способ начать работу с MakeCode?
 
-Перейти на https://makecode.mindstorms.com. Домашний экран заполняется видео, учебниками и примерами, которые могут быть актуальны для ваших миссий.
+Go to https://brickcode.org/. Домашний экран заполняется видео, учебниками и примерами, которые могут быть актуальны для ваших миссий.
 
 На главной странице прокрутите вниз до раздела **FLL / City Shaper**, чтобы найти конкретные уроки, связанные с Заданием 2.
 
@@ -43,7 +43,7 @@
 
 ### Работает ли это редактор без интернета?
 
-Нет, редактор кэшируется в кэше браузера. Однако, если вам нужно установить приложение на компьютер, вы также можете скачать [офлайн-приложение](/offline-app).
+Нет, редактор кэшируется в кэше браузера. See the [offline guide](/offline) for details on using MakeCode without internet access.
 
 ### Как мне понять, для чего нужен тот или иной блок?
 
@@ -126,10 +126,3 @@ https://youtu.be/-AirqwC9DL4
 Обновленная версия файлового менеджера (v2.0) может удалять как программы, так и другие файлы (`.rtf`, `.csv`, `.txt`, и т.д. , и даже может удалить себя с контроллера (например, когда требуется на соревнованиях удаление всех дополнительных программ/файлов).
 
 Ответы на другие частые вопросы смотрите на странице [FAQ](/faq).
-
-## Альтернативы
-
-1. Удаление программ из контроллера EV3
-
-> - Описание: Не удается удалить программы из контроллера EV3 после загрузки
-> - Статус: команда LEGO Education работает над исправлением, но до сих пор нет предполагаемой даты

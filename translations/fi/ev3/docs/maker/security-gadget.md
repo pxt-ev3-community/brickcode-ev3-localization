@@ -2,15 +2,17 @@
 
 Invent a Security Gadget that will protect your belongings by warning you!
 
-![Maker – Make a Security Gadget Main Image](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+**Duration:** 45–90 min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+
+![Maker – Make a Security Gadget Main Image](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 ## Connect
 
 Over time, people have come up with many different ways to help protect their personal belongings from theft. These inventions include simple alarm systems and even traps!
 
-![Make a Security Gadget 3 Stock Footage Images](/static/lessons/make-a-security-gadget/three-stock.jpg)
+![Make a Security Gadget 3 Stock Footage Images](/static/lessons/maker/make-a-security-gadget/three-stock.jpg)
 
-Look at the photos and think about:
+**Look at the photos and think about:**
 
 - What do you see?
 - Can you see any new design opportunities?
@@ -19,7 +21,7 @@ Look at the photos and think about:
 
 ### Things You’ll Need
 
-- [@boardname@ Core Set](https://education.lego.com/enus/products/legomindstormseducationev3coreset/5003400)
+- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
 Additional materials to add to your Security Gadget:
 
@@ -35,14 +37,14 @@ Additional materials to add to your Security Gadget:
 
 ### Prior Knowledge
 
-This activity uses sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
+This activity uses sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
 
 ## Contemplate
 
 Follow the steps of the _Maker Design Process_ for this lesson:
 
 - Define the Problem
-- Brainstorming
+- Brainstorm
 - Define the Design Criteria
 - Go Make
 - Review and Revise Your Solution
@@ -69,8 +71,8 @@ Some things to do while brainstorming:
 
 ### Define the Design Criteria
 
-1. You should have generated a number of ideas. Now select the best one to make.
-2. Write out two or three specific design criteria your design must meet.
+- You should have generated a number of ideas. Now select the best one to make.
+- Write out two or three specific design criteria your design must meet.
 
 ### Go Make
 
@@ -99,17 +101,18 @@ Now that you have finished you can:
 
 This example program combined with the small model will sound an alarm if someone picks it up. The program activates an alarm when an object is lifted from the Touch Sensor.
 
-![Security Gadget Tinkering Example #1 – Phone Stand](/static/lessons/make-a-security-gadget/lego-maker-security-gadget.jpg)
+![Security Gadget Tinkering Example #1 – Phone Stand](/static/lessons/maker/make-a-security-gadget/lego-maker-security-gadget.jpg)
 
 #### Programming
 
 1. Drag a `||sensors:pause until touch||` block and place it inside the `||loops:forever||` loop.
-2. Drag a `||music:play sound effect||` block and place it below the `||sensors:pause until||` block.
-3. Change the sound effect to `mechanical horn1`.
+2. Change the event to `released` so the alarm triggers when the object is lifted off Touch Sensor `1`.
+3. Drag a `||music:play sound effect||` block and place it below the `||sensors:pause until||` block.
+4. Change the sound effect to `mechanical horn1`.
 
 ```blocks
 forever(function () {
-    sensors.touch1.pauseUntil(ButtonEvent.Pressed)
+    sensors.touch1.pauseUntil(ButtonEvent.Released)
     music.playSoundEffect(sounds.mechanicalHorn1)
 })
 ```
@@ -120,7 +123,7 @@ Click **Download** and follow the instructions to get your code onto your EV3 Br
 
 This example program combined with the small model will sound an alarm if someone (or something) crosses its path! The program activates an alarm when an object moves in front of the Ultrasonic Sensor.
 
-![Security Gadget Tinkering Example #1 – Mouse detector](/static/lessons/make-a-security-gadget/lego-maker-security-detect.jpg)
+![Security Gadget Tinkering Example #2 – Mouse detector](/static/lessons/maker/make-a-security-gadget/lego-maker-security-detect.jpg)
 
 #### Programming
 
@@ -136,3 +139,7 @@ forever(function () {
 ```
 
 Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
+
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Security Gadget](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-security-gadget/).

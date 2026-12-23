@@ -2,27 +2,31 @@
 
 Entwickle Möglichkeiten, die Sicherheit im Straßenverkehr zu verbessern: Sie sollen verhindern, dass Fahrer einschlafen und Unfälle verursachen.
 
-![Ein Auto, das einer Linie auf der Straße folgt](/static/coding/line-detection/car-road-line.jpg)
+**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-## Verknüpfen
+[![Car following the line on the road — click to watch Connect video](/static/lessons/coding-activities/line-detection/car-road-line.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756\&source=embed\&photo%5fid=19837734)
 
-Überlege dir Folgendes:
+## Connect _(5 min.)_
+
+Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756&source=embed&photo%5fid=19837734)) to watch the intro video.
+
+**Think about:**
 
 - Wie können autonome Fahrzeuge auf unterschiedliche Ampelsignale reagieren?
 - Was kann geschehen, wenn ein Fahrer beim Fahren einschläft?
 - Wie kann man erkennen, ob ein Fahrer gerade einschläft?
 
-## Construct
+## Construct _(15–30 min.)_
 
 ### Bauen
 
 Baue ein @boardname@ Fahrzeug, das verhindert, dass Fahrer einschlafen und Unfälle verursachen. Baue zunächst dieses Modell:
 
-[![EV3 Fahrgestell mit Farbsensor](/static/coding/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
+[![EV3 robot with color sensor](/static/lessons/coding-activities/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
 
 Baue rote und grüne „Ampelsignale“, die das Fahrgestell erkennen soll. Du kannst dazu auch LEGO Steine, farbiges Klebeband oder Buntstifte auf weißem Papier verwenden. Bauanleitung:
 
-[![ABBILDUNG: Farbquadrate](/static/coding/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
+[![Color Squares](/static/lessons/coding-activities/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
 
 ### ~hint
 
@@ -34,24 +38,24 @@ Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigten Abbildu
 
 Bevor du mit dem Programmieren beginnst, überprüfe Folgendes:
 
-- Sind alle Kabel zwischen den Motoren und den Anschlüssen B und C richtig angeschlossen?
+- Are all the wires correctly connected from the motors to ports `B` and `C`?
 - Sind die Räder richtig montiert?
 - Können sich die Räder ungehindert drehen?
-- Sind die Kabel zwischen Farbsensor und Anschluss 3 richtig angeschlossen?
+- Are the wires connected from the Color Sensor to port `3`?
 
-![EV3 Fahrgestell](/static/coding/line-detection/ev3-robot-driving-base.jpg)
+![EV3 Driving Base](/static/lessons/coding-activities/line-detection/ev3-robot-driving-base.jpg)
 
 ### Programmieren
 
 Autonome Fahrzeuge müssen Ampelsignale automatisch erkennen und darauf reagieren. Erstelle ein Programm, mit dem dein Fahrgestell an einer roten Ampel anhält. Dabei ist es wichtig, dass das Fahrgestell nur auf die rote Farbe reagiert. Wenn du das geschafft hast, programmiere dein Fahrgestell so, dass es weiter fährt, sobald die Ampel von rot auf grün umschaltet.
 
-Bevor du mit dem Programmieren beginnst, überlege dir Folgendes:
+**Before you program, think about:**
 
 - Wie lässt sich der Roboter so programmieren, dass er eine Farbe erkennt?
 - Wie kannst du das Fahrgestell so programmieren, dass es bei einer bestimmten Farbe anhält?
 - Welche Programmierblöcke wirst du verwenden?
 
-### ~ hint
+### ~hint
 
 Überlege, wie du diese Blöcke in deiner Lösung verwenden kannst:
 
@@ -87,7 +91,7 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 
 Du hast es geschafft! Dein Fahrgestell kann an einer roten Ampel anhalten.
 
-Entwickle nun dein Programm weiter und lass dein Fahrgestell weiterfahren, sobald die Ampel von rot auf grün umschaltet.
+Now add to your program and have your robot drive forward again when the light changes from red to green.
 
 ### Beispiellösung – Rote und grüne Ampel wiederholt erkennen
 
@@ -110,7 +114,7 @@ loops.forever(function () {
 
 Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen.
 
-## Begreifen
+## Contemplate _(35 min.)_
 
 Um eine Situation zu simulieren, in der ein Fahrer beim Fahren einschläft, könnte dein Fahrgestell einen Alarm ausgeben, wenn das Fahrzeug die Linie überfährt. Diese Funktion kommt in modernen Fahrzeugen bereits zum Einsatz.
 
@@ -147,11 +151,11 @@ loops.forever(function () {
 })
 ```
 
-#### Herunterladen und ausprobieren
+### Herunterladen und ausprobieren
 
 Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen.
 
-#### Differenzierung
+### Differenzierung
 
 Programmiere dein Fahrgestell so, dass es selbstständig einen vorgegebenen Weg entlangfährt. You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
@@ -221,7 +225,7 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 
 ### Teilen
 
-Überlege dir Folgendes:
+**Think about:**
 
 - Welche Schwierigkeiten hattest du?
 - Gab es irgendwelche Überraschungen?
@@ -230,7 +234,7 @@ Klicke auf „**Download**“ und befolge die Anweisungen, um deinen Code auf de
 - Gibt es eine effizientere Möglichkeit, das Programm zu schreiben?
 - Wie könnte man dein Programm im realen Leben nutzen?
 
-Individuell anpassen:
+## Continue _(45 min.)_
 
 - Klicke oben auf die Schaltfläche „**JavaScript**“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
 - Füge Bilder oder Soundeffekte deiner Wahl aus den Menüs `||brick:Brick||` oder `||music:Music||` ein.
@@ -238,4 +242,6 @@ Individuell anpassen:
 - Ergänze deine Kommentare durch ein Bild von deinem Programm.
 - Füge ein Foto von deinem Team ein!
 
-Congratulations! What will you design next?
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Line Detection](https://education.lego.com/en-us/lessons/mindstorms-ev3/line-detection/).

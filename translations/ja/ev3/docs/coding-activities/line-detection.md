@@ -2,27 +2,31 @@
 
 運転手の居眠りによる事故の防止に貢献し安全性を向上させる仕組みをデザインします。
 
-![車線に沿って前進する車の画像](/static/coding/line-detection/car-road-line.jpg)
+**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-## Connect（結びつける）
+[![Car following the line on the road — click to watch Connect video](/static/lessons/coding-activities/line-detection/car-road-line.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756\&source=embed\&photo%5fid=19837734)
 
-考えてみましょう：
+## Connect _(5 min.)_
+
+Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756&source=embed&photo%5fid=19837734)) to watch the intro video.
+
+**Think about:**
 
 - 自動運転車はどうやって信号の色に反応しているのでしょう？
 - 運転中に運転手が眠ってしまった場合はどうなりますか？
 - どうすれば運転手が眠ってしまったことを検出できますか？
 
-## Construct（組み立てる）
+## Construct _(15–30 min.)_
 
 ### 組み立て
 
 運転手の居眠りによる事故を防止できる@boardname@ビークルをデザインします。まずはこのモデルを組み立てます： Start by constructing this model:
 
-[![カラーセンサーを備えたEV3 ロボット](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
+[![EV3 robot with color sensor](/static/lessons/coding-activities/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
 
 ロボットが検出できる赤と緑の「信号」を組み立てます。レゴブロックやカラーテープ、白い紙をマーカーで塗ったものでも構いません。組み立て方： You can use LEGO bricks, colored tape, or marker on white paper. Building instructions:
 
-[![画像：四角形の色ブロック](/static/coding/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
+[![Color Squares](/static/lessons/coding-activities/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
 
 ### ~hint
 
@@ -34,24 +38,24 @@
 
 プログラムに取りかかる前にチェックしましょう：
 
-- モーターからポートBとCの間は正しく配線されていますか？
+- Are all the wires correctly connected from the motors to ports `B` and `C`?
 - 車輪は正しく取りつけられていますか?
 - 車輪は自由に回転していますか
-- カラーセンサーとポート3の間は配線されていますか？
+- Are the wires connected from the Color Sensor to port `3`?
 
-![EV3 駆動ベース](/static/coding/line-detection/ev3-robot-driving-base.jpg)
+![EV3 Driving Base](/static/lessons/coding-activities/line-detection/ev3-robot-driving-base.jpg)
 
 ### プログラム
 
 Autonomous cars need to recognize and respond to traffic lights automatically. Create a program that will make your robot stop at red lights. Make sure your robot is only responding to the color red. 自動運転車は信号を認識し、その色に応じて異なる反応をする機能が必要です。赤い信号でロボットを停止させるプログラムを作りましょう。ロボットが赤以外の色に反応しないようにしてください。ここまで成功したら、今度は信号が赤から緑に変わるとロボットがまた前進するようプログラムします
 
-プログラムに取りかかる前に考えてみましょう：
+**Before you program, think about:**
 
 - どうすればロボットが特定の色を検出するようにプログラムできますか？
 - どうすればロボットが特定の色を検出したら停止するようにプログラムできますか？
 - どのプログラミングブロックを使いますか？
 
-### ~ hint
+### ~hint
 
 下のブロックをプログラムに使う方法を考えてください：
 
@@ -87,7 +91,7 @@ loops.forever(function () {
 
 Congratulations! おめでとうございます！これでロボットが赤信号で停止できるようになりました。
 
-今度は信号が赤から緑に変わるとロボットがまた前進するようプログラムを拡張します。
+Now add to your program and have your robot drive forward again when the light changes from red to green.
 
 ### 回答例 - 赤色と緑色の検出ループ
 
@@ -110,7 +114,7 @@ loops.forever(function () {
 
 **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。
 
-## Contemplate（よく考える）
+## Contemplate _(35 min.)_
 
 運転中に運転手が眠ってしまった場合に起こることを再現するために、ロボットが線を超えるとアラームが鳴る機能を作ってみましょう。この機能は、多くの最新車に搭載されています。 This feature is often available in new cars.
 
@@ -147,11 +151,11 @@ loops.forever(function () {
 })
 ```
 
-#### ダウンロードして実行
+### ダウンロードして実行
 
 **Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。
 
-#### Differentiation
+### Differentiation
 
 ロボットが特定のルートを「自動操縦」で走行するようにプログラムしましょう。暗い線（または白い線）を認識してそれに反応するプログラムが必要です。ロボットが線から離れることなく線に沿って移動するプログラムを作成してください。 You will need to create a program that recognizes and responds to a dark line (or white line). You will create a line-following program and your robot will need to travel along the line without losing contact with it.
 
@@ -221,7 +225,7 @@ forever(function () {
 
 ### 共有
 
-考えてみましょう：
+**Think about:**
 
 - どこが難しかったですか？
 - 何か驚いたことはありましたか？
@@ -230,7 +234,7 @@ forever(function () {
 - もっと効率的にプログラムを作る方法はありませんか？
 - 実生活でこのプログラムをどのように使うことができますか？
 
-カスタマイズ：
+## Continue _(45 min.)_
 
 - **JavaScript**のタブをクリックして、コードに使われている数値を変えてみてください。
 - 自分で作った画像や`||brick:Brick||`（ブロック）や`||music:Music||`（音楽）メニューからサウンドを追加してみましょう。
@@ -238,4 +242,6 @@ forever(function () {
 - プログラムの画像をつけてコメントを添えてください。
 - チーム全員で撮った写真をつけましょう！
 
-Congratulations! おめでとうございます！次は何をデザインしたいですか？
+## Source
+
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Line Detection](https://education.lego.com/en-us/lessons/mindstorms-ev3/line-detection/).

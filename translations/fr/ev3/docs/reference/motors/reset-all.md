@@ -21,4 +21,5 @@ motors.resetAll();
 
 ## Voir Aussi
 
-[stop all](/reference/motors/motor/stop-all), [reset](/reference/motors/motor/reset)
+[stop all](/reference/motors/stop-all),
+[reset](/reference/motors/motor/reset)
