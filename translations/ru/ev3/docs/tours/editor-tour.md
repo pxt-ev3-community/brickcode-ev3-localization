@@ -1,57 +1,57 @@
-# Editor Tour
-- title: Editor tour
-- description: This tour shows the user around the LEGO MINDSTORMS EV3 editor, pointing out the toolbox, workspace, simulator, share button, and download button.
+# Тур по редактору
+- title: Тур по редактору
+- description: Этот ознакомительный тур знакомит пользователя с редактором LEGO MINDSTORMS EV3, показывая панель инструментов, рабочую область, симулятор, кнопку «Поделиться» и кнопку «Загрузить».
 
-## Welcome
-- title: Welcome!
-- description: New here? Take a tour of the editor!
+## Добро пожаловать
+- title: Добро пожаловать!
+- description: В первый раз здесь? Пройдите тур по редактору!
 - highlight: nothing
 - location: center
 
-## EV3 Simulator
-- title: EV3 Simulator
-- description: See what your code looks like running on the simulator!
+## Симулятор EV3
+- title: Симулятор EV3
+- description: Посмотрите, как ваша программа выполняется в симуляторе!
 - highlight: simulator
 - location: right
 
-## Toolbox
-- title: Toolbox
-- description: Drag out blocks of code from the Toolbox categories into the Workspace.
+## Панель инструментов
+- title: Панель инструментов
+- description: Перетащите блоки кода из категорий панели инструментов в рабочее пространство.
 - highlight: toolbox
 - location: right
 
-## Toolbox
-- title: Toolbox
-- description: Drag out snippets of code from the Toolbox categories into the Workspace.
+## Панель инструментов
+- title: Панель инструментов
+- description: Перетащите фрагменты кода из категорий панели инструментов в рабочее пространство.
 - highlight: monaco toolbox
 - location: right
 
-## Workspace
-- title: Workspace
-- description: Snap blocks of code together to build your program.
+## Рабочее пространство
+- title: Рабочее пространство
+- description: Соединяйте блоки кода между собой, чтобы собрать свою программу.
 - highlight: workspace
 - location: center
 
-## Workspace
-- title: Workspace
-- description: Write code to build your program.
+## Рабочее пространство
+- title: Рабочее пространство
+- description: Пишите код, чтобы создать свою программу.
 - highlight: monaco workspace
 - location: center
 
-## Share
-- title: Share
-- description: Create a link to your project to share with others.
+## Поделиться
+- title: Поделиться
+- description: Создайте ссылку на свой проект, чтобы поделиться им с другими.
 - highlight: share
 - location: below
 
-## Download
-- title: Download
-- description: Download your program onto your EV3 brick.
+## Загрузка
+- title: Загрузить
+- description: Загрузите свою программу на EV3.
 - highlight: download
 - location: above
 
-## Congrats
-- title: Congratulations!
-- description: You've completed the editor tour! 🤩🏆🤩 Happy coding!
+## Поздравление
+- title: Поздравляем!
+- description: Вы завершили тур по редактору! 🤩🏆🤩 Удачного программирования!
 - highlight: everything
 - location: center

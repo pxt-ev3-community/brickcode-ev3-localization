@@ -1,4 +1,4 @@
-# Motors
+# Моторы
 
 ## Руководство
 
@@ -34,7 +34,7 @@
   "url":"/tutorials/tank-zigzag",
   "imageUrl":"/static/tutorials/tank-zigzag.png"
 }, {
-  "name": "Накат или тормоз",
+  "name": "Остановка накатом или удержанием",
   "description": "Укажите моторам: катиться накатом или затормозить после завершения команды движения.",
   "cardType": "пример",
   "url":"/tutorials/coast-or-brake",
