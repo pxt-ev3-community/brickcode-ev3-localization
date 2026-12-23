@@ -38,7 +38,6 @@
   "image.getDimension|block": "$picture $dimension",
   "images._spriteImage|block": "%img",
   "images.createImage|block": "создать изображение шириной $width высотой $height",
-  "images.screenImage|block": "экран",
   "images|block": "изображения",
   "image|block": "изображение",
   "{id:category}Assets": "Ассеты",

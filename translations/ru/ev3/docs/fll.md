@@ -123,11 +123,11 @@ https://youtu.be/-AirqwC9DL4
 Скачайте [эту PDF-инструкцию](/file-manager.pdf) и перетащите её на диск контроллера.
 Это предоставит вам меню для удаления файлов.
 
-This updated version of File Manager (v2.0) can delete both programs and other files (`.rtf`, `.csv`, `.txt`, etc.), and can even delete itself from the brick (required for competitions when all extra programs must be removed).
+Обновленная версия файлового менеджера (v2.0) может удалять как программы, так и другие файлы (`.rtf`, `.csv`, `.txt`, и т.д. , и даже может удалить себя с контроллера (например, когда требуется на соревнованиях удаление всех дополнительных программ/файлов).
 
-For other common questions, try the [FAQ](/faq) page.
+Ответы на другие частые вопросы смотрите на странице [FAQ](/faq).
 
-## Workarounds
+## Альтернативы
 
 1. Удаление программ из контроллера EV3
 
