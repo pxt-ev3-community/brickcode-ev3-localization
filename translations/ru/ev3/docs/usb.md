@@ -1,4 +1,4 @@
-# USB WebHID Download
+# Загрузка по USB WebHID
 
 This guide explains how to connect your LEGO® MINDSTORMS® EV3 brick and download programs directly over a USB cable using **WebHID** in BrickCode.
 

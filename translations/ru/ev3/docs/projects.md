@@ -33,7 +33,7 @@
                 "imageUrl": "/static/tutorials/what-color.png"
         },
         {
-                "name": "Уроки по гироскопу",
+                "name": "Уроки по гироскопическому датчику",
                 "url": "/tutorials/ultrasonic-sensor",
                 "imageUrl": "/static/tutorials/object-near.png"
         },
@@ -48,7 +48,7 @@
                 "imageUrl": "/static/tutorials/security-alert.png"
         },
         {
-                "name": "Проектирование",
+                "name": "Инженерное проектирование",
                 "url": "/design-engineering",
                 "imageUrl": "/static/lessons/make-it-move-without-wheels.png"
         },

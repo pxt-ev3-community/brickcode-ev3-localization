@@ -39,7 +39,7 @@
 - [Руководство по ультразвуковому датчику расстояния](/tutorials/ultrasonic-sensor)
   - [Объект рядом](/tutorials/object-near)
   - [Следование по линии](/tutorials/line-following)
-- [Gyroscope Sensor Tutorials](/tutorials/gyroscope-sensor)
+- [Руководство по гироскопическому датчику](/tutorials/gyroscope-sensor)
   - [Калибровка](/tutorials/calibrate-gyro)
   - [Повернуть](/tutorials/turn-with-gyro)
   - [Двигайтесь прямо](/tutorials/move-straight-with-gyro)

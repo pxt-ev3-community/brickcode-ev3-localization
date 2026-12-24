@@ -31,7 +31,7 @@ Step by step guides to coding your @boardname@.
     "imageUrl": "/static/tutorials/what-color.png"
   },
   {
-    "name": "Гироскоп",
+    "name": "Гироскопический датчик",
     "description": "Двигайтесь прямо или поворачивайте точнее с помощью гироскопа.",
     "url": "/tutorials/gyroscope-sensor",
     "imageUrl": "/static/tutorials/calibrate-gyro.png"

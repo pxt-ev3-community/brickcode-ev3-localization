@@ -1,4 +1,4 @@
-# Image
+# Изображение
 
 An _Image_ is a monochrome pixel bitmap used to draw graphics or display sprites on the @boardname@ screen.
 
