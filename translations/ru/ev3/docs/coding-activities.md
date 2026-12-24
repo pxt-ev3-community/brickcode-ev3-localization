@@ -1,4 +1,4 @@
-# Coding Activities
+# Задания по программированию
 
 ## Проекты
 
@@ -12,15 +12,15 @@
     "cardType": "side"
   },
   {
-    "name": "Reversing Safely",
-    "description": "Design features for a car that will improve safety as it reverses.",
+    "name": "Безопасное движение задним ходом",
+    "description": "Спроектируйте функции автомобиля, повышающие безопасность при движении задним ходом.",
     "url": "/coding-activities/reversing-safely",
     "imageUrl": "/static/lessons/coding-activities/reversing-safely/gear-reverse-car.jpg",
     "cardType": "side"
   },
   {
-    "name": "Automatic Headlights",
-    "description": "Design car features that will improve nighttime driving safety.",
+    "name": "Автоматические фары",
+    "description": "Спроектируйте функции автомобиля, повышающие безопасность вождения в ночное время.",
     "url": "/coding-activities/automatic-headlights",
     "imageUrl": "/static/lessons/coding-activities/automatic-headlights/headlights-blinding.jpg",
     "cardType": "side"
@@ -40,29 +40,29 @@
     "cardType": "side"
   },
   {
-    "name": "Unlocking a Car",
-    "description": "Design a way to use passcodes to protect cars from thieves.",
+    "name": "Разблокировка автомобиля",
+    "description": "Спроектируйте способ использования кодов доступа для защиты автомобилей от угонщиков.",
     "url": "/coding-activities/unlocking-a-car",
     "imageUrl": "/static/lessons/coding-activities/unlocking-a-car/unlock-car-key.jpg",
     "cardType": "side"
   },
   {
-    "name": "Cruise Control",
-    "description": "Design a cruise control program to assist drivers by making their driving experience less stressful.",
+    "name": "Круиз-контроль",
+    "description": "Спроектируйте программу круиз-контроля, которая поможет водителям сделать вождение менее напряжённым.",
     "url": "/coding-activities/cruise-control",
     "imageUrl": "/static/lessons/coding-activities/cruise-control/cruise-control.jpg",
     "cardType": "side"
   },
   {
-    "name": "Roaming Vehicles",
-    "description": "Design an autonomous car that is safe enough to drive on the streets.",
+    "name": "Автономные транспортные средства",
+    "description": "Спроектируйте автономный автомобиль, достаточно безопасный для движения по улицам.",
     "url": "/coding-activities/roaming-vehicles",
     "imageUrl": "/static/lessons/coding-activities/roaming-vehicles/roaming-vehicles-gps.jpg",
     "cardType": "side"
   },
   {
-    "name": "Autonomous Intersection",
-    "description": "Design an autonomous car that can safely cross an intersection.",
+    "name": "Автономный перекрёсток",
+    "description": "Спроектируйте автономный автомобиль, способный безопасно пересекать перекрёсток.",
     "url": "/coding-activities/autonomous-intersection",
     "imageUrl": "/static/lessons/coding-activities/autonomous-intersection/traffic-light-green.jpg",
     "cardType": "side"

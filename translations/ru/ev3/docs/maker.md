@@ -1,4 +1,4 @@
-# Maker
+# Мейкерство
 
 ## Activities
 
@@ -12,8 +12,8 @@
     "cardType": "side"
   },
   {
-    "name": "Make a Puppet",
-    "description": "Use your imagination to make a Puppet that can be used for a play or tell a story!",
+    "name": "Создание марионетки",
+    "description": "Проявите воображение и создайте марионетку, которую можно использовать в спектакле или для рассказа истории!",
     "url": "/maker/puppet",
     "imageUrl": "/static/lessons/maker/make-a-puppet/lego-maker-puppet.jpg",
     "cardType": "side"
