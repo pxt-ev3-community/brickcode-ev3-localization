@@ -8,16 +8,19 @@
  *
  * Commands:
  *   node loc-tools.js status [--strings-only|--docs-only]
- *   node loc-tools.js export [--strings-only|--docs-only]
+ *   node loc-tools.js export [--strings-only|--docs-only] [--prune]
  *   node loc-tools.js download [langs...] [--strings-only|--docs-only]
  *   node loc-tools.js fetch-core [langs...] [--out <translationsDir>] [--refresh-core]
  *   node loc-tools.js crowdin-push [langs...] [--strings-only|--docs-only] [--skip-existing-sources]
+ *   node loc-tools.js crowdin-pre-sync
+ *   node loc-tools.js crowdin-post-sync
  *   node loc-tools.js crowdin-status
  *   node loc-tools.js compile [--to-sim] [--refresh-core]
  */
 
 const fs = require('fs');
 const path = require('path');
+const cp = require('child_process');
 const https = require('https');
 
 const locRepoDir = __dirname;
@@ -160,15 +163,258 @@ function getSelectedFiles(flags) {
     return list;
 }
 
+function parseCodecardBlocks(md) {
+    const blocks = [];
+    const re = /```codecard\r?\n([\s\S]*?)\r?\n```/g;
+    let m;
+    while ((m = re.exec(md)) !== null) {
+        try {
+            const cards = JSON.parse(m[1]);
+            if (Array.isArray(cards)) {
+                blocks.push({ full: m[0], cards, normalized: JSON.stringify(cards) });
+            }
+        } catch (e) {
+            return null;
+        }
+    }
+    return blocks;
+}
+
+function getCodecardSlug(url) {
+    if (!url || typeof url !== 'string') return '';
+    const clean = url.split('?')[0].split('#')[0].replace(/\/+$/, '');
+    const parts = clean.split('/').filter(Boolean);
+    return parts.length ? parts[parts.length - 1] : '';
+}
+
+function buildCodecardLookup(oldEnBlocks, oldLangBlocks) {
+    const enFlat = oldEnBlocks.flatMap(b => b.cards);
+    const langFlat = oldLangBlocks.flatMap(b => b.cards);
+    const byExactUrl = new Map();
+    const bySlug = new Map();
+    const slugCounts = new Map();
+    const byLowerName = new Map();
+    const nameCounts = new Map();
+
+    for (let i = 0; i < enFlat.length && i < langFlat.length; i++) {
+        const pair = { en: enFlat[i], tr: langFlat[i] };
+        if (enFlat[i].url) byExactUrl.set(enFlat[i].url, pair);
+        const slug = getCodecardSlug(enFlat[i].url);
+        if (slug) {
+            slugCounts.set(slug, (slugCounts.get(slug) || 0) + 1);
+            bySlug.set(slug, pair);
+        }
+        if (enFlat[i].name) {
+            const ln = enFlat[i].name.toLowerCase();
+            nameCounts.set(ln, (nameCounts.get(ln) || 0) + 1);
+            byLowerName.set(ln, pair);
+        }
+    }
+
+    return {
+        find(card) {
+            if (card.url && byExactUrl.has(card.url)) return byExactUrl.get(card.url);
+            const slug = getCodecardSlug(card.url);
+            if (slug && slugCounts.get(slug) === 1) return bySlug.get(slug);
+            if (card.name) {
+                const ln = card.name.toLowerCase();
+                if (nameCounts.get(ln) === 1) return byLowerName.get(ln);
+            }
+            return null;
+        }
+    };
+}
+
+function formatCodecardBlock(cards, sampleRaw) {
+    const indentMatch = sampleRaw.match(/\{\r?\n( +)"/);
+    const indent = indentMatch ? indentMatch[1].length : 4;
+    return '```codecard\n' + JSON.stringify(cards, null, indent) + '\n```';
+}
+
+function getTargetLangDirs() {
+    const transDir = path.join(locRepoDir, 'translations');
+    if (!fs.existsSync(transDir)) return [];
+    return fs.readdirSync(transDir).filter(item =>
+        item !== 'en' && fs.statSync(path.join(transDir, item)).isDirectory()
+    );
+}
+
+/**
+ * When a codecard block in an English .md file changes (e.g. a url/imageUrl/new card is added),
+ * Crowdin treats the whole fenced block as one string and resets translations.
+ * Preserve translated name/description/label fields across locales whenever English text stayed identical.
+ */
+function preserveCodecardTranslations(oldEnRaw, newEnRaw, crowdinRelPath) {
+    if (!oldEnRaw || !newEnRaw.includes('```codecard')) return 0;
+    const oldEnBlocks = parseCodecardBlocks(oldEnRaw);
+    const newEnBlocks = parseCodecardBlocks(newEnRaw);
+    if (!oldEnBlocks || !newEnBlocks || newEnBlocks.length === 0) return 0;
+
+    const sameBlocks = oldEnBlocks.length === newEnBlocks.length
+        && oldEnBlocks.every((b, i) => b.normalized === newEnBlocks[i].normalized);
+    if (sameBlocks) return 0;
+
+    let restoredFiles = 0;
+    for (const lang of getTargetLangDirs()) {
+        const langPath = path.join(locRepoDir, 'translations', lang, crowdinRelPath);
+        if (!fs.existsSync(langPath)) continue;
+
+        let curLangRaw = fs.readFileSync(langPath, 'utf8');
+        const curLangBlocks = parseCodecardBlocks(curLangRaw);
+        if (!curLangBlocks || curLangBlocks.length !== newEnBlocks.length) continue;
+
+        const lookup = buildCodecardLookup(oldEnBlocks, curLangBlocks);
+        let changed = 0;
+
+        for (let bi = 0; bi < newEnBlocks.length; bi++) {
+            const newCards = newEnBlocks[bi].cards.map(card => {
+                const cloned = JSON.parse(JSON.stringify(card));
+                const hit = lookup.find(card);
+                if (!hit) return cloned;
+
+                if (hit.tr.name && hit.tr.name !== hit.en.name
+                    && card.name && hit.en.name && card.name.toLowerCase() === hit.en.name.toLowerCase()) {
+                    cloned.name = hit.tr.name;
+                }
+                if (card.description && hit.en.description && card.description === hit.en.description
+                    && hit.tr.description && hit.tr.description !== hit.en.description) {
+                    cloned.description = hit.tr.description;
+                }
+                if (card.label && hit.en.label && card.label === hit.en.label
+                    && hit.tr.label && hit.tr.label !== hit.en.label) {
+                    cloned.label = hit.tr.label;
+                }
+                return cloned;
+            });
+
+            const nextNormalized = JSON.stringify(newCards);
+            // Skip blocks that still equal English (nothing translated yet) or didn't change
+            if (nextNormalized !== newEnBlocks[bi].normalized && nextNormalized !== curLangBlocks[bi].normalized) {
+                const formatted = formatCodecardBlock(newCards, newEnBlocks[bi].full);
+                curLangRaw = curLangRaw.replace(curLangBlocks[bi].full, () => formatted);
+                changed++;
+            }
+        }
+
+        if (changed > 0) {
+            fs.writeFileSync(langPath, curLangRaw, 'utf8');
+            restoredFiles++;
+            console.log(`  [PRESERVE] ${lang}/${crowdinRelPath} (${changed} codecard block(s))`);
+        }
+    }
+    return restoredFiles;
+}
+
+function lineSimilarity(aText, bText) {
+    const toLines = t => new Set(t.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0));
+    const a = toLines(aText);
+    const b = toLines(bText);
+    if (a.size === 0 || b.size === 0) return 0;
+    let shared = 0;
+    for (const line of a) if (b.has(line)) shared++;
+    return (2 * shared) / (a.size + b.size);
+}
+
+function removeEmptyParentDirs(filePath, stopDir) {
+    let dir = path.dirname(filePath);
+    const resolvedStop = path.resolve(stopDir);
+    while (path.resolve(dir) !== resolvedStop && path.resolve(dir).startsWith(resolvedStop + path.sep)) {
+        if (!fs.existsSync(dir) || fs.readdirSync(dir).length > 0) break;
+        fs.rmdirSync(dir);
+        dir = path.dirname(dir);
+    }
+}
+
 /**
  * Export English EV3 target strings and docs from pxt-ev3 into ./translations/en/ev3
  */
 function exportSources(flags = []) {
     const files = getSelectedFiles(flags);
-    console.log(`\n=== Exporting English EV3 Sources from ${ev3Dir} -> ./translations/en/ev3 ===`);
+    const prune = flags.includes('--prune');
+    const stringsOnly = flags.includes('--strings-only');
+    const docsOnly = flags.includes('--docs-only');
+    const pxtarget = getEv3TargetInfo();
+    const targetId = pxtarget.id || 'ev3';
+    const enTargetDir = path.join(locRepoDir, 'translations', 'en', targetId);
+
+    console.log(`\n=== Exporting English EV3 Sources from ${ev3Dir} -> ./translations/en/${targetId} ===`);
     let jsonKeys = 0;
     let jsonCount = 0;
     let mdCount = 0;
+    let preservedCodecards = 0;
+
+    // Snapshot previous English files before overwriting so renames & codecards can be preserved
+    const prevEnMap = new Map();
+    if (fs.existsSync(enTargetDir)) {
+        for (const existing of walkLocalFiles(enTargetDir)) {
+            if (stringsOnly && !existing.relPath.endsWith('.json')) continue;
+            if (docsOnly && !existing.relPath.endsWith('.md')) continue;
+            prevEnMap.set(`${targetId}/${existing.relPath}`, fs.readFileSync(existing.fullPath, 'utf8'));
+        }
+    }
+
+    const nextCrowdinSet = new Set(files.map(f => f.crowdinRelPath));
+    const oldEnForNewPath = new Map();
+
+    if (prune && prevEnMap.size > 0) {
+        const removedMd = [...prevEnMap.keys()].filter(k => k.endsWith('.md') && !nextCrowdinSet.has(k));
+        const addedFiles = files.filter(f => f.kind === 'md' && !prevEnMap.has(f.crowdinRelPath));
+        const candidates = [];
+
+        for (const oldRel of removedMd) {
+            const oldRaw = prevEnMap.get(oldRel);
+            const oldBase = path.posix.basename(oldRel);
+            for (const nf of addedFiles) {
+                const newRaw = fs.readFileSync(nf.sourcePath, 'utf8');
+                let score = lineSimilarity(oldRaw, newRaw);
+                if (oldBase === nf.fileName) score = Math.max(score, 0.5) + 0.2;
+                if (score >= 0.45) {
+                    candidates.push({ oldRel, newRel: nf.crowdinRelPath, score, oldRaw });
+                }
+            }
+        }
+
+        candidates.sort((a, b) => b.score - a.score);
+        const matchedOld = new Set();
+        const matchedNew = new Set();
+
+        for (const c of candidates) {
+            if (matchedOld.has(c.oldRel) || matchedNew.has(c.newRel)) continue;
+            matchedOld.add(c.oldRel);
+            matchedNew.add(c.newRel);
+            oldEnForNewPath.set(c.newRel, c.oldRaw);
+
+            for (const lang of getTargetLangDirs()) {
+                const oldLangPath = path.join(locRepoDir, 'translations', lang, c.oldRel);
+                const newLangPath = path.join(locRepoDir, 'translations', lang, c.newRel);
+                if (fs.existsSync(oldLangPath) && !fs.existsSync(newLangPath)) {
+                    ensureDir(path.dirname(newLangPath));
+                    fs.renameSync(oldLangPath, newLangPath);
+                    removeEmptyParentDirs(oldLangPath, path.join(locRepoDir, 'translations', lang, targetId));
+                }
+            }
+            console.log(`  [RENAME] ${c.oldRel} -> ${c.newRel}`);
+        }
+
+        for (const oldRel of prevEnMap.keys()) {
+            if (nextCrowdinSet.has(oldRel)) continue;
+            const oldEnPath = path.join(locRepoDir, 'translations', 'en', oldRel);
+            if (fs.existsSync(oldEnPath)) {
+                fs.unlinkSync(oldEnPath);
+                removeEmptyParentDirs(oldEnPath, enTargetDir);
+            }
+            if (!matchedOld.has(oldRel)) {
+                for (const lang of getTargetLangDirs()) {
+                    const oldLangPath = path.join(locRepoDir, 'translations', lang, oldRel);
+                    if (fs.existsSync(oldLangPath)) {
+                        fs.unlinkSync(oldLangPath);
+                        removeEmptyParentDirs(oldLangPath, path.join(locRepoDir, 'translations', lang, targetId));
+                    }
+                }
+                console.log(`  [PRUNE] ${oldRel}`);
+            }
+        }
+    }
 
     for (const f of files) {
         const outPath = path.join(locRepoDir, 'translations', 'en', f.crowdinRelPath);
@@ -182,12 +428,16 @@ function exportSources(flags = []) {
             fs.writeFileSync(outPath, JSON.stringify(sorted, null, 2), 'utf8');
         } else {
             const raw = fs.readFileSync(f.sourcePath, 'utf8');
+            const prevRaw = oldEnForNewPath.get(f.crowdinRelPath) || prevEnMap.get(f.crowdinRelPath);
+            if (prevRaw) {
+                preservedCodecards += preserveCodecardTranslations(prevRaw, raw, f.crowdinRelPath);
+            }
             mdCount++;
             fs.writeFileSync(outPath, raw, 'utf8');
         }
     }
 
-    console.log(`Exported ${jsonCount} JSON files (${jsonKeys} keys) and ${mdCount} Markdown doc files into ./translations/en/ev3\n`);
+    console.log(`Exported ${jsonCount} JSON files (${jsonKeys} keys) and ${mdCount} Markdown doc files into ./translations/en/${targetId}${preservedCodecards ? ` (preserved codecard translations in ${preservedCodecards} locale file(s))` : ''}\n`);
 }
 
 /**
@@ -583,23 +833,7 @@ function walkLocalFiles(dir, relPrefix = '') {
     return results.sort((a, b) => a.relPath.localeCompare(b.relPath));
 }
 
-async function crowdinPush(langsFilter = [], flags = []) {
-    const { token, projectId } = getCrowdinConfig();
-    const stringsOnly = flags.includes('--strings-only');
-    const docsOnly = flags.includes('--docs-only');
-    const skipExistingSources = flags.includes('--skip-existing-sources');
-
-    const matchesFilter = (relPath) => {
-        if (stringsOnly && !relPath.endsWith('.json')) return false;
-        if (docsOnly && !relPath.endsWith('.md')) return false;
-        return true;
-    };
-
-    console.log(`\n=== Pushing BrickCode EV3 localization to Crowdin project ${projectId} ===`);
-    const project = (await crowdinApi('GET', `/projects/${projectId}`, null, token)).data;
-    console.log(`Project: ${project.name} (${project.identifier}), target languages: ${project.targetLanguageIds.join(', ')}`);
-
-    // 1. Load existing directories & files from Crowdin
+async function createCrowdinClientHelpers(projectId, token) {
     const dirByPath = new Map();
     const dirPromiseByPath = new Map();
     for (const d of await crowdinApiListAll(`/projects/${projectId}/directories`, token)) {
@@ -608,6 +842,24 @@ async function crowdinPush(langsFilter = [], flags = []) {
     const fileByPath = new Map();
     for (const f of await crowdinApiListAll(`/projects/${projectId}/files`, token)) {
         fileByPath.set(f.path, f);
+    }
+
+    async function ensureSingleDir(fullPath, name, parentId) {
+        if (dirByPath.has(fullPath)) return dirByPath.get(fullPath);
+        if (dirPromiseByPath.has(`single:${fullPath}`)) return dirPromiseByPath.get(`single:${fullPath}`);
+
+        const p = (async () => {
+            const created = (await crowdinApi('POST', `/projects/${projectId}/directories`, {
+                name,
+                directoryId: parentId
+            }, token)).data;
+            dirByPath.set(created.path, created);
+            console.log(`  [MKDIR] ${created.path} (id=${created.id})`);
+            return created;
+        })();
+
+        dirPromiseByPath.set(`single:${fullPath}`, p);
+        return p;
     }
 
     async function ensureCrowdinDir(crowdinDirPath) {
@@ -634,23 +886,141 @@ async function crowdinPush(langsFilter = [], flags = []) {
         return promise;
     }
 
-    async function ensureSingleDir(fullPath, name, parentId) {
-        if (dirByPath.has(fullPath)) return dirByPath.get(fullPath);
-        if (dirPromiseByPath.has(`single:${fullPath}`)) return dirPromiseByPath.get(`single:${fullPath}`);
+    return { dirByPath, fileByPath, ensureCrowdinDir };
+}
 
-        const p = (async () => {
-            const created = (await crowdinApi('POST', `/projects/${projectId}/directories`, {
-                name,
-                directoryId: parentId
-            }, token)).data;
-            dirByPath.set(created.path, created);
-            console.log(`  [MKDIR] ${created.path} (id=${created.id})`);
-            return created;
-        })();
-
-        dirPromiseByPath.set(`single:${fullPath}`, p);
-        return p;
+async function uploadTranslationFileToCrowdin(projectId, token, lang, fileObj, fullPath, fileName, crowdinPath) {
+    const raw = fs.readFileSync(fullPath, 'utf8');
+    if (crowdinPath.endsWith('.json')) {
+        const parsed = JSON.parse(raw);
+        if (Object.keys(parsed).length === 0) return null;
+    } else if (!raw.trim()) {
+        return null;
     }
+    const storageId = await crowdinAddStorage(fileName, raw, token);
+    const trResp = await crowdinApi('POST', `/projects/${projectId}/translations/${encodeURIComponent(lang)}`, {
+        storageId,
+        fileId: fileObj.id,
+        importEqSuggestions: true,
+        autoApproveImported: true
+    }, token);
+    return trResp.data?.info;
+}
+
+async function crowdinPreSync() {
+    let diffOutput = '';
+    try {
+        diffOutput = cp.execFileSync('git', ['-C', locRepoDir, 'diff', '--name-status', '-M30', 'HEAD~1..HEAD', '--', 'translations/en'], { encoding: 'utf8' });
+    } catch (e) {
+        console.log('No parent commit available for crowdin-pre-sync; skipping rename sync.');
+        return;
+    }
+
+    const renames = [];
+    for (const line of diffOutput.split(/\r?\n/)) {
+        if (!line.startsWith('R')) continue;
+        const parts = line.split('\t');
+        if (parts.length !== 3) continue;
+        const oldPath = '/' + parts[1].replace(/^translations\/en\//, '');
+        const newPath = '/' + parts[2].replace(/^translations\/en\//, '');
+        if (oldPath !== newPath) renames.push({ oldPath, newPath });
+    }
+
+    if (renames.length === 0) {
+        console.log('No renamed source files in HEAD~1..HEAD.');
+        return;
+    }
+
+    const { token, projectId } = getCrowdinConfig();
+    const { fileByPath, ensureCrowdinDir } = await createCrowdinClientHelpers(projectId, token);
+
+    for (const { oldPath, newPath } of renames) {
+        const oldFile = fileByPath.get(oldPath);
+        if (!oldFile || fileByPath.has(newPath)) continue;
+
+        const targetDirPath = path.posix.dirname(newPath);
+        const targetDir = await ensureCrowdinDir(targetDirPath);
+        const targetName = path.posix.basename(newPath);
+        const ops = [];
+        if (oldFile.directoryId !== targetDir.id) ops.push({ op: 'replace', path: '/directoryId', value: targetDir.id });
+        if (oldFile.name !== targetName) ops.push({ op: 'replace', path: '/name', value: targetName });
+        if (ops.length === 0) continue;
+
+        const updated = (await crowdinApi('PATCH', `/projects/${projectId}/files/${oldFile.id}`, ops, token)).data;
+        fileByPath.delete(oldPath);
+        fileByPath.set(updated.path, updated);
+        console.log(`  [CROWDIN RENAME] ${oldPath} -> ${updated.path} (id=${oldFile.id})`);
+    }
+}
+
+async function crowdinPostSync() {
+    let diffOutput = '';
+    try {
+        diffOutput = cp.execFileSync('git', ['-C', locRepoDir, 'diff', '--name-status', '-M30', 'HEAD~1..HEAD', '--', 'translations'], { encoding: 'utf8' });
+    } catch (e) {
+        console.log('No parent commit available for crowdin-post-sync; skipping restored translation upload.');
+        return;
+    }
+
+    const items = [];
+    for (const rawLine of diffOutput.split(/\r?\n/)) {
+        if (!rawLine.trim()) continue;
+        const parts = rawLine.split('\t');
+        const status = parts[0];
+        if (status === 'D' || status === 'R100') continue;
+        const targetRel = (status.startsWith('R') ? parts[2] : parts[1] || '').trim().replace(/\\/g, '/');
+        const m = targetRel.match(/^translations\/([^/]+)\/(.+)$/);
+        if (!m || m[1] === 'en') continue;
+        if (!m[2].endsWith('.md') && !m[2].endsWith('.json')) continue;
+        const fullPath = path.join(locRepoDir, targetRel);
+        if (!fs.existsSync(fullPath)) continue;
+        items.push({ lang: m[1], crowdinPath: '/' + m[2], fullPath, fileName: path.posix.basename(m[2]) });
+    }
+
+    if (items.length === 0) {
+        console.log('No restored translation files in HEAD~1..HEAD.');
+        return;
+    }
+
+    const { token, projectId } = getCrowdinConfig();
+    const { fileByPath } = await createCrowdinClientHelpers(projectId, token);
+    console.log(`\n=== Uploading ${items.length} restored translation file(s) to Crowdin ===`);
+
+    await runPool(items, 4, async (item) => {
+        const fileObj = fileByPath.get(item.crowdinPath);
+        if (!fileObj) {
+            console.log(`  [SKIP] ${item.lang} ${item.crowdinPath} (missing on Crowdin)`);
+            return;
+        }
+        try {
+            const info = await uploadTranslationFileToCrowdin(projectId, token, item.lang, fileObj, item.fullPath, item.fileName, item.crowdinPath);
+            if (info) {
+                console.log(`  [OK] ${item.lang} ${item.crowdinPath}: imported=${info.imported?.strings || 0}, approved=${info.approved?.strings || 0}`);
+            }
+        } catch (err) {
+            console.error(`  [ERR] ${item.lang} ${item.crowdinPath}: ${err.message}`);
+        }
+    });
+}
+
+async function crowdinPush(langsFilter = [], flags = []) {
+    const { token, projectId } = getCrowdinConfig();
+    const stringsOnly = flags.includes('--strings-only');
+    const docsOnly = flags.includes('--docs-only');
+    const skipExistingSources = flags.includes('--skip-existing-sources');
+
+    const matchesFilter = (relPath) => {
+        if (stringsOnly && !relPath.endsWith('.json')) return false;
+        if (docsOnly && !relPath.endsWith('.md')) return false;
+        return true;
+    };
+
+    console.log(`\n=== Pushing BrickCode EV3 localization to Crowdin project ${projectId} ===`);
+    const project = (await crowdinApi('GET', `/projects/${projectId}`, null, token)).data;
+    console.log(`Project: ${project.name} (${project.identifier}), target languages: ${project.targetLanguageIds.join(', ')}`);
+
+    // 1. Load existing directories & files from Crowdin
+    const { dirByPath, fileByPath, ensureCrowdinDir } = await createCrowdinClientHelpers(projectId, token);
 
     // 2. Upload/update English source files
     const enEv3Dir = path.join(locRepoDir, 'translations', 'en', 'ev3');
@@ -728,23 +1098,9 @@ async function crowdinPush(langsFilter = [], flags = []) {
                 console.log(`  [SKIP] ${crowdinPath} (missing on Crowdin)`);
                 return;
             }
-            const raw = fs.readFileSync(f.fullPath, 'utf8');
-            if (f.relPath.endsWith('.json')) {
-                const parsed = JSON.parse(raw);
-                if (Object.keys(parsed).length === 0) return;
-            } else if (!raw.trim()) {
-                return;
-            }
-
             try {
-                const storageId = await crowdinAddStorage(f.fileName, raw, token);
-                const trResp = await crowdinApi('POST', `/projects/${projectId}/translations/${encodeURIComponent(lang)}`, {
-                    storageId,
-                    fileId: fileObj.id,
-                    importEqSuggestions: true,
-                    autoApproveImported: true
-                }, token);
-                const info = trResp.data?.info;
+                const info = await uploadTranslationFileToCrowdin(projectId, token, lang, fileObj, f.fullPath, f.fileName, crowdinPath);
+                if (!info) return;
                 const imported = info?.imported?.strings || 0;
                 const approved = info?.approved?.strings || 0;
                 totalImported += imported;
@@ -804,6 +1160,10 @@ async function main() {
         await fetchCoreTranslations(posArgs.slice(1), outDir, refreshCore);
     } else if (command === 'crowdin-push') {
         await crowdinPush(posArgs.slice(1), flags);
+    } else if (command === 'crowdin-pre-sync') {
+        await crowdinPreSync();
+    } else if (command === 'crowdin-post-sync') {
+        await crowdinPostSync();
     } else if (command === 'crowdin-status') {
         await crowdinStatus();
     } else if (command === 'compile') {
@@ -814,7 +1174,7 @@ async function main() {
     } else if (command === 'status') {
         showStatus();
     } else {
-        console.log(`Usage: node loc-tools.js [status | export | download <langs...> | fetch-core [langs...] [--out <dir>] | crowdin-push [langs...] | crowdin-status | compile] [--strings-only] [--docs-only] [--skip-existing-sources] [--to-sim] [--refresh-core]`);
+        console.log(`Usage: node loc-tools.js [status | export [--prune] | download <langs...> | fetch-core [langs...] [--out <dir>] | crowdin-push [langs...] | crowdin-pre-sync | crowdin-post-sync | crowdin-status | compile] [--strings-only] [--docs-only] [--skip-existing-sources] [--to-sim] [--refresh-core]`);
     }
 }
 

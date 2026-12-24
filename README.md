@@ -67,7 +67,9 @@ To enable it, add the following repository secrets in GitHub (**Settings → Sec
 node loc-tools.js status
 
 # Re-export latest English EV3 source strings & docs from ../pxt-ev3
-node loc-tools.js export
+# Automatically preserves translated codecard fields when URLs/cards change
+# (--prune also detects renamed .md files and cleans removed paths)
+node loc-tools.js export [--prune]
 # (optional flags: --strings-only, --docs-only)
 
 # Push sources and existing translations to Crowdin (requires CROWDIN_PERSONAL_TOKEN)

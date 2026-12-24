@@ -12,6 +12,10 @@ on:
     - cron: '0 4 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: crowdin-sync
+  cancel-in-progress: false
+
 jobs:
   synchronize-with-crowdin:
     runs-on: ubuntu-latest
@@ -22,11 +26,44 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 2
 
-      - name: Sync sources & approved translations directly to main
+      - name: Setup Node.js
+        if: github.event_name == 'push'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Sync renamed files in Crowdin before source upload
+        if: github.event_name == 'push'
+        run: node loc-tools.js crowdin-pre-sync
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+
+      - name: Upload English sources to Crowdin
+        if: github.event_name == 'push'
         uses: crowdin/github-action@v3
         with:
-          upload_sources: ${{ github.event_name == 'push' }}
+          upload_sources: true
+          upload_translations: false
+          download_translations: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+
+      - name: Upload restored translations (codecard / moved files) to Crowdin
+        if: github.event_name == 'push'
+        run: node loc-tools.js crowdin-post-sync
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+
+      - name: Download approved translations to main
+        uses: crowdin/github-action@v3
+        with:
+          upload_sources: false
           upload_translations: false
           download_translations: true
           skip_untranslated_strings: true
