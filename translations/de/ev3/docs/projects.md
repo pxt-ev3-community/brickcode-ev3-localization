@@ -63,6 +63,11 @@
                 "imageUrl": "/static/lessons/design-engineering/make-it-move-with-wheels.png"
         },
         {
+                "name": "Computer Integrated Manufacturing",
+                "url": "/cim",
+                "imageUrl": "/static/cim/make-a-cnc-drawing-machine/cover.jpg"
+        },
+        {
                 "name": "Coding Activities",
                 "url": "/coding-activities",
                 "imageUrl": "/static/lessons/coding-activities/autonomous-parking/auto-parking-connect.jpg"
