@@ -16,6 +16,14 @@
     - [Try](/getting-started/try)
     - [Utilisation](/getting-started/use)
 
+- [Engineering Lab](/engineering-lab)
+    - [Trial and Error](/engineering-lab/trial-and-error)
+    - [First Gear](/engineering-lab/first-gear)
+    - [Shifting Gears](/engineering-lab/shifting-gears)
+    - [Sliding Down a Slope](/engineering-lab/sliding-down-a-slope)
+    - [Free Falling](/engineering-lab/free-falling)
+    - [Drive Up a Slope](/engineering-lab/drive-up-a-slope)
+
 - [Tutoriels](/tutorials)
     - [Wake Up!](/tutorials/wake-up)
     - [Make An Animation](/tutorials/make-an-animation)

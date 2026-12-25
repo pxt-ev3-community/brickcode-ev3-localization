@@ -16,6 +16,14 @@
     - [Der erste Versuch](/getting-started/try)
     - [Verwendung](/getting-started/use)
 
+- [Engineering Lab](/engineering-lab)
+    - [Trial and Error](/engineering-lab/trial-and-error)
+    - [First Gear](/engineering-lab/first-gear)
+    - [Shifting Gears](/engineering-lab/shifting-gears)
+    - [Sliding Down a Slope](/engineering-lab/sliding-down-a-slope)
+    - [Free Falling](/engineering-lab/free-falling)
+    - [Drive Up a Slope](/engineering-lab/drive-up-a-slope)
+
 - [Anleitungen](/tutorials)
     - [Aufwachen!](/tutorials/wake-up)
     - [Erstellen einer Animation](/tutorials/make-an-animation)
