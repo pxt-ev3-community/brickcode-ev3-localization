@@ -48,6 +48,11 @@
                 "imageUrl": "/static/tutorials/security-alert.png"
         },
         {
+                "name": "Space Challenge",
+                "url": "/space-challenge",
+                "imageUrl": "/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg"
+        },
+        {
                 "name": "Design Engineering",
                 "url": "/design-engineering",
                 "imageUrl": "/static/lessons/make-it-move-without-wheels.png"
