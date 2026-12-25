@@ -13,6 +13,11 @@
                 "imageUrl": "https://legoeducation.videomarketingplatform.co/27288170/35719444/5d009e5f93fbf479c2e5ed2bf87a7990/thumbnail.png"
         },
         {
+                "name": "Engineering Lab",
+                "url": "/engineering-lab",
+                "imageUrl": "/static/engineering-lab/trial-and-error/cover.jpg"
+        },
+        {
                 "name": "Руководство по работе с контроллером",
                 "url": "/tutorials/brick",
                 "imageUrl": "/static/tutorials/wake-up.png"
