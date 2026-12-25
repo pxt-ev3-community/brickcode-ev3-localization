@@ -1,105 +1,72 @@
 # Make It Move Without Wheels
 
-## Установление взаимосвязей
+## Step 1 - Mission briefing @unplugged
 
-### Design Brief
+Move a robot at least 30 cm without wheels driving it. Use at least one motor. How could a walking or crawling mechanism push against the floor?
 
-Спроектируйте, постройте и запрограммируйте робота, который может перемещаться без помощи колёс.
+![Make it move without wheels banner](/static/lessons/make-it-move/make-it-move-without-wheels.png)
 
-![Баннер «Научите робота двигаться»](/static/lessons/make-it-move/make-it-move-without-wheels.png)
+**Duration:** unspecified · **Level:** unspecified · **Grades (ages):** unspecified for this legacy BrickCode activity.
 
-Ваш робот сможет:
-
-- перемещаться на расстояние не менее 30 см;
-- использовать по меньшей мере один мотор;
-- Use NO wheels for locomotion
-
-### Мозговой штурм
-
-В природе животные перемещаются самыми разными способами. Однако ни у одного животного нет колёс. Получится ли у нас собрать робота, который бы имитировал способ перемещения какого-либо животного? Используя моторы и ноги, соберите робота, который может перемещаться без помощи колёс.
-
-## Конструирование
-
-### Build
-
-Чтобы найти идеи для вдохновения, вспомните, как перемещаются различные животные. Вы будете собирать робота, который будет шагать, ползать, прыгать или извиваться?  Собранный вами механизм может быть подключён или не подключён к модулю EV3. Для создания своей модели вы можете использовать элементы LEGO, изображённые на рисунке, а затем добавить другие элементы.
-
-### Building Hint
-
-Если вам нужна помощь, выполните следующие инструкции по сборке.
+## Step 2 - Explore the Toddle Bot @unplugged
 
 [![Робот-малыш](/static/lessons/make-it-move/toddle-bot.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/toddle%20bot-3dcad146d7f5deac4753f93e9dcc0739.pdf)
 
-Нажмите [здесь](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/toddle%20bot-3dcad146d7f5deac4753f93e9dcc0739.pdf)
+Open the picture to see the LEGO building instructions. Trace how motor D moves the legs. Which parts touch the floor in each half turn?
 
-### ~hint
+## Step 3 - Build the system
 
-Если открыть инструкции при помощи нажатия на рисунок выше невозможно, нажмите на него правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы загрузить файл в формате PDF.
+Build the walking mechanism using the [Toddle Bot building instructions](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/toddle%20bot-3dcad146d7f5deac4753f93e9dcc0739.pdf). The program uses Large motor D and Enter; do not substitute wheels as the locomotion mechanism.
 
-### ~
+**Connections:** Keep the saved Toddle Bot connection: Large motor **D** and the EV3 center button. The old LEGO archive describes a separate Walker Bot; it is not this saved model.
 
-### Программа
+## Step 4 - Program the behavior
 
-Перед тем как начать программировать, ответьте на следующие вопросы:
+The saved Toddle Bot program starts after the EV3 center button is pressed, runs Large motor D at −100% for 30 seconds, stops all motors, and shows the fixed `30cm` label. The label is not a measured distance.
 
-- Как вы запрограммируете передвижение робота?
-- Как вы запрограммируете остановку робота?
-- Как вы запрограммируете отображение пройденного роботом расстояния?
+## Step 5 - Test the walking motor
 
-Какие программные блоки вы будете использовать:
+Use `||motors:run||` to check the direction of D with a brief pulse while the walking mechanism is raised.
 
-- для включения и выключения одного или нескольких моторов?
-- для отображения пройденного расстояния?
+```blocks
+let walkingMotor = motors.largeD
+walkingMotor.run(-100, 500, MoveUnit.MilliSeconds)
+```
 
-### Пример программы
+## Step 6 - Test the start button
 
-Example code of a robot that moves without wheels using one motor:
-
-- Робот перемещается с помощью `большого мотора D`, вращающегося со скоростью `–100`.
-- Робот перемещается в течение `30 000` миллисекунд (30 секунд).
-- Робот останавливается.
-- На экране отображается сообщение `«30 см»`.
+Use `||brick:on enter pressed||` with `||brick:show string||` to check the Enter trigger and text output before running the full timed movement.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
-    motors.largeD.run(-100)
-    loops.pause(30000)
-    motors.stopAll()
-    brick.showString("30cm", 1)
+    brick.printString("30cm", 1)
 })
 ```
 
-### Загрузите и испытайте
+## Step 7 - Check your full program
 
-Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
+Compare the block connections and parameters with this complete program before downloading.
 
-## Contemplate
+```blocks
+let walkingMotor = motors.largeD
+brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
+    walkingMotor.run(-100)
+    loops.pause(30000)
+    motors.stopAll()
+    brick.printString("30cm", 1)
+})
+```
 
-### Test and Analyze
+## Step 8 - Download and test
 
-Подумайте над этим:
+Download the program to the EV3 Brick and press the center button. Measure how far the robot actually moved; the displayed `30cm` is the target label from the original sample, not a sensor measurement. Check that no wheel is driving the robot. Record one successful feature and one change to try next.
 
-- Использует ли робот для передвижения что-либо иное, кроме колёс? Проследите движение от оси мотора до механизмов, которые перемещают робота вперёд, назад или в стороны. Колёса можно использовать для стабилизации робота, но не для его передвижения.
-- Отображает ли робот пройденное расстояние? Является ли оно точным? Откуда вы знаете?
-- Какая часть вашей модели работает особенно хорошо?
-- What is a change that you need to make?
-- What will you try next?
+## Step 9 - Review and share
 
-## Продолжить
+Trace the movement from motor D through the mechanism to the floor. Does the robot move at least 30 cm, and how did you measure it? Try making it move more slowly, quickly, or farther. Share a short performance video, deconstruction photo guide, or a commented block image.
 
-### Персонализируйте свой проект
+### Source
 
-- Добавьте/удалите детали LEGO, чтобы сделать движения робота более точными. Ваш робот будет шагать, ползать, прыгать или извиваться? Он будет перемещаться медленнее, быстрее или дальше?
-- Перейдите на вкладку JavaScript и попробуйте поменять значения различных переменных, используемых в программе.
-- Добавьте любые изображения и звуки, выбрав соответствующие программные блоки из меню «Модуль» или «Музыка».
-- Ваш робот напоминает какое-нибудь животное? Добавьте к вашему проекту дополнительные декоративные элементы и материалы.
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Move Without Wheels](https://le-www-live-s.legocdn.com/ev3/dep/1.0/MakeItMove_WithoutWheels.pdf#page=28).
 
-## Общение
-
-- Сделайте видеозапись своего проекта, в особенности его итоговой презентации и функционирования робота.
-- Объясните некоторые важные функции вашей программы.
-- Составьте инструкцию по сборке вашей модели, сделав серию фотографий в процессе её разборки.
-- Приложите изображение вашей программы с комментариями.
-- Добавьте фото вашей рабочей группы!
-
-Поздравляем! Что вы будете проектировать дальше?
+The archived challenge uses a Walker Bot. This version keeps the Toddle Bot model and motor D program from the original BrickCode activity.

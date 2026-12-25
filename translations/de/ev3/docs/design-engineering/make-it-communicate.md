@@ -1,99 +1,112 @@
-# System mit Kommunikationsfunktion
+# Make a System That Communicates
 
-## Verknüpfen
+## Step 1 - Mission briefing @unplugged
 
-### Design Brief
+Design a system that follows a path and communicates its position at least twice. Add green and red checkpoints that report where the Track Rover is.
 
-Konstruiere, baue und programmiere ein Robotersystem, das einem bestimmten Weg folgt und seine Position mindestens zweimal meldet (kommuniziert), während es diese Strecke zurücklegt.
+![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-communicate.png)
 
-https://www.youtube.com/watch?v=6piMI1JPDQc
+**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-- Robotersysteme werden aus kleineren zusammengehörigen Teilsystemen aufgebaut. Sieh dir das in dem Video gezeigte System aus der Automobilherstellung an. Welche Teilsysteme kannst du erkennen?
-- Welche Arten von Robotern folgen einem vorgegebenen Weg?
-- Welche Art von Robotersystem möchtest du bauen?
+## Step 2 - Watch the lesson video @unplugged
 
-### Ideen sammeln
+The official LEGO system chapter includes a Track Rover example. This video is from that official system lesson page.
 
-Discuss different solutions to the design brief.
+[![Open the official Track Rover lesson video](/static/lessons/design-engineering/make-it-communicate-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857954\&showDescriptions=0\&source=embed\&token=79c99735f906403a4dd7f2909935983d)
 
-Überlege dir Folgendes:
-- Welche Art von motorisiertem Mechanismus kann verwendet werden, um die Bewegungen eines Roboters zu steuern?
-- Wie kann der Roboter wahrnehmen, ob er sich auf dem richtigen Weg befindet?
-- Wie kann der Roboter seine Position melden (kommunizieren)?
+[Open the Track Rover lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857954&showDescriptions=0&source=embed&token=79c99735f906403a4dd7f2909935983d)
 
-![EV3 + LEGO Steine](/static/lessons/make-it-communicate/ev3-plus-parts.jpg)
+## Step 3 - Build the system
 
-## Konstruktionsaufgabe
+Build the Track Rover with EV3 frames, two mirrored track assemblies, and Color Sensor 2 aimed at the path. Connect the tracks to B and C and mount the sensor on input 3. Preserve the original [Track Rover assembly guide](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/ev3-dep/building%20instructions/track-rover-bi-6aadb1b053df0c58a0dea108b5ce0eea.pdf).
 
-### Bauen
-
-Probiere zunächst die abgebildeten LEGO Elemente aus und nutze sie dann für deinen Roboter.
-
-Weitere Ideen zum Bauen:
-
-[![EV3 Gestelle](/static/lessons/make-it-communicate/ev3-frames.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
+[![EV3 frames](/static/lessons/make-it-communicate/ev3-frames.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
 
 [![Ketten](/static/lessons/make-it-communicate/ev3-tracks.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/tracks-32d7554813af3f25cf5012d54a4bad2b.pdf)
 
 [![Farbsensor 2](/static/lessons/make-it-communicate/ev3-color-sensor2.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v2-e7fd54b6fa3cdfe36f414c1d2510f9cb.pdf)
 
-### ~hint
+![Original Track Rover model](/static/lessons/make-it-communicate/ev3-track-rover2.jpg)
 
-Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigten Abbildungen klickst, klicke stattdessen mit der rechten Maustaste auf eine Abbildung und wähle „Link speichern als“ aus, um die Anleitung als PDF-Datei herunterzuladen.
+**Connections:** Use Large motors **B and C** for the tracks and Color sensor **input 3** to follow a line and detect green and red markers.
 
-### ~
+[View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8253ab6c6dc4fb26/5ec7f368401560610eb7c56a/track-rover-bi.pdf?locale=en-us)
 
-Baue einen Weg, dem dein Roboter folgen soll. Verwende dazu Isolierband, das du auf dem Fußboden aufklebst, oder einen Buntstift und Papier. Du kannst verschiedene Objekte als Meilensteine verwenden, um einen Weg vorzugeben, der vom Berührungssensor, Farbsensor oder Ultraschallsensor erkannt wird.
+## Step 4 - Program the behavior
 
-### Programmieren
+The Track Rover follows a path: white drives C at −100% while B stops; black and other colors drive B at −100% while C stops. At green or red it stops, plays the matching sound, waits one second, then drives until the sensor sees white or no color. The saved upstream BrickCode sample is retained as a distinct variant.
 
-Bevor du mit dem Programmieren beginnst, überlege dir Folgendes:
+## Step 5 - Read the color sensor
 
-- Wie lässt sich der Roboter so programmieren, dass er einem vorgegebenen Weg folgt?
-- Wie lässt sich der Roboter so programmieren, dass er seine Position meldet?
-- Welche Programmierblöcke wirst du verwenden?
+Use `||brick:show value||` with `||sensors:color sensor color||` on Color 3 to check black, white, green, and red readings before moving.
 
-### ~hint
+```blocks
+forever(function () {
+    brick.printValue("color", sensors.color3.color(), 1)
+    pause(150)
+})
+```
 
-Mache dich mit den verschiedenen Motor- und Sensor-Blöcken im Programmiermenü vertraut.
+## Step 6 - Test edge following
 
-### ~
+Use `||logic:if then else||` to test white and non-white edge-following responses. On a raised stand, use `||motors:run||` for one track and stop the other. The archived example below uses −100%; reduce the speed magnitude for a slow driving test before adding marker sounds.
 
-### Beispiellösung
+```blocks
+let leftTrack = motors.largeB
+let rightTrack = motors.largeC
+forever(function () {
+    if (sensors.color3.color() == ColorSensorColor.White) {
+        rightTrack.run(-100)
+        leftTrack.stop()
+    } else {
+        leftTrack.run(-100)
+        rightTrack.stop()
+    }
+    pause(20)
+})
+```
 
-[![Video: EV3 Kettenfahrzeug](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d\&source=embed\&photo%5fid=19857954)
+## Step 7 - Archived LEGO EV3 Lab solution
 
-Das Kettenfahrzeug nutzt den Farbsensor, um dem Weg zu folgen. Es erkennt zwei Markierungen anhand ihrer Farbe.
+This is the archived EV3 Lab behavior and uses the ports listed above. It is a separate version from the saved BrickCode example.
 
-Track Rover solution combines these building ideas:
+```blocks
+let drive = motors.largeBC
+let leftTrack = motors.largeB
+let rightTrack = motors.largeC
+drive.setBrake(true)
+leftTrack.setBrake(true)
+rightTrack.setBrake(true)
+music.setVolume(100)
 
-- EV3 Gestelle
-- Tracks
-- Farbsensor 2
+forever(function () {
+    let color = sensors.color3.color()
+    while (color != ColorSensorColor.Green && color != ColorSensorColor.Red) {
+        if (color == ColorSensorColor.White) {
+            rightTrack.run(-100)
+            leftTrack.stop()
+        } else {
+            leftTrack.run(-100)
+            rightTrack.stop()
+        }
+        pause(20)
+        color = sensors.color3.color()
+    }
+    drive.stop()
+    if (color == ColorSensorColor.Green) {
+        music.playSoundEffectUntilDone(sounds.colorsGreen)
+    } else {
+        music.playSoundEffectUntilDone(sounds.colorsRed)
+    }
+    pause(1000)
+    drive.run(-100)
+    pauseUntil(() => sensors.color3.color() == ColorSensorColor.None || sensors.color3.color() == ColorSensorColor.White)
+})
+```
 
-Two copies of the tracks are built: one for the right side and a mirror image for the left side.
+## Step 8 - Check your full program
 
-[![Zusammengebautes Kettenfahrzeug](/static/lessons/make-it-communicate/ev3-track-rover2.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/ev3-dep/building%20instructions/track-rover-bi-6aadb1b053df0c58a0dea108b5ce0eea.pdf)
-
-### ~hint
-
-Falls die Anleitung nicht angezeigt wird, wenn du auf die oben gezeigte Abbildung klickst, klicke stattdessen mit der rechten Maustaste auf die Abbildung und wähle „Link speichern als“ aus, um die Anleitung als PDF-Datei herunterzuladen.
-
-### ~
-
-### Beispielprogramm
-
-Das Programm wurde für das Kettenfahrzeug geschrieben. Wenn du ein anderes Robotersystem baust, musst du das Programm dementsprechend anpassen.
-
-Zusammenfassung des Programms:
-
-- Wenn der Farbsensor die Farbe Schwarz erkennt, Motor B mit einer Leistung von -50 laufen lassen und Motor C abschalten.
-- Wenn der Farbsensor die Farbe Weiß erkennt, Motor B abschalten und Motor C mit einer Leistung von -50 laufen lassen.
-- Wenn der Farbsensor die Farbe Grün erkennt, alle Motoren abschalten und den Soundeffekt „Green“ abspielen.
-- The robot waits one second, then motors move forward.
-- Wenn der Farbsensor die Farbe Rot erkennt, alle Motoren abschalten und den Soundeffekt „Red“ abspielen.
-- The robot waits one second, then motors move forward.
-- Endlosschleife.
+Compare the block connections and parameters with this complete program before downloading.
 
 ```blocks
 forever(function () {
@@ -115,47 +128,16 @@ forever(function () {
 })
 ```
 
-### Herunterladen und ausprobieren
+## Step 9 - Download and test
 
-Klicke auf „Download“ und befolge die Anweisungen, um deinen Code auf den EV3 Stein herunterzuladen. Drücke die Mittlere Taste auf dem EV3 Stein, um das Programm auszuführen.
+**Download** and check that the rover reports green and red. The saved version can repeat a sound while a marker remains visible. Use the Step 7 version to wait until the sensor leaves each marker. If it misses a marker, slow down or widen it. If it turns away, check motor direction.
 
-## Begreifen
+## Step 10 - Review and communicate
 
-### Ausprobieren und Analysieren
+Describe what each subsystem does: movement, sensing, and reporting. Record the finished rover and explain how the program communicates its position. Make a photo guide by removing the model in reverse order or share a commented image of the blocks.
 
-Während du deine Lösung weiter verbessert:
+### Source
 
-1. Beschreibe einen Aspekt deiner Konstruktion, der besonders gut funktioniert.
-2. Beschreibe eine Änderung, die du an deiner Konstruktion vornehmen musstest.
-3. Überlege dir, was du als Nächstes ausprobieren möchtest?
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a System That Communicates](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-communicates/).
 
-### Beurteilen und Verbessern
-
-Take a moment to reflect on your robot solution.
-
-Überlege dir Folgendes:
-
-- Lässt sich die Bewegung des Roboters noch präziser gestalten?
-- Wie haben andere Teams das Problem gelöst?
-
-Beschreibe mindestens zwei Möglichkeiten, wie du deinen Roboter verbessern könntest.
-
-## Continue
-
-### Passe dein Projekt individuell an
-
-- Füge LEGO Elemente hinzu oder entferne Elemente, um die Bewegungen des Roboters zu verbessern.
-- Klicke oben auf die Schaltfläche „JavaScript“ und experimentiere mit dem Code, indem du einige Werte darin veränderst.
-- Füge Bilder oder Soundeffekte deiner Wahl hinzu, indem du Blöcke aus dem Stein- oder Musik-Menü einfügst.
-
-## Communicate
-
-Hier sind einige Ideen, wie du deine Lösung vorstellen kannst:
-
-- Create a video of your project, especially your final presentation and your robot’s performance.
-- Erkläre einige der wichtigsten Merkmale deines Software-Programms.
-- Fertige eine Bauanleitung für dein Modell an.
-- Ergänze deine Kommentare durch ein Bild von deinem Programm.
-- Füge ein Foto von deinem Team ein!
-
-Congratulations! What will you design next?
+Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltad2e0bfc8d8afc2e/5ec7f34d8f512b0f851f6d6d/that-communicates.ev3?locale=en-us).

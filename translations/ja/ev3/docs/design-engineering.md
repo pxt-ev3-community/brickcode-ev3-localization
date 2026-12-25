@@ -1,5 +1,7 @@
 # 設計エンジニアリングプロジェクト
 
+Build, program, test, and improve an EV3 solution for each mission. The official LEGO® Education sequence includes 14 lessons. The preserved legacy Without Wheels activity follows them.
+
 ## プロジェクト
 
 ```codecard

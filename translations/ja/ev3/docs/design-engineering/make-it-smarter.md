@@ -1,110 +1,99 @@
 # もっとスマートに、もっと速く
 
-## Connect（結びつける）
+## Step 1 - Mission briefing @unplugged
 
-### Design Brief
+Design a robotic creature that senses a nearby threat and responds by moving. Decide how it should wander, how close an object must be, and how you will know it has escaped.
 
-周囲の環境を感知し、それに合わせて移動するロボットアニマルのデザイン、組み立て、プログラミングに挑戦します。
+**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-https://www.youtube.com/watch?v=y9-A_C_08KY
+![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-smarter.png)
 
-- 動画のロボットは何を検知し、計画し、実行しなければならないでしょうか？
-- 人間にはどのような感覚がありますか？それらはなぜ重要なのでしょうか？
-- ロボットが実行することができる人間に近い感知機能にはどのようなものがありますか？
+## Step 2 - Watch the lesson video @unplugged
 
-### Brainstorm
+The video below is embedded on the official LEGO Education lesson page for this challenge.
 
-Discuss different solutions to the design brief.
+[![Open the official Insect lesson video](/static/lessons/design-engineering/make-it-smarter-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857960\&showDescriptions=0\&source=embed\&token=74bab756dab29eb872f0a49f84a5bddc)
 
-考えてみましょう：
+[Open the official Insect lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857960&showDescriptions=0&source=embed&token=74bab756dab29eb872f0a49f84a5bddc)
 
-- What kind of creature can it be?
-- How can it move?
-- 危険を避け、十分な食べ物を確保し、体を暖かく（または涼しく）保つにはどのようなことを感知する能力が必要でしょうか？
-- 食べ物や安全な隠れ場所、日光浴ができる暖かい場所を探す動作のうちどれを再現しますか？
-- 素早い動きとゆっくりした動きのどちらが適していますか？
-- 回転機能は必要ですか？
-- 後退機能は必要ですか？
+## Step 3 - Build the system
 
-![EV3とブロック](/static/lessons/make-it-smarter/bricks.png)
+Build the Insect with an EV3 frame, Leg 2, and four Leg 3 assemblies. Mirror the legs on the opposite corners. Connect the leg motors to A and D, point Ultrasonic 4 forward, and connect Touch 1 for the separate archived EV3 Lab behavior.
 
-## Construct（組み立てる）
+![EV3 and LEGO bricks from the original lesson](/static/lessons/make-it-smarter/bricks.png)
 
-### 組み立て
+**Connections:** Use Large motors **A and D**, Ultrasonic sensor on **input 4**, and Touch sensor on **input 1**. The saved BrickCode sample below uses the ultrasonic event only; the archived EV3 Lab version also uses Touch 1.
 
-Think about a creature’s movement for inspiration. Your mechanism can be attached or unattached to the EV3 Brick. You can start by tinkering with the LEGO elements in the picture add then build on.
+[View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3b9cfb09dd7d5b68/5ec7eff98f512b0f851f6c82/insect-bi.pdf?locale=en-us)
 
-そのほかの組み立てのアイデア：
+## Step 4 - Program the behavior
 
-- [EV3 Frames]
-- [Color Sensor 1]
-- [Gyro Sensor]
-- [Ultrasonic Sensor]
-- [Touch Sensor]
-- [Jaw]
-- [Leg 1]
-- [Leg 2]
-- [Leg 3]
+The saved BrickCode sample waits for an object-detected event on Ultrasonic 4, runs A and D in opposite directions for 1.5 seconds, reverses for 1.5 seconds, stops, and chirps. The archived EV3 Lab variant is separate: it wanders until distance is under 15 cm, then approaches until Touch 1 is pressed and plays the insect chirp.
 
-### ~hint
+## Step 5 - Measure distance
 
-上の画像かリンクをクリックしても説明書が開かない場合は、リンクを右クリックして、「保存名」を選択し、PDFをダウンロードしてください。
+Use `||brick:show value||` with `||sensors:ultrasonic distance||` on Ultrasonic 4 and compare its reading with a ruler around the 15 cm trigger used in the archived EV3 Lab solution (Step 7). The saved BrickCode example (Step 8) detects changes in distance rather than a fixed distance.
 
-### ~
+```blocks
+forever(function () {
+    brick.printValue("cm", sensors.ultrasonic4.distance(), 1)
+    pause(100)
+})
+```
 
-### プログラム
+## Step 6 - Test the wandering movement
 
-プログラムに取りかかる前に考えてみましょう：
+On a raised stand, use `||motors:tank motors||` to check the first A/D wandering movement and confirm the two motor signs.
 
-- どうすればロボットが周囲の環境を感知するようにプログラムできますか？
-- どうすればロボットが周囲の環境に反応するようにプログラムできますか？
-- どのプログラミングブロックを使いますか？
+```blocks
+let drive = motors.largeAD
+drive.setBrake(true)
+drive.tank(50, -50, 3000, MoveUnit.MilliSeconds)
+pause(250)
+```
 
-### ~hint
+## Step 7 - Archived LEGO EV3 Lab solution
 
-**ヒント：** Sensors（センサー）メニューで色々なセンサーを試してみましょう
+This is the archived EV3 Lab behavior and uses the ports listed above. It is a separate version from the saved BrickCode example.
 
-### ~
+```blocks
+let drive = motors.largeAD
+let threat = false
 
-### Sample Solution
+function waitWhileClear(milliseconds: number) {
+    control.timer1.reset()
+    while (!threat && control.timer1.millis() < milliseconds) {
+        threat = sensors.ultrasonic4.distance() < 15
+        pause(20)
+    }
+}
 
-この昆虫ロボットは超音波センサーを使って危険を察知し、危険から離れます。
+drive.setBrake(true)
+brick.setStatusLight(StatusLight.Green)
+threat = sensors.ultrasonic4.distance() < 15
+while (!threat) {
+    drive.tank(50, -50)
+    waitWhileClear(3000)
+    drive.stop()
+    waitWhileClear(250)
+    if (!threat) {
+        drive.tank(-50, 50)
+        waitWhileClear(3000)
+        drive.stop()
+        waitWhileClear(250)
+    }
+}
+brick.setStatusLight(StatusLight.OrangePulse)
+drive.tank(100, 100)
+pauseUntil(() => sensors.touch1.isPressed())
+drive.stop()
+music.setVolume(100)
+music.playSoundEffectUntilDone(sounds.animalsInsectChirp)
+```
 
-https://www.youtube.com/watch?v=PoeYoiXHHE4  
-昆虫ロボットは以下の組み立てアイデアを組み合わせて作られています：
+## Step 8 - Check your full program
 
-- [EV3 Frames]
-- [Leg 2]
-- [Leg 3]
-- [Ultrasonic Sensor]
-
-Four copies of Leg 3 are built: one for the front left, one for the back right, and two mirror copies for the front right and back left.
-
-Building Instructions:
-
-[![昆虫ロボット](/static/lessons/make-it-smarter/insect-bot.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/insect-94b8a46f0dc5082c9d78ddb734626dc9.pdf)
-
-### ~hint
-
-上の画像かリンクをクリックしても説明書が開かない場合は、リンクを右クリックして、「保存名」を選択し、PDFをダウンロードしてください。
-
-### ~
-
-### Sample Solution
-
-超音波センサーで近くにあるものを検出するプログラムです。
-
-`||loops:forever||`（永久ループ）の中にあるブロックは以下の動作を実行します：
-
-1. `green`（緑）のEV3インテリジェント ブロック ステータス ライトを点灯します。
-2. 超音波センサーが物体を検出するまで待機します。
-3. モーター`A`と`D`を逆方向に回転させます。
-4. Wait for one and a half seconds (`1500` milli seconds).
-5. モーター`A`と`D`の回転する方向を反転させます。
-6. Wait for one and a half seconds.
-7. 両方のモーターを停止します。
-8. 昆虫ロボットの鳴き声を再生します。
-9. 超音波センサーが何かを検出する度に昆虫ロボットが動き回るよう永久ループにします。
+Compare the block connections and parameters with this complete program before downloading.
 
 ```blocks
 forever(function () {
@@ -119,57 +108,16 @@ forever(function () {
 })
 ```
 
-### ダウンロードして実行
+## Step 9 - Download and test
 
-**Download**（ダウンロード）ボタンをクリックして、指示に従ってプログラムをEV3 ブロックにロードします。 EV3 ブロックの中央ボタンを押してプログラムを実行します。 Press the center button on the EV3 Brick to run the program.
+Place the insect on a clear test area. Start the program, then bring a safe object in front of input 4. Record whether it detects the object, performs both pivot phases, chirps, and stops. Keep the test area clear of hands and loose cables. If the sensor does not react, confirm port 4 and check that the sensor faces forward.
 
-## Contemplate（よく考える）
+## Step 10 - Review and improve
 
-### テストと分析
+Describe one part of the design that worked and one change you made. Does the insect respond clearly when an object is detected? Try a different leg arrangement or pivot duration. For the archived EV3 Lab solution in Step 7, try changing the 15 cm trigger distance; for the saved BrickCode example in Step 8, test how changes in the measured distance trigger the event. Explain the change in a short video, a deconstruction photo guide, or a commented program image.
 
-As you work on your solution:
-1. Describe one part of your design that worked especially well.
-2. Describe one design change that you had to make.
-3. 次に何を試したいですか？
+### Source
 
-### 見直しと修正
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Smarter and Faster](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-faster/).
 
-ロボット作品を見直す時間を取りましょう。
-
-考えてみましょう：
-
-- センサーが有効になるとロボットが動きますか？
-- そうでない場合は、ロボットが物体の存在を検出し、反応しやすくするために何を変えればよいでしょう？
-- ロボットをより動物に近づけるにはこのほかにどのような動作を追加すればよいでしょう？
-
-ロボットを改善する方法を2つ考えてください。
-
-## Continue（さらに続ける）
-
-プロジェクトをカスタマイズする：
-
-- ロボットの動きを改善するためにレゴパーツを追加したり減らしたりしてみましょう。
-- JavaScriptのタブをクリックして、コードに使われている数値を変えてみてください。
-- Brick（ブロック）メニューやMusic（音楽）メニューからブロックを追加して自分で作った画像やサウンドを追加してみましょう。
-- Does your robot resemble a creature? Maybe add more craft materials to your project.
-
-## Communicate
-
-下のアイデアを参考にしてください：
-
-- 最後のプレゼンテーションやロボットの性能を中心にプロジェクトの成果をまとめる動画を制作しましょう。制作したソフトウェアプログラムの重要なポイントを説明します。 Explain some important features of your software program.
-- モデルを解体しながら各ステージで写真を撮って、組み立て説明書を作りましょう。
-- プログラムの画像をつけてコメントを添えてください。
-- チーム全員で撮った写真をつけましょう！
-
-Congratulations! おめでとうございます！次は何をデザインしたいですか？
-
-[EV3 Frames]: <[EV3 フレーム]](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)>
-[Color Sensor 1]: <[カラー センサー1](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)>
-[Gyro Sensor]: [ジャイロセンサー]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/gyro%20sensor-6f0fdbd82ae45fe0effa0ebf3f460f3d.pdf\)
-[Ultrasonic Sensor]: [超音波センサー]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ultrasonic%20sensor-a56156c72e8946ed4c58c5e69f3520d3.pdf\)
-[Touch Sensor]: [タッチセンサー]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf\)
-[Jaw]: [脚3]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf\)
-[Leg 1]: [脚1]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%201-c14624046ea3a95148820ed404f5ac65.pdf\)
-[Leg 2]: [脚2]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%202-8855c35b990205f6b9d7130687a3d4db.pdf\)
-[Leg 3]: [脚3]\(https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/leg%203-575d52ef15fb79f1e4d3350d36607160.pdf\)
+Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4149837a699b0c80/5ec7efd1bdc37e61dc296f36/and-faster.ev3?locale=en-us).

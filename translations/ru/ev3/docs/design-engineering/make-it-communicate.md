@@ -1,99 +1,112 @@
-# Make A System That Communicates
+# Make a System That Communicates
 
-## Установление взаимосвязей
+## Step 1 - Mission briefing @unplugged
 
-### Design Brief
+Design a system that follows a path and communicates its position at least twice. Add green and red checkpoints that report where the Track Rover is.
 
-Спроектируйте, постройте и запрограммируйте робототехническую систему, которая движется по маршруту и в пути как минимум дважды сообщает о своём местонахождении.
+![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-communicate.png)
 
-https://www.youtube.com/watch?v=6piMI1JPDQc
+**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-- Робототехнические системы построены из более мелких связанных подсистем. Рассмотрите автомобильную систему, показанную в видеоролике. Какие подсистемы вы видите?
-- Какие типы роботов могут двигаться по заданному пути?
-- Какую систему вы намерены сконструировать?
+## Step 2 - Watch the lesson video @unplugged
 
-### Мозговой штурм
+The official LEGO system chapter includes a Track Rover example. This video is from that official system lesson page.
 
-Обсудите различные варианты решения задания на проектирование.
+[![Open the official Track Rover lesson video](/static/lessons/design-engineering/make-it-communicate-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857954\&showDescriptions=0\&source=embed\&token=79c99735f906403a4dd7f2909935983d)
 
-Подумайте над этим:
-- Какой приводной механизм может использоваться для управления движениями робота?
-- Каким образом робот может определять своё местоположение на маршруте?
-- Как робот может сообщить о своём местоположении?
+[Open the Track Rover lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857954&showDescriptions=0&source=embed&token=79c99735f906403a4dd7f2909935983d)
 
-![Кубики EV3 + LEGO](/static/lessons/make-it-communicate/ev3-plus-parts.jpg)
+## Step 3 - Build the system
 
-## Конструирование
+Build the Track Rover with EV3 frames, two mirrored track assemblies, and Color Sensor 2 aimed at the path. Connect the tracks to B and C and mount the sensor on input 3. Preserve the original [Track Rover assembly guide](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/ev3-dep/building%20instructions/track-rover-bi-6aadb1b053df0c58a0dea108b5ce0eea.pdf).
 
-### Build
-
-Для создания своей модели вы можете использовать элементы LEGO, изображённые на рисунке, а затем добавить другие элементы.
-
-Другие конструкторские идеи
-
-[![Рамки EV3](/static/lessons/make-it-communicate/ev3-frames.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
+[![EV3 frames](/static/lessons/make-it-communicate/ev3-frames.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/ev3%20frames-5054ee378e624fb4cb31158d2fc8e5cf.pdf)
 
 [![Гусеницы](/static/lessons/make-it-communicate/ev3-tracks.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/tracks-32d7554813af3f25cf5012d54a4bad2b.pdf)
 
 [![Датчик цвета 2](/static/lessons/make-it-communicate/ev3-color-sensor2.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v2-e7fd54b6fa3cdfe36f414c1d2510f9cb.pdf)
 
-### ~hint
+![Original Track Rover model](/static/lessons/make-it-communicate/ev3-track-rover2.jpg)
 
-Если открыть инструкции при помощи нажатия на рисунки выше невозможно, нажмите на рисунок правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы загрузить файл в формате PDF.
+**Connections:** Use Large motors **B and C** for the tracks and Color sensor **input 3** to follow a line and detect green and red markers.
 
-### ~
+[View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8253ab6c6dc4fb26/5ec7f368401560610eb7c56a/track-rover-bi.pdf?locale=en-us)
 
-Создайте маршрут, по которому будет проезжать ваш робот. Вы можете обозначить его, наклеив электроизоляционную ленту на пол или нарисовав линию на бумаге. Также в качестве ориентиров для указания маршрута можно использовать предметы, которые могут быть обнаружены с помощью датчика касания, датчика цвета или ультразвукового датчика.
+## Step 4 - Program the behavior
 
-### Программа
+The Track Rover follows a path: white drives C at −100% while B stops; black and other colors drive B at −100% while C stops. At green or red it stops, plays the matching sound, waits one second, then drives until the sensor sees white or no color. The saved upstream BrickCode sample is retained as a distinct variant.
 
-Перед тем как начать программировать, ответьте на следующие вопросы:
+## Step 5 - Read the color sensor
 
-- Как вы запрограммируете робота для передвижения по заданному маршруту?
-- Как вы запрограммируете робота для сообщения своего местонахождения?
-- Какие программные блоки вы будете использовать?
+Use `||brick:show value||` with `||sensors:color sensor color||` on Color 3 to check black, white, green, and red readings before moving.
 
-### ~hint
+```blocks
+forever(function () {
+    brick.printValue("color", sensors.color3.color(), 1)
+    pause(150)
+})
+```
 
-Изучите различные программные блоки двигателя и датчика в меню программирования.
+## Step 6 - Test edge following
 
-### ~
+Use `||logic:if then else||` to test white and non-white edge-following responses. On a raised stand, use `||motors:run||` for one track and stop the other. The archived example below uses −100%; reduce the speed magnitude for a slow driving test before adding marker sounds.
 
-### Пример решения
+```blocks
+let leftTrack = motors.largeB
+let rightTrack = motors.largeC
+forever(function () {
+    if (sensors.color3.color() == ColorSensorColor.White) {
+        rightTrack.run(-100)
+        leftTrack.stop()
+    } else {
+        leftTrack.run(-100)
+        rightTrack.stop()
+    }
+    pause(20)
+})
+```
 
-[![Видеоролик: «Гусеничный робот EV3»](/static/lessons/make-it-communicate/ev3-track-rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=79c99735f906403a4dd7f2909935983d\&source=embed\&photo%5fid=19857954)
+## Step 7 - Archived LEGO EV3 Lab solution
 
-Гусеничный робот передвигается по заданному маршруту, используя при этом датчик цвета. Он определяет два местонахождения по цвету.
+This is the archived EV3 Lab behavior and uses the ports listed above. It is a separate version from the saved BrickCode example.
 
-Track Rover solution combines these building ideas:
+```blocks
+let drive = motors.largeBC
+let leftTrack = motors.largeB
+let rightTrack = motors.largeC
+drive.setBrake(true)
+leftTrack.setBrake(true)
+rightTrack.setBrake(true)
+music.setVolume(100)
 
-- рамки EV3;
-- Tracks
-- датчик цвета 2.
+forever(function () {
+    let color = sensors.color3.color()
+    while (color != ColorSensorColor.Green && color != ColorSensorColor.Red) {
+        if (color == ColorSensorColor.White) {
+            rightTrack.run(-100)
+            leftTrack.stop()
+        } else {
+            leftTrack.run(-100)
+            rightTrack.stop()
+        }
+        pause(20)
+        color = sensors.color3.color()
+    }
+    drive.stop()
+    if (color == ColorSensorColor.Green) {
+        music.playSoundEffectUntilDone(sounds.colorsGreen)
+    } else {
+        music.playSoundEffectUntilDone(sounds.colorsRed)
+    }
+    pause(1000)
+    drive.run(-100)
+    pauseUntil(() => sensors.color3.color() == ColorSensorColor.None || sensors.color3.color() == ColorSensorColor.White)
+})
+```
 
-Гусеницы построены в двух экземплярах: одни для правой стороны и их зеркальное отображение — для левой стороны.
+## Step 8 - Check your full program
 
-[![Собранный гусеничный робот](/static/lessons/make-it-communicate/ev3-track-rover2.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/ev3-dep/building%20instructions/track-rover-bi-6aadb1b053df0c58a0dea108b5ce0eea.pdf)
-
-### ~hint
-
-Если открыть инструкции при помощи нажатия на рисунок выше невозможно, нажмите на него правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы загрузить файл в формате PDF.
-
-### ~
-
-### Пример программы
-
-Данная программа предназначена для гусеничного робота. Если вы создаёте другого робота, скорректируйте программу в соответствии с вашим решением.
-
-Краткое описание программы
-
-- Если датчик цвета распознаёт чёрный цвет, мотор В запускается с мощностью –50, а мотор С выключается.
-- Если датчик цвета распознаёт белый цвет, мотор В выключается, а мотор С запускается с мощностью –50.
-- Если датчик цвета распознаёт зелёный цвет, все моторы выключаются и воспроизводится звук Green.
-- Робот ждёт в течение одной секунды, затем моторы снова включаются, и робот начинает двигаться вперёд.
-- Если датчик цвета распознаёт красный цвет, все моторы выключаются и воспроизводится звук Red.
-- Робот ждёт в течение одной секунды, затем моторы снова включаются, и робот начинает двигаться вперёд.
-- Число циклов не ограничено.
+Compare the block connections and parameters with this complete program before downloading.
 
 ```blocks
 forever(function () {
@@ -115,47 +128,16 @@ forever(function () {
 })
 ```
 
-### Загрузите и испытайте
+## Step 9 - Download and test
 
-Нажмите на кнопку «Загрузить» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
+**Download** and check that the rover reports green and red. The saved version can repeat a sound while a marker remains visible. Use the Step 7 version to wait until the sensor leaves each marker. If it misses a marker, slow down or widen it. If it turns away, check motor direction.
 
-## Contemplate
+## Step 10 - Review and communicate
 
-### Test and Analyze
+Describe what each subsystem does: movement, sensing, and reporting. Record the finished rover and explain how the program communicates its position. Make a photo guide by removing the model in reverse order or share a commented image of the blocks.
 
-As you work on your solution:
+### Source
 
-1. опишите какую-либо часть своей модели, которая работает особенно хорошо;
-2. опишите какое-либо изменение конструкции, которое вы должны были сделать;
-3. What will you try next?
+Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a System That Communicates](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-communicates/).
 
-### Review and Revise
-
-Take a moment to reflect on your robot solution.
-
-Подумайте над этим:
-
-- Можно ли сделать движения робота более точными?
-- Какие способы решения проблемы нашли другие?
-
-Укажите два способа, с помощью которых можно улучшить вашего робота.
-
-## Продолжить
-
-### Персонализируйте свой проект
-
-- Добавьте/удалите детали LEGO, чтобы сделать движения робота более точными.
-- Перейдите на вкладку JavaScript и попробуйте поменять значения различных переменных, используемых в программе.
-- Добавьте любые изображения и звуки, выбрав соответствующие программные блоки из меню «Модуль» или «Музыка».
-
-## Общение
-
-Вот несколько идей.
-
-- Сделайте видеозапись своего проекта, в особенности его итоговой презентации и функционирования робота.
-- Объясните некоторые важные функции вашей программы.
-- Составьте инструкцию по сборке вашей модели, сделав серию фотографий в процессе её разборки.
-- Приложите изображение вашей программы с комментариями.
-- Добавьте фото вашей рабочей группы!
-
-Поздравляем! Что вы будете проектировать дальше?
+Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltad2e0bfc8d8afc2e/5ec7f34d8f512b0f851f6d6d/that-communicates.ev3?locale=en-us).
