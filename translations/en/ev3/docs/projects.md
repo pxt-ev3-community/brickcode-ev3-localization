@@ -55,7 +55,7 @@
     {
         "name": "Design Engineering",
         "url": "/design-engineering",
-        "imageUrl": "/static/lessons/make-it-move-without-wheels.png"
+        "imageUrl": "/static/lessons/design-engineering/make-it-move-with-wheels.png"
     },
     {
         "name": "Coding Activities",
