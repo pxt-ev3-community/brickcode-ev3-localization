@@ -1,4 +1,4 @@
-# Space Challenge
+# Космические проекты
 
 ## Tutorials
 

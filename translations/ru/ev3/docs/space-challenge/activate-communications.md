@@ -1,40 +1,40 @@
-# Activate Communications
+# Активация связи
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 - Обсуждение миссии @unplugged
 
-How can a Mars crew point a dish toward Earth? Drive to the Communications Station and push the red beam just far enough for the dish to stand upright on its own.
+Как экипаж на Марсе может направить антенну в сторону Земли? Подведите робота к станции связи и толкните красную балку ровно настолько, чтобы антенна самостоятельно осталась в вертикальном положении.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
 ![A satellite dish used for deep-space communication](/static/lessons/space-challenge/activate-communications/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео урока @unplugged
 
 [![Watch the lesson video](/static/lessons/space-challenge/activate-communications/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=60a1f54afccf16173594619aa89c5e2e\&source=embed\&photo%5fid=12545952\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=60a1f54afccf16173594619aa89c5e2e&source=embed&photo%5fid=12545952&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?token=60a1f54afccf16173594619aa89c5e2e&source=embed&photo%5fid=12545952&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Space Driving Base](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [Color Sensor Down](https://education.lego.com/v3/assets/blt293eea581807678a/blt5f0ef820b148befd/5ec6cc9ba8bb8c02ad275636/45570_digit_mod10.pdf) and [Ultrasonic Sensor](https://education.lego.com/v3/assets/blt293eea581807678a/blta2a6177e5ba9f97a/5ec6cacef8b8c35280dbab1a/45570_digit_mod11.pdf). [View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/bltfbd5ffe162365bb6/5ec6cac8cd4cf750c888dc4c/45570_digit_mod18.pdf). Use **B+C** for wheels, **3** for color and **4** for distance.
+Соберите [космическую приводную платформу](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [ориентированный вниз датчик цвета](https://education.lego.com/v3/assets/blt293eea581807678a/blt5f0ef820b148befd/5ec6cc9ba8bb8c02ad275636/45570_digit_mod10.pdf) и [сборку ультразвукового датчика](https://education.lego.com/v3/assets/blt293eea581807678a/blta2a6177e5ba9f97a/5ec6cacef8b8c35280dbab1a/45570_digit_mod11.pdf). [Инструкции по сборке](https://education.lego.com/v3/assets/blt293eea581807678a/bltfbd5ffe162365bb6/5ec6cac8cd4cf750c888dc4c/45570_digit_mod18.pdf). Используйте порты **B+C** для колёс, **3** для датчика цвета и **4** для датчика расстояния.
 
 ![Space Driving Base with a downward color sensor and forward ultrasonic sensor](/static/lessons/space-challenge/activate-communications/robot.jpg)
 
-## Step 4 - Plan the run
+## Шаг 4 - Спланируйте маршрут
 
-Reset the [Communications Station](https://education.lego.com/v3/assets/blt293eea581807678a/blt885d890c1f42c8e8/5ec6ca3ff8b8c35280dbab12/45570_digit_mod01.pdf). From **start 1**, trace a route across the bright edge of Mars to the red beam. How could a dark reading tell you when to turn? Use the motor values in the hints as starting points.
+Верните в исходное положение [станцию связи](https://education.lego.com/v3/assets/blt293eea581807678a/blt885d890c1f42c8e8/5ec6ca3ff8b8c35280dbab12/45570_digit_mod01.pdf). От **старта 1** наметьте маршрут через светлую границу Марса к красной балке. Как показание датчика на тёмном участке поможет определить момент поворота? Используйте значения для моторов из подсказок как начальные.
 
-## Step 5 - Measure the contrast
+## Шаг 5 - Измерьте контраст
 
-Put `||brick:show value||` in `||basic:on start||`. Read `||sensors:color sensor light||` in reflected mode. **Download** and restart over the light and dark parts of the route. Choose a number between the readings. The example uses **50**.
+Поместите блок `||brick:показать значение||` в `||basic:при начале||`. Считайте показания `||sensors:датчик цвета — отражённый свет||` в режиме отражённого света. **Загрузите** программу и перезапустите её на светлом и тёмном участках маршрута. Выберите число между полученными показаниями. В примере используется **50**.
 
 ```blocks
 brick.printValue("Light", sensors.color3.light(LightIntensityMode.Reflected), 1)
 ```
 
-## Step 6 - Leave the base
+## Шаг 6 - Покиньте базу
 
-Replace the test block with `||brick:pause until enter pressed||`. Set the **B+C** brake on. Use `||motors:steer motors||` with turn ratio **0** for **460 degrees** at **30%** to clear the starting stripe. Expand **(+)** to set degrees.
+Замените проверочный блок на `||brick:пауза пока кнопка «Ввод» не будет нажата||`. Включите торможение моторов **B+C**. Используйте `||motors:рулевое управление||` с коэффициентом поворота **0**, углом **460 градусов** и скоростью **30%**, чтобы пересечь стартовую полосу. Раскройте **(+)**, чтобы задать угол в градусах.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -42,9 +42,9 @@ motors.largeBC.setBrake(true)
 motors.largeBC.steer(0, 30, 460, MoveUnit.Degrees)
 ```
 
-## Step 7 - Find the edge
+## Шаг 7 - Найдите границу
 
-Reset `||control:timer 1||` and drive at **20%**. Use `||loops:pause until||` twice for light above, then below your midpoint. Add `||logic:or||` for an **8 second** limit. Stop and exit on timeout.
+Сбросьте `||control:таймер 1||` и двигайтесь со скоростью **20%**. Дважды используйте `||loops:ждать до||`: сначала дождитесь показания освещённости выше среднего значения, затем ниже него. Добавьте `||logic:или||`, чтобы ограничить ожидание **8 секундами**. Остановите робота и завершите программу, если время вышло.
 
 ```blocks
 control.timer1.reset()
@@ -57,17 +57,17 @@ if (control.timer1.seconds() >= 8) {
 }
 ```
 
-## Step 8 - Turn toward the station
+## Шаг 8 - Поверните к станции
 
-Add `||motors:run||` for large motor **B** at **-30%** for **140 degrees**. Leave **C** still. Test the pivot with the station in place. Does the ultrasonic sensor face the red beam squarely?
+Добавьте `||motors:запустить||` для большого мотора **B** со скоростью **-30%** на **140 градусов**. Оставьте мотор **C** неподвижным. Проверьте поворот, установив станцию на место. Ультразвуковой датчик направлен прямо на красную балку?
 
 ```blocks
 motors.largeB.run(-30, 140, MoveUnit.Degrees)
 ```
 
-## Step 9 - Approach the beam
+## Шаг 9 - Приблизьтесь к балке
 
-Append a new timer reset and drive slowly. Wait for `||sensors:ultrasonic distance||` on **4** to drop below **5 cm** or for **6 seconds** to pass. Stop and use `||logic:if||` to exit on timeout before pushing.
+Добавьте повторный сброс таймера и медленно двигайтесь вперёд. Дождитесь, пока показание блока `||sensors:ультразвук — расстояние||` на порту **4** станет меньше **5 см**, или истечёт **6 секунд**. Остановите робота и используйте `||logic:если||`, чтобы завершить программу при истечении времени, прежде чем толкать балку.
 
 ```blocks
 control.timer1.reset()
@@ -79,18 +79,18 @@ if (control.timer1.seconds() >= 6) {
 }
 ```
 
-## Step 10 - Raise the dish
+## Шаг 10 - Поднимите антенну
 
-Push straight for **100 degrees** at **15%**. Reverse **3.7 rotations** with a slight turn. Adjust the push by **10 degrees** at a time until the dish stays up.
+Толкните балку прямо, задав **100 градусов** при скорости **15%**. Двигайтесь назад на **3,7 оборота** с небольшим поворотом. Изменяйте угол толчка на **10 градусов** за попытку, пока антенна не останется поднятой.
 
 ```blocks
 motors.largeBC.steer(0, 15, 100, MoveUnit.Degrees)
 motors.largeBC.steer(-10, -33, 3.7, MoveUnit.Rotations)
 ```
 
-## Step 11 - Check your full program
+## Шаг 11 - Проверьте полную программу
 
-Compare your blocks with the complete program below.
+Сравните свои блоки с полной программой ниже.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -116,16 +116,16 @@ motors.largeBC.steer(0, 15, 100, MoveUnit.Degrees)
 motors.largeBC.steer(-10, -33, 3.7, MoveUnit.Rotations)
 ```
 
-## Step 12 - Test on the mat
+## Шаг 12 - Испытайте робота на поле
 
-**Download**, line up at **1** and press **Enter**. Keep hands off the robot after it leaves base. If the dish falls forward, shorten the push. If it stops low, lengthen it. Reset the station and compare three attempts.
+**Загрузите** программу, выровняйте робота на старте **1** и нажмите **Enter**. Не прикасайтесь к роботу после того, как он покинет базу. Если антенна падает вперёд, уменьшите длину толчка. Если она останавливается слишком низко, увеличьте длину толчка. Верните станцию в исходное положение и сравните три попытки.
 
-## Step 13 - Score the mission
+## Шаг 13 - Оцените выполнение миссии
 
-**Bronze** The dish moved but fell back. **Silver** It held partway up. **Gold** It stayed fully upright.
+**Бронза** — антенна сдвинулась, но упала обратно. **Серебро** — антенна осталась частично поднятой. **Золото** — антенна осталась полностью поднятой.
 
-**Platinum** Add an original improvement to your gold run. Can your robot signal a missed target?
+**Платина** — добавьте собственное улучшение к выполнению миссии на золото. Может ли ваш робот подать сигнал, если цель не достигнута?
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Activate Communications](https://education.lego.com/en-us/lessons/ev3-space-challenge/2-activate-communications/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Активация связи](https://education.lego.com/en-us/lessons/ev3-space-challenge/2-activate-communications/).

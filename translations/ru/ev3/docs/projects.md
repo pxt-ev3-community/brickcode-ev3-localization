@@ -3,42 +3,42 @@
 ```codecard
 [
         {
-                "name": "Начиная",
+                "name": "Начало работы",
                 "url": "/getting-started",
                 "imageUrl": "/static/lessons/firmware.png"
         },
         {
-                "name": "Уроки по контроллеру",
+                "name": "Видеоуроки",
                 "url": "/videos",
                 "imageUrl": "https://legoeducation.videomarketingplatform.co/27288170/35719444/5d009e5f93fbf479c2e5ed2bf87a7990/thumbnail.png"
         },
         {
-                "name": "Укрои по моторам",
+                "name": "Руководство по работе с контроллером",
                 "url": "/tutorials/brick",
                 "imageUrl": "/static/tutorials/wake-up.png"
         },
         {
-                "name": "Уроки по датчику касания",
+                "name": "Руководство по датчику касания",
                 "url": "/tutorials/motors",
                 "imageUrl": "/static/tutorials/run-motors.png"
         },
         {
-                "name": "Уроки по датчику цвета",
+                "name": "Руководство по датчику касания",
                 "url": "/tutorials/touch-sensor",
                 "imageUrl": "/static/tutorials/touch-to-run.png"
         },
         {
-                "name": "Уроки по ультразвуковому датчику",
+                "name": "Руководство по датчику цвета",
                 "url": "/tutorials/color-sensor",
                 "imageUrl": "/static/tutorials/what-color.png"
         },
         {
-                "name": "Уроки по гироскопическому датчику",
+                "name": "Руководство по ультразвуковому датчику",
                 "url": "/tutorials/ultrasonic-sensor",
                 "imageUrl": "/static/tutorials/object-near.png"
         },
         {
-                "name": "Уроки по инфракрасному датчику",
+                "name": "Руководство по гироскопическому датчику",
                 "url": "/tutorials/gyroscope-sensor",
                 "imageUrl": "/static/tutorials/calibrate-gyro.png"
         },
@@ -48,7 +48,7 @@
                 "imageUrl": "/static/tutorials/security-alert.png"
         },
         {
-                "name": "Space Challenge",
+                "name": "Космические проекты",
                 "url": "/space-challenge",
                 "imageUrl": "/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg"
         },
@@ -58,7 +58,7 @@
                 "imageUrl": "/static/lessons/make-it-move-without-wheels.png"
         },
         {
-                "name": "Программирование",
+                "name": "Задания по программированию",
                 "url": "/coding-activities",
                 "imageUrl": "/static/lessons/coding-activities/autonomous-parking/auto-parking-connect.jpg"
         },
@@ -72,16 +72,17 @@
 
 ## См. также
 
-[Getting Started](/getting-started),
-[Tutorial Videos](/videos),
-[Brick Tutorials](/tutorials/brick),
-[Motor Tutorials](/tutorials/motors),
-[Touch Sensor Tutorials](/tutorials/touch-sensor),
-[Color Sensor Tutorials](/tutorials/color-sensor),
-[Ultrasonic Sensor Tutorials](/tutorials/ultrasonic-sensor),
-[Gyroscope Sensor Tutorials](/tutorials/gyroscope-sensor),
-[Infrared Sensor Tutorials](/tutorials/infrared-sensor),
-[Design Engineering](/design-engineering),
-[Coding Activities](/coding-activities),
-[Maker](/maker)
+[Начало работы](/getting-started),
+[Видеоуроки](/videos),
+[Руководство по работе с контроллером](/tutorials/brick),
+[Руководство по моторам](/tutorials/motors),
+[Руководство по датчику касания](/tutorials/touch-sensor),
+[Руководство по датчику цвета](/tutorials/color-sensor),
+[Руководство по ультразвуковому датчику](/tutorials/ultrasonic-sensor),
+[Руководство по гироскопическому датчику](/tutorials/gyroscope-sensor),
+[Руководство по инфракрастному датчику] (/tutorials/infrared-sensor),
+[Космосмические проекты](/space-challenge),
+[Инженерное проектирование](/design-engineering),
+[Задания по программированию](/coding-activities),
+[Мейкерство](/maker)
 

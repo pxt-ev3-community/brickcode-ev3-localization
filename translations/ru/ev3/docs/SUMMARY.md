@@ -32,7 +32,7 @@
     - [Калибровка отраженного света](/tutorials/reflected-light-calibration)
     - [Объект рядом?](/tutorials/object-near)
     - [Оповещения безопасности](/tutorials/security-alert)
-- [Space Challenge](/space-challenge)
+- [Космические проекты](/space-challenge)
     - [Get Ready to Go to Mars](/space-challenge/get-ready-to-go-to-mars)
     - [Activate Communications](/space-challenge/activate-communications)
     - [Assemble Your Crew](/space-challenge/assemble-your-crew)

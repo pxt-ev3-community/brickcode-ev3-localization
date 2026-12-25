@@ -14,7 +14,7 @@ Step by step guides to coding your @boardname@.
   },
   {
     "name": "Моторы",
-    "description": "Пользовательское правление двигателями для перемещения робота.",
+    "description": "Пользовательское управление двигателями для перемещения робота.",
     "url": "/tutorials/motors",
     "imageUrl": "/static/tutorials/run-motors.png"
   },
