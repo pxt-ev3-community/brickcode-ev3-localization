@@ -1,4 +1,4 @@
-# Get Ready to Go to Mars
+# Подготовка к полёту на Марс
 
 ## Step 1 - Mission briefing @unplugged
 
@@ -6,11 +6,11 @@ What would a crew need to live on Mars? Pick one job a robot could do before the
 
 **Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
 
-![Mission control team monitoring a Mars rover](/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg)
+![Команда центра управления наблюдает за марсоходом](/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg)
 
 ## Step 2 - Watch the lesson video @unplugged
 
-[![Watch the lesson video](/static/lessons/space-challenge/get-ready-to-go-to-mars/rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=b1a81de20421a6a5af96b3df8bf181c5\&source=embed\&photo%5fid=55818985\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Посмотрите видео урока](/static/lessons/space-challenge/get-ready-to-go-to-mars/rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=b1a81de20421a6a5af96b3df8bf181c5\&source=embed\&photo%5fid=55818985\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
 [Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=b1a81de20421a6a5af96b3df8bf181c5&source=embed&photo%5fid=55818985&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
@@ -30,7 +30,7 @@ Reset moving parts as shown at the end of each guide.
 
 Open the hint to match the models to the mat. Fasten the Flight Crew, crater, solar panel, launcher and outpost with Dual Lock. Leave the rocks and satellite free to move.
 
-![Challenge Mat showing model locations and both starting positions](/static/lessons/space-challenge/get-ready-to-go-to-mars/challenge-mat.jpg)
+![Поле для заданий с расположением моделей и обеими стартовыми зонами](/static/lessons/space-challenge/get-ready-to-go-to-mars/challenge-mat.jpg)
 
 ## Step 6 - Check the mechanisms
 
@@ -38,7 +38,7 @@ Show another team how your model moves, what it does for the crew and how to res
 
 ## Step 7 - Choose a mission
 
-Try the missions in any order and repeat them to improve your score. Save **Initiate Launch** for last. Launching the rocket ends the challenge. Choose a judge to award badges and keep a record of each run.
+Try the missions in any order and repeat them to improve your score. Оставьте миссию **Инициирование запуска** напоследок. Launching the rocket ends the challenge. Choose a judge to award badges and keep a record of each run.
 
 ## Step 8 - Learn the base rule
 
@@ -87,4 +87,4 @@ Earn **bronze** by placing your model, **silver** by explaining its purpose and 
 
 ### Source
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Get Ready to Go to Mars](https://education.lego.com/en-us/lessons/ev3-space-challenge/1-get-ready-to-go-to-mars/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Подготовка к полёту на Марс](https://education.lego.com/en-us/lessons/ev3-space-challenge/1-get-ready-to-go-to-mars/).

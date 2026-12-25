@@ -6,11 +6,11 @@
 
 **Продолжительность:** 90–120 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![A satellite dish used for deep-space communication](/static/lessons/space-challenge/activate-communications/cover.jpg)
+![Спутниковая антенна для связи с дальним космосом](/static/lessons/space-challenge/activate-communications/cover.jpg)
 
 ## Шаг 2 - Посмотрите видео урока @unplugged
 
-[![Watch the lesson video](/static/lessons/space-challenge/activate-communications/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=60a1f54afccf16173594619aa89c5e2e\&source=embed\&photo%5fid=12545952\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Посмотрите видео урока](/static/lessons/space-challenge/activate-communications/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=60a1f54afccf16173594619aa89c5e2e\&source=embed\&photo%5fid=12545952\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
 [Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?token=60a1f54afccf16173594619aa89c5e2e&source=embed&photo%5fid=12545952&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
@@ -18,7 +18,7 @@
 
 Соберите [космическую приводную платформу](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [ориентированный вниз датчик цвета](https://education.lego.com/v3/assets/blt293eea581807678a/blt5f0ef820b148befd/5ec6cc9ba8bb8c02ad275636/45570_digit_mod10.pdf) и [сборку ультразвукового датчика](https://education.lego.com/v3/assets/blt293eea581807678a/blta2a6177e5ba9f97a/5ec6cacef8b8c35280dbab1a/45570_digit_mod11.pdf). [Инструкции по сборке](https://education.lego.com/v3/assets/blt293eea581807678a/bltfbd5ffe162365bb6/5ec6cac8cd4cf750c888dc4c/45570_digit_mod18.pdf). Используйте порты **B+C** для колёс, **3** для датчика цвета и **4** для датчика расстояния.
 
-![Space Driving Base with a downward color sensor and forward ultrasonic sensor](/static/lessons/space-challenge/activate-communications/robot.jpg)
+![Космическая приводная платформа с датчиком цвета, направленным вниз, и ультразвуковым датчиком, направленным вперёд](/static/lessons/space-challenge/activate-communications/robot.jpg)
 
 ## Шаг 4 - Спланируйте маршрут
 

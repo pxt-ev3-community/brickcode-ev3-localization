@@ -1,4 +1,4 @@
-# Free the MSL Robot
+# Освобождение робота MSL
 
 ## Step 1 - Mission briefing @unplugged
 
@@ -6,11 +6,11 @@ The Mars Science Laboratory (MSL) rover is stuck on a crater rim. Can you pull i
 
 **Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-![The Mars Science Laboratory rover on the Martian surface](/static/lessons/space-challenge/free-the-msl-robot/cover.jpg)
+![Марсоход Mars Science Laboratory на поверхности Марса](/static/lessons/space-challenge/free-the-msl-robot/cover.jpg)
 
 ## Step 2 - Watch the lesson video @unplugged
 
-[![Watch the lesson video](/static/lessons/space-challenge/free-the-msl-robot/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=4fed6a3902cfd1ca4fa8a116839b4237\&source=embed\&photo%5fid=12545986\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Посмотрите видео урока](/static/lessons/space-challenge/free-the-msl-robot/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=4fed6a3902cfd1ca4fa8a116839b4237\&source=embed\&photo%5fid=12545986\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
 [Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=4fed6a3902cfd1ca4fa8a116839b4237&source=embed&photo%5fid=12545986&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
@@ -18,11 +18,11 @@ The Mars Science Laboratory (MSL) rover is stuck on a crater rim. Can you pull i
 
 Build the [Space Driving Base](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [Transmission Module](https://education.lego.com/v3/assets/blt293eea581807678a/blt2fc4783625579622/5ec6cbfb7ec01344da56f2e7/45570_digit_mod12.pdf) and [Collector Module](https://education.lego.com/v3/assets/blt293eea581807678a/blte7b9256621eea5b5/5ec6cbfa2faa6a2560625827/45570_digit_mod13.pdf). [View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/blt2c269b9a28a3533c/5ec6cb677ec01344da56f2d9/45570_digit_mod19.pdf). Use **B+C** for wheels and **A** for the collector.
 
-![Space Driving Base with the collector frame raised](/static/lessons/space-challenge/free-the-msl-robot/robot.jpg)
+![Космическая приводная платформа с поднятой рамой модуля сбора](/static/lessons/space-challenge/free-the-msl-robot/robot.jpg)
 
 ## Step 4 - Plan the run
 
-Reset the [Crater and MSL](https://education.lego.com/v3/assets/blt293eea581807678a/blt81ad367680c7f52e/5ec6ca7f1df2000f9ba95b24/45570_digit_mod03.pdf). Raise the collector and sight along the ramp from **start 1**. If a rock blocks the approach, try **Return the Rock Samples** first. Sketch where the frame needs to land to catch the rover.
+Reset the [Crater and MSL](https://education.lego.com/v3/assets/blt293eea581807678a/blt81ad367680c7f52e/5ec6ca7f1df2000f9ba95b24/45570_digit_mod03.pdf). Raise the collector and sight along the ramp from **start 1**. Если образец породы преграждает путь, сначала выполните миссию **Доставка образцов пород**. Sketch where the frame needs to land to catch the rover.
 
 ## Step 5 - Aim for the ramp
 
@@ -102,4 +102,4 @@ Reset the rover and collector. **Download**, start at **1** and press **Enter**.
 
 ### Source
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Free the MSL Robot](https://education.lego.com/en-us/lessons/ev3-space-challenge/4-free-the-msl-robot/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Освобождение робота MSL](https://education.lego.com/en-us/lessons/ev3-space-challenge/4-free-the-msl-robot/).

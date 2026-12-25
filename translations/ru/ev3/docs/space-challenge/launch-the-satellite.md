@@ -1,4 +1,4 @@
-# Launch the Satellite
+# Запуск спутника на орбиту
 
 ## Step 1 - Mission briefing @unplugged
 
@@ -6,11 +6,11 @@ A satellite could relay messages between Earth and a crew on Mars. Your launch t
 
 **Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
 
-![A satellite in orbit above Earth](/static/lessons/space-challenge/launch-the-satellite/cover.jpg)
+![Спутник на орбите Земли](/static/lessons/space-challenge/launch-the-satellite/cover.jpg)
 
 ## Step 2 - Watch the lesson video @unplugged
 
-[![Watch the lesson video](/static/lessons/space-challenge/launch-the-satellite/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=df3d47243eed77c517ae98da91cce6cf\&source=embed\&photo%5fid=12545987\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Посмотрите видео урока](/static/lessons/space-challenge/launch-the-satellite/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=df3d47243eed77c517ae98da91cce6cf\&source=embed\&photo%5fid=12545987\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
 [Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=df3d47243eed77c517ae98da91cce6cf&source=embed&photo%5fid=12545987&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
@@ -18,7 +18,7 @@ A satellite could relay messages between Earth and a crew on Mars. Your launch t
 
 Build the [Space Driving Base](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [Transmission Module](https://education.lego.com/v3/assets/blt293eea581807678a/blt2fc4783625579622/5ec6cbfb7ec01344da56f2e7/45570_digit_mod12.pdf) and [Satellite Module](https://education.lego.com/v3/assets/blt293eea581807678a/blte7dd7e609ac2ac4f/5ec6cbab0482bd7de6945dfd/45570_digit_mod15.pdf). [View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/blt51575f07098343cc/5ec6cb9a1df2000f9ba95b3e/45570_digit_mod21.pdf). Use **B+C** for wheels and **A** for the carrier.
 
-![Space Driving Base with the two yellow tips of the satellite carrier](/static/lessons/space-challenge/launch-the-satellite/robot.jpg)
+![Космическая приводная платформа с двумя жёлтыми наконечниками держателя спутника](/static/lessons/space-challenge/launch-the-satellite/robot.jpg)
 
 ## Step 4 - Plan the run
 
@@ -96,4 +96,4 @@ motors.mediumA.run(20, 80, MoveUnit.Degrees)
 
 ### Source
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Launch the Satellite](https://education.lego.com/en-us/lessons/ev3-space-challenge/5-launch-the-satellite/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Запуск спутника на орбиту](https://education.lego.com/en-us/lessons/ev3-space-challenge/5-launch-the-satellite/).
