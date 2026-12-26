@@ -1,23 +1,23 @@
-# Free Falling
+# Свободное падение
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-How can you time a falling object with a touch sensor and use the result to estimate gravitational acceleration? Run the Drop Tower only when the landing switch is free, record valid drops, and compare the estimate with about 9.8 m/s².
+Как измерить время падения предмета с помощью датчика касания и по результату оценить ускорение свободного падения? Запускайте башню для сбрасывания предметов только при ненажатом датчике приземления. Записывайте результаты корректных сбрасываний и сравнивайте расчётное ускорение со значением около 9,8 м/с².
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![A skydiver in free fall](/static/lessons/engineering-lab/free-falling/preview.jpg)
+![Парашютист в свободном падении](/static/lessons/engineering-lab/free-falling/preview.jpg)
 
-## Step 2 - Explore the lesson example @unplugged
+## Шаг 2 — Изучите пример урока @unplugged
 
-Open the [Free Falling lesson](https://education.lego.com/en-us/lessons/ev3-engineering-lab/5-free-falling/) and trace the arm release and touch-sensor timing in its official program image. No lesson video is provided.
+Откройте урок [«Свободное падение»](https://education.lego.com/en-us/lessons/ev3-engineering-lab/5-free-falling/) и проследите по официальному изображению программы, как открывается рычаг и измеряется время с помощью датчика касания. Видеоматериалы для этого урока не предусмотрены.
 
-## Step 3 - Build the model
+## Шаг 3 — Соберите модель
 
-Build the Drop Tower using the [official instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt2dabb79cdf91ccbb/5ec7bb092bcd084408602e6a/49.pdf). Connect the **large motor to A**, the start touch sensor to **port 1**, and the landing touch sensor to **port 4**. Keep the prescribed drop height at **0.5 m** and ensure the landing switch is free before each run.
-## Step 4 - Find the closed position of the arm
+Соберите башню для сбрасывания предметов по [официальной инструкции](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt2dabb79cdf91ccbb/5ec7bb092bcd084408602e6a/49.pdf). Подключите **большой мотор к порту A**, пусковой датчик касания — к **порту 1**, а датчик касания для регистрации приземления — к **порту 4**. Соблюдайте заданную высоту падения **0,5 м** и перед каждым запуском убедитесь, что датчик приземления не нажат.
+## Шаг 4 — Определите закрытое положение рычага
 
-Use `||motors:run||` to home the arm with motor A at +15% raw power. Use `||loops:pause until||` to wait until it stalls. Stop if the bounded homing wait expires. Back off 2° at 50% regulated speed and use `||motors:reset motor||` to reset the encoder so the closed position is zero.
+Блоком `||motors:запустить||` переместите рычаг в исходное положение, задав мотору A нерегулируемую мощность +15%. Блоком `||loops:приостановить до||` дождитесь остановки мотора при достижении упора. Если отведённое время ожидания выхода в исходное положение истекло, остановите выполнение. Отведите рычаг на 2° назад с регулируемой скоростью 50% и блоком `||motors:сбросить||` обнулите показания энкодера, чтобы закрытому положению соответствовал нулевой угол.
 
 ```blocks
 brick.printString("Resetting arm", 1)
@@ -38,9 +38,9 @@ motors.largeA.setRegulated(true)
 motors.largeA.run(-50, 2, MoveUnit.Degrees)
 motors.largeA.reset()
 ```
-## Step 5 - Release the ball
+## Шаг 5 — Сбросьте шарик
 
-Use `||loops:pause until||` to wait until both the landing and start switches are released. After `||sensors:pause until touch||` detects the start-sensor press, open the arm by 70° at −100% only if its position is above −5°.
+Блоком `||loops:приостановить до||` дождитесь, пока и пусковой датчик касания, и датчик приземления будут отпущены. Когда блок `||sensors:пауза до датчик касания||` зарегистрирует нажатие пускового датчика, откройте рычаг на 70° при скорости −100%, только если его положение больше −5°.
 
 ```blocks
 brick.printString("Resetting arm", 1)
@@ -72,60 +72,9 @@ forever(() => {
     }
 })
 ```
-## Step 6 - Time the fall
+## Шаг 6 — Измерьте время падения
 
-Use `||loops:while||` to wait until the encoder passes −29° before starting the timer with `||control:timer 1 reset||`. Stop timing when touch sensor 4 registers the landing. Read `||control:timer 1 seconds||` to keep the result in seconds and use bounded waits if the motion or contact does not happen.
-
-```blocks
-brick.printString("Resetting arm", 1)
-motors.largeA.setBrake(true)
-motors.largeA.setRegulated(false)
-control.timer1.reset()
-motors.largeA.run(15)
-pause(100)
-pauseUntil(() => motors.largeA.speed() == 0 || control.timer1.millis() >= 1500)
-if (motors.largeA.speed() != 0) {
-    motors.largeA.stop()
-    brick.printString("Check the arm", 1)
-    brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
-    brick.exitProgram()
-}
-motors.largeA.stop()
-motors.largeA.setRegulated(true)
-motors.largeA.run(-50, 2, MoveUnit.Degrees)
-motors.largeA.reset()
-forever(() => {
-    brick.clearScreen()
-    brick.printString("Load ball. Press 1", 1)
-    pauseUntil(() => !sensors.touch4.isPressed())
-    pauseUntil(() => !sensors.touch1.isPressed())
-    sensors.touch1.pauseUntil(ButtonEvent.Pressed)
-    if (motors.largeA.angle() > -5) {
-        motors.largeA.setPauseOnRun(false)
-        motors.largeA.run(-100, 70, MoveUnit.Degrees)
-    }
-    control.timer1.reset()
-    while (motors.largeA.angle() >= -29 && control.timer1.millis() < 1000) {
-        pause(1)
-    }
-    let fallSeconds = 0
-    if (motors.largeA.angle() < -29) {
-        control.timer1.reset()
-        while (!sensors.touch4.isPressed() && control.timer1.millis() < 1000) {
-            pause(1)
-        }
-        if (sensors.touch4.isPressed()) {
-            fallSeconds = control.timer1.seconds()
-        }
-    }
-    motors.largeA.pauseUntilReady(1000)
-    motors.largeA.stop()
-    motors.largeA.setPauseOnRun(true)
-})
-```
-## Step 7 - Accept the measurement and close the arm
-
-Use `||logic:if then else||` to accept a drop only when a landing time was recorded and 2 × 0.5 ÷ time² is greater than 8 m/s². Use `||brick:show value||` to show the time for valid drops. Stop the opening motion and return only as far as the measured open angle, up to 70°.
+Блоком `||loops:пока||` дождитесь, пока показание энкодера станет меньше −29°, затем запустите отсчёт времени блоком `||control:таймер 1 сброс||`. Остановите отсчёт времени, когда датчик касания 4 зарегистрирует приземление. Считайте показания блока `||control:таймер 1 сек||`, чтобы получить результат в секундах. Ограничивайте время ожидания, если движение или контакт не произошли.
 
 ```blocks
 brick.printString("Resetting arm", 1)
@@ -172,23 +121,11 @@ forever(() => {
     motors.largeA.pauseUntilReady(1000)
     motors.largeA.stop()
     motors.largeA.setPauseOnRun(true)
-    brick.clearScreen()
-    if (fallSeconds > 0 && 2 * 0.5 / (fallSeconds * fallSeconds) > 8) {
-        brick.printString("Drop recorded", 1)
-        brick.printValue("Time s", fallSeconds, 2)
-    } else {
-        brick.printString("Try the drop again", 1)
-    }
-    pause(3000)
-    let closeDegrees = Math.min(70, Math.abs(motors.largeA.angle()))
-    if (closeDegrees >= 5) {
-        motors.largeA.run(50, closeDegrees, MoveUnit.Degrees)
-    }
 })
 ```
-## Step 8 - Check your full program
+## Шаг 7 — Проверьте результат измерения и закройте рычаг
 
-Review the complete sequence: home and zero A, confirm both switches are clear, release, time from the arm threshold to landing contact, check validity, display the time and return the arm safely.
+Блоком `||logic:если то иначе||` учитывайте результат только в том случае, если измерено время падения и 2 × 0,5 ÷ время² больше 8 м/с². Блоком `||brick:показать значение||` выводите время корректных измерений. Остановите открытие и верните рычаг обратно ровно на измеренный угол открытия, но не более чем на 70°.
 
 ```blocks
 brick.printString("Resetting arm", 1)
@@ -249,10 +186,73 @@ forever(() => {
     }
 })
 ```
-## Step 9 - Download and test
+## Шаг 8 — Проверьте полную программу
 
-Download and test with the tower clear. Record three valid times. For a changed tower height, measure the actual drop height in metres; average speed is height ÷ time and gravitational acceleration is 2 × height ÷ time². Treat the sensor and polling timing as approximate.
+Проверьте всю последовательность: переместите рычаг в исходное положение и обнулите мотор A, убедитесь, что оба датчика отпущены, сбросьте шарик, измерьте время от пересечения рычагом заданного угла до касания при приземлении, проверьте достоверность результата, выведите время и безопасно верните рычаг.
 
-### Source
+```blocks
+brick.printString("Resetting arm", 1)
+motors.largeA.setBrake(true)
+motors.largeA.setRegulated(false)
+control.timer1.reset()
+motors.largeA.run(15)
+pause(100)
+pauseUntil(() => motors.largeA.speed() == 0 || control.timer1.millis() >= 1500)
+if (motors.largeA.speed() != 0) {
+    motors.largeA.stop()
+    brick.printString("Check the arm", 1)
+    brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
+    brick.exitProgram()
+}
+motors.largeA.stop()
+motors.largeA.setRegulated(true)
+motors.largeA.run(-50, 2, MoveUnit.Degrees)
+motors.largeA.reset()
+forever(() => {
+    brick.clearScreen()
+    brick.printString("Load ball. Press 1", 1)
+    pauseUntil(() => !sensors.touch4.isPressed())
+    pauseUntil(() => !sensors.touch1.isPressed())
+    sensors.touch1.pauseUntil(ButtonEvent.Pressed)
+    if (motors.largeA.angle() > -5) {
+        motors.largeA.setPauseOnRun(false)
+        motors.largeA.run(-100, 70, MoveUnit.Degrees)
+    }
+    control.timer1.reset()
+    while (motors.largeA.angle() >= -29 && control.timer1.millis() < 1000) {
+        pause(1)
+    }
+    let fallSeconds = 0
+    if (motors.largeA.angle() < -29) {
+        control.timer1.reset()
+        while (!sensors.touch4.isPressed() && control.timer1.millis() < 1000) {
+            pause(1)
+        }
+        if (sensors.touch4.isPressed()) {
+            fallSeconds = control.timer1.seconds()
+        }
+    }
+    motors.largeA.pauseUntilReady(1000)
+    motors.largeA.stop()
+    motors.largeA.setPauseOnRun(true)
+    brick.clearScreen()
+    if (fallSeconds > 0 && 2 * 0.5 / (fallSeconds * fallSeconds) > 8) {
+        brick.printString("Drop recorded", 1)
+        brick.printValue("Time s", fallSeconds, 2)
+    } else {
+        brick.printString("Try the drop again", 1)
+    }
+    pause(3000)
+    let closeDegrees = Math.min(70, Math.abs(motors.largeA.angle()))
+    if (closeDegrees >= 5) {
+        motors.largeA.run(50, closeDegrees, MoveUnit.Degrees)
+    }
+})
+```
+## Шаг 9 — Загрузите и испытайте программу
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Free Falling](https://education.lego.com/en-us/lessons/ev3-engineering-lab/5-free-falling/).
+Загрузите программу и испытайте её, предварительно освободив зону падения возле башни. Запишите три достоверных значения времени падения. Если высота башни изменилась, измерьте фактическую высоту падения в метрах; средняя скорость равна высоте ÷ времени, а ускорение свободного падения равно 2 × высота ÷ время². Учитывайте, что время срабатывания датчика и периодичность его опроса вносят погрешность в измерения.
+
+### Источник
+
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Свободное падение»](https://education.lego.com/en-us/lessons/ev3-engineering-lab/5-free-falling/).

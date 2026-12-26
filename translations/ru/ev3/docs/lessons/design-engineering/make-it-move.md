@@ -1,41 +1,41 @@
-# Make It Move Without Wheels
+# Научите робота двигаться без колёс
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Move a robot at least 30 cm without wheels driving it. Use at least one motor. How could a walking or crawling mechanism push against the floor?
+Научите робота перемещаться не менее чем на 30 см без помощи ведущих колёс. Используйте хотя бы один мотор. Как шагающий или ползающий механизм может отталкиваться от пола?
 
-![Make it move without wheels banner](/static/lessons/make-it-move/make-it-move-without-wheels.png)
+![Научите робота двигаться без колёс](/static/lessons/make-it-move/make-it-move-without-wheels.png)
 
-**Duration:** unspecified · **Level:** unspecified · **Grades (ages):** unspecified for this legacy BrickCode activity.
+**Продолжительность:** не указана · **Уровень:** не указан · **Классы (возраст):** не указаны для этого ранее опубликованного задания BrickCode.
 
-## Step 2 - Explore the Toddle Bot @unplugged
+## Шаг 2 — Изучите модель «Робот-малыш» @unplugged
 
 [![Робот-малыш](/static/lessons/make-it-move/toddle-bot.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/toddle%20bot-3dcad146d7f5deac4753f93e9dcc0739.pdf)
 
-Open the picture to see the LEGO building instructions. Trace how motor D moves the legs. Which parts touch the floor in each half turn?
+Откройте изображение, чтобы посмотреть инструкцию по сборке LEGO. Проследите, как мотор D приводит ноги в движение. Какие детали касаются пола при каждом полуобороте?
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Build the walking mechanism using the [Toddle Bot building instructions](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/toddle%20bot-3dcad146d7f5deac4753f93e9dcc0739.pdf). The program uses Large motor D and Enter; do not substitute wheels as the locomotion mechanism.
+Соберите шагающий механизм по [инструкции по сборке модели «Робот-малыш»](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/toddle%20bot-3dcad146d7f5deac4753f93e9dcc0739.pdf). В программе используются большой мотор D и кнопка «Ввод»; не заменяйте шагающий механизм колёсами.
 
-**Connections:** Keep the saved Toddle Bot connection: Large motor **D** and the EV3 center button. The old LEGO archive describes a separate Walker Bot; it is not this saved model.
+**Подключения:** сохраните исходное подключение модели «Робот-малыш»: большой мотор **D** и центральная кнопка EV3. В старом архиве LEGO описывается отдельная модель «Шагающий робот» — Walker Bot; это не данная сохранённая модель.
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-The saved Toddle Bot program starts after the EV3 center button is pressed, runs Large motor D at −100% for 30 seconds, stops all motors, and shows the fixed `30cm` label. The label is not a measured distance.
+Сохранённая программа модели «Робот-малыш» запускается после нажатия центральной кнопки EV3, включает большой мотор D на −100% на 30 секунд, останавливает все моторы и выводит фиксированную надпись `30cm`. Эта надпись не является результатом измерения расстояния.
 
-## Step 5 - Test the walking motor
+## Шаг 5 — Испытайте мотор шагающего механизма
 
-Use `||motors:run||` to check the direction of D with a brief pulse while the walking mechanism is raised.
+Используйте `||motors:запустить||`, чтобы кратковременно проверить направление вращения мотора D при поднятом шагающем механизме.
 
 ```blocks
 let walkingMotor = motors.largeD
 walkingMotor.run(-100, 500, MoveUnit.MilliSeconds)
 ```
 
-## Step 6 - Test the start button
+## Шаг 6 — Испытайте кнопку запуска
 
-Use `||brick:on enter pressed||` with `||brick:show string||` to check the Enter trigger and text output before running the full timed movement.
+Используйте `||brick:при кнопке «Ввод» нажата||` вместе с `||brick:показать строку||`, чтобы проверить срабатывание кнопки «Ввод» и вывод текста перед запуском полного движения по времени.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -43,9 +43,9 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let walkingMotor = motors.largeD
@@ -57,16 +57,16 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Download the program to the EV3 Brick and press the center button. Measure how far the robot actually moved; the displayed `30cm` is the target label from the original sample, not a sensor measurement. Check that no wheel is driving the robot. Record one successful feature and one change to try next.
+Загрузите программу на модуль EV3 и нажмите центральную кнопку. Измерьте, насколько далеко робот переместился на самом деле; отображаемая надпись `30cm` — это обозначение цели из исходного примера, а не результат измерения датчиком. Убедитесь, что ни одно колесо не приводит робота в движение. Запишите одну удачную особенность конструкции и одно изменение для следующей попытки.
 
-## Step 9 - Review and share
+## Шаг 9 — Подведите итоги и поделитесь результатами
 
-Trace the movement from motor D through the mechanism to the floor. Does the robot move at least 30 cm, and how did you measure it? Try making it move more slowly, quickly, or farther. Share a short performance video, deconstruction photo guide, or a commented block image.
+Проследите, как движение от мотора D передаётся через механизм на пол. Перемещается ли робот не менее чем на 30 см и как вы это измерили? Попробуйте заставить его двигаться медленнее, быстрее или дальше. Поделитесь коротким видео работы, фотографиями разобранной конструкции с пояснениями или изображением блоков с комментариями.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Move Without Wheels](https://le-www-live-s.legocdn.com/ev3/dep/1.0/MakeItMove_WithoutWheels.pdf#page=28).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Научите робота двигаться без колёс»](https://le-www-live-s.legocdn.com/ev3/dep/1.0/MakeItMove_WithoutWheels.pdf#page=28).
 
-The archived challenge uses a Walker Bot. This version keeps the Toddle Bot model and motor D program from the original BrickCode activity.
+В архивном задании используется модель Walker Bot — «Шагающий робот». В этой версии сохранены модель «Робот-малыш» и программа мотора D из исходного задания BrickCode.

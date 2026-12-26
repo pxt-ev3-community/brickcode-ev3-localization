@@ -1,30 +1,30 @@
-# Make a System That Sorts Colors
+# Создайте систему, которая сортирует цвета
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Design a system that identifies at least three LEGO element colors and sorts them to separate locations. Use the distance sensor to place each color in its own bin.
+Разработайте систему, которая распознаёт не менее трёх цветов деталей LEGO и сортирует их по отдельным местам. Используйте датчик расстояния, чтобы поместить детали каждого цвета в отдельный контейнер.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-a-system-that-sorts-colors.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-a-system-that-sorts-colors.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-a-system-that-sorts-colors-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857972\&showDescriptions=0\&source=embed\&token=76c227cc29ae2dcc3d7e6a302a3e71dc)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-a-system-that-sorts-colors-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857972\&showDescriptions=0\&source=embed\&token=76c227cc29ae2dcc3d7e6a302a3e71dc)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857972&showDescriptions=0&source=embed&token=76c227cc29ae2dcc3d7e6a302a3e71dc)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857972&showDescriptions=0&source=embed&token=76c227cc29ae2dcc3d7e6a302a3e71dc)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Use Large motors **B** and **C** for travel and Medium motor **A** for the pusher. Keep the pusher clear of the wheels. Aim the color sensor on **3** at the tile and the ultrasonic sensor on **4** at the wall. [View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf4e8fd4e006765fa/5ec7f3141df2000f9ba9804a/sorter-bot-bi.pdf?locale=en-us)
+Используйте большие моторы **B** и **C** для движения, а средний мотор **A** — для толкателя. Убедитесь, что толкатель не задевает колёса. Направьте датчик цвета в порту **3** на деталь, а ультразвуковой датчик в порту **4** — на стену. [Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf4e8fd4e006765fa/5ec7f3141df2000f9ba9804a/sorter-bot-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение робота
 
-Press Enter to check up to five tiles. Yellow goes to 20 cm, red to 50 cm and blue to 35 cm. The pusher turns 360° and the robot returns to 10 cm. Green is ejected in place. No color ends the run with a stop image. Other detected colors follow the blue route.
+Нажмите кнопку «Ввод», чтобы проверить до пяти деталей. Жёлтые детали направляются к отметке 20 см, красные — к 50 см, а синие — к 35 см. Толкатель поворачивается на 360°, а робот возвращается к отметке 10 см. Зелёные детали выталкиваются на месте. Если цвет не обнаружен, программа завершает работу, выводя изображение знака остановки. Детали других обнаруженных цветов направляются по маршруту для синих деталей.
 
-## Step 5 - Measure wall distance
+## Шаг 5 — Измерьте расстояние до стены
 
-Use `||brick:show value||` with `||sensors:ultrasonic distance||` on Ultrasonic 4 near the wall and mark the 10, 20, 35, and 50 cm positions.
+Используйте `||brick:показать значение||` вместе с `||sensors:ультразвук расстояние||` для ультразвукового датчика в порту 4 рядом со стеной и отметьте положения 10, 20, 35 и 50 см.
 
 ```blocks
 forever(function () {
@@ -33,9 +33,9 @@ forever(function () {
 })
 ```
 
-## Step 6 - Test the pusher
+## Шаг 6 — Испытайте толкатель
 
-Use `||motors:run||` for one 360° pusher stroke on motor A independently of the drive.
+Используйте `||motors:запустить||`, чтобы выполнить один рабочий ход толкателя на 360° мотором A независимо от привода.
 
 ```blocks
 let pusher = motors.mediumA
@@ -43,9 +43,9 @@ pusher.setBrake(true)
 pusher.run(50, 360, MoveUnit.Degrees)
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let drive = motors.largeBC
@@ -96,12 +96,12 @@ for (let item = 0; item < 5; item++) {
 }
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a System That Sorts Colors](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-sorts-colors/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Создайте систему, которая сортирует цвета»](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-sorts-colors/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blta4ba81fee7212534/5ec7f2da6b04f30466634a23/that-sorts-colors.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blta4ba81fee7212534/5ec7f2da6b04f30466634a23/that-sorts-colors.ev3?locale=en-us).

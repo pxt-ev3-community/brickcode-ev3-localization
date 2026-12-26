@@ -1,43 +1,43 @@
-# Make It Move Up An Incline
+# Сделайте так, чтобы он двигался вверх по уклону
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Find the steepest incline the Gear Bot can climb repeatably. Change one coding or gearing choice at a time and record the greatest successful angle.
+Определите наибольший уклон, который робот с зубчатой передачей может стабильно преодолевать. Поочерёдно изменяйте один параметр программы или передачи и записывайте наибольший успешно преодолённый угол наклона.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-move-up-an-incline.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-it-move-up-an-incline.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-it-move-up-an-incline-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857959\&showDescriptions=0\&source=embed\&token=208975f69cf2d06f07f958f56b856dcb)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-it-move-up-an-incline-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857959\&showDescriptions=0\&source=embed\&token=208975f69cf2d06f07f958f56b856dcb)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857959&showDescriptions=0&source=embed&token=208975f69cf2d06f07f958f56b856dcb)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857959&showDescriptions=0&source=embed&token=208975f69cf2d06f07f958f56b856dcb)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Build the Gear Bot with Large motors on B and C. Check that positive drive runs forward on level ground before testing a ramp. The geared drive is about 3:1 by input and output rotation.
+Соберите робота с зубчатой передачей и большими моторами в портах B и C. Перед испытанием на наклонной поверхности проверьте, что при положительной скорости робот движется вперёд по ровной поверхности. Передаточное отношение привода по числу оборотов входного и выходного валов составляет примерно 3:1.
 
-**Connections:** Use Large motors **B and C** as the paired drive; no sensors are used.
+**Подключения:** используйте большие моторы **B и C** в качестве сдвоенного привода; датчики не используются.
 
-[View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd0e9708db63579aa/5ec7ef040482bd7de69481e8/gear-bot-bi.pdf?locale=en-us)
+[Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd0e9708db63579aa/5ec7ef040482bd7de69481e8/gear-bot-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-Gear Bot drives B+C straight at +100% for 13 rotations with braking. Although the lesson text mentions seconds, the archived EV3 Lab program specifies rotations.
+Робот с зубчатой передачей запускает моторы B+C прямо со скоростью +100% на 13 оборотов с торможением. Хотя в тексте урока упоминаются секунды, в архивной программе EV3 Lab указаны обороты.
 
-## Step 5 - Check the drive direction
+## Шаг 5 — Проверьте направление движения
 
-Use `||motors:run||` to check the forward direction with one slow rotation on level ground.
+Используйте `||motors:запустить||`, чтобы проверить движение вперёд на один медленный оборот по ровной поверхности.
 
 ```blocks
 let drive = motors.largeBC
 drive.run(35, 1, MoveUnit.Rotations)
 ```
 
-## Step 6 - Compare climbing and braking
+## Шаг 6 — Сравните подъём и торможение
 
-Add `||motors:set brake||` and compare a short climb with level movement before increasing the speed.
+Добавьте `||motors:удержание при остановке||` и сравните короткий подъём с движением по ровной поверхности, прежде чем увеличивать скорость.
 
 ```blocks
 let drive = motors.largeBC
@@ -45,9 +45,9 @@ drive.setBrake(true)
 drive.run(60, 2, MoveUnit.Rotations)
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let drive = motors.largeBC
@@ -55,12 +55,12 @@ drive.setBrake(true)
 drive.run(100, 13, MoveUnit.Rotations)
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Move Up An Incline](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-up-an-incline/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте так, чтобы он двигался вверх по уклону»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-up-an-incline/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltbb1838cfd9d21cb4/5ec7eef57c56c17cfc08a76a/up-an-incline.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltbb1838cfd9d21cb4/5ec7eef57c56c17cfc08a76a/up-an-incline.ev3?locale=en-us).

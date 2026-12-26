@@ -1,39 +1,39 @@
-# Make It Move In A Pattern
+# Сделайте так, чтобы он двигался по схеме
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Draw a repeatable three-sided pattern. Compare the completed shape with the expected triangle and note how motor angle, tyre traction, and surface grip affect the turn.
+Начертите повторяемую фигуру из трёх сторон. Сравните полученную фигуру с ожидаемым треугольником и отметьте, как угол поворота мотора, сцепление шин и поверхность влияют на поворот.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-move-in-a-pattern.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-it-move-in-a-pattern.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-it-move-in-a-pattern-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857967\&showDescriptions=0\&source=embed\&token=99c9ce0b096aa82bfc99af963cba1f31)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-it-move-in-a-pattern-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857967\&showDescriptions=0\&source=embed\&token=99c9ce0b096aa82bfc99af963cba1f31)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857967&showDescriptions=0&source=embed&token=99c9ce0b096aa82bfc99af963cba1f31)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857967&showDescriptions=0&source=embed&token=99c9ce0b096aa82bfc99af963cba1f31)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Fit Plot Bot with a pen and Large motors **B** and **C**. Raise the pen and check that negative speed drives the robot forward. Lower the pen for the pattern. Reset both encoders before drawing. [View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blta6bf2d2516b6309c/5ec7ef635a704c3e9ae133dc/plot-bot-bi.pdf?locale=en-us)
+Оснастите робота-чертёжника ручкой и большими моторами **B** и **C**. Поднимите ручку и проверьте, что при отрицательной скорости робот движется вперёд. Опустите ручку для черчения фигуры. Перед черчением сбросьте счётчики обоих энкодеров. [Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blta6bf2d2516b6309c/5ec7ef635a704c3e9ae133dc/plot-bot-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-Plot Bot clears both encoders and repeats three sides. Each side drives forward at −75% for one rotation, pauses 250 ms, turns with steering −200 at +100% for 270° of motor travel, and pauses again. Braking keeps each endpoint in place.
+Робот-чертёжник сбрасывает счётчики обоих энкодеров и повторяет движение для трёх сторон. Для каждой стороны робот движется вперёд со скоростью −75% на один оборот, делает паузу 250 мс, поворачивает при рулевом управлении −200 и скорости +100% на 270° вращения мотора и снова делает паузу. Торможение удерживает робота в каждой конечной точке.
 
-## Step 5 - Test a straight segment
+## Шаг 5 — Испытайте движение по прямой
 
-Use `||motors:run||` to draw one straight segment, checking the drive direction without the pen first.
+Используйте `||motors:запустить||`, чтобы начертить один прямой отрезок, предварительно проверив направление движения с поднятой ручкой.
 
 ```blocks
 let drive = motors.largeBC
 drive.run(-75, 1, MoveUnit.Rotations)
 ```
 
-## Step 6 - Test a motor turn
+## Шаг 6 — Испытайте поворот мотора
 
-Add `||motors:steer motors||` for the 270° motor movement and `||basic:pause||` for the short pauses. Remember that 270° is a motor angle, not a 270° chassis turn.
+Добавьте `||motors:рулевое управление||` для вращения мотора на 270° и `||basic:пауза||` для коротких пауз. Помните, что 270° — это угол вращения мотора, а не поворот корпуса робота на 270°.
 
 ```blocks
 let drive = motors.largeBC
@@ -44,9 +44,9 @@ drive.steer(-200, 100, 270, MoveUnit.Degrees)
 pause(250)
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let drive = motors.largeBC
@@ -63,12 +63,12 @@ for (let side = 0; side < 3; side++) {
 }
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Move In A Pattern](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-in-a-pattern/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте так, чтобы он двигался по схеме»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-in-a-pattern/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt51a10a4447fe6bb7/5ec7ef3c2238e044d39d2b10/in-a-pattern.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt51a10a4447fe6bb7/5ec7ef3c2238e044d39d2b10/in-a-pattern.ev3?locale=en-us).

@@ -1,46 +1,46 @@
-# First Gear
+# Первая передача
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-What changes when two gear trains turn at the same speed? Compare the left pointer as a direct-drive reference with the gears attached to the right pointer. Predict both direction and number of turns before each run.
+Что меняется при вращении двух зубчатых передач с одинаковой скоростью? Сравните левую стрелку с прямым приводом, которая служит эталоном, с правой стрелкой, соединённой с зубчатыми колёсами. Перед каждым запуском спрогнозируйте направление вращения и число оборотов.
 
-**Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** начальный · **Классы:** 6–8 (возраст 11–14 лет)
 
-![Meshing gears](/static/lessons/engineering-lab/first-gear/preview.jpg)
+![Зацепление зубчатых колёс](/static/lessons/engineering-lab/first-gear/preview.jpg)
 
-## Step 2 - Explore the lesson example @unplugged
+## Шаг 2 — Изучите пример урока @unplugged
 
-Open the [First Gear lesson](https://education.lego.com/en-us/lessons/ev3-engineering-lab/2-first-gear/) and use its program image and worksheet gear illustrations to compare the pointer setups. This lesson does not include a video.
+Откройте урок [«Первая передача»](https://education.lego.com/en-us/lessons/ev3-engineering-lab/2-first-gear/) и сравните варианты установки стрелок по изображению программы и иллюстрациям зубчатых передач в рабочем листе. Видеоматериалы для этого урока не предусмотрены.
 
-## Step 3 - Build the model
+## Шаг 3 — Соберите модель
 
-Build the Gear Model using the [official instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3b554bc60229eafa/5fe32b1ee9a7f30f9488b1e9/en-gb_e4c28884-19c4-4d48-805a-c026a4fd927c.pdf?locale=en-us). On PDF step 28 (page 30), connect both **large motors to B+C**. Start both pointers upright and make sure they can move freely.
-## Step 4 - Hold the pointers when the motors stop
+Соберите модель зубчатой передачи по [официальной инструкции](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3b554bc60229eafa/5fe32b1ee9a7f30f9488b1e9/en-gb_e4c28884-19c4-4d48-805a-c026a4fd927c.pdf?locale=en-us). На шаге 28 инструкции PDF (страница 30) подключите оба **больших мотора к портам B+C**. Установите обе стрелки вертикально и убедитесь, что они могут свободно вращаться.
+## Шаг 4 — Удерживайте стрелки при остановке моторов
 
-Use `||motors:set brake||` to enable the brake on both large motors so the pointers hold their final position instead of coasting.
+Блоком `||motors:удержание при остановке||` включите торможение обоих больших моторов, чтобы стрелки сохраняли конечное положение, а не продолжали двигаться по инерции.
 
 ```blocks
 motors.largeBC.setBrake(true)
 ```
-## Step 5 - Run both motors together
+## Шаг 5 — Запустите оба мотора одновременно
 
-After the braking block, use `||motors:tank motors||` to run B and C together at 15% for one motor rotation. Watch the left pointer directly driven by the motor, then compare the geared right pointer.
+После блока торможения используйте `||motors:независимое управление||`, чтобы запустить моторы B и C одновременно со скоростью 15% на один оборот мотора. Наблюдайте за левой стрелкой с прямым приводом от мотора, затем сравните её движение с правой стрелкой, которую приводит в движение зубчатая передача.
 
 ```blocks
 motors.largeBC.tank(15, 15, 1, MoveUnit.Rotations)
 ```
-## Step 6 - Check your full program
+## Шаг 6 — Проверьте полную программу
 
-Confirm both motors use braking, then both run together at the same 15% speed for one rotation. Ensure both pointers begin upright.
+Убедитесь, что для обоих моторов включено торможение, а затем они одновременно вращаются с одинаковой скоростью 15% на один оборот. Убедитесь, что обе стрелки изначально направлены вертикально вверх.
 
 ```blocks
 motors.largeBC.setBrake(true)
 motors.largeBC.tank(15, 15, 1, MoveUnit.Rotations)
 ```
-## Step 7 - Download and test
+## Шаг 7 — Загрузите и испытайте программу
 
-Download to the EV3 Brick and run once for each gear arrangement shown in the worksheet. Record pointer direction and output turns. Compare the geared side with direct drive, then try reduction, speed-up and idler arrangements.
+Загрузите программу на модуль EV3 и выполните по одному запуску для каждого варианта зубчатой передачи, показанного в рабочем листе. Запишите направление вращения стрелок и число оборотов выходного звена. Сравните движение стрелки с зубчатой передачей и стрелки с прямым приводом, затем испытайте понижающую и повышающую передачи, а также схему с промежуточным зубчатым колесом.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [First Gear](https://education.lego.com/en-us/lessons/ev3-engineering-lab/2-first-gear/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Первая передача»](https://education.lego.com/en-us/lessons/ev3-engineering-lab/2-first-gear/).

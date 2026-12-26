@@ -1,30 +1,30 @@
-# Make It Smarter and Healthier
+# Сделайте его умнее и здоровее
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Build a creature that senses food and moves to get it. Use a red food marker, mouth distance, and gentle hand movement to make the feeding and resting states visible.
+Соберите существо, которое обнаруживает пищу и движется, чтобы получить её. Используйте красную метку, обозначающую пищу, расстояние до неё во рту и плавное движение рукой, чтобы наглядно показать состояния питания и отдыха.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-smarter-and-healthier.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-it-smarter-and-healthier.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-it-smarter-and-healthier-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857974\&showDescriptions=0\&source=embed\&token=9c28ef84dabfa71d008ceefe4c52965e)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-it-smarter-and-healthier-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857974\&showDescriptions=0\&source=embed\&token=9c28ef84dabfa71d008ceefe4c52965e)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857974&showDescriptions=0&source=embed&token=9c28ef84dabfa71d008ceefe4c52965e)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857974&showDescriptions=0&source=embed&token=9c28ef84dabfa71d008ceefe4c52965e)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Connect Medium motor **A** to the Anglerfish jaw. Aim the color sensor on **2** at the red food and the ultrasonic sensor on **3** into the mouth. Secure the gyro on **4** to detect when the fish stops turning. [View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdd4432eda451bdd1/5ec7f0faf8b8c35280dbd096/anglerfish-bi.pdf?locale=en-us)
+Подключите средний мотор **A** к челюсти модели «Удильщик». Направьте датчик цвета в порту **2** на красную пищу, а ультразвуковой датчик в порту **3** — внутрь рта. Закрепите гироскоп в порту **4**, чтобы определять, когда рыба перестаёт поворачиваться. [Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdd4432eda451bdd1/5ec7f0faf8b8c35280dbd096/anglerfish-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-Anglerfish checks for red food once per second. On red, it opens A, waits until food is within 4 cm, closes the jaw, crunches, and pauses. Without red, it shows orange pulse. If the gyro rate is zero at the end of a cycle, the fish shows Knocked Out, lights up red, plays Blip 3 and switches the light off.
+«Удильщик» проверяет наличие красной пищи раз в секунду. При обнаружении красного цвета он открывает челюсть мотором A, ждёт, пока пища окажется ближе 4 см, закрывает челюсть, издаёт хруст и делает паузу. Если красного цвета нет, индикатор мигает оранжевым. Если угловая скорость гироскопа в конце цикла равна нулю, рыба выводит изображение Knocked Out, включает красный индикатор, воспроизводит звук Blip 3 и выключает индикатор.
 
-## Step 5 - Measure the gyro rate
+## Шаг 5 — Измерьте угловую скорость гироскопа
 
-Use `||sensors:reset gyro||` while the model is still, then `||brick:show value||` with `||sensors:gyro rate||` to check the rate while still and while gently rocking the model.
+Используйте `||sensors:сброс гироскопа||`, пока модель неподвижна, затем `||brick:показать значение||` вместе с `||sensors:частота гироскопа||`, чтобы проверить угловую скорость неподвижной модели и при её плавном покачивании.
 
 ```blocks
 sensors.gyro4.reset()
@@ -34,9 +34,9 @@ forever(function () {
 })
 ```
 
-## Step 6 - Test the mouth sensor
+## Шаг 6 — Испытайте датчик во рту
 
-Use `||loops:pause until||` to test red detection with `||sensors:color sensor color||` on Color 2 and the under-4 cm mouth condition with `||sensors:ultrasonic distance||` on Ultrasonic 3.
+Используйте `||loops:приостановить до||`, чтобы проверить обнаружение красного цвета с помощью `||sensors:датчик цвета цвет||` в порту 2 и условие расстояния во рту менее 4 см с помощью `||sensors:ультразвук расстояние||` в порту 3.
 
 ```blocks
 pauseUntil(() => sensors.color2.color() == ColorSensorColor.Red)
@@ -45,9 +45,9 @@ pauseUntil(() => sensors.ultrasonic3.distance() < 4)
 brick.setStatusLight(StatusLight.OrangePulse)
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let jaw = motors.mediumA
@@ -78,12 +78,12 @@ pause(1000)
 brick.setStatusLight(StatusLight.Off)
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Smarter and Healthier](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-healthier/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте его умнее и здоровее»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-healthier/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd83f43415622edc8/5ec7f0be6b04f304666349c9/and-healthier.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd83f43415622edc8/5ec7f0be6b04f304666349c9/and-healthier.ev3?locale=en-us).

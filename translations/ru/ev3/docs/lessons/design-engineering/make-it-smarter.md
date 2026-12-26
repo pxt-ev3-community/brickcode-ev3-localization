@@ -1,38 +1,38 @@
 # Сделайте робота умнее и быстрее
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Design a robotic creature that senses a nearby threat and responds by moving. Decide how it should wander, how close an object must be, and how you will know it has escaped.
+Спроектируйте роботизированное существо, которое обнаруживает угрозу поблизости и реагирует движением. Решите, как оно должно перемещаться, насколько близко должен находиться объект и как вы узнаете, что оно спаслось.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-smarter.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-it-smarter.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-The video below is embedded on the official LEGO Education lesson page for this challenge.
+Видео ниже размещено на официальной странице этого задания LEGO Education.
 
-[![Open the official Insect lesson video](/static/lessons/design-engineering/make-it-smarter-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857960\&showDescriptions=0\&source=embed\&token=74bab756dab29eb872f0a49f84a5bddc)
+[![Посмотрите официальное видео урока «Насекомое»](/static/lessons/design-engineering/make-it-smarter-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857960\&showDescriptions=0\&source=embed\&token=74bab756dab29eb872f0a49f84a5bddc)
 
-[Open the official Insect lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857960&showDescriptions=0&source=embed&token=74bab756dab29eb872f0a49f84a5bddc)
+[Посмотрите официальное видео урока «Насекомое»](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857960&showDescriptions=0&source=embed&token=74bab756dab29eb872f0a49f84a5bddc)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Build the Insect with an EV3 frame, Leg 2, and four Leg 3 assemblies. Mirror the legs on the opposite corners. Connect the leg motors to A and D, point Ultrasonic 4 forward, and connect Touch 1 for the separate archived EV3 Lab behavior.
+Соберите модель «Насекомое» из рамы EV3, узла «Нога 2» и четырёх узлов «Нога 3». Установите ноги на противоположных углах зеркально. Подключите моторы ног к портам A и D, направьте ультразвуковой датчик 4 вперёд и подключите датчик касания 1 для отдельного архивного варианта EV3 Lab.
 
-![EV3 and LEGO bricks from the original lesson](/static/lessons/make-it-smarter/bricks.png)
+![EV3 и детали LEGO из исходного урока](/static/lessons/make-it-smarter/bricks.png)
 
-**Connections:** Use Large motors **A and D**, Ultrasonic sensor on **input 4**, and Touch sensor on **input 1**. The saved BrickCode sample below uses the ultrasonic event only; the archived EV3 Lab version also uses Touch 1.
+**Подключения:** используйте большие моторы **A и D**, ультразвуковой датчик в **порту 4** и датчик касания в **порту 1**. В сохранённом ниже примере BrickCode используется только событие ультразвукового датчика; архивный вариант EV3 Lab также использует датчик касания 1.
 
-[View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3b9cfb09dd7d5b68/5ec7eff98f512b0f851f6c82/insect-bi.pdf?locale=en-us)
+[Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3b9cfb09dd7d5b68/5ec7eff98f512b0f851f6c82/insect-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-The saved BrickCode sample waits for an object-detected event on Ultrasonic 4, runs A and D in opposite directions for 1.5 seconds, reverses for 1.5 seconds, stops, and chirps. The archived EV3 Lab variant is separate: it wanders until distance is under 15 cm, then approaches until Touch 1 is pressed and plays the insect chirp.
+Сохранённый пример BrickCode ждёт события обнаружения объекта ультразвуковым датчиком 4, запускает моторы A и D в противоположных направлениях на 1.5 секунды, меняет направления на 1.5 секунды, останавливается и издаёт стрекотание. Архивный вариант EV3 Lab существует отдельно: модель перемещается, пока расстояние не станет меньше 15 см, затем приближается до нажатия датчика касания 1 и воспроизводит стрекотание насекомого.
 
-## Step 5 - Measure distance
+## Шаг 5 — Измерьте расстояние
 
-Use `||brick:show value||` with `||sensors:ultrasonic distance||` on Ultrasonic 4 and compare its reading with a ruler around the 15 cm trigger used in the archived EV3 Lab solution (Step 7). The saved BrickCode example (Step 8) detects changes in distance rather than a fixed distance.
+Используйте `||brick:показать значение||` вместе с `||sensors:ультразвук расстояние||` для ультразвукового датчика 4 и сравните его показания с линейкой около порога 15 см, который применяется в архивном решении EV3 Lab (шаг 7). Сохранённый пример BrickCode (шаг 8) реагирует на изменение расстояния, а не на фиксированное расстояние.
 
 ```blocks
 forever(function () {
@@ -41,9 +41,9 @@ forever(function () {
 })
 ```
 
-## Step 6 - Test the wandering movement
+## Шаг 6 — Испытайте движение в разные стороны
 
-On a raised stand, use `||motors:tank motors||` to check the first A/D wandering movement and confirm the two motor signs.
+Установите модель на приподнятую подставку и используйте `||motors:независимое управление||`, чтобы проверить первое движение моторов A/D и убедиться в правильности обоих знаков скорости.
 
 ```blocks
 let drive = motors.largeAD
@@ -52,9 +52,9 @@ drive.tank(50, -50, 3000, MoveUnit.MilliSeconds)
 pause(250)
 ```
 
-## Step 7 - Archived LEGO EV3 Lab solution
+## Шаг 7 — Архивное решение LEGO EV3 Lab
 
-This is the archived EV3 Lab behavior and uses the ports listed above. It is a separate version from the saved BrickCode example.
+Это архивный вариант EV3 Lab, использующий порты, указанные выше. Это отдельный вариант, отличающийся от сохранённого примера BrickCode.
 
 ```blocks
 let drive = motors.largeAD
@@ -91,9 +91,9 @@ music.setVolume(100)
 music.playSoundEffectUntilDone(sounds.animalsInsectChirp)
 ```
 
-## Step 8 - Check your full program
+## Шаг 8 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 forever(function () {
@@ -108,16 +108,16 @@ forever(function () {
 })
 ```
 
-## Step 9 - Download and test
+## Шаг 9 — Загрузите и испытайте программу
 
-Place the insect on a clear test area. Start the program, then bring a safe object in front of input 4. Record whether it detects the object, performs both pivot phases, chirps, and stops. Keep the test area clear of hands and loose cables. If the sensor does not react, confirm port 4 and check that the sensor faces forward.
+Поместите модель «Насекомое» на свободную площадку для испытаний. Запустите программу, затем поднесите безопасный предмет к датчику в порту 4. Запишите, обнаружила ли модель объект, выполнила ли обе фазы поворота, издала ли стрекотание и остановилась ли. Следите, чтобы руки и свободные провода не попадали на испытательную площадку. Если датчик не реагирует, проверьте подключение к порту 4 и убедитесь, что он направлен вперёд.
 
-## Step 10 - Review and improve
+## Шаг 10 — Подведите итоги и усовершенствуйте конструкцию
 
-Describe one part of the design that worked and one change you made. Does the insect respond clearly when an object is detected? Try a different leg arrangement or pivot duration. For the archived EV3 Lab solution in Step 7, try changing the 15 cm trigger distance; for the saved BrickCode example in Step 8, test how changes in the measured distance trigger the event. Explain the change in a short video, a deconstruction photo guide, or a commented program image.
+Опишите одну удачную часть конструкции и одно внесённое вами изменение. Хорошо ли заметна реакция модели «Насекомое» при обнаружении объекта? Попробуйте изменить расположение ног или продолжительность поворота. В архивном решении EV3 Lab на шаге 7 попробуйте изменить порог расстояния 15 см; в сохранённом примере BrickCode на шаге 8 проверьте, как изменение измеряемого расстояния вызывает событие. Объясните изменение в коротком видео, фотографиях разобранной конструкции с пояснениями или на изображении программы с комментариями.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Smarter and Faster](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-faster/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте робота умнее и быстрее»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-faster/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4149837a699b0c80/5ec7efd1bdc37e61dc296f36/and-faster.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4149837a699b0c80/5ec7efd1bdc37e61dc296f36/and-faster.ev3?locale=en-us).

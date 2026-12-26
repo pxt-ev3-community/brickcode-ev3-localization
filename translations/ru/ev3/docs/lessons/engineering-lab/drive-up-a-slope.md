@@ -1,46 +1,46 @@
-# Drive Up a Slope
+# Подъём по склону
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-How can a gear train help a robot climb a ramp? Start with the Gear Bot example, then change one mechanical or programming factor at a time. Increase ramp angle across trials and record whether the robot reaches the top.
+Как зубчатая передача помогает роботу подняться по склону? Начните с примера робота с зубчатой передачей, затем изменяйте по одному механическому параметру или параметру программы. Увеличивайте угол наклона в каждом испытании и записывайте, достигает ли робот вершины.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the Gear Bot sample solution](/static/lessons/engineering-lab/drive-up-a-slope/preview.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=208975f69cf2d06f07f958f56b856dcb\&source=embed\&photo%5fid=19857959\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Посмотрите видеопример решения с роботом с зубчатой передачей](/static/lessons/engineering-lab/drive-up-a-slope/preview.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=208975f69cf2d06f07f958f56b856dcb\&source=embed\&photo%5fid=19857959\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the official Gear Bot sample video](https://legoeducation.23video.com/v.ihtml/player.html?token=208975f69cf2d06f07f958f56b856dcb&source=embed&photo%5fid=19857959&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите официальный видеопример с роботом с зубчатой передачей](https://legoeducation.23video.com/v.ihtml/player.html?token=208975f69cf2d06f07f958f56b856dcb&source=embed&photo%5fid=19857959&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the model
+## Шаг 3 — Соберите модель
 
-Build the Gear Bot using the [official instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltea7ff57f4cec0f0b/5ec7bb55f5067d7a8396be9a/gear-bot.pdf). The illustrated drive uses **large motors on B+C**. Secure the ramp and mark a repeatable start line.
-## Step 4 - Hold the Gear Bot at the end of the run
+Соберите робота с зубчатой передачей по [официальной инструкции](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltea7ff57f4cec0f0b/5ec7bb55f5067d7a8396be9a/gear-bot.pdf). В показанной модели привода используются **большие моторы в портах B+C**. Надёжно закрепите наклонную плоскость и отметьте линию старта для повторных испытаний.
+## Шаг 4 — Удерживайте робота на месте после движения
 
-Use `||motors:set brake||` to turn braking on for both drive motors so the robot holds its position when the timed move finishes.
+Используйте `||motors:удержание при остановке||`, чтобы включить торможение обоих приводных моторов и удержать робота на месте по завершении движения.
 
 ```blocks
 motors.largeBC.setBrake(true)
 ```
-## Step 5 - Drive up the ramp
+## Шаг 5 — Поднимитесь по склону
 
-After the braking block, use `||motors:steer motors||` to drive straight forward at 100% for 13 motor rotations. The classroom example is a starting point; a different build may need another direction, gear train or distance.
+После блока торможения используйте `||motors:рулевое управление||` для движения прямо вперёд со скоростью 100% на 13 оборотов мотора. Пример из учебного материала — это отправная точка; для другой конструкции может потребоваться изменить направление движения, зубчатую передачу или расстояние.
 
 ```blocks
 motors.largeBC.steer(0, 100, 13, MoveUnit.Rotations)
 ```
-## Step 6 - Check your full program
+## Шаг 6 — Проверьте полную программу
 
-Confirm the program brakes both motors, then drives straight at 100% for 13 rotations. Check the ramp is secure and the robot starts at the marked line.
+Убедитесь, что для обоих моторов включено торможение, а затем робот движется прямо со скоростью 100% на 13 оборотов. Убедитесь, что наклонная плоскость надёжно закреплена, а робот начинает движение с отмеченной линии.
 
 ```blocks
 motors.largeBC.setBrake(true)
 motors.largeBC.steer(0, 100, 13, MoveUnit.Rotations)
 ```
-## Step 7 - Download and test
+## Шаг 7 — Загрузите и испытайте программу
 
-Download and test at a shallow angle first. Increase the ramp angle between runs. Record angle, gear ratio, motor setting and completion for at least three trials. Change one factor at a time and keep hands clear while the robot moves.
+Загрузите программу и сначала испытайте робота при небольшом угле наклона. Увеличивайте угол наклона между испытаниями. Запишите угол наклона, передаточное отношение, настройки моторов и результат не менее трёх испытаний. Изменяйте только один параметр за раз и держите руки на безопасном расстоянии от движущегося робота.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Drive Up a Slope](https://education.lego.com/en-us/lessons/ev3-engineering-lab/6-drive-up-a-slope/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Подъём по склону»](https://education.lego.com/en-us/lessons/ev3-engineering-lab/6-drive-up-a-slope/).

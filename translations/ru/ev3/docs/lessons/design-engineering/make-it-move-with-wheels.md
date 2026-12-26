@@ -1,30 +1,30 @@
-# Make It Move With Wheels
+# Сделайте так, чтобы он двигался на колёсах
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Build the Bevel Bot to travel about 100 cm. Measure its actual path and compare it with the fixed `100 CM` display. Tune the gear relationship or drive value only after recording a baseline.
+Соберите робота с коническими зубчатыми колёсами, чтобы он проезжал около 100 см. Измерьте фактически пройденное расстояние и сравните его с фиксированным значением `100 CM` на экране. Изменяйте передаточное отношение или параметр движения только после записи исходного результата.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-move-with-wheels.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-it-move-with-wheels.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-it-move-with-wheels-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=18793399\&showDescriptions=0\&source=embed\&token=5a8519914e29fed4001c1cd81fa34b96)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-it-move-with-wheels-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=18793399\&showDescriptions=0\&source=embed\&token=5a8519914e29fed4001c1cd81fa34b96)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=18793399&showDescriptions=0&source=embed&token=5a8519914e29fed4001c1cd81fa34b96)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=18793399&showDescriptions=0&source=embed&token=5a8519914e29fed4001c1cd81fa34b96)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Use a Medium motor on **A** to drive Bevel Bot. The large wheels roll freely. With the 20:12 gearing, 10.6 wheel turns take about 17.7 motor turns. Mark a one-metre lane to compare the target with actual travel. [View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltb8fcea24f884776e/5ec7ee057c56c17cfc08a73d/bevel-bot-bi.pdf?locale=en-us)
+Используйте средний мотор в порту **A** для привода робота с коническими зубчатыми колёсами. Большие колёса свободно вращаются. При передаточном отношении 20:12 для 10.6 оборота колеса требуется около 17.7 оборота мотора. Разметьте дорожку длиной один метр, чтобы сравнить заданное расстояние с фактически пройденным. [Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltb8fcea24f884776e/5ec7ee057c56c17cfc08a73d/bevel-bot-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-The Bevel Bot drives motor A at −100% for 17.7 rotations with braking, shows `100 CM` in large text, and waits three seconds. This value follows the original gear calculation; it is a target, not a sensor measurement.
+Робот с коническими зубчатыми колёсами запускает мотор A со скоростью −100% на 17.7 оборота с торможением, выводит крупным текстом `100 CM` и ждёт три секунды. Это значение получено из исходного расчёта передаточного отношения; это заданное расстояние, а не результат измерения датчиком.
 
-## Step 5 - Check the wheel direction
+## Шаг 5 — Проверьте направление вращения колёс
 
-Use `||motors:run||` for one motor revolution at the verified negative speed, then check the wheel direction.
+Используйте `||motors:запустить||` для выполнения одного оборота мотора с проверенной отрицательной скоростью, затем проверьте направление вращения колёс.
 
 ```blocks
 let drive = motors.mediumA
@@ -32,9 +32,9 @@ drive.setBrake(true)
 drive.run(-100, 1, MoveUnit.Rotations)
 ```
 
-## Step 6 - Display the target distance
+## Шаг 6 — Выведите заданное расстояние
 
-After the drive stops, use `||brick:clear screen||` and `||brick:show string||` for the target distance. Leave time to read it with `||basic:pause||`.
+После остановки привода используйте `||brick:очистить экран||` и `||brick:показать строку||`, чтобы вывести заданное расстояние. Оставьте время для чтения показаний с помощью `||basic:пауза||`.
 
 ```blocks
 brick.clearScreen()
@@ -42,9 +42,9 @@ brick.printString("100 CM", 3, 3, FontSize.Large)
 pause(3000)
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let drive = motors.mediumA
@@ -55,12 +55,12 @@ brick.printString("100 CM", 3, 3, FontSize.Large)
 pause(3000)
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Move With Wheels](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-with-wheels/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте так, чтобы он двигался на колёсах»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-with-wheels/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blta4aeec52aed5ffeb/5ec7edf7e014445192ea61e0/with-wheels.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blta4aeec52aed5ffeb/5ec7edf7e014445192ea61e0/with-wheels.ev3?locale=en-us).

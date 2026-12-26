@@ -1,8 +1,8 @@
-# Engineering Lab
+# Инженерная лаборатория
 
-Explore gears, motion, measurement, gravity and ramps through six LEGO® Education EV3 lessons. Choose a card to open its build references, program steps and test challenge.
+Изучите зубчатые передачи, движение, измерения, силу тяжести и наклонные плоскости на шести уроках LEGO® Education EV3. Выберите карточку, чтобы открыть инструкции по сборке, шаги программирования и задание для испытания.
 
-## Tutorials
+## Уроки
 
 ```codecard
 [
@@ -10,43 +10,43 @@ Explore gears, motion, measurement, gravity and ramps through six LEGO® Educati
     "url": "/lessons/engineering-lab/trial-and-error",
     "cardType": "tutorial",
     "imageUrl": "/static/lessons/engineering-lab/trial-and-error/cover.jpg",
-    "name": "Trial and Error",
-    "description": "Calculate wheel turns and test how far a geared robot travels."
+    "name": "Метод проб и ошибок",
+    "description": "Рассчитайте обороты колёс и проверьте, какое расстояние проедет робот с зубчатой передачей."
   },
   {
     "url": "/lessons/engineering-lab/first-gear",
     "cardType": "tutorial",
     "imageUrl": "/static/lessons/engineering-lab/first-gear/cover.jpg",
-    "name": "First Gear",
-    "description": "Compare gear arrangements and predict their direction and number of turns."
+    "name": "Первая передача",
+    "description": "Сравните варианты зубчатых передач и спрогнозируйте направление вращения и число оборотов."
   },
   {
     "url": "/lessons/engineering-lab/shifting-gears",
     "cardType": "tutorial",
     "imageUrl": "/static/lessons/engineering-lab/shifting-gears/cover.jpg",
-    "name": "Shifting Gears",
-    "description": "Compare how gear ratios affect the speed of a vehicle."
+    "name": "Переключение передач",
+    "description": "Сравните, как передаточные отношения влияют на скорость движения машины."
   },
   {
     "url": "/lessons/engineering-lab/sliding-down-a-slope",
     "cardType": "tutorial",
     "imageUrl": "/static/lessons/engineering-lab/sliding-down-a-slope/cover.jpg",
-    "name": "Sliding Down a Slope",
-    "description": "Measure the angle at which objects slide and compare surface friction."
+    "name": "Скольжение вниз по склону",
+    "description": "Измерьте угол начала скольжения предметов и сравните трение разных поверхностей."
   },
   {
     "url": "/lessons/engineering-lab/free-falling",
     "cardType": "tutorial",
     "imageUrl": "/static/lessons/engineering-lab/free-falling/cover.jpg",
-    "name": "Free Falling",
-    "description": "Measure falling time and estimate gravitational acceleration."
+    "name": "Свободное падение",
+    "description": "Измерьте время падения и оцените ускорение свободного падения."
   },
   {
     "url": "/lessons/engineering-lab/drive-up-a-slope",
     "cardType": "tutorial",
     "imageUrl": "/static/lessons/engineering-lab/drive-up-a-slope/cover.jpg",
-    "name": "Drive Up a Slope",
-    "description": "Test gear arrangements to find the steepest slope a robot can climb."
+    "name": "Подъём по склону",
+    "description": "Испытайте разные зубчатые передачи и определите наибольший уклон, на который сможет подняться робот."
   }
 ]
 ```

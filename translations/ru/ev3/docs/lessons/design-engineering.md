@@ -1,112 +1,112 @@
 # Проекты по инженерному проектированию
 
-Build, program, test, and improve an EV3 solution for each mission. The official LEGO® Education sequence includes 14 lessons. The preserved legacy Without Wheels activity follows them.
+Собирайте, программируйте, испытывайте и совершенствуйте решения на базе EV3 для каждого задания. Официальная учебная серия LEGO® Education включает 14 уроков. Далее следует сохранённое ранее опубликованное задание «Научите робота двигаться без колёс».
 
 ## Проекты
 
 ```codecard
 [
     {
-        "name": "Make It Move With Wheels",
-        "description": "Drive Bevel Bot about 100 cm and compare its fixed display with the measured route.",
+        "name": "Сделайте так, чтобы он двигался на колёсах",
+        "description": "Проедьте около 100 см на роботе с коническими зубчатыми колёсами и сравните фиксированное значение на экране с измеренным путём.",
         "imageUrl": "/static/lessons/design-engineering/make-it-move-with-wheels.png",
         "url": "/lessons/design-engineering/make-it-move-with-wheels",
         "cardType": "tutorial"
     },
     {
-        "name": "Make It Move And Display Speed",
-        "description": "Measure Speed Bot wheel turns and elapsed time to calculate average speed.",
+        "name": "Сделайте так, чтобы он двигался и отображал скорость",
+        "description": "Измерьте число оборотов колеса скоростного робота и время в пути, чтобы вычислить среднюю скорость.",
         "imageUrl": "/static/lessons/design-engineering/make-it-move-and-display-speed.png",
         "url": "/lessons/design-engineering/make-it-move-and-display-speed",
         "cardType": "tutorial"
     },
     {
-        "name": "Make It Move Up An Incline",
-        "description": "Test the steepest ramp Gear Bot can climb repeatably.",
+        "name": "Сделайте так, чтобы он двигался вверх по уклону",
+        "description": "Определите самый крутой уклон, на который робот с зубчатой передачей сможет стабильно подниматься.",
         "imageUrl": "/static/lessons/design-engineering/make-it-move-up-an-incline.png",
         "url": "/lessons/design-engineering/make-it-move-up-an-incline",
         "cardType": "tutorial"
     },
     {
-        "name": "Make It Move In A Pattern",
-        "description": "Use three straight segments and turns to draw a repeatable pattern.",
+        "name": "Сделайте так, чтобы он двигался по схеме",
+        "description": "Используйте три прямых отрезка и повороты, чтобы начертить повторяемую фигуру.",
         "imageUrl": "/static/lessons/design-engineering/make-it-move-in-a-pattern.png",
         "url": "/lessons/design-engineering/make-it-move-in-a-pattern",
         "cardType": "tutorial"
     },
     {
-        "name": "Make It Smarter With a Sensor",
-        "description": "Use Gyro 2 to make Turtle respond with light, eyes, and sound at different angles.",
+        "name": "Сделайте его умнее с помощью датчика",
+        "description": "Используйте гироскоп 2, чтобы «Черепаха» реагировала светом, глазами и звуком при разных углах наклона.",
         "imageUrl": "/static/lessons/design-engineering/make-it-smarter-with-a-sensor.png",
         "url": "/lessons/design-engineering/make-it-smarter-with-a-sensor",
         "cardType": "tutorial"
     },
     {
         "name": "Сделайте робота умнее и быстрее",
-        "description": "Detect a nearby object and make Insect move away, stop, and chirp.",
+        "description": "Обнаружьте объект поблизости, чтобы модель «Насекомое» отъехала, остановилась и издала стрекотание.",
         "imageUrl": "/static/lessons/design-engineering/make-it-smarter.png",
         "url": "/lessons/design-engineering/make-it-smarter",
         "cardType": "tutorial"
     },
     {
-        "name": "Make It Smarter and Adaptable",
-        "description": "Use ambient light and touch to control Flower jaw movements.",
+        "name": "Сделайте его более умным и адаптируемым",
+        "description": "Используйте окружающий свет и касание для управления движениями челюсти модели «Цветок».",
         "imageUrl": "/static/lessons/design-engineering/make-it-smarter-and-adaptable.png",
         "url": "/lessons/design-engineering/make-it-smarter-and-adaptable",
         "cardType": "tutorial"
     },
     {
-        "name": "Make It Smarter With Communication",
-        "description": "Respond to proximity, touch, and a yellow marker with Gorilla gestures.",
+        "name": "Сделайте его умнее с коммуникацией",
+        "description": "Настройте жесты модели «Горилла» в ответ на приближение, касание и жёлтую метку.",
         "imageUrl": "/static/lessons/design-engineering/make-it-smarter-with-communication.png",
         "url": "/lessons/design-engineering/make-it-smarter-with-communication",
         "cardType": "tutorial"
     },
     {
-        "name": "Make It Smarter and Healthier",
-        "description": "Use a red food marker, mouth distance, and motion to control Anglerfish.",
+        "name": "Сделайте его умнее и здоровее",
+        "description": "Используйте красную метку пищи, расстояние во рту и движение для управления моделью «Удильщик».",
         "imageUrl": "/static/lessons/design-engineering/make-it-smarter-and-healthier.png",
         "url": "/lessons/design-engineering/make-it-smarter-and-healthier",
         "cardType": "tutorial"
     },
     {
-        "name": "Make a System That Moves a Ball",
-        "description": "Route a ball 90 degrees with a conveyor and gate.",
+        "name": "Создайте систему, которая перемещает шарик",
+        "description": "Переместите шарик с поворотом на 90 градусов с помощью конвейера и заслонки.",
         "imageUrl": "/static/lessons/design-engineering/make-a-system-that-moves-a-ball.png",
         "url": "/lessons/design-engineering/make-a-system-that-moves-a-ball",
         "cardType": "tutorial"
     },
     {
-        "name": "Make a System That Picks and Places",
-        "description": "Pick up a Cuboid, turn, and place it in a new location.",
+        "name": "Создайте систему, которая берёт и ставит предметы",
+        "description": "Поднимите кубоид, поверните систему и поставьте его в новое место.",
         "imageUrl": "/static/lessons/design-engineering/make-a-system-that-picks-and-places.png",
         "url": "/lessons/design-engineering/make-a-system-that-picks-and-places",
         "cardType": "tutorial"
     },
     {
-        "name": "Make a System That Manufactures",
-        "description": "Draw a repeatable pattern with a pen arm and a touch start.",
+        "name": "Создайте систему, которая изготавливает",
+        "description": "Начертите повторяемый узор с помощью рычага с держателем ручки и запуска по датчику касания.",
         "imageUrl": "/static/lessons/design-engineering/make-a-system-that-manufactures.png",
         "url": "/lessons/design-engineering/make-a-system-that-manufactures",
         "cardType": "tutorial"
     },
     {
-        "name": "Make a System That Sorts Colors",
-        "description": "Identify three colors and sort them to separate locations.",
+        "name": "Создайте систему, которая сортирует цвета",
+        "description": "Распознайте три цвета и рассортируйте детали по отдельным местам.",
         "imageUrl": "/static/lessons/design-engineering/make-a-system-that-sorts-colors.png",
         "url": "/lessons/design-engineering/make-a-system-that-sorts-colors",
         "cardType": "tutorial"
     },
     {
         "name": "Сконструируйте систему, которая сообщает о своём местонахождении",
-        "description": "Follow a path and report the green and red checkpoints.",
+        "description": "Двигайтесь по маршруту и сообщайте о прохождении зелёных и красных контрольных точек.",
         "imageUrl": "/static/lessons/design-engineering/make-it-communicate.png",
         "url": "/lessons/design-engineering/make-it-communicate",
         "cardType": "tutorial"
     },
     {
         "name": "Научите робота двигаться без колёс",
-        "description": "Move at least 30 cm with the Toddle Bot mechanism, not wheel drive.",
+        "description": "Переместите робота не менее чем на 30 см с помощью механизма модели «Робот-малыш», а не колёсного привода.",
         "imageUrl": "/static/lessons/make-it-move/make-it-move-without-wheels.png",
         "url": "/lessons/design-engineering/make-it-move",
         "cardType": "tutorial"

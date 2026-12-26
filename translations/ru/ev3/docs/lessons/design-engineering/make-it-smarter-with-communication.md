@@ -1,30 +1,30 @@
-# Make It Smarter With Communication
+# Сделайте его умнее с коммуникацией
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Design a creature that interprets different signals and responds with different behaviors. Use proximity, touch, and a yellow marker as separate messages, and make each response easy to recognize.
+Спроектируйте существо, которое распознаёт разные сигналы и реагирует на них по-разному. Используйте приближение, касание и жёлтую метку как отдельные сообщения и сделайте каждую реакцию легко узнаваемой.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-smarter-with-communication.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-it-smarter-with-communication.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-it-smarter-with-communication-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857961\&showDescriptions=0\&source=embed\&token=d77a67cdcac07daded7b3982fed64833)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-it-smarter-with-communication-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857961\&showDescriptions=0\&source=embed\&token=d77a67cdcac07daded7b3982fed64833)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857961&showDescriptions=0&source=embed&token=d77a67cdcac07daded7b3982fed64833)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857961&showDescriptions=0&source=embed&token=d77a67cdcac07daded7b3982fed64833)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Use Large motors **A** and **D** for the Gorilla arms. Aim the ultrasonic sensor on **4** toward the hand. Position the touch sensor on **1** for a bump and the color sensor on **3** over the yellow marker. [View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3b89ca62aa7580f7/5ec7f0a459887152794248b2/gorilla-bi.pdf?locale=en-us)
+Используйте большие моторы **A** и **D** для рук модели «Горилла». Направьте ультразвуковой датчик в порту **4** в сторону руки. Установите датчик касания в порту **1** для нажатия и отпускания, а датчик цвета в порту **3** — над жёлтой меткой. [Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3b89ca62aa7580f7/5ec7f0a459887152794248b2/gorilla-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-Gorilla snores while waiting for a hand closer than 4 cm, raises arm A, waits for Touch 1, roars, and lowers A. It performs two arm/hand motion beats, waits for yellow on Color 3, then moves D down and A through two waves.
+«Горилла» храпит, ожидая приближения руки на расстояние менее 4 см, поднимает руку мотором A, ждёт срабатывания датчика касания 1, рычит и опускает руку A. Затем она дважды выполняет серию движений рук, ждёт обнаружения жёлтого цвета датчиком цвета 3, после чего опускает руку D и дважды машет рукой A.
 
-## Step 5 - Test the ultrasonic trigger
+## Шаг 5 — Испытайте срабатывание ультразвукового датчика
 
-Use `||loops:pause until||` with `||sensors:ultrasonic distance||` on Ultrasonic 4 to wait until a hand is close, then `||motors:run||` to raise arm A.
+Используйте `||loops:приостановить до||` вместе с `||sensors:ультразвук расстояние||` для ультразвукового датчика 4, чтобы дождаться приближения руки, затем `||motors:запустить||`, чтобы поднять руку A.
 
 ```blocks
 let armA = motors.largeA
@@ -32,18 +32,18 @@ pauseUntil(() => sensors.ultrasonic4.distance() < 4)
 armA.run(35, 120, MoveUnit.Degrees)
 ```
 
-## Step 6 - Test the touch response
+## Шаг 6 — Испытайте реакцию на касание
 
-Use `||sensors:pause until touch bumped||` on Touch 1 and `||music:play sound effect until done||` to test the roar before adding the rest of the gesture.
+Используйте `||sensors:пауза до датчик касания||` для датчика касания 1 и `||music:воспроизвести звук и ждать конца||`, чтобы проверить рычание после нажатия и отпускания, прежде чем добавить остальные жесты.
 
 ```blocks
 sensors.touch1.pauseUntil(ButtonEvent.Bumped)
 music.playSoundEffectUntilDone(sounds.animalsTRexRoar)
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let armA = motors.largeA
@@ -90,12 +90,12 @@ for (let wave = 0; wave < 2; wave++) {
 }
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Smarter With Communication](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-with-communication/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте его умнее с коммуникацией»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-with-communication/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt98dd5e7e2085addc/5ec7f068d5c7d2262a38d826/with-communication.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt98dd5e7e2085addc/5ec7f068d5c7d2262a38d826/with-communication.ev3?locale=en-us).

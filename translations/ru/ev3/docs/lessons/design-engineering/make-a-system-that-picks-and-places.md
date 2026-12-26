@@ -1,32 +1,32 @@
-# Make a System That Picks and Places
+# Создайте систему, которая берёт и ставит предметы
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Design a system that picks up the Cuboid from one location and places it in another. Establish a safe home position, grip the object, turn, and release it.
+Разработайте систему, которая поднимает кубоид в одном месте и ставит его в другом. Задайте безопасное исходное положение, захватите предмет, поверните систему и отпустите предмет.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-a-system-that-picks-and-places.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-a-system-that-picks-and-places.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-a-system-that-picks-and-places-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857963\&showDescriptions=0\&source=embed\&token=bb4d0ae1403a4e9f33e80c2d154caaef)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-a-system-that-picks-and-places-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857963\&showDescriptions=0\&source=embed\&token=bb4d0ae1403a4e9f33e80c2d154caaef)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857963&showDescriptions=0&source=embed&token=bb4d0ae1403a4e9f33e80c2d154caaef)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857963&showDescriptions=0&source=embed&token=bb4d0ae1403a4e9f33e80c2d154caaef)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Use the official [Pick and Place building instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc7b95d86943a2b3e/5ec7f21b2bcd084408603689/pick-and-place-bi.pdf?locale=en-us). Connect the turntable to B, grabber to C, Touch 4 at the home stop, Gyro 2 to sense turn angle, and Color 3 where the light can be covered to stop the system.
+Используйте официальную [инструкцию по сборке системы захвата и перемещения](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc7b95d86943a2b3e/5ec7f21b2bcd084408603689/pick-and-place-bi.pdf?locale=en-us). Подключите поворотную платформу к порту B, захват — к порту C, датчик касания 4 установите у упора исходного положения, гироскопический датчик 2 используйте для измерения угла поворота, а датчик цвета 3 разместите так, чтобы перекрытие света останавливало систему.
 
-**Connections:** Use Large motor **B** for the turntable, Large motor **C** for the grabber, Gyro sensor **input 2**, Color sensor **input 3** in ambient-light mode, and Touch sensor **input 4** as the home stop.
+**Подключения:** используйте большой мотор **B** для поворотной платформы, большой мотор **C** для захвата, гироскопический датчик в **порту 2**, датчик цвета в **порту 3** в режиме внешнего освещения и датчик касания в **порту 4** в качестве упора исходного положения.
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-Pick and Place repeatedly homes B, closes C for 500 ms, turns B until Gyro 2 reaches −45°, then opens C. In parallel, ambient light under 10% on Color 3 stops both motors and prevents another cycle.
+Система захвата и перемещения многократно возвращает мотор B в исходное положение, закрывает захват C на 500 мс, поворачивает B до достижения гироскопическим датчиком 2 угла −45°, затем открывает захват C. Параллельно снижение внешней освещённости ниже 10% на датчике цвета 3 останавливает оба мотора и предотвращает начало нового цикла.
 
-## Step 5 - Find the home position
+## Шаг 5 — Найдите исходное положение
 
-Without a Cuboid, use `||motors:run||` for the B turntable and `||loops:pause until||` with `||sensors:touch is pressed||` on Touch 4 to find its home stop.
+Без кубоида используйте `||motors:запустить||` для поворотной платформы B и `||loops:приостановить до||` вместе с `||sensors:датчик касания нажат?||` для датчика в порту 4, чтобы найти упор исходного положения.
 
 ```blocks
 let turntable = motors.largeB
@@ -36,9 +36,9 @@ pauseUntil(() => sensors.touch4.isPressed())
 turntable.stop()
 ```
 
-## Step 6 - Test the gyro turn
+## Шаг 6 — Испытайте поворот с гироскопическим датчиком
 
-Use `||sensors:reset gyro||` on Gyro 2 while stationary. Test turning until `||sensors:gyro angle||` reaches −45°, using `||loops:pause until||` and then stopping the motor.
+Используйте `||sensors:сброс гироскопа||` для гироскопического датчика в порту 2, пока система неподвижна. Испытайте поворот до достижения значения −45° блока `||sensors:угол гироскопа||` с помощью `||loops:приостановить до||`, затем остановите мотор.
 
 ```blocks
 let turntable = motors.largeB
@@ -49,9 +49,9 @@ pauseUntil(() => sensors.gyro2.angle() <= -45)
 turntable.stop()
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let turntable = motors.largeB
@@ -95,12 +95,12 @@ while (!stopped) {
 }
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a System That Picks and Places](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-picks-and-places/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Создайте систему, которая берёт и ставит предметы»](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-picks-and-places/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc01a08848a8cf014/5ec7f1ca9b2ffb61d5c810d6/that-picks-and-places.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc01a08848a8cf014/5ec7f1ca9b2ffb61d5c810d6/that-picks-and-places.ev3?locale=en-us).

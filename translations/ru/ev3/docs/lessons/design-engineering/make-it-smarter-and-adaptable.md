@@ -1,30 +1,30 @@
-# Make It Smarter and Adaptable
+# Сделайте его более умным и адаптируемым
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Build a creature that adapts to light and dark. Use the Flower's jaw to make a visible behavior change above and below the 67% ambient-light threshold, with Touch 1 as the interaction.
+Соберите существо, которое адаптируется к свету и темноте. Используйте челюсть модели «Цветок», чтобы наглядно изменять её поведение выше и ниже порога окружающей освещённости 67%, а для взаимодействия используйте датчик касания 1.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-it-smarter-and-adaptable.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-it-smarter-and-adaptable.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-it-smarter-and-adaptable-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857956\&showDescriptions=0\&source=embed\&token=fc956f552fe2cf64cd1cacf32526d55d)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-it-smarter-and-adaptable-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857956\&showDescriptions=0\&source=embed\&token=fc956f552fe2cf64cd1cacf32526d55d)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857956&showDescriptions=0&source=embed&token=fc956f552fe2cf64cd1cacf32526d55d)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857956&showDescriptions=0&source=embed&token=fc956f552fe2cf64cd1cacf32526d55d)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Drive the Flower jaw with Medium motor **A**. Keep it clear of hard stops. Position the color sensor on **3** to measure ambient light and the touch sensor on **1** for a short press and release. [View Building Instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt34e03e40d16bec30/5ec7f0476b79b57b4beaeae9/flower-bi.pdf?locale=en-us)
+Используйте средний мотор **A** для привода челюсти модели «Цветок». Следите, чтобы ей не мешали жёсткие ограничители. Установите датчик цвета в порту **3** для измерения окружающей освещённости, а датчик касания в порту **1** — для краткого нажатия и отпускания. [Откройте инструкции по сборке](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt34e03e40d16bec30/5ec7f0476b79b57b4beaeae9/flower-bi.pdf?locale=en-us)
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-Flower opens when ambient light exceeds 67%, waits for Touch 1, closes quickly, opens again, then waits until light is at or below 67% and closes slowly. Each movement uses motor A with braking; this is a one-shot sequence.
+«Цветок» открывается, когда окружающая освещённость превышает 67%, ждёт срабатывания датчика касания 1, быстро закрывается, снова открывается, затем ждёт, пока освещённость станет равной или ниже 67%, и медленно закрывается. Каждое движение выполняется мотором A с торможением; эта последовательность выполняется один раз.
 
-## Step 5 - Measure ambient light
+## Шаг 5 — Измерьте окружающую освещённость
 
-Use `||brick:show value||` with `||sensors:color sensor light||` on Color 3 in ambient mode, without switching to reflected-light mode.
+Используйте `||brick:показать значение||` вместе с `||sensors:датчик цвета||` в порту 3 в режиме окружающего света, не переключаясь на режим отражённого света.
 
 ```blocks
 forever(function () {
@@ -33,9 +33,9 @@ forever(function () {
 })
 ```
 
-## Step 6 - Test opening and closing
+## Шаг 6 — Испытайте открывание и закрывание
 
-Use `||loops:pause until||` to test opening above the light threshold, then `||sensors:pause until touch bumped||` on Touch 1 to check the closing movement.
+Используйте `||loops:приостановить до||`, чтобы проверить открывание при превышении порога освещённости, затем `||sensors:пауза до датчик касания||` для датчика касания 1, чтобы проверить закрывание после нажатия и отпускания.
 
 ```blocks
 let jaw = motors.mediumA
@@ -46,9 +46,9 @@ sensors.touch1.pauseUntil(ButtonEvent.Bumped)
 jaw.run(50, 130, MoveUnit.Degrees)
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let jaw = motors.mediumA
@@ -64,12 +64,12 @@ pauseUntil(() => sensors.color3.light(LightIntensityMode.Ambient) <= 67)
 jaw.run(5, 130, MoveUnit.Degrees)
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make It Smarter and Adaptable](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-adaptable/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте его более умным и адаптируемым»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-adaptable/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt5e491e3cd2b7ac3d/5ec7f02fab6c6a270bffe87f/and-adaptable.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt5e491e3cd2b7ac3d/5ec7f02fab6c6a270bffe87f/and-adaptable.ev3?locale=en-us).

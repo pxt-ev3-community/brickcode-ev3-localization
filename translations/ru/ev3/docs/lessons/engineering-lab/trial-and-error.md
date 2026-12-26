@@ -1,44 +1,32 @@
-# Trial and Error
+# Метод проб и ошибок
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Can the Bevel Bot travel 100 cm when you calculate the wheel turns from its gears? Predict the distance, measure three runs with a tape, and compare the prediction with the real travel. The large support wheels do not set the driven wheel distance.
+Сможет ли робот с коническими зубчатыми колёсами проехать 100 см, если рассчитать число оборотов колеса по передаточному отношению? Спрогнозируйте расстояние, измерьте его рулеткой в трёх испытаниях и сравните прогноз с фактическим перемещением. Большие опорные колёса не определяют расстояние, пройденное ведущим колесом.
 
-**Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** начальный · **Классы:** 6–8 (возраст 11–14 лет)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the Engineering Lab unit video](/static/lessons/engineering-lab/trial-and-error/preview.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=49b153d8ac2659400dca3cc34c647527\&source=embed\&photo%5fid=55846973\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Посмотрите видеообзор раздела «Инженерная лаборатория»](/static/lessons/engineering-lab/trial-and-error/preview.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=49b153d8ac2659400dca3cc34c647527\&source=embed\&photo%5fid=55846973\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the official video](https://legoeducation.23video.com/v.ihtml/player.html?token=49b153d8ac2659400dca3cc34c647527&source=embed&photo%5fid=55846973&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите официальное видео](https://legoeducation.23video.com/v.ihtml/player.html?token=49b153d8ac2659400dca3cc34c647527&source=embed&photo%5fid=55846973&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the model
+## Шаг 3 — Соберите модель
 
-Build the [Bevel Bot](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9404b871f09ad3ee/5fe32ac6055e9c0f68189411/en-gb_6d552435-1a52-4fdc-93a5-dd66f0e25669.pdf?locale=en-us). Connect its **medium motor to port A**. The driven wheel is **3 cm** in diameter; the gear train makes **20 motor turns for 12 wheel turns**. Measure travel from the driven wheel, not the support wheels.
-## Step 4 - Calculate motor rotations
+Соберите [робота с коническими зубчатыми колёсами](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9404b871f09ad3ee/5fe32ac6055e9c0f68189411/en-gb_6d552435-1a52-4fdc-93a5-dd66f0e25669.pdf?locale=en-us). Подключите его **средний мотор к порту A**. Диаметр ведущего колеса составляет **3 см**; зубчатая передача обеспечивает **20 оборотов мотора на 12 оборотов колеса**. Измеряйте перемещение по ведущему колесу, а не по опорным колёсам.
+## Шаг 4 — Рассчитайте число оборотов мотора
 
-Use `||variables:set||` blocks to set the wheel diameter to 3 cm and gear ratio to 20 ÷ 12. Calculate 100 ÷ (diameter × 3.14) × gear ratio; this gives about 17.69 motor rotations.
+Используйте блоки `||variables:установить||`, чтобы задать диаметр колеса 3 см и передаточное отношение 20 ÷ 12. Вычислите 100 ÷ (диаметр × 3.14) × передаточное отношение; получится примерно 17.69 оборота мотора.
 
 ```blocks
 let diameterCm = 3
 let gearRatio = 20 / 12
 let targetRotations = 100 / (diameterCm * 3.14) * gearRatio
 ```
-## Step 5 - Reset the encoder and drive
+## Шаг 5 — Сбросьте показания энкодера и начните движение
 
-Use `||motors:set brake||`, `||motors:reset motor||` and `||motors:run||` to turn braking on, reset motor A encoder, then run motor A counterclockwise at 100% for the calculated number of rotations.
-
-```blocks
-let diameterCm = 3
-let gearRatio = 20 / 12
-let targetRotations = 100 / (diameterCm * 3.14) * gearRatio
-motors.mediumA.setBrake(true)
-motors.mediumA.reset()
-motors.mediumA.run(-100, targetRotations, MoveUnit.Rotations)
-```
-## Step 6 - Show the predicted and measured values
-
-After the motor stops, read `||motors:motor angle||` and convert signed encoder degrees to turns by dividing by −360. Estimate ground distance as motor turns × wheel circumference ÷ gear ratio. Use `||brick:show value||` to display target turns, actual turns and estimated centimetres.
+Используйте `||motors:удержание при остановке||`, `||motors:сбросить||` и `||motors:запустить||`, чтобы включить торможение, сбросить значение энкодера мотора A и затем запустить мотор A против часовой стрелки со скоростью 100% на рассчитанное число оборотов.
 
 ```blocks
 let diameterCm = 3
@@ -47,15 +35,10 @@ let targetRotations = 100 / (diameterCm * 3.14) * gearRatio
 motors.mediumA.setBrake(true)
 motors.mediumA.reset()
 motors.mediumA.run(-100, targetRotations, MoveUnit.Rotations)
-let actualRotations = motors.mediumA.angle() / -360
-let estimatedCm = actualRotations * diameterCm * 3.14 / gearRatio
-brick.printValue("Target turns", targetRotations, 1)
-brick.printValue("Motor turns", actualRotations, 2)
-brick.printValue("Estimate cm", estimatedCm, 3)
 ```
-## Step 7 - Check your full program
+## Шаг 6 — Выведите расчётные и измеренные значения
 
-Check that the program resets and drives motor A, then reads its encoder and displays all three values. Use the driven wheel diameter in the estimate.
+После остановки мотора считайте `||motors:угол||` и переведите показания энкодера из градусов с учётом знака в обороты, разделив их на −360. Вычислите приблизительное пройденное расстояние: число оборотов мотора × длина окружности колеса ÷ передаточное отношение. Используйте `||brick:показать значение||`, чтобы вывести заданное и фактическое число оборотов и расчётное расстояние в сантиметрах.
 
 ```blocks
 let diameterCm = 3
@@ -70,10 +53,27 @@ brick.printValue("Target turns", targetRotations, 1)
 brick.printValue("Motor turns", actualRotations, 2)
 brick.printValue("Estimate cm", estimatedCm, 3)
 ```
-## Step 8 - Download and test
+## Шаг 7 — Проверьте полную программу
 
-Download to the EV3 Brick and mark a start line. Measure travel for three runs and compare each result with the estimate. Change one factor at a time.
+Убедитесь, что программа сбрасывает показания энкодера и запускает мотор A, а затем считывает показания энкодера и выводит все три значения. В расчёте используйте диаметр ведущего колеса.
 
-### Source
+```blocks
+let diameterCm = 3
+let gearRatio = 20 / 12
+let targetRotations = 100 / (diameterCm * 3.14) * gearRatio
+motors.mediumA.setBrake(true)
+motors.mediumA.reset()
+motors.mediumA.run(-100, targetRotations, MoveUnit.Rotations)
+let actualRotations = motors.mediumA.angle() / -360
+let estimatedCm = actualRotations * diameterCm * 3.14 / gearRatio
+brick.printValue("Target turns", targetRotations, 1)
+brick.printValue("Motor turns", actualRotations, 2)
+brick.printValue("Estimate cm", estimatedCm, 3)
+```
+## Шаг 8 — Загрузите и испытайте программу
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Trial and Error](https://education.lego.com/en-us/lessons/ev3-engineering-lab/1-trial-and-error/).
+Загрузите программу на модуль EV3 и отметьте линию старта. Измерьте пройденное расстояние в трёх испытаниях и сравните каждый результат с расчётным. Изменяйте только один параметр за раз.
+
+### Источник
+
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Метод проб и ошибок»](https://education.lego.com/en-us/lessons/ev3-engineering-lab/1-trial-and-error/).

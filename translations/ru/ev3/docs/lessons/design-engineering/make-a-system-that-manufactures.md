@@ -1,41 +1,41 @@
-# Make a System That Manufactures
+# Создайте систему, которая изготавливает
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 — Введение в задание @unplugged
 
-Design a system that draws a pattern accurately and repeats the task. Test whether it can return to the same start, draw the same lines and spaces, and avoid marking the final return.
+Разработайте систему, которая точно рисует узор и повторяет это задание. Проверьте, может ли система возвращаться в одну и ту же точку старта, рисовать одинаковые линии и промежутки между ними и не оставлять следа при заключительном возврате.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![LEGO Education lesson illustration](/static/lessons/design-engineering/make-a-system-that-manufactures.png)
+![Иллюстрация к уроку LEGO Education](/static/lessons/design-engineering/make-a-system-that-manufactures.png)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official LEGO Education video](/static/lessons/design-engineering/make-a-system-that-manufactures-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857953\&showDescriptions=0\&source=embed\&token=3b94869494fcdf0b030c80f5e940a3b5)
+[![Посмотрите официальное видео LEGO Education](/static/lessons/design-engineering/make-a-system-that-manufactures-video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=19857953\&showDescriptions=0\&source=embed\&token=3b94869494fcdf0b030c80f5e940a3b5)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857953&showDescriptions=0&source=embed&token=3b94869494fcdf0b030c80f5e940a3b5)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0&autoPlay=0&hideBigPlay=1&photo_id=19857953&showDescriptions=0&source=embed&token=3b94869494fcdf0b030c80f5e940a3b5)
 
-## Step 3 - Build the system
+## Шаг 3 — Соберите систему
 
-Use the official [Pen Arm building instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt86f188fa17e7a1e2/5ec7f28fab6c6a270bffe91e/pen-arm-bi.pdf?locale=en-us). The [turntable](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/turntable-5b8d008f3462db1c4d967dcb44a834ea.pdf) turns the pen arm; the [seesaw](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/seesaw-a043221c3dae01ca265c3e975a89dc18.pdf) raises the pen. Mount Color 3 over the paper and Touch 4 at the start position.
+Используйте официальную [инструкцию по сборке рычага с держателем ручки](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt86f188fa17e7a1e2/5ec7f28fab6c6a270bffe91e/pen-arm-bi.pdf?locale=en-us). [Поворотная платформа](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/turntable-5b8d008f3462db1c4d967dcb44a834ea.pdf) поворачивает держатель ручки; [качающийся рычаг](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/seesaw-a043221c3dae01ca265c3e975a89dc18.pdf) поднимает ручку. Установите датчик цвета 3 над бумагой, а датчик касания 4 — в начальном положении.
 
-**Connections:** Use Large motor **B** for the turntable, Large motor **C** for the pen arm, Gyro sensor **input 2**, Color sensor **input 3**, and Touch sensor **input 4** as the pass start.
+**Подключения:** используйте большой мотор **B** для поворотной платформы, большой мотор **C** для рычага с держателем ручки, гироскопический датчик в **порту 2**, датчик цвета в **порту 3** и датчик касания в **порту 4** для запуска прохода.
 
-## Step 4 - Program the behavior
+## Шаг 4 — Запрограммируйте поведение системы
 
-Pen Arm checks for blue or white paper, waits for Touch 4, resets Gyro 2, then makes four 15° turns with pen movements between them to draw the pattern. It finishes with a −90° relative return turn while the pen is raised.
+Рычаг с держателем ручки проверяет наличие синей или белой бумаги, ждёт нажатия датчика касания 4, сбрасывает показания гироскопического датчика 2, а затем выполняет четыре поворота на 15° с движениями ручки между ними для рисования узора. В завершение система с поднятой ручкой выполняет относительный обратный поворот на −90°.
 
-## Step 5 - Check the paper sensor
+## Шаг 5 — Проверьте датчик бумаги
 
-Use `||loops:pause until||` with `||sensors:color sensor color||` on Color 3 to wait for blue or white paper, then use `||brick:set status light||` for the green ready state.
+Используйте `||loops:приостановить до||` с блоком `||sensors:датчик цвета цвет||` для датчика в порту 3, чтобы дождаться синей или белой бумаги, затем используйте `||brick:установить индикатор на||` для зелёного сигнала готовности.
 
 ```blocks
 pauseUntil(() => sensors.color3.color() == ColorSensorColor.Blue || sensors.color3.color() == ColorSensorColor.White)
 brick.setStatusLight(StatusLight.Green)
 ```
 
-## Step 6 - Test the gyro turn
+## Шаг 6 — Испытайте поворот с гироскопическим датчиком
 
-With the pen lifted, use `||sensors:reset gyro||` on Gyro 2 and `||sensors:gyro angle||` to test one 15° relative turn. Run and stop the turntable as shown.
+При поднятой ручке используйте `||sensors:сброс гироскопа||` для гироскопического датчика в порту 2 и `||sensors:угол гироскопа||`, чтобы проверить один относительный поворот на 15°. Запустите и остановите поворотную платформу, как показано в примере.
 
 ```blocks
 let turntable = motors.largeB
@@ -47,9 +47,9 @@ pauseUntil(() => Math.abs(sensors.gyro2.angle() - startAngle) >= 15)
 turntable.stop()
 ```
 
-## Step 7 - Check your full program
+## Шаг 7 — Проверьте полную программу
 
-Compare the block connections and parameters with this complete program before downloading.
+Перед загрузкой сравните соединения блоков и их параметры с этой полной программой.
 
 ```blocks
 let turntable = motors.largeB
@@ -98,12 +98,12 @@ forever(function () {
 })
 ```
 
-## Step 8 - Download and test
+## Шаг 8 — Загрузите и испытайте программу
 
-Click **Download** and load the program on the EV3 Brick. Test on a clear surface. Record the result, make one design change, and repeat under the same conditions.
+Нажмите **Скачать** и загрузите программу на модуль EV3. Испытайте систему на свободной поверхности. Запишите результат, внесите одно изменение в конструкцию и повторите испытание в тех же условиях.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a System That Manufactures](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-manufactures/).
+Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Создайте систему, которая изготавливает»](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-manufactures/).
 
-Official EV3 Lab sample archive: [Download the LEGO sample program](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1a9f49e955bea5c1/5ec7f248694dd13eb3ff896c/that-manufactures.ev3?locale=en-us).
+Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1a9f49e955bea5c1/5ec7f248694dd13eb3ff896c/that-manufactures.ev3?locale=en-us).
