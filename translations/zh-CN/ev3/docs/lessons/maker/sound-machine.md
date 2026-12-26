@@ -37,7 +37,7 @@ Music is made up of a combination of sounds, notes and rhythm. A rhythm is a reg
 
 ### 先备知识
 
-This activity uses motor rotations and sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. 这项活动会用到电机旋转圈数和传感器输入。你可能想在这项活动之前尝试[使用](/getting-started/use)或者 [物体探测](/coding/object-detection)活动。或者，你想从这项活动着手，亲自尝试对电机和传感器的输入进行编程。
+This activity uses motor rotations and sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/lessons/coding-activities/object-detection) activity before this one. 这项活动会用到电机旋转圈数和传感器输入。你可能想在这项活动之前尝试[使用](/getting-started/use)或者 [物体探测](/coding/object-detection)活动。或者，你想从这项活动着手，亲自尝试对电机和传感器的输入进行编程。
 
 ## 思考
 

@@ -37,7 +37,7 @@ Weitere Materialien, die du für deine Klangmaschine verwenden kannst:
 
 ### Prior Knowledge
 
-Bei dieser Aufgabe kommen Motorumdrehungen und Sensoreingänge zum Einsatz. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Du kannst aber auch gleich mit dieser Aufgabe beginnen und durch Ausprobieren selbst herausfinden, wie man die Motoren und Farbsensoreingänge programmiert.
+Bei dieser Aufgabe kommen Motorumdrehungen und Sensoreingänge zum Einsatz. You may want to try the [Use](/getting-started/use) or [Object Detection](/lessons/coding-activities/object-detection) activity before this one. Du kannst aber auch gleich mit dieser Aufgabe beginnen und durch Ausprobieren selbst herausfinden, wie man die Motoren und Farbsensoreingänge programmiert.
 
 ## Präsentieren
 

@@ -37,7 +37,7 @@ Weitere Materialien, die du für dein Sicherheits-Gadget verwenden kannst:
 
 ### Prior Knowledge
 
-Bei dieser Ausgabe werden die Sensoreingänge verwendet. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Du kannst aber auch gleich mit dieser Aufgabe beginnen und durch Ausprobieren selbst herausfinden, wie man die Farbsensoreingänge programmiert.
+Bei dieser Ausgabe werden die Sensoreingänge verwendet. You may want to try the [Use](/getting-started/use) or [Object Detection](/lessons/coding-activities/object-detection) activity before this one. Du kannst aber auch gleich mit dieser Aufgabe beginnen und durch Ausprobieren selbst herausfinden, wie man die Farbsensoreingänge programmiert.
 
 ## Präsentieren
 

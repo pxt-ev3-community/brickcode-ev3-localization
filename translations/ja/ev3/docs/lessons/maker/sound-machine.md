@@ -37,7 +37,7 @@ Music is made up of a combination of sounds, notes and rhythm. A rhythm is a reg
 
 ### 事前知識
 
-このアクティビティではモーターの回転とセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、モーターやセンサー入力のプログラミングに挑戦してみても構いません。 You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding motor and sensor inputs on your own.
+このアクティビティではモーターの回転とセンサーの入力を使います。[使用する](/getting-started/use)や[衝突回避支援](/coding/object-detection)アクティビティを先に完了しておくとよいでしょう。または、このアクティビティからはじめ、モーターやセンサー入力のプログラミングに挑戦してみても構いません。 You may want to try the [Use](/getting-started/use) or [Object Detection](/lessons/coding-activities/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding motor and sensor inputs on your own.
 
 ## Contemplate（よく考える）
 

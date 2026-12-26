@@ -117,4 +117,4 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 **Du hast es geschafft!**
 
 Jetzt bist du bereit für die nächsten Projekte.
-Try a [Design Engineering](/design-engineering), [Coding Activities](/coding-activities), or [Maker](/maker) activity.
+Try a [Design Engineering](/lessons/design-engineering), [Coding Activities](/lessons/coding-activities), or [Maker](/lessons/maker) activity.

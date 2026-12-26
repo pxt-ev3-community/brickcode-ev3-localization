@@ -37,7 +37,7 @@ Over time, people have come up with many different ways to help protect their pe
 
 ### 先备知识
 
-This activity uses sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
+This activity uses sensor inputs. You may want to try the [Use](/getting-started/use) or [Object Detection](/lessons/coding-activities/object-detection) activity before this one. Or, you can start out with this activity and tinker with coding sensor inputs on your own.
 
 ## 思考
 

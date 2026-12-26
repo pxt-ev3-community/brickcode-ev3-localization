@@ -37,7 +37,7 @@
 
 ### Необходимые знания
 
-Для выполнения этого задания вам потребуется использовать датчики. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Вы также можете начать выполнять это задание и изучить работу датчиков самостоятельно.
+Для выполнения этого задания вам потребуется использовать датчики. You may want to try the [Use](/getting-started/use) or [Object Detection](/lessons/coding-activities/object-detection) activity before this one. Вы также можете начать выполнять это задание и изучить работу датчиков самостоятельно.
 
 ## Contemplate
 

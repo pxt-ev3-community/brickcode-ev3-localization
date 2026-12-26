@@ -37,7 +37,7 @@
 
 ### Необходимые знания
 
-Для выполнения данного задания необходимо использовать датчики и различные значения вращения мотора. You may want to try the [Use](/getting-started/use) or [Object Detection](/coding-activities/object-detection) activity before this one. Вы также можете начать выполнять это задание и изучить работу датчиков и моторов самостоятельно.
+Для выполнения данного задания необходимо использовать датчики и различные значения вращения мотора. You may want to try the [Use](/getting-started/use) or [Object Detection](/lessons/coding-activities/object-detection) activity before this one. Вы также можете начать выполнять это задание и изучить работу датчиков и моторов самостоятельно.
 
 ## Contemplate
 
