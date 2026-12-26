@@ -1,32 +1,32 @@
 # Запуск спутника на орбиту
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 - Обсуждение миссии @unplugged
 
-A satellite could relay messages between Earth and a crew on Mars. Your launch target is the small white outline on the mat. Can you put the whole satellite inside it and drive away without shifting it?
+Спутник может передавать сообщения между Землёй и экипажем на Марсе. Цель запуска — небольшая белая область, обозначенная контуром на поле. Сможете ли вы поместить спутник целиком внутрь контура и отъехать, не сдвинув его?
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
 ![Спутник на орбите Земли](/static/lessons/space-challenge/launch-the-satellite/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео урока @unplugged
 
 [![Посмотрите видео урока](/static/lessons/space-challenge/launch-the-satellite/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=df3d47243eed77c517ae98da91cce6cf\&source=embed\&photo%5fid=12545987\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=df3d47243eed77c517ae98da91cce6cf&source=embed&photo%5fid=12545987&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?token=df3d47243eed77c517ae98da91cce6cf&source=embed&photo%5fid=12545987&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Space Driving Base](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [Transmission Module](https://education.lego.com/v3/assets/blt293eea581807678a/blt2fc4783625579622/5ec6cbfb7ec01344da56f2e7/45570_digit_mod12.pdf) and [Satellite Module](https://education.lego.com/v3/assets/blt293eea581807678a/blte7dd7e609ac2ac4f/5ec6cbab0482bd7de6945dfd/45570_digit_mod15.pdf). [View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/blt51575f07098343cc/5ec6cb9a1df2000f9ba95b3e/45570_digit_mod21.pdf). Use **B+C** for wheels and **A** for the carrier.
+Соберите [космическую приводную платформу](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [модуль передачи](https://education.lego.com/v3/assets/blt293eea581807678a/blt2fc4783625579622/5ec6cbfb7ec01344da56f2e7/45570_digit_mod12.pdf) и [модуль спутника](https://education.lego.com/v3/assets/blt293eea581807678a/blte7dd7e609ac2ac4f/5ec6cbab0482bd7de6945dfd/45570_digit_mod15.pdf). [Инструкции по сборке](https://education.lego.com/v3/assets/blt293eea581807678a/blt51575f07098343cc/5ec6cb9a1df2000f9ba95b3e/45570_digit_mod21.pdf). Используйте моторы **B+C** для колёс и мотор **A** для держателя.
 
 ![Космическая приводная платформа с двумя жёлтыми наконечниками держателя спутника](/static/lessons/space-challenge/launch-the-satellite/robot.jpg)
 
-## Step 4 - Plan the run
+## Шаг 4 - Спланируйте маршрут
 
-Place the [Satellite](https://education.lego.com/v3/assets/blt293eea581807678a/blt7d47a623f1947ac0/5ec6ca2a00455b25665ac9e0/45570_digit_mod05.pdf) on the level carrier at **start 2**. Measure the heading to the target and the distance the carrier must travel. Divide that distance by the distance per wheel rotation from the first lesson, then multiply by **360** for motor degrees.
+Установите модель [Спутник](https://education.lego.com/v3/assets/blt293eea581807678a/blt7d47a623f1947ac0/5ec6ca2a00455b25665ac9e0/45570_digit_mod05.pdf) на горизонтальный держатель на **старте 2**. Определите направление на цель и измерьте расстояние, которое должен преодолеть держатель. Разделите это расстояние на путь за один оборот колеса, измеренный в первом уроке, и умножьте на **360**, чтобы получить угол поворота моторов в градусах.
 
-## Step 5 - Set up the carrier
+## Шаг 5 - Подготовьте держатель
 
-Add `||brick:pause until enter pressed||` to `||basic:on start||`. Turn the drive brake **off** for a gentle stop and the medium motor brake **on** to hold the carrier. Make sure both tips support the satellite.
+Добавьте `||brick:пауза пока кнопка «Ввод» не будет нажата||` в `||basic:при начале||`. **Выключите** удержание при торможении ходовых моторов для плавной остановки и **включите** удержание среднего мотора, чтобы зафиксировать держатель. Убедитесь, что оба наконечника поддерживают спутник.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -34,43 +34,43 @@ motors.largeBC.setBrake(false)
 motors.mediumA.setBrake(true)
 ```
 
-## Step 6 - Set the heading
+## Шаг 6 - Задайте направление
 
-Use `||motors:run||` for large motor **C** at **30%** for **87 degrees**. This measures the wheel turn. Use a straightedge along the robot to check its new heading on the mat. Adjust the degrees until it faces the target.
+Используйте `||motors:запустить||` для большого мотора **C** со скоростью **30%** на **87 градусов**. Это угол поворота колеса. Приложите линейку вдоль корпуса робота, чтобы проверить новое направление на поле. Подберите угол поворота, чтобы робот был направлен на цель.
 
 ```blocks
 motors.largeC.run(30, 87, MoveUnit.Degrees)
 ```
 
-## Step 7 - Reach the target
+## Шаг 7 - Доберитесь до цели
 
-Add `||motors:steer motors||` with turn ratio **0** and speed **30%**. Expand **(+)** to set your distance in **degrees**. Try **1200** as a first estimate. **Download** and check where the center of the satellite stops.
+Добавьте `||motors:рулевое управление||` с коэффициентом поворота **0** и скоростью **30%**. Раскройте **(+)**, чтобы задать расстояние в **градусах**. Для первой попытки задайте **1200**. **Загрузите** программу и проверьте, где остановится центр спутника.
 
 ```blocks
 motors.largeBC.steer(0, 30, 1200, MoveUnit.Degrees)
 ```
 
-## Step 8 - Lower the payload
+## Шаг 8 - Опустите груз
 
-Wait half a second for the chassis to settle. Append `||motors:run||` for medium motor **A** at **-10%** for **80 degrees**. Stop lowering as soon as the satellite rests on the mat and the tips can slide out.
+Подождите полсекунды, чтобы шасси остановилось. Добавьте `||motors:запустить||` для среднего мотора **A** со скоростью **-10%** на **80 градусов**. Прекратите опускание, как только спутник окажется на поле, а наконечники смогут свободно выйти из-под него.
 
 ```blocks
 pause(500)
 motors.mediumA.run(-10, 80, MoveUnit.Degrees)
 ```
 
-## Step 9 - Withdraw the carrier
+## Шаг 9 - Отведите держатель
 
-Reverse straight for **1160 degrees**. After the tips are clear, turn **A** back **80 degrees** at **20%**. Predict how raising the tips earlier would affect the landing.
+Двигайтесь прямо назад на **1160 градусов**. После освобождения наконечников поверните мотор **A** обратно на **80 градусов** со скоростью **20%**. Предскажите, как более ранний подъём наконечников повлиял бы на посадку спутника.
 
 ```blocks
 motors.largeBC.steer(0, -30, 1160, MoveUnit.Degrees)
 motors.mediumA.run(20, 80, MoveUnit.Degrees)
 ```
 
-## Step 10 - Check your full program
+## Шаг 10 - Проверьте полную программу
 
-Compare your blocks with the complete program below.
+Сравните свои блоки с полной программой ниже.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -84,16 +84,16 @@ motors.largeBC.steer(0, -30, 1160, MoveUnit.Degrees)
 motors.mediumA.run(20, 80, MoveUnit.Degrees)
 ```
 
-## Step 11 - Test on the mat
+## Шаг 11 - Испытайте робота на поле
 
-**Download** and press **Enter** at **2**. Let the robot complete the trip unaided. Look down at the target. For a sideways miss, tune the pivot. For a short or long landing, change the straight drive. Record the smallest error across three attempts.
+**Загрузите** программу и нажмите **Enter** на старте **2**. Дайте роботу выполнить задание самостоятельно. Посмотрите на цель сверху. Если спутник смещён в сторону, скорректируйте поворот. Если спутник не доехал до цели или проехал дальше, измените расстояние прямолинейного движения. Запишите наименьшую погрешность за три попытки.
 
-## Step 12 - Score the mission
+## Шаг 12 - Оцените выполнение миссии
 
-**Bronze** The satellite missed the target. **Silver** Part of it landed inside. **Gold** The entire satellite rests inside the outline.
+**Бронза** — спутник не попал в цель. **Серебро** — часть спутника оказалась внутри контура. **Золото** — весь спутник находится внутри контура.
 
-**Platinum** Add an original improvement to your gold run. Can a self-centering carrier make the landing repeatable?
+**Платина** — добавьте собственное улучшение к выполнению миссии на золото. Может ли самоцентрирующийся держатель обеспечить повторяемость посадки?
 
-### Source
+### Источник
 
 Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Запуск спутника на орбиту](https://education.lego.com/en-us/lessons/ev3-space-challenge/5-launch-the-satellite/).

@@ -1,40 +1,40 @@
 # Инициирование запуска
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 - Обсуждение миссии @unplugged
 
-This is the final mission. Finish your other attempts before launching. Follow the edge of Earth to the launcher, press its button and send the rocket all the way to Mars to activate the outpost.
+Это заключительная миссия. Завершите остальные попытки перед запуском ракеты. Двигайтесь вдоль края Земли к пусковой установке, нажмите её кнопку и отправьте ракету на Марс, чтобы активировать станцию на Марсе.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
 ![Ракета на стартовой площадке](/static/lessons/space-challenge/initiate-launch/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео урока @unplugged
 
 [![Посмотрите видео урока](/static/lessons/space-challenge/initiate-launch/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=64e6d8bd83398f4b0bf3e68058186966\&source=embed\&photo%5fid=12545992\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=64e6d8bd83398f4b0bf3e68058186966&source=embed&photo%5fid=12545992&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?token=64e6d8bd83398f4b0bf3e68058186966&source=embed&photo%5fid=12545992&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Space Driving Base](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [Launcher Module](https://education.lego.com/v3/assets/blt293eea581807678a/blt1288fcff639b18ca/5ec6cc9fd5c7d2262a38b3e9/45570_digit_mod17.pdf) and [Color Sensor Down](https://education.lego.com/v3/assets/blt293eea581807678a/blt5f0ef820b148befd/5ec6cc9ba8bb8c02ad275636/45570_digit_mod10.pdf). [View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/blt21b4bf3c6ea2463b/5ec6cc94bdc37e61dc2949c4/45570_digit_mod23.pdf). Use **B+C** for wheels, **A** for the arm and **3** for color.
+Соберите [космическую приводную платформу](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [пусковой модуль](https://education.lego.com/v3/assets/blt293eea581807678a/blt1288fcff639b18ca/5ec6cc9fd5c7d2262a38b3e9/45570_digit_mod17.pdf) и [ориентированный вниз датчик цвета](https://education.lego.com/v3/assets/blt293eea581807678a/blt5f0ef820b148befd/5ec6cc9ba8bb8c02ad275636/45570_digit_mod10.pdf). [Инструкции по сборке](https://education.lego.com/v3/assets/blt293eea581807678a/blt21b4bf3c6ea2463b/5ec6cc94bdc37e61dc2949c4/45570_digit_mod23.pdf). Используйте моторы **B+C** для колёс, мотор **A** для рычага, порт **3** для датчика цвета.
 
 ![Космическая приводная платформа с пусковым рычагом и зубчатой передачей над модулем EV3](/static/lessons/space-challenge/initiate-launch/robot.jpg)
 
-## Step 4 - Plan the run
+## Шаг 4 - Спланируйте маршрут
 
-Reset the [Rocket and Launcher](https://education.lego.com/v3/assets/blt293eea581807678a/blt6c0362f9a4be49f9/5ec6ca580384060fb0a5d3c1/45570_digit_mod07.pdf) and [Mars Outpost](https://education.lego.com/v3/assets/blt293eea581807678a/bltbf99e38a7221d216/5ec6caade806087c31d71a7b/45570_digit_mod08.pdf). Raise the arm clear of the button. Trace a path from **start 2** to Earth. Leave the rocket off the launcher for alignment tests.
+Верните модели [Ракета и пусковая установка](https://education.lego.com/v3/assets/blt293eea581807678a/blt6c0362f9a4be49f9/5ec6ca580384060fb0a5d3c1/45570_digit_mod07.pdf) и [Станция на Марсе](https://education.lego.com/v3/assets/blt293eea581807678a/bltbf99e38a7221d216/5ec6caade806087c31d71a7b/45570_digit_mod08.pdf) в исходное положение. Поднимите рычаг, чтобы он не касался кнопки. Наметьте маршрут от **старта 2** к Земле. Для проверок точности подъезда пока не устанавливайте ракету на пусковую установку.
 
-## Step 5 - Find the edge of Earth
+## Шаг 5 - Найдите край Земли
 
-Drag `||brick:show value||` into `||basic:on start||`. Read reflected light on **3**. **Download** and restart over the dark mat, then over Earth. Choose a threshold above the dark reading and below the Earth reading. Try **20** first.
+Перетащите блок `||brick:показать значение||` в `||basic:при начале||`. Считайте интенсивность отражённого света с датчика на порту **3**. **Загрузите** программу и перезапустите её сначала над тёмной частью поля, затем над изображением Земли. Выберите порог выше показания на тёмной поверхности и ниже показания на изображении Земли. Сначала попробуйте значение **20**.
 
 ```blocks
 brick.printValue("Earth", sensors.color3.light(LightIntensityMode.Reflected), 1)
 ```
 
-## Step 6 - Turn out of base
+## Шаг 6 - Поверните при выезде из базы
 
-Replace the test block with `||brick:pause until enter pressed||`. Set the **B+C** brake on. Use `||motors:steer motors||` with a right turn ratio of **40** for **140 degrees**. Add `||motors:run||` to turn **B** another **150 degrees**.
+Замените проверочный блок на `||brick:пауза пока кнопка «Ввод» не будет нажата||`. Включите удержание при торможении моторов **B+C**. Используйте `||motors:рулевое управление||` с коэффициентом поворота вправо **40** на **140 градусов**. Добавьте `||motors:запустить||`, чтобы повернуть мотор **B** ещё на **150 градусов**.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -43,9 +43,9 @@ motors.largeBC.steer(40, 30, 140, MoveUnit.Degrees)
 motors.largeB.run(30, 150, MoveUnit.Degrees)
 ```
 
-## Step 7 - Ignore the white start line
+## Шаг 7 - Пропустите белую стартовую линию
 
-Append `||control:timer 1 reset||` and drive straight at **30%**. Pause for **1000 ms** before checking the light so the sensor clears the base markings. Check that the sensor will still be over dark space at that point.
+Добавьте `||control:таймер 1 сброс||` и двигайтесь прямо со скоростью **30%**. Подождите **1000 мс** перед проверкой показания датчика цвета, чтобы он проехал разметку базы. Убедитесь, что в этот момент датчик всё ещё находится над тёмной частью поля.
 
 ```blocks
 control.timer1.reset()
@@ -53,9 +53,9 @@ motors.largeBC.steer(0, 30)
 pause(1000)
 ```
 
-## Step 8 - Stop at Earth
+## Шаг 8 - Остановитесь у Земли
 
-Add `||loops:pause until||`. Use `||logic:or||` to wait for reflected light above your threshold or **8 seconds** on the timer. Stop **B+C**. Use `||logic:if||` to exit on timeout so the arm cannot fire after a missed approach.
+Добавьте блок `||loops:приостановить до||`. С помощью `||logic:или||` дождитесь показания отражённого света выше порога или истечения **8 секунд** по таймеру. Остановите моторы **B+C**. Используйте `||logic:если||`, чтобы завершить программу при истечении времени и не нажимать кнопку пусковой установки, если робот не доехал.
 
 ```blocks
 pauseUntil(() => sensors.color3.light(LightIntensityMode.Reflected) > 20 || control.timer1.seconds() >= 8)
@@ -65,25 +65,25 @@ if (control.timer1.seconds() >= 8) {
 }
 ```
 
-## Step 9 - Align the arm
+## Шаг 9 - Выровняйте рычаг
 
-Drive **110 degrees** at **20%**. **Download** and test from **2** without the rocket. Center the arm over the button. Tune the pivot for direction and the last move for reach.
+Проедьте **110 градусов** со скоростью **20%**. **Загрузите** программу и проведите испытание со старта **2** без ракеты. Расположите рычаг по центру кнопки. Настройте поворот для нужного направления, а последнее движение — для точного подъезда.
 
 ```blocks
 motors.largeBC.steer(0, 20, 110, MoveUnit.Degrees)
 ```
 
-## Step 10 - Press the button
+## Шаг 10 - Нажмите кнопку
 
-Use `||motors:run||` on medium motor **A** at **-100%** for **600 degrees**. Test without the rocket. Does the raised arm swing down onto the button? Reset the arm.
+Используйте `||motors:запустить||` для среднего мотора **A** со скоростью **-100%** на **600 градусов**. Проведите испытание без ракеты. Опускается ли поднятый рычаг прямо на кнопку? Верните рычаг в исходное положение.
 
 ```blocks
 motors.mediumA.run(-100, 600, MoveUnit.Degrees)
 ```
 
-## Step 11 - Check your full program
+## Шаг 11 - Проверьте полную программу
 
-Compare your blocks with the complete program below.
+Сравните свои блоки с полной программой ниже.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -102,16 +102,16 @@ motors.largeBC.steer(0, 20, 110, MoveUnit.Degrees)
 motors.mediumA.run(-100, 600, MoveUnit.Degrees)
 ```
 
-## Step 12 - Test on the mat
+## Шаг 12 - Испытайте робота на поле
 
-**Download** the final program. Reset both models, load the rocket and clear its path. Press **Enter** at **2** and let the robot run unaided. Did the rocket leave Earth, reach Mars and trigger the outpost? Record each result. This ends the challenge.
+**Загрузите** окончательную программу. Верните обе модели в исходное положение, установите ракету и освободите её путь. Нажмите **Enter** на старте **2** и дайте роботу выполнить задание самостоятельно. Покинула ли ракета Землю, достигла ли Марса и активировала ли станцию на Марсе? Запишите каждый результат. На этом испытание завершается.
 
-## Step 13 - Score the mission
+## Шаг 13 - Оцените выполнение миссии
 
-**Bronze** The rocket lifted off. **Silver** It reached Mars. **Gold** It also activated the outpost.
+**Бронза** — ракета взлетела. **Серебро** — ракета достигла Марса. **Золото** — ракета также активировала станцию на Марсе.
 
-**Platinum** Add an original improvement to your gold run. Show the judge your improvement, tally your badges and explain which test changed your design most.
+**Платина** — добавьте собственное улучшение к выполнению миссии на золото. Покажите судье своё улучшение, подсчитайте награды и объясните, какое испытание больше всего повлияло на вашу конструкцию.
 
-### Source
+### Источник
 
 Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Инициирование запуска](https://education.lego.com/en-us/lessons/ev3-space-challenge/8-initiate-launch/).

@@ -1,40 +1,40 @@
 # Обеспечение энергоснабжения
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 - Обсуждение миссии @unplugged
 
-The Mars Outpost needs electricity. How could a rover unfold a solar array without knocking it over? Find the green stripe, line up with the handle and turn it until the panel stays upright.
+Станции на Марсе необходима электроэнергия. Как марсоход может развернуть солнечную батарею, не опрокинув её? Найдите зелёную полосу, совместите рабочий механизм с рукояткой и поворачивайте её, пока панель не зафиксируется в вертикальном положении.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
 ![Солнечная батарея на свету](/static/lessons/space-challenge/secure-the-power-supply/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео урока @unplugged
 
 [![Посмотрите видео урока](/static/lessons/space-challenge/secure-the-power-supply/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=145d05aa30d0a11cfc41fb76f5b84df0\&source=embed\&photo%5fid=12545995\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=145d05aa30d0a11cfc41fb76f5b84df0&source=embed&photo%5fid=12545995&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?token=145d05aa30d0a11cfc41fb76f5b84df0&source=embed&photo%5fid=12545995&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Space Driving Base](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [Solar Module](https://education.lego.com/v3/assets/blt293eea581807678a/bltd409cae640ddd100/5ec6cc201881872623d28dd2/45570_digit_mod16.pdf) and [Color Sensor Down](https://education.lego.com/v3/assets/blt293eea581807678a/blt5f0ef820b148befd/5ec6cc9ba8bb8c02ad275636/45570_digit_mod10.pdf). [View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/blte6378ffa48746c62/5ec6cc170482bd7de6945e03/45570_digit_mod22.pdf). Use **B+C** for wheels, **A** for the fork and **3** for color.
+Соберите [космическую приводную платформу](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [солнечный модуль](https://education.lego.com/v3/assets/blt293eea581807678a/bltd409cae640ddd100/5ec6cc201881872623d28dd2/45570_digit_mod16.pdf) и [ориентированный вниз датчик цвета](https://education.lego.com/v3/assets/blt293eea581807678a/blt5f0ef820b148befd/5ec6cc9ba8bb8c02ad275636/45570_digit_mod10.pdf). [Инструкции по сборке](https://education.lego.com/v3/assets/blt293eea581807678a/blte6378ffa48746c62/5ec6cc170482bd7de6945e03/45570_digit_mod22.pdf). Используйте моторы **B+C** для колёс, мотор **A** для вилки, порт **3** для датчика цвета.
 
 ![Космическая приводная платформа с датчиком цвета и двумя зубцами вилки для рукоятки панели](/static/lessons/space-challenge/secure-the-power-supply/robot.jpg)
 
-## Step 4 - Plan the run
+## Шаг 4 - Спланируйте маршрут
 
-Fold the [Solar Panel](https://education.lego.com/v3/assets/blt293eea581807678a/blt4d7c78be1bc73d8e/5ec6ca287c05d40f7a65fdb7/45570_digit_mod06.pdf) back to its starting position. From **start 1**, find the green line and the strip that fades from black to white. Which can tell you when to stop, and which can tell you how far to turn?
+Сложите модель [Солнечная батарея](https://education.lego.com/v3/assets/blt293eea581807678a/blt4d7c78be1bc73d8e/5ec6ca287c05d40f7a65fdb7/45570_digit_mod06.pdf) в исходное положение. На **старте 1** найдите зелёную линию и полосу с плавным переходом от чёрного к белому. Какая из них поможет определить момент остановки, а какая — необходимый угол поворота?
 
-## Step 5 - Sample the mat
+## Шаг 5 - Измерьте отражённый свет на поле
 
-In `||basic:on start||`, `||brick:show value||` for reflected light on **3**. **Download** and restart to find the black/white midpoint (**50**) and the reading when aligned on the gradient (**65**).
+В `||basic:при начале||` используйте `||brick:показать значение||` для интенсивности отражённого света с датчика на порту **3**. **Загрузите** программу и перезапустите её, чтобы определить среднее между чёрным и белым (**50**) и показание при правильном направлении на градиентной полосе (**65**).
 
 ```blocks
 brick.printValue("Light", sensors.color3.light(LightIntensityMode.Reflected), 1)
 ```
 
-## Step 6 - Cross the starting stripe
+## Шаг 6 - Пересеките стартовую полосу
 
-Replace the test block with `||brick:pause until enter pressed||` and set the drive brake on. Use `||motors:steer motors||` with turn ratio **0** for **100 degrees** to reach the white strip. Adjust the distance so the sensor is still over white.
+Замените проверочный блок на `||brick:пауза пока кнопка «Ввод» не будет нажата||` и включите удержание при торможении ходовых моторов. Используйте `||motors:рулевое управление||` с коэффициентом поворота **0** на **100 градусов**, чтобы добраться до белой полосы. Скорректируйте расстояние так, чтобы датчик всё ещё находился над белой полосой.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -42,9 +42,9 @@ motors.largeBC.setBrake(true)
 motors.largeBC.steer(0, 30, 100, MoveUnit.Degrees)
 ```
 
-## Step 7 - Find the dark edge
+## Шаг 7 - Найдите тёмный край
 
-Append `||control:timer 1 reset||` and drive at **20%**. Add `||loops:pause until||` with `||logic:or||` to look for reflected light below your midpoint or a **4 second** timeout. Stop **B+C** and exit if the timer ran out.
+Добавьте `||control:таймер 1 сброс||` и двигайтесь со скоростью **20%**. Добавьте `||loops:приостановить до||` с `||logic:или||`, чтобы дождаться интенсивности отражённого света ниже среднего значения или истечения **4 секунд**. Остановите моторы **B+C** и завершите программу, если время истекло.
 
 ```blocks
 control.timer1.reset()
@@ -56,9 +56,9 @@ if (control.timer1.seconds() >= 4) {
 }
 ```
 
-## Step 8 - Find green
+## Шаг 8 - Найдите зелёную полосу
 
-Pivot on **B** for **200 degrees**. Reset the timer, drive and watch sensor **3** for **green** in color mode. Stop on green or after **10 seconds**. If the stripe was found, advance **30 degrees** to read the gradient.
+Выполните поворот мотором **B** на **200 градусов**. Сбросьте таймер, начните движение и настройте датчик на порту **3** на распознавание **зелёного цвета** в режиме определения цвета. Остановитесь на зелёной полосе или через **10 секунд**. Если полоса найдена, продвиньтесь на **30 градусов**, чтобы считать значение на градиенте.
 
 ```blocks
 motors.largeB.run(30, 200, MoveUnit.Degrees)
@@ -72,9 +72,9 @@ if (control.timer1.seconds() >= 10) {
 motors.largeBC.steer(0, 20, 30, MoveUnit.Degrees)
 ```
 
-## Step 9 - Correct the heading
+## Шаг 9 - Скорректируйте направление
 
-Set `||variables:correction||` to (light minus **65**) times **1.8**. Use `||logic:if||` to turn **C** by at least one degree or skip the turn. Zero degrees runs the motor continuously.
+Задайте переменной `||variables:correction||` значение: (интенсивность отражённого света минус **65**) умножить на **1.8**. Используйте `||logic:если||`, чтобы повернуть мотор **C** не менее чем на один градус или пропустить поворот. При нулевом угле мотор вращается непрерывно.
 
 ```blocks
 let correction = (sensors.color3.light(LightIntensityMode.Reflected) - 65) * 1.8
@@ -85,9 +85,9 @@ if (correction >= 1) {
 }
 ```
 
-## Step 10 - Engage the handle
+## Шаг 10 - Захватите рукоятку
 
-Start `||motors:run||` on **A** without a duration so the prongs spin during the approach. Switch the drive brake off. Roll forward **432 degrees**, wait **3 seconds** and stop **A**. Adjust the approach so the prongs engage without pushing the stand.
+Запустите `||motors:запустить||` для мотора **A** без указания длительности, чтобы зубцы вилки вращались во время подъезда. Выключите удержание при торможении ходовых моторов. Проедьте вперёд на **432 градуса**, подождите **3 секунды** и остановите мотор **A**. Скорректируйте подъезд так, чтобы зубцы зацепили рукоятку, не сдвигая стойку.
 
 ```blocks
 motors.mediumA.run(100)
@@ -97,17 +97,17 @@ pause(3000)
 motors.mediumA.stop()
 ```
 
-## Step 11 - Back away
+## Шаг 11 - Отъедьте назад
 
-Append `||motors:steer motors||` at **-30%** for **4 rotations**. Start with a small turn ratio of **10**. Check from the side that the prongs disengage cleanly as the robot reverses.
+Добавьте `||motors:рулевое управление||` со скоростью **-30%** на **4 оборота**. Начните с небольшого коэффициента поворота **10**. Посмотрите сбоку и убедитесь, что при движении назад зубцы свободно выходят из зацепления.
 
 ```blocks
 motors.largeBC.steer(10, -30, 4, MoveUnit.Rotations)
 ```
 
-## Step 12 - Check your full program
+## Шаг 12 - Проверьте полную программу
 
-Compare your blocks with the complete program below.
+Сравните свои блоки с полной программой ниже.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -143,16 +143,16 @@ motors.mediumA.stop()
 motors.largeBC.steer(10, -30, 4, MoveUnit.Rotations)
 ```
 
-## Step 13 - Test on the mat
+## Шаг 13 - Испытайте робота на поле
 
-**Download** and press **Enter** at **1**. Keep hands off outside base. If the prongs miss, compare the light reading with your aligned value and adjust the multiplier. If the panel folds back, check how long the handle turns. Reset and repeat.
+**Загрузите** программу и нажмите **Enter** на старте **1**. Не касайтесь робота за пределами базы. Если зубцы не попадают в рукоятку, сравните показание датчика света со значением при правильном направлении и скорректируйте множитель. Если панель складывается обратно, проверьте, как долго вращается рукоятка. Верните модели в исходное положение и повторите испытание.
 
-## Step 14 - Score the mission
+## Шаг 14 - Оцените выполнение миссии
 
-**Bronze** The panel stayed folded. **Silver** It opened but fell back. **Gold** It stayed open and upright after the robot left.
+**Бронза** — панель осталась сложенной. **Серебро** — панель раскрылась, но сложилась обратно. **Золото** — панель осталась раскрытой и вертикальной после отъезда робота.
 
-**Platinum** Add an original improvement to your gold run. Can the robot cope with a small change in starting angle?
+**Платина** — добавьте собственное улучшение к выполнению миссии на золото. Справится ли робот с небольшим изменением начального угла?
 
-### Source
+### Источник
 
 Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Обеспечение энергоснабжения](https://education.lego.com/en-us/lessons/ev3-space-challenge/7-secure-the-power-supply/).

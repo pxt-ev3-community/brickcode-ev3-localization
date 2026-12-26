@@ -1,74 +1,74 @@
 # Подготовка к полёту на Марс
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 - Обсуждение миссии @unplugged
 
-What would a crew need to live on Mars? Pick one job a robot could do before the astronauts arrive. Your team will build a model for that job and prepare a rover for its first test.
+Что понадобится экипажу для жизни на Марсе? Выберите одну задачу, которую робот мог бы выполнить до прибытия космонавтов. Ваша команда соберёт модель для этой задачи и подготовит марсоход к первому испытанию.
 
-**Duration:** 45–90 min. · **Level:** Beginner · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** Начальный · **Классы:** 6–8 (возраст 11–14 лет)
 
 ![Команда центра управления наблюдает за марсоходом](/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео урока @unplugged
 
 [![Посмотрите видео урока](/static/lessons/space-challenge/get-ready-to-go-to-mars/rover.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=b1a81de20421a6a5af96b3df8bf181c5\&source=embed\&photo%5fid=55818985\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=b1a81de20421a6a5af96b3df8bf181c5&source=embed&photo%5fid=55818985&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?token=b1a81de20421a6a5af96b3df8bf181c5&source=embed&photo%5fid=55818985&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Form six teams
+## Шаг 3 - Разделитесь на шесть команд
 
-Gather the EV3 Core Set, Space Challenge Set and Challenge Mat. Flatten the mat with the two numbered starts facing you. Find Earth, the Moon and Mars. Where would you put a communications station?
+Подготовьте базовый набор EV3, набор «Космические проекты» и поле для заданий. Разложите поле так, чтобы две пронумерованные стартовые зоны были обращены к вам. Найдите Землю, Луну и Марс. Где бы вы разместили станцию связи?
 
-## Step 4 - Build the field models
+## Шаг 4 - Соберите модели для поля
 
-Reset moving parts as shown at the end of each guide.
+Верните подвижные детали в исходное положение, как показано в конце каждой инструкции.
 
-- Team 1 - [Crater and MSL](https://education.lego.com/v3/assets/blt293eea581807678a/blt81ad367680c7f52e/5ec6ca7f1df2000f9ba95b24/45570_digit_mod03.pdf) · Team 2 - [Solar Panel](https://education.lego.com/v3/assets/blt293eea581807678a/blt4d7c78be1bc73d8e/5ec6ca287c05d40f7a65fdb7/45570_digit_mod06.pdf)
-- Team 3 - [Rocket and Launcher](https://education.lego.com/v3/assets/blt293eea581807678a/blt6c0362f9a4be49f9/5ec6ca580384060fb0a5d3c1/45570_digit_mod07.pdf) · Team 4 - [Mars Outpost](https://education.lego.com/v3/assets/blt293eea581807678a/bltbf99e38a7221d216/5ec6caade806087c31d71a7b/45570_digit_mod08.pdf)
-- Team 5 - [Flight Crew](https://education.lego.com/v3/assets/blt293eea581807678a/bltf9e172b40740c006/5ec6ca375a704c3e9ae10ea7/45570_digit_mod04.pdf) and [Rock Samples](https://education.lego.com/v3/assets/blt293eea581807678a/blt76f04d336106bc06/5ec6ca1756542b5199dbb885/45570_digit_mod02.pdf) · Team 6 - [Communications Station](https://education.lego.com/v3/assets/blt293eea581807678a/blt885d890c1f42c8e8/5ec6ca3ff8b8c35280dbab12/45570_digit_mod01.pdf) and [Satellite](https://education.lego.com/v3/assets/blt293eea581807678a/blt7d47a623f1947ac0/5ec6ca2a00455b25665ac9e0/45570_digit_mod05.pdf)
+- Команда 1 - [Кратер и MSL](https://education.lego.com/v3/assets/blt293eea581807678a/blt81ad367680c7f52e/5ec6ca7f1df2000f9ba95b24/45570_digit_mod03.pdf) · Команда 2 - [Солнечная батарея](https://education.lego.com/v3/assets/blt293eea581807678a/blt4d7c78be1bc73d8e/5ec6ca287c05d40f7a65fdb7/45570_digit_mod06.pdf)
+- Команда 3 - [Ракета и пусковая установка](https://education.lego.com/v3/assets/blt293eea581807678a/blt6c0362f9a4be49f9/5ec6ca580384060fb0a5d3c1/45570_digit_mod07.pdf) · Команда 4 - [Станция на Марсе](https://education.lego.com/v3/assets/blt293eea581807678a/bltbf99e38a7221d216/5ec6caade806087c31d71a7b/45570_digit_mod08.pdf)
+- Команда 5 - [Экипаж](https://education.lego.com/v3/assets/blt293eea581807678a/bltf9e172b40740c006/5ec6ca375a704c3e9ae10ea7/45570_digit_mod04.pdf) и [Образцы пород](https://education.lego.com/v3/assets/blt293eea581807678a/blt76f04d336106bc06/5ec6ca1756542b5199dbb885/45570_digit_mod02.pdf) · Команда 6 - [Станция связи](https://education.lego.com/v3/assets/blt293eea581807678a/blt885d890c1f42c8e8/5ec6ca3ff8b8c35280dbab12/45570_digit_mod01.pdf) и [Спутник](https://education.lego.com/v3/assets/blt293eea581807678a/blt7d47a623f1947ac0/5ec6ca2a00455b25665ac9e0/45570_digit_mod05.pdf)
 
-## Step 5 - Set the scene
+## Шаг 5 - Подготовьте поле
 
-Open the hint to match the models to the mat. Fasten the Flight Crew, crater, solar panel, launcher and outpost with Dual Lock. Leave the rocks and satellite free to move.
+Откройте подсказку и разместите модели на поле по схеме. Закрепите экипаж, кратер, солнечную батарею, пусковую установку и станцию на Марсе с помощью креплений Dual Lock. Оставьте образцы пород и спутник свободными для перемещения.
 
 ![Поле для заданий с расположением моделей и обеими стартовыми зонами](/static/lessons/space-challenge/get-ready-to-go-to-mars/challenge-mat.jpg)
 
-## Step 6 - Check the mechanisms
+## Шаг 6 - Проверьте механизмы
 
-Show another team how your model moves, what it does for the crew and how to reset it. Can they reset it using your directions? Test the path from the launcher to the outpost before replacing the rocket.
+Покажите другой команде, как движется ваша модель, зачем она нужна экипажу и как вернуть её в исходное положение. Сможет ли команда вернуть модель в исходное положение по вашим указаниям? Проверьте путь от пусковой установки до станции на Марсе, прежде чем вернуть ракету на место.
 
-## Step 7 - Choose a mission
+## Шаг 7 - Выберите миссию
 
-Try the missions in any order and repeat them to improve your score. Оставьте миссию **Инициирование запуска** напоследок. Launching the rocket ends the challenge. Choose a judge to award badges and keep a record of each run.
+Выполняйте миссии в любом порядке и повторяйте попытки, чтобы улучшить результат. Оставьте миссию **Инициирование запуска** напоследок. Запуск ракеты завершает соревнование. Выберите судью, который будет присуждать награды и записывать результаты каждой попытки.
 
-## Step 8 - Learn the base rule
+## Шаг 8 - Изучите правило базы
 
-Start inside the base and leave it before doing the task. Keep hands off the robot outside the base. If you touch it there while it carries an object, put the object back and restart. A return counts as soon as any part of the robot crosses the base line.
+Начинайте внутри базы и выезжайте из неё перед выполнением задания. Не прикасайтесь к роботу за пределами базы. Если вы коснулись робота за пределами базы, пока он перевозил предмет, верните предмет на место и начните заново. Возвращение засчитывается, как только любая часть робота пересечёт линию базы.
 
-## Step 9 - Build the Space Driving Base
+## Шаг 9 - Соберите космическую приводную платформу
 
-[View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf) for the Space Driving Base. Connect the two large motors to **B** and **C** and the medium motor to **A**. Leave the front free for the mission attachments.
+[Инструкции по сборке](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf) космической приводной платформы. Подключите два больших мотора к портам **B** и **C**, а средний мотор — к порту **A**. Оставьте переднюю часть свободной для крепления приспособлений для миссий.
 
-## Step 10 - Wait for the driver
+## Шаг 10 - Дождитесь команды оператора
 
-In `||basic:on start||`, add `||brick:show string||` and type **Ready**. Add `||brick:pause until enter pressed||` below it. The robot will wait while you line up its wheels.
+В блок `||basic:при начале||` добавьте `||brick:показать строку||` и введите **Ready**. Под ним добавьте `||brick:пауза пока кнопка «Ввод» не будет нажата||`. Робот будет ждать, пока вы выровняете его колёса.
 
 ```blocks
 brick.printString("Ready", 1)
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
 ```
 
-## Step 11 - Measure one wheel turn
+## Шаг 11 - Измерьте путь за один оборот колеса
 
-Add `||motors:set brake||` for **B+C** and switch it on. Add `||motors:steer motors||` with turn ratio **0** and speed **30%**. Expand **(+)** and choose **1 rotation**.
+Добавьте `||motors:установить удержание при тормозе||` для моторов **B+C** и включите торможение. Добавьте `||motors:рулевое управление||` с коэффициентом поворота **0** и скоростью **30%**. Раскройте **(+)** и выберите **1 оборот**.
 
 ```blocks
 motors.largeBC.setBrake(true)
 motors.largeBC.steer(0, 30, 1, MoveUnit.Rotations)
 ```
 
-## Step 12 - Check your full program
+## Шаг 12 - Проверьте полную программу
 
-Compare your blocks with the complete program below.
+Сравните свои блоки с полной программой ниже.
 
 ```blocks
 brick.printString("Ready", 1)
@@ -77,14 +77,14 @@ motors.largeBC.setBrake(true)
 motors.largeBC.steer(0, 30, 1, MoveUnit.Rotations)
 ```
 
-## Step 13 - Test your distance estimate
+## Шаг 13 - Проверьте расчёт расстояния
 
-On a clear surface, mark the front axle position. **Download** the program, press **Enter** and measure the distance traveled. Predict the distance for two rotations, then change the block and test again. Save the result for route planning.
+На свободной поверхности отметьте положение передней оси. **Загрузите** программу, нажмите **Enter** и измерьте пройденное расстояние. Предскажите расстояние за два оборота, затем измените блок и повторите испытание. Сохраните результат для планирования маршрута.
 
-## Step 14 - Plan the first run
+## Шаг 14 - Спланируйте первую попытку
 
-Earn **bronze** by placing your model, **silver** by explaining its purpose and **gold** by testing its mechanism too. For **platinum**, sketch the route and attachment for your first mission. Keep the models assembled and wrap them for storage.
+Получите **бронзу**, разместив модель, **серебро**, объяснив её назначение, и **золото**, дополнительно проверив её механизм. Для **платиновой** награды набросайте схему маршрута и приспособления для первой миссии. Не разбирайте модели и упакуйте их для хранения.
 
-### Source
+### Источник
 
 Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Подготовка к полёту на Марс](https://education.lego.com/en-us/lessons/ev3-space-challenge/1-get-ready-to-go-to-mars/).

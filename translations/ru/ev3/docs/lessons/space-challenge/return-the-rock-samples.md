@@ -1,32 +1,32 @@
 # Доставка образцов пород
 
-## Step 1 - Mission briefing @unplugged
+## Шаг 1 - Обсуждение миссии @unplugged
 
-What could three Martian rocks tell us about the planet's past? Work out how to collect the samples in a single trip. A rock only counts when you deliver it to base.
+Что три марсианских образца пород могут рассказать о прошлом планеты? Продумайте, как собрать все образцы за один выезд. Образец засчитывается только после доставки на базу.
 
-**Duration:** 90–120 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 90–120 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
 ![Образцы пород на поверхности Марса](/static/lessons/space-challenge/return-the-rock-samples/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео урока @unplugged
 
 [![Посмотрите видео урока](/static/lessons/space-challenge/return-the-rock-samples/mission.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=71d566ca7061b91e8552730e1b305568\&source=embed\&photo%5fid=12545991\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=71d566ca7061b91e8552730e1b305568&source=embed&photo%5fid=12545991&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Посмотрите видео урока](https://legoeducation.23video.com/v.ihtml/player.html?token=71d566ca7061b91e8552730e1b305568&source=embed&photo%5fid=12545991&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Space Driving Base](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [Transmission Module](https://education.lego.com/v3/assets/blt293eea581807678a/blt2fc4783625579622/5ec6cbfb7ec01344da56f2e7/45570_digit_mod12.pdf) and [Collector Module](https://education.lego.com/v3/assets/blt293eea581807678a/blte7b9256621eea5b5/5ec6cbfa2faa6a2560625827/45570_digit_mod13.pdf). [View Building Instructions](https://education.lego.com/v3/assets/blt293eea581807678a/blt2c269b9a28a3533c/5ec6cb677ec01344da56f2d9/45570_digit_mod19.pdf). Use **B+C** for wheels and **A** for the collector.
+Соберите [космическую приводную платформу](https://education.lego.com/v3/assets/blt293eea581807678a/blt9bb3c75df83a0b6b/5ec6ccaa2238e044d39d060f/45570_digit_mod09.pdf), [модуль передачи](https://education.lego.com/v3/assets/blt293eea581807678a/blt2fc4783625579622/5ec6cbfb7ec01344da56f2e7/45570_digit_mod12.pdf) и [модуль сбора](https://education.lego.com/v3/assets/blt293eea581807678a/blte7b9256621eea5b5/5ec6cbfa2faa6a2560625827/45570_digit_mod13.pdf). [Инструкции по сборке](https://education.lego.com/v3/assets/blt293eea581807678a/blt2c269b9a28a3533c/5ec6cb677ec01344da56f2d9/45570_digit_mod19.pdf). Используйте моторы **B+C** для колёс и мотор **A** для модуля сбора.
 
 ![Космическая приводная платформа с широким откидным модулем сбора](/static/lessons/space-challenge/free-the-msl-robot/robot.jpg)
 
-## Step 4 - Plan the run
+## Шаг 4 - Спланируйте маршрут
 
-Reset the [Rock Samples](https://education.lego.com/v3/assets/blt293eea581807678a/blt76f04d336106bc06/5ec6ca1756542b5199dbb885/45570_digit_mod02.pdf) on their three marks. From **start 2**, trace a route past the white-topped rock and both red-topped rocks. Check that the open collector can clear a rock and that all three fit inside it.
+Верните модели [Образцы пород](https://education.lego.com/v3/assets/blt293eea581807678a/blt76f04d336106bc06/5ec6ca1756542b5199dbb885/45570_digit_mod02.pdf) на три отмеченных места. От **старта 2** наметьте маршрут мимо образца с белой верхушкой и двух образцов с красными верхушками. Убедитесь, что открытая рамка модуля сбора свободно проходит над образцом, а внутри неё помещаются все три образца.
 
-## Step 5 - Turn toward the first rock
+## Шаг 5 - Поверните к первому образцу
 
-In `||basic:on start||`, add `||brick:pause until enter pressed||` and set the **B+C** and **A** brakes on. Append `||motors:run||` for large motor **C** at **30%** for **1 rotation**. Start with the collector raised.
+В `||basic:при начале||` добавьте `||brick:пауза пока кнопка «Ввод» не будет нажата||` и включите удержание при торможении моторов **B+C** и **A**. Добавьте `||motors:запустить||` для большого мотора **C** со скоростью **30%** на **1 оборот**. Начните с поднятого модуля сбора.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -35,18 +35,18 @@ motors.mediumA.setBrake(true)
 motors.largeC.run(30, 1, MoveUnit.Rotations)
 ```
 
-## Step 6 - Line up the collector
+## Шаг 6 - Выровняйте модуль сбора
 
-Use `||motors:steer motors||` at turn ratio **0** and speed **30%** for **860 degrees**. Add a **210 degree** turn on **C**. **Download** and test at **2**. The first rock should fit between the side rails.
+Используйте `||motors:рулевое управление||` с коэффициентом поворота **0** и скоростью **30%** на **860 градусов**. Добавьте поворот мотора **C** на **210 градусов**. **Загрузите** программу и проведите испытание со старта **2**. Первый образец должен оказаться между боковыми направляющими.
 
 ```blocks
 motors.largeBC.steer(0, 30, 860, MoveUnit.Degrees)
 motors.largeC.run(30, 210, MoveUnit.Degrees)
 ```
 
-## Step 7 - Sweep toward the second sample
+## Шаг 7 - Направьтесь ко второму образцу
 
-Append `||motors:run||` on medium motor **A** at **20%** for **1 second** to position the frame. Drive **610 degrees** and pivot on **C**. Check from above that the first rock stays in the path of the collector.
+Добавьте `||motors:запустить||` для среднего мотора **A** со скоростью **20%** на **1 секунду**, чтобы установить рамку в нужное положение. Проедьте **610 градусов** и выполните поворот мотором **C**. Посмотрите сверху и убедитесь, что первый образец остался на пути модуля сбора.
 
 ```blocks
 motors.mediumA.run(20, 1, MoveUnit.Seconds)
@@ -54,9 +54,9 @@ motors.largeBC.steer(0, 30, 610, MoveUnit.Degrees)
 motors.largeC.run(30, 210, MoveUnit.Degrees)
 ```
 
-## Step 8 - Reach the third sample
+## Шаг 8 - Доберитесь до третьего образца
 
-Add two straight runs of **320** and **420 degrees** with a **210 degree** turn on **C** between them. Turn **B** through **390 degrees** to face the return route. If a rock escapes sideways, change one turn at a time.
+Добавьте два прямолинейных движения на **320** и **420 градусов**, между ними выполните поворот мотором **C** на **210 градусов**. Поверните мотор **B** на **390 градусов**, чтобы робот развернулся в направлении базы. Если образец выскальзывает в сторону, изменяйте по одному повороту за раз.
 
 ```blocks
 motors.largeBC.steer(0, 30, 320, MoveUnit.Degrees)
@@ -65,9 +65,9 @@ motors.largeBC.steer(0, 30, 420, MoveUnit.Degrees)
 motors.largeB.run(30, 390, MoveUnit.Degrees)
 ```
 
-## Step 9 - Close the frame and return
+## Шаг 9 - Опустите рамку и вернитесь на базу
 
-Lower the frame with **A** at **-10%** for **190 degrees**. Reverse **4 rotations** to draw the rocks into base. Raise the frame by **100 degrees** to release them. Tune the return distance so the last rock crosses the line.
+Опустите рамку мотором **A** со скоростью **-10%** на **190 градусов**. Двигайтесь назад на **4 оборота**, чтобы доставить образцы на базу. Поднимите рамку на **100 градусов**, чтобы освободить образцы. Настройте расстояние обратного пути так, чтобы последний образец пересёк линию базы.
 
 ```blocks
 motors.mediumA.run(-10, 190, MoveUnit.Degrees)
@@ -75,9 +75,9 @@ motors.largeBC.steer(0, -30, 4, MoveUnit.Rotations)
 motors.mediumA.run(20, 100, MoveUnit.Degrees)
 ```
 
-## Step 10 - Check your full program
+## Шаг 10 - Проверьте полную программу
 
-Compare your blocks with the complete program below.
+Сравните свои блоки с полной программой ниже.
 
 ```blocks
 brick.buttonEnter.pauseUntil(ButtonEvent.Pressed)
@@ -98,16 +98,16 @@ motors.largeBC.steer(0, -30, 4, MoveUnit.Rotations)
 motors.mediumA.run(20, 100, MoveUnit.Degrees)
 ```
 
-## Step 11 - Test on the mat
+## Шаг 11 - Испытайте робота на поле
 
-**Download**, reset the samples and press **Enter** at **2**. Count rocks delivered and trips made. If you touch the robot outside base while it holds samples, replace them on their marks and restart. Mark where any lost rock slipped out.
+**Загрузите** программу, верните образцы на исходные позиции и нажмите **Enter** на старте **2**. Подсчитайте доставленные образцы и количество выездов. Если вы коснулись робота вне базы, пока он вёз образцы, верните их на отмеченные места и начните заново. Отметьте место, где выпал каждый потерянный образец.
 
-## Step 12 - Score the mission
+## Шаг 12 - Оцените выполнение миссии
 
-**Bronze** You returned one sample. **Silver** You returned at least two across any number of trips. **Gold** All three came back in one trip.
+**Бронза** — вы доставили один образец. **Серебро** — вы доставили не менее двух образцов за любое количество выездов. **Золото** — все три образца доставлены за один выезд.
 
-**Platinum** Add an original improvement to your gold run. Can you keep the rocks from rolling out on a pivot?
+**Платина** — добавьте собственное улучшение к выполнению миссии на золото. Сможете ли вы сделать так, чтобы образцы не выкатывались при повороте?
 
-### Source
+### Источник
 
 Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Доставка образцов пород](https://education.lego.com/en-us/lessons/ev3-space-challenge/6-return-the-rock-samples/).
