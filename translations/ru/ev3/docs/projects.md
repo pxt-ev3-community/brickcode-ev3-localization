@@ -49,32 +49,32 @@
         },
         {
                 "name": "Engineering Lab",
-                "url": "/engineering-lab",
-                "imageUrl": "/static/engineering-lab/trial-and-error/cover.jpg"
+                "url": "/lessons/engineering-lab",
+                "imageUrl": "/static/lessons/engineering-lab/trial-and-error/cover.jpg"
         },
         {
                 "name": "Инженерное проектирование",
-                "url": "/design-engineering",
+                "url": "/lessons/design-engineering",
                 "imageUrl": "/static/lessons/design-engineering/make-it-move-with-wheels.png"
         },
         {
                 "name": "Computer Integrated Manufacturing",
-                "url": "/cim",
-                "imageUrl": "/static/cim/make-a-cnc-drawing-machine/cover.jpg"
+                "url": "/lessons/cim",
+                "imageUrl": "/static/lessons/cim/make-a-cnc-drawing-machine/cover.jpg"
         },
         {
                 "name": "Космические проекты",
-                "url": "/space-challenge",
+                "url": "/lessons/space-challenge",
                 "imageUrl": "/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg"
         },
         {
                 "name": "Задания по программированию",
-                "url": "/coding-activities",
+                "url": "/lessons/coding-activities",
                 "imageUrl": "/static/lessons/coding-activities/autonomous-parking/auto-parking-connect.jpg"
         },
         {
                 "name": "Мейкерство",
-                "url": "/maker",
+                "url": "/lessons/maker",
                 "imageUrl": "/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-1.jpg"
         }
 ]

@@ -9,19 +9,19 @@ Hier sind einige lustige Programme für dein @boardname@!
   {
     "name": "Drei Punkte Drehung 1",
     "description": "Aktivität 1",
-    "url": "/coding-activities/three-point-turn-1",
+    "url": "/lessons/coding-activities/three-point-turn-1",
     "cardType": "example"
   },
   {
     "name": "Drei Punkte Drehung 2",
     "description": "Aktivität 2",
-    "url": "/coding-activities/three-point-turn-2",
+    "url": "/lessons/coding-activities/three-point-turn-2",
     "cardType": "example"
   },
   {
     "name": "Drei Punkte Drehung 3",
     "description": "Aktivität 3",
-    "url": "/coding-activities/three-point-turn-3",
+    "url": "/lessons/coding-activities/three-point-turn-3",
     "cardType": "example"
   }
 ]
@@ -34,19 +34,19 @@ Hier sind einige lustige Programme für dein @boardname@!
   {
     "name": "Umkehren des Roboters 1",
     "description": "Aktivität 1",
-    "url": "/coding-activities/reversing-the-robot-1",
+    "url": "/lessons/coding-activities/reversing-the-robot-1",
     "cardType": "example"
   },
   {
     "name": "Umkehren des Roboters  2",
     "description": "Aktivität 2",
-    "url": "/coding-activities/reversing-the-robot-2",
+    "url": "/lessons/coding-activities/reversing-the-robot-2",
     "cardType": "example"
   },
   {
     "name": "Umkehren des Roboters  3",
     "description": "Aktivität 3",
-    "url": "/coding-activities/reversing-the-robot-3",
+    "url": "/lessons/coding-activities/reversing-the-robot-3",
     "cardType": "example"
   }
 ]
@@ -59,19 +59,19 @@ Hier sind einige lustige Programme für dein @boardname@!
   {
     "name": "Leuchte den Weg 1",
     "description": "Aktivität 1",
-    "url": "/coding-activities/light-the-way-1",
+    "url": "/lessons/coding-activities/light-the-way-1",
     "cardType": "example"
   },
   {
     "name": "Leuchte den Weg 2",
     "description": "Aktivität 2",
-    "url": "/coding-activities/light-the-way-2",
+    "url": "/lessons/coding-activities/light-the-way-2",
     "cardType": "example"
   },
   {
     "name": "Leuchte den Weg 3",
     "description": "Aktivität 3",
-    "url": "/coding-activities/light-the-way-3",
+    "url": "/lessons/coding-activities/light-the-way-3",
     "cardType": "example"
   }
 ]
@@ -84,19 +84,19 @@ Hier sind einige lustige Programme für dein @boardname@!
   {
     "name": "Ampel 1",
     "description": "Aktivität 1",
-    "url": "/coding-activities/traffic-lights-1",
+    "url": "/lessons/coding-activities/traffic-lights-1",
     "cardType": "example"
   },
   {
     "name": "Ampel 2",
     "description": "Aktivität 2",
-    "url": "/coding-activities/traffic-lights-2",
+    "url": "/lessons/coding-activities/traffic-lights-2",
     "cardType": "example"
   },
   {
     "name": "Ampel 3",
     "description": "Aktivität 3",
-    "url": "/coding-activities/traffic-lights-3",
+    "url": "/lessons/coding-activities/traffic-lights-3",
     "cardType": "example"
   }
 ]
@@ -109,19 +109,19 @@ Hier sind einige lustige Programme für dein @boardname@!
   {
     "name": "Rückwärts Piepser 1",
     "description": "Aktivität 1",
-    "url": "/coding-activities/reverse-beeper-1",
+    "url": "/lessons/coding-activities/reverse-beeper-1",
     "cardType": "example"
   },
   {
     "name": "Rückwärts Piepser 2",
     "description": "Aktivität 2",
-    "url": "/coding-activities/reverse-beeper-2",
+    "url": "/lessons/coding-activities/reverse-beeper-2",
     "cardType": "example"
   },
   {
     "name": "Rückwärts Piepser 3",
     "description": "Aktivität 3",
-    "url": "/coding-activities/reverse-beeper-3",
+    "url": "/lessons/coding-activities/reverse-beeper-3",
     "cardType": "example"
   }
 ]
@@ -145,13 +145,13 @@ Hier sind einige lustige Programme für dein @boardname@!
   {
     "name": "Herumfahren 1",
     "description": "Aktivität 1",
-    "url": "/coding-activities/roaming-1",
+    "url": "/lessons/coding-activities/roaming-1",
     "cardType": "example"
   },
   {
     "name": "Herumfahren 2",
     "description": "Aktivität 2",
-    "url": "/coding-activities/roaming-2",
+    "url": "/lessons/coding-activities/roaming-2",
     "cardType": "example"
   }
 ]
