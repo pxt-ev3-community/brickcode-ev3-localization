@@ -77,6 +77,7 @@
   "On Windows, if your EV3 name is not shown, select the {0} port (found in: {1} > {2} > {3} > {4}).": "On Windows, if your EV3 name is not shown, select the {0} port (found in: {1} > {2} > {3} > {4}).",
   "Outgoing": "Outgoing",
   "Project Settings": "Project Settings",
+  "Real World Vehicles": "Real World Vehicles",
   "Reference": "Reference",
   "Reselect Device": "Reselect Device",
   "Restart Bluetooth": "Restart Bluetooth",
