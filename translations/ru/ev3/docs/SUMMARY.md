@@ -98,7 +98,7 @@
     - [Создание марионетки](/lessons/maker/puppet)
     - [Создание охранного устройства](/lessons/maker/security-gadget)
 
-- [FLL / City Shaper](/tutorials/city-shaper)
+- [FLL / City Shaper (2019-20)](/tutorials/city-shaper)
     - [Миссия «Кран» / Робот 1](/tutorials/city-shaper/robot-1)
     - [Миссия «Кран» / Робот 2](/tutorials/city-shaper/robot-2)
     - [Поворот с гироскопом](https://youtu.be/I7ncuXAfBwk)
@@ -106,6 +106,9 @@
     - [Следование по линии с 1 датчиком цвета](https://youtu.be/_LeduyKQVjg)
     - [Пропорциональное движение по линии с 1 датчиком цвета](https://youtu.be/-AirqwC9DL4)
     - [Пропорциональное движение по линии с 2 датчиками цвета](https://youtu.be/QWOflBuu9Oo)
+
+- [FLL / Cargo Connect (2021-22)](/tutorials/cargo-connect)
+    - [The Guided Mission 2021-22](/tutorials/cargo-connect/the-guided-mission-2021-22)
 
 ## Справочник #reference
 
