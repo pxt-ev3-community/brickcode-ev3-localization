@@ -119,5 +119,3 @@ forever(function () {
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте робота умнее и быстрее»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-faster/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4149837a699b0c80/5ec7efd1bdc37e61dc296f36/and-faster.ev3?locale=en-us).

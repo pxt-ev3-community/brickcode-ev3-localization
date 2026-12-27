@@ -71,5 +71,3 @@ jaw.run(5, 130, MoveUnit.Degrees)
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте его более умным и адаптируемым»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-adaptable/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt5e491e3cd2b7ac3d/5ec7f02fab6c6a270bffe87f/and-adaptable.ev3?locale=en-us).

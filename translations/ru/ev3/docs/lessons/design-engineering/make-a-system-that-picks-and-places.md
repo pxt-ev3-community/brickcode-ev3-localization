@@ -102,5 +102,3 @@ while (!stopped) {
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Создайте систему, которая берёт и ставит предметы»](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-picks-and-places/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc01a08848a8cf014/5ec7f1ca9b2ffb61d5c810d6/that-picks-and-places.ev3?locale=en-us).

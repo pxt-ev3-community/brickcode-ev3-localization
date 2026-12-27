@@ -70,5 +70,3 @@ for (let side = 0; side < 3; side++) {
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте так, чтобы он двигался по схеме»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-in-a-pattern/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt51a10a4447fe6bb7/5ec7ef3c2238e044d39d2b10/in-a-pattern.ev3?locale=en-us).

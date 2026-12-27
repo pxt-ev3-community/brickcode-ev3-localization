@@ -62,5 +62,3 @@ pause(3000)
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте так, чтобы он двигался на колёсах»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-with-wheels/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blta4aeec52aed5ffeb/5ec7edf7e014445192ea61e0/with-wheels.ev3?locale=en-us).

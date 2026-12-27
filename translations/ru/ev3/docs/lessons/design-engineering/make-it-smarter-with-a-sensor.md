@@ -95,5 +95,3 @@ forever(function () {
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте его умнее с помощью датчика»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-with-a-sensor/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt7da1bfe6817e521d/5ec7ef967f28810f8452197e/with-a-sensor.ev3?locale=en-us).

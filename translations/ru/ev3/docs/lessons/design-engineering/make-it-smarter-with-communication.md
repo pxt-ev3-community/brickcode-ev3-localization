@@ -97,5 +97,3 @@ for (let wave = 0; wave < 2; wave++) {
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте его умнее с коммуникацией»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-with-communication/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt98dd5e7e2085addc/5ec7f068d5c7d2262a38d826/with-communication.ev3?locale=en-us).

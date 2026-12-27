@@ -139,5 +139,3 @@ forever(function () {
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сконструируйте систему, которая сообщает о своём местонахождении»](https://education.lego.com/en-us/lessons/ev3-dep/make-a-system-that-communicates/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltad2e0bfc8d8afc2e/5ec7f34d8f512b0f851f6d6d/that-communicates.ev3?locale=en-us).

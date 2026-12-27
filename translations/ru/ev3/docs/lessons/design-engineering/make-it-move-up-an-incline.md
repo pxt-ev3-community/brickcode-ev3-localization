@@ -62,5 +62,3 @@ drive.run(100, 13, MoveUnit.Rotations)
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте так, чтобы он двигался вверх по уклону»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-up-an-incline/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltbb1838cfd9d21cb4/5ec7eef57c56c17cfc08a76a/up-an-incline.ev3?locale=en-us).

@@ -85,5 +85,3 @@ brick.setStatusLight(StatusLight.Off)
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте его умнее и здоровее»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-smarter-and-healthier/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd83f43415622edc8/5ec7f0be6b04f304666349c9/and-healthier.ev3?locale=en-us).

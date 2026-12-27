@@ -71,5 +71,3 @@ pause(2000)
 ### Источник
 
 Адаптировано по материалам урока LEGO® Education MINDSTORMS® EV3 [«Сделайте так, чтобы он двигался и отображал скорость»](https://education.lego.com/en-us/lessons/ev3-dep/make-it-move-and-display-speed/).
-
-Архив официальных примеров EV3 Lab: [Скачайте программу-пример LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt416f973985692346/5ec7ee35daab7c7c2a552cd2/display-speed-program.ev3?locale=en-us).
