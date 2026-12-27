@@ -1,24 +1,24 @@
-# Make an Autonomous Robotic Explorer
+# Автономный робот-исследователь
 
-## Step 1 - Design brief @unplugged
+## Шаг 1 - Проектное задание @unplugged
 
-Design and build a robotic explorer that follows a path and communicates its position at least twice. Define a route, checkpoints, a successful position report, and repeatable test criteria.
+Разработайте и соберите автономного робота-исследователя, который движется по маршруту и как минимум дважды сообщает о своём положении. Определите маршрут, контрольные точки, критерий успешного отчёта о положении и условия повторяемых испытаний.
 
-**Duration:** 120+ min. · **Level:** Intermediate · **Grades:** 9–12 (ages 14–18)
+**Продолжительность:** Более 120 мин. · **Уровень:** Средний · **Классы:** 9–11 (возраст 14–18 лет)
 
-## Step 2 - Official lesson overview
+## Шаг 2 - Обзор официального урока
 
-[Open the official lesson](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/). Where could you mount a sensor so it can follow the edge of a line?
+[Открыть официальный урок](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/). Где лучше закрепить датчик, чтобы он мог отслеживать край линии?
 
-[![Open the illustrated LEGO Education lesson](/static/lessons/real-world-vehicles/make-an-autonomous-robotic-explorer/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/)
+[![Открыть иллюстрированный урок LEGO Education](/static/lessons/real-world-vehicles/make-an-autonomous-robotic-explorer/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/)
 
-## Step 3 - Build and mark a route
+## Шаг 3 - Сборка и разметка маршрута
 
-Connect Large motors **B** (left) and **C** (right). Aim color sensor **3** at the left edge of a black line on white. Add blue and green stations and a red finish across the path. Test each color at driving height. See the [motor and wheel](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/large%20motor%20and%20wheel-09beab731139029f937bddaf76f0e15d.pdf) and the [color sensor mount](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf).
+Подключите большие моторы к портам **B** (левый) и **C** (правый). Направьте датчик цвета **3** на левый край чёрной линии на белом фоне. Добавьте синюю и зелёную станции, а также красную финишную отметку поперёк маршрута. Проверьте распознавание каждого цвета на рабочей высоте движения. Смотрите инструкции по сборке [мотора с колесом](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/large%20motor%20and%20wheel-09beab731139029f937bddaf76f0e15d.pdf) и [крепления датчика цвета](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf).
 
-## Step 4 - Identify the surfaces
+## Шаг 4 - Определение поверхностей
 
-Use `||sensors:color sensor color||` with `||brick:show number||` in a `||basic:forever||` loop. Pass each marker under S3. Write down the readings for the line, background and three markers.
+Используйте блок `||sensors:датчик цвета цвет||` вместе с `||brick:показать число||` в цикле `||basic:постоянно||`. Проведите каждый маркер под датчиком S3. Запишите показания для линии, фона и всех трёх маркеров.
 
 ```blocks
 forever(function () {
@@ -27,84 +27,18 @@ forever(function () {
 })
 ```
 
-## Step 5 - Report one station
+## Шаг 5 - Отчёт об одной станции
 
-Replace the previous test. Add `||loops:pause until||` with `||sensors:is color sensor detected||` on S3 set to blue. Move the blue marker under S3 and check `||brick:show string||` before adding the drive logic.
+Замените предыдущий тест. Добавьте `||loops:пауза до||` с блоком `||sensors:датчик цвета обнаружил?||` на S3 для синего цвета. Поднесите синий маркер под S3 и проверьте вывод `||brick:показать строку||` перед добавлением логики движения.
 
 ```blocks
 pauseUntil(() => sensors.color3.isColorDetected(ColorSensorColor.Blue))
 brick.printString("BLUE STATION", 1)
 ```
 
-## Step 6 - Explorer — report two stations
+## Шаг 6 - Исследователь — отчёт о двух станциях
 
-Replace the test blocks. This **adapted educational example** is a BrickCode solution to an open LEGO challenge. It follows the left edge and reports each station once on the display. Use `||logic:if then else||` to select the action for each surface, and `||control:timer 1 reset||` before starting the timer-limited run. It stops at red or after 45 seconds.
-
-```blocks
-let blueReported = false
-let greenReported = false
-let finished = false
-let reports = 0
-
-function announceStation(station: string) {
-    motors.largeBC.stop()
-    reports += 1
-    brick.clearScreen()
-    brick.printString(station, 1)
-    brick.printNumber(reports, 2)
-    pause(800)
-}
-
-function followLeftEdge(surface: number) {
-    if (surface == ColorSensorColor.Black) {
-        motors.largeBC.steer(-30, 20)
-    } else if (surface == ColorSensorColor.Blue || surface == ColorSensorColor.Green) {
-        motors.largeBC.steer(0, 15)
-    } else {
-        motors.largeBC.steer(30, 20)
-    }
-}
-
-motors.largeBC.setBrake(true)
-brick.printString("FOLLOW LEFT EDGE", 1)
-control.timer1.reset()
-
-while (!finished && control.timer1.millis() < 45000) {
-    let surface = sensors.color3.color()
-    if (surface == ColorSensorColor.Red) {
-        finished = true
-    } else if (surface == ColorSensorColor.Blue && !blueReported) {
-        blueReported = true
-        announceStation("BLUE STATION")
-    } else if (surface == ColorSensorColor.Green && !greenReported) {
-        greenReported = true
-        announceStation("GREEN STATION")
-    } else {
-        followLeftEdge(surface)
-    }
-    pause(20)
-}
-
-motors.largeBC.stop()
-brick.clearScreen()
-if (finished && reports == 2) {
-    brick.setStatusLight(StatusLight.Green)
-    brick.printString("FINISH", 1)
-} else if (finished) {
-    brick.setStatusLight(StatusLight.Orange)
-    brick.printString("MISSING STATION", 1)
-} else {
-    brick.setStatusLight(StatusLight.Red)
-    brick.printString("TIMEOUT", 1)
-}
-brick.printNumber(reports, 2)
-```
-
-## Step 7 - Check your full program
-
-Before download, check motors B/C, color sensor S3, marker colors, line placement, timer, station flags, stop behavior, and status-light outcomes. Then test each route on the assembled model.
-
-Open the hint to compare your complete program with the adapted example from Step 6.
+Замените тестовые блоки. Этот **адаптированный учебный пример** представляет собой решение на BrickCode для открытого задания LEGO. Робот следует вдоль левого края линии и по одному разу сообщает о каждой станции на экране. Используйте `||logic:если то иначе||` для выбора действия на каждой поверхности и `||control:таймер 1 сброс||` перед запуском заезда с ограничением по времени. Движение останавливается на красном цвете или через 45 секунд.
 
 ```blocks
 let blueReported = false
@@ -166,10 +100,76 @@ if (finished && reports == 2) {
 brick.printNumber(reports, 2)
 ```
 
-## Step 8 - Test and improve
+## Шаг 7 - Проверьте всю программу
 
-Test blue → green → red, then blue → blue → red. Confirm the station totals are two and one respectively. Test timeout without red finish. Adjust line-following speed only after measuring the assembled model.
+Перед загрузкой проверьте порты моторов B/C, порт датчика цвета S3, цвета маркеров, положение на линии, таймер, флаги станций, остановку и индикацию подсветки состояния. Затем испытайте каждый маршрут на собранной модели.
 
-### Source
+Откройте подсказку, чтобы сравнить вашу полную программу с адаптированным примером из шага 6.
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make an Autonomous Robotic Explorer](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/).
+```blocks
+let blueReported = false
+let greenReported = false
+let finished = false
+let reports = 0
+
+function announceStation(station: string) {
+    motors.largeBC.stop()
+    reports += 1
+    brick.clearScreen()
+    brick.printString(station, 1)
+    brick.printNumber(reports, 2)
+    pause(800)
+}
+
+function followLeftEdge(surface: number) {
+    if (surface == ColorSensorColor.Black) {
+        motors.largeBC.steer(-30, 20)
+    } else if (surface == ColorSensorColor.Blue || surface == ColorSensorColor.Green) {
+        motors.largeBC.steer(0, 15)
+    } else {
+        motors.largeBC.steer(30, 20)
+    }
+}
+
+motors.largeBC.setBrake(true)
+brick.printString("FOLLOW LEFT EDGE", 1)
+control.timer1.reset()
+
+while (!finished && control.timer1.millis() < 45000) {
+    let surface = sensors.color3.color()
+    if (surface == ColorSensorColor.Red) {
+        finished = true
+    } else if (surface == ColorSensorColor.Blue && !blueReported) {
+        blueReported = true
+        announceStation("BLUE STATION")
+    } else if (surface == ColorSensorColor.Green && !greenReported) {
+        greenReported = true
+        announceStation("GREEN STATION")
+    } else {
+        followLeftEdge(surface)
+    }
+    pause(20)
+}
+
+motors.largeBC.stop()
+brick.clearScreen()
+if (finished && reports == 2) {
+    brick.setStatusLight(StatusLight.Green)
+    brick.printString("FINISH", 1)
+} else if (finished) {
+    brick.setStatusLight(StatusLight.Orange)
+    brick.printString("MISSING STATION", 1)
+} else {
+    brick.setStatusLight(StatusLight.Red)
+    brick.printString("TIMEOUT", 1)
+}
+brick.printNumber(reports, 2)
+```
+
+## Шаг 8 - Тестирование и улучшение
+
+Проверьте маршрут синий → зелёный → красный, а затем синий → синий → красный. Убедитесь, что итоговое число отчётов равно 2 и 1 соответственно. Проверьте срабатывание тайм-аута без красной финишной линии. Корректируйте скорость движения по линии только после замеров на собранной модели.
+
+### Источник
+
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Автономный робот-исследователь](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/).

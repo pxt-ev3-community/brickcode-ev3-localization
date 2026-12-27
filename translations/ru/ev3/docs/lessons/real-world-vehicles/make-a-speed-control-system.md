@@ -1,24 +1,24 @@
-# Make a Speed Control System
+# Система круиз-контроля
 
-## Step 1 - Design brief @unplugged
+## Шаг 1 - Проектное задание @unplugged
 
-Design a cruise control system that changes a vehicle's speed with the touch of a button. Set measurable criteria for speed changes and response time, and define repeatable trials.
+Разработайте систему круиз-контроля, которая изменяет скорость транспортного средства по нажатию кнопки. Задайте измеримые критерии изменения скорости и времени отклика и опишите условия повторяемых испытаний.
 
-**Duration:** 120+ min. · **Level:** Intermediate · **Grades:** 9–12 (ages 14–18)
+**Продолжительность:** Более 120 мин. · **Уровень:** Средний · **Классы:** 9–11 (возраст 14–18 лет)
 
-## Step 2 - Official lesson overview
+## Шаг 2 - Обзор официального урока
 
-[Open the official lesson](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/). Which button will increase the speed? Which will slow the vehicle down?
+[Открыть официальный урок](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/). Какая кнопка будет увеличивать скорость? А какая будет замедлять транспортное средство?
 
-[![Open the illustrated LEGO Education lesson](/static/lessons/real-world-vehicles/make-a-speed-control-system/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/)
+[![Открыть иллюстрированный урок LEGO Education](/static/lessons/real-world-vehicles/make-a-speed-control-system/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/)
 
-## Step 3 - Build the vehicle
+## Шаг 3 - Сборка автомобиля
 
-Build the Robot Educator Driving Base with the official [EV3 Touch Sensor Driving Base instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt21b1ad4aeb504517/5ec6621356542b5199dba9df/ev3-touch-sensor-driving-base.pdf?locale=en-us). Use two touch sensors as the increase and decrease controls. Motors are B (left) and C (right); sensors are S1 and S2. Check that the sensors release cleanly and that the wheels turn freely.
+Соберите приводную платформу Robot Educator по официальным [инструкциям «Приводная платформа с датчиком касания»](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt21b1ad4aeb504517/5ec6621356542b5199dba9df/ev3-touch-sensor-driving-base.pdf?locale=en-us). Используйте два датчика касания для увеличения и уменьшения скорости. Моторы подключаются к портам B (левый) и C (правый), датчики — к портам S1 и S2. Убедитесь, что датчики свободно отпускаются, а колёса вращаются без заеданий.
 
-## Step 4 - Test one button
+## Шаг 4 - Проверка одной кнопки
 
-Use `||sensors:on touch||` on S1 with the event set to **released**. Press and release S1 once. Check that `||brick:show number||` displays an increase of 10 only on release.
+Используйте `||sensors:датчик касания||` на порту S1, выбрав событие **отжат**. Нажмите и отпустите датчик S1 один раз. Убедитесь, что `||brick:показать число||` отображает увеличение на 10 только после отпускания.
 
 ```blocks
 let speed = 0
@@ -28,18 +28,18 @@ sensors.touch1.onEvent(ButtonEvent.Released, function () {
 })
 ```
 
-## Step 5 - Check the drive
+## Шаг 5 - Проверка привода
 
-Replace the previous test. Raise the wheels. Add `||motors:set brake||` and `||motors:steer motors||`, then check that both wheels turn forward for half a second and stop.
+Замените предыдущий тест. Приподнимите колёса над поверхностью. Добавьте `||motors:удержание при остановке||` и `||motors:рулевое управление||`, затем проверьте, что оба колеса вращаются вперёд в течение полсекунды и останавливаются.
 
 ```blocks
 motors.largeBC.setBrake(true)
 motors.largeBC.steer(0, 20, 500, MoveUnit.MilliSeconds)
 ```
 
-## Step 6 - EV3 Lab — Increase Speed with Variable
+## Шаг 6 - EV3 Lab — Увеличение скорости через переменную
 
-Replace the test blocks. Choose one version at a time. Start at zero with the wheels raised. Use `||variables:change speed by||` so each release of S1 adds 10 percentage points. This adapts the Lab Bumped event to `ButtonEvent.Released`. Stop the program to halt this version.
+Замените тестовые блоки. Выбирайте по одной версии программы за раз. Запускайте программу с нуля при приподнятых колёсах. Используйте `||variables:изменить speed на||`, чтобы каждое отпускание S1 добавляло 10 процентных пунктов. Это адаптирует событие «щёлкнут» из EV3 Lab к `ButtonEvent.Released`. Остановите программу, чтобы завершить проверку этой версии.
 
 ```blocks
 let speed = 0
@@ -58,9 +58,9 @@ forever(function () {
 })
 ```
 
-## Step 7 - EV3 Lab — Increase and Decrease Speed with Variable
+## Шаг 7 - EV3 Lab — Увеличение и уменьшение скорости через переменную
 
-Add a second `||sensors:on touch||` event for S2, set it to **released**, and subtract 10 from the speed. Return the request to zero to stop. Negative values reverse the drive.
+Добавьте второй блок события `||sensors:датчик касания||` для S2 в режиме **отжат**, чтобы вычитать 10 из скорости. Верните заданное значение к нулю, чтобы остановить моторы. Отрицательные значения переключают движение на задний ход.
 
 ```blocks
 let speed = 0
@@ -83,9 +83,9 @@ forever(function () {
 })
 ```
 
-## Step 8 - EV3 Lab — Increase and Decrease Speed with Variable and Display
+## Шаг 8 - EV3 Lab — Увеличение и уменьшение скорости с переменной и выводом на экран
 
-Separate the two actions into `||functions:accelerate||` and `||functions:decelerate||` functions, and display the requested percentage with `||brick:show number||`.
+Вынесите оба действия в функции `||functions:accelerate||` и `||functions:decelerate||`, и выводите заданный процент на экран с помощью `||brick:показать число||`.
 
 ```blocks
 let speed = 0
@@ -120,11 +120,11 @@ forever(function () {
 })
 ```
 
-## Step 9 - MicroPython — Increase Speed
+## Шаг 9 - MicroPython — Увеличение скорости
 
-For a 56 mm wheel, start with `fullSpeedMmPerSecond` set to 489. Calibrate it on your base. The motor command is limited to ±100% even if the requested speed keeps increasing.
+Для колеса диаметром 56 мм задайте начальное значение `fullSpeedMmPerSecond` равным 489. Откалибруйте это значение на своей платформе. Команда на моторы ограничена диапазоном ±100%, даже если запрашиваемая скорость продолжает расти.
 
-Check `||sensors:touch is pressed||` in `||basic:forever||`. Hold S1 to add 10 mm/s every 200 ms. Stop the program to halt this one-button version.
+Проверяйте `||sensors:датчик касания нажат?||` внутри цикла `||basic:постоянно||`. Удерживайте S1, чтобы прибавлять 10 мм/с каждые 200 мс. Остановите программу, чтобы завершить проверку версии с одной кнопкой.
 
 ```blocks
 let speed = 0
@@ -144,9 +144,9 @@ forever(function () {
 })
 ```
 
-## Step 10 - MicroPython — Increase and Decrease Speed
+## Шаг 10 - MicroPython — Увеличение и уменьшение скорости
 
-Sample both buttons with `||sensors:touch is pressed||` and use `||basic:pause||` for 200 ms. Holding both should leave the request unchanged.
+Опрашивайте оба датчика блоком `||sensors:датчик касания нажат?||` и используйте `||basic:пауза||` на 200 мс. Удержание обеих кнопок сразу должно оставлять скорость без изменений.
 
 ```blocks
 let speed = 0
@@ -169,9 +169,9 @@ forever(function () {
 })
 ```
 
-## Step 11 - MicroPython — Increase and Decrease Speed with Display
+## Шаг 11 - MicroPython — Увеличение и уменьшение скорости с выводом на экран
 
-Use `||brick:show number||` to display the requested speed in mm/s, and compare it with the measured distance divided by elapsed time.
+Используйте `||brick:показать число||` для вывода заданной скорости в мм/с и сравните её со значением, полученным делением пройденного расстояния на время.
 
 ```blocks
 let speed = 0
@@ -198,11 +198,11 @@ forever(function () {
 })
 ```
 
-## Step 12 - Check your full program
+## Шаг 12 - Проверьте всю программу
 
-Before downloading, inspect the complete selected version. Check motor ports B/C, sensor ports S1/S2, event behavior, speed calibration, and the test conditions. Then download and test on the EV3 model.
+Перед загрузкой проверьте всю выбранную версию целиком. Проверьте порты моторов B/C, порты датчиков S1/S2, срабатывание событий, калибровку скорости и условия испытаний. Затем загрузите программу и протестируйте её на модели EV3.
 
-The hint shows the final MicroPython version with display. For the other versions, use their complete programs in Steps 6-10.
+В подсказке показана итоговая версия MicroPython с выводом на экран. Для остальных вариантов используйте готовые программы из шагов 6–10.
 
 ```blocks
 let speed = 0
@@ -229,10 +229,10 @@ forever(function () {
 })
 ```
 
-## Step 13 - Test and improve
+## Шаг 13 - Тестирование и улучшение
 
-With the wheels raised, compare short and long presses. Test S2 only in versions that use it. Check the requested value on versions with a display. Stop the program before lowering the vehicle. Adjust the calibration using measurements from the assembled base.
+При приподнятых колёсах сравните короткие и длинные нажатия. Проверяйте S2 только в тех версиях, где этот датчик используется. Сверяйте запрашиваемое значение на экране в версиях с дисплеем. Остановите программу перед тем, как опускать модель на поверхность. Уточните калибровку по результатам измерений на собранной платформе.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a Speed Control System](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Система круиз-контроля](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/).
