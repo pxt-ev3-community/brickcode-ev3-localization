@@ -1,4 +1,4 @@
-# About
+# О редакторе
 
 Добро пожаловать в редактор **Microsoft MakeCode** для **@boardname@**!
 
@@ -17,7 +17,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
 })
 ```
 
-The editor works in [most modern browsers](/browsers) and doesn't require any installation. An internet connection is currently required; see the [offline](/offline) page for details. Взгляните на некоторые из [функций](/about/editor-features) редактора.
+Редактор работает в [большинстве современных браузеров](/browsers) и не требует установки. Сейчас требуется подключение к интернету; подробности смотрите на странице [работы офлайн](/offline). Взгляните на некоторые из [функций](/about/editor-features) редактора.
 
 ### ~ hint
 

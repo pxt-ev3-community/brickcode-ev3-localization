@@ -12,22 +12,22 @@
 
 ### Я нашел баг, что мне делать?
 
-Если вы нашли ошибку, попробуйте, если она еще не исправлена! Go to https://beta.brickcode.org/ and try if the bug is corrected. Otherwise, please tell us at https://github.com/orgs/pxt-ev3-community/discussions or https://forum.makecode.com/.
+Если вы нашли ошибку, попробуйте, если она еще не исправлена! Перейдите на https://beta.brickcode.org/ и проверьте, не исправлена ли ошибка. В противном случае сообщите нам на https://github.com/orgs/pxt-ev3-community/discussions или https://forum.makecode.com/.
 
 ### Как использовать MakeCode с EV3?
 
-- Вам нужно установить последнюю прошивку на свой EV3. See the [Troubleshoot](/troubleshoot) page for instructions on how to do that.
+- Вам нужно установить последнюю прошивку на свой EV3. Инструкции смотрите на странице [Устранение неполадок](/troubleshoot).
 - Для загрузки программ необходимо соединить компьютер через USB с EV3.
-- You will need internet access and a browser on your computer to get to https://brickcode.org/.
-- If you need to work without internet access, see the [offline](/offline) page for current limitations and local hosting options.
+- Для доступа к https://brickcode.org/ вам понадобятся интернет и браузер на компьютере.
+- Если вам нужно работать без доступа к интернету, смотрите страницу [работы офлайн](/offline) с текущими ограничениями и вариантами локального запуска.
 
 ### Я знаю LabView, а чем MakeCode отличается от него?
 
-We have compiled a [guide for EV3 LabView users](/labview).
+Мы подготовили [руководство для пользователей EV3 LabView](/labview).
 
 ### Какой лучший способ начать работу с MakeCode?
 
-Go to https://brickcode.org/. Главный экран заполнен видео, туториалами и примерами, которые могут пригодиться для ваших миссий.
+Перейдите на https://brickcode.org/. Главный экран заполнен видео, туториалами и примерами, которые могут пригодиться для ваших миссий.
 
 На главной странице прокрутите вниз до раздела **FLL / City Shaper**, чтобы найти конкретные уроки, связанные с Заданием 2.
 
@@ -43,7 +43,7 @@ Go to https://brickcode.org/. Главный экран заполнен вид�
 
 ### Работает ли это редактор без интернета?
 
-No, an active internet connection is currently required to load BrickCode and compile programs. Offline PWA caching is not available yet — see the [offline](/offline) page for details and local hosting options.
+Нет, для загрузки BrickCode и компиляции программ сейчас требуется активное подключение к интернету. Офлайн-кэширование PWA пока недоступно — подробности и варианты локального запуска смотрите на странице [работы офлайн](/offline).
 
 ### Как мне понять, для чего нужен тот или иной блок?
 

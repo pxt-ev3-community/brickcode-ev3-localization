@@ -1,23 +1,23 @@
-# Offline use
+# Работа офлайн
 
-BrickCode for **@boardname@** runs in your web browser at @homeurl@. An active internet connection is currently required to load the editor and compile your programs.
+BrickCode для **@boardname@** работает в веб-браузере по адресу @homeurl@. Для загрузки редактора и компиляции программ сейчас требуется активное подключение к интернету.
 
-## Desktop app and PWA status
+## Десктопное приложение и статус PWA
 
-BrickCode **does not provide a standalone Electron offline app** for Windows or macOS.
+BrickCode **не выпускает отдельное офлайн-приложение на базе Electron** для Windows или macOS.
 
-We plan to support **Progressive Web App (PWA)** functionality so the editor can be installed directly from your browser.
+Планируется поддержка **Progressive Web App (PWA)**, чтобы редактор можно было установить прямо из браузера.
 
 ### ~ hint
 
-#### Offline mode is not available yet
+#### Офлайн-режим пока недоступен
 
-PWA offline caching is not enabled yet, so BrickCode **does not currently work without an internet connection**. Until offline caching is implemented, keep an internet connection available when opening the editor, adding extensions, or compiling `.uf2` programs.
+Офлайн-кэширование PWA пока не включено, поэтому BrickCode **сейчас не работает без подключения к интернету**. Пока офлайн-кэширование не реализовано, при открытии редактора, добавлении расширений или компиляции программ `.uf2` необходимо подключение к интернету.
 
 ### ~
 
-## Hosting BrickCode locally #local-serve
+## Локальный запуск BrickCode #local-serve
 
-If you need to use the editor in an environment without internet access, you can host BrickCode locally on your own computer.
+Если вам нужно использовать редактор без доступа к интернету, вы можете развернуть BrickCode локально на своём компьютере.
 
-More experienced users can use the [PXT Toolchain](https://github.com/microsoft/pxt) with the @githubUrl@ repository and the [command line interface](/cli) (CLI) to serve the editor and compile projects locally. PXT also integrates with [Visual Studio Code](/code) for local development.
+Более опытные пользователи могут использовать [инструментарий PXT](https://github.com/microsoft/pxt) вместе с репозиторием @githubUrl@ и [интерфейсом командной строки](/cli) (CLI), чтобы запускать редактор и компилировать проекты локально. PXT также интегрируется с [Visual Studio Code](/code) для локальной разработки.
