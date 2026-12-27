@@ -1,104 +1,104 @@
 # Загрузка по USB WebHID
 
-This guide explains how to connect your LEGO® MINDSTORMS® EV3 brick and download programs directly over a USB cable using **WebHID** in BrickCode.
+В этом руководстве описано, как подключить модуль LEGO® MINDSTORMS® EV3 и загружать программы напрямую по USB-кабелю с помощью **WebHID** в BrickCode.
 
-WebHID provides instant, driverless communication with your EV3 brick directly from your web browser, without requiring any background services or additional software.
+WebHID обеспечивает мгновенную связь с модулем EV3 прямо из браузера без установки драйверов, фоновых служб и дополнительного ПО.
 
-## Supported Browsers
+## Поддерживаемые браузеры
 
-USB download relies on the standard **WebHID API**, which is built into modern Chromium-based browsers:
+Загрузка по USB использует стандартный **WebHID API**, встроенный в современные браузеры на базе Chromium:
 
-- **Google Chrome** (version 89 or higher) — Windows, macOS, ChromeOS, Linux
-- **Microsoft Edge** (version 89 or higher) — Windows, macOS, ChromeOS, Linux
-- **Opera**, **Brave**, and other Chromium-based browsers
+- **Google Chrome** (версии 89 и выше) — Windows, macOS, ChromeOS, Linux
+- **Microsoft Edge** (версии 89 и выше) — Windows, macOS, ChromeOS, Linux
+- **Opera**, **Brave** и другие браузеры на базе Chromium
 
-> **Note for Linux users:** While Windows, macOS, and ChromeOS work with zero configuration, Linux requires a one-time `udev` permission rule. See [Linux Setup (udev rules)](#linux-setup) below.
+> **Примечание для пользователей Linux:** в Windows, macOS и ChromeOS всё работает сразу без настройки, а в Linux требуется один раз добавить правило доступа `udev`. См. раздел [Настройка в Linux (правила udev)](#linux-setup) ниже.
 
 #### ~ hint
-WebHID is enabled by default in all modern Chromium browsers. No flags or special configuration changes in `chrome://flags` are needed!
+WebHID включён по умолчанию во всех современных браузерах на базе Chromium. Никаких флагов или специальных настроек в `chrome://flags` менять не нужно!
 #### ~
 
-## Step 1: Connect your EV3 brick
+## Шаг 1. Подключите модуль EV3
 
-![Connecting EV3 with USB cable](/static/download/connect.svg)
+![Подключение EV3 с помощью USB-кабеля](/static/download/connect.svg)
 
-1. Use a standard **miniUSB** cable (miniUSB to USB-A or USB-C).
-2. Connect the miniUSB end to the **PC** port located on top of the EV3 brick (between sensor ports 1–4).
-   > **Note:** Do not plug the cable into the standard USB-A port on the side of the brick labeled **Host** (which is reserved for Wi-Fi dongles or daisy-chaining).
-3. Connect the other end directly to a USB port on your computer.
-4. Turn on the EV3 brick by pressing the center **Enter** button.
-5. **Verify connection on the brick screen:** When the EV3 is recognized by your computer, a **USB** icon appears next to the battery indicator in the top-right corner of the LCD screen.
+1. Используйте стандартный кабель **miniUSB** (miniUSB — USB-A или USB-C).
+2. Подключите разъём miniUSB к порту **PC**, расположенному в верхней части модуля EV3 (между портами датчиков 1–4).
+   > **Примечание:** не подключайте кабель к обычному порту USB-A сбоку модуля с подписью **Host** (он предназначен для адаптеров Wi-Fi, USB-устройств и последовательного соединения модулей).
+3. Другой конец кабеля подключите напрямую к USB-порту компьютера.
+4. Включите модуль EV3, нажав центральную кнопку **Ввод (Enter)**.
+5. **Проверьте подключение на экране модуля:** когда компьютер распознает EV3, рядом со значком батареи в правом верхнем углу экрана модуля появится значок **USB**.
 
-## Step 2: Download your program in BrickCode
+## Шаг 2. Загрузите программу в BrickCode
 
-1. In BrickCode, click the **Download** button in the bottom-left corner.
-2. If prompted with download options, choose **USB** (or click the **'...'** menu next to Download and select **Upload Method > USB WebHID**).
-3. When your browser displays the device selection prompt:
-   - Select **Xfer data to and from EV3 brick** (Vendor ID `0x0694`, Product ID `0x0005`).
-   - Click **Connect**.
-4. The program compiles, transfers to the brick, and starts executing immediately!
+1. В BrickCode нажмите кнопку **Скачать** в левом нижнем углу.
+2. Если появится окно выбора способа загрузки, выберите **USB** (или нажмите меню **«...»** рядом с **Скачать** и выберите **Метод загрузки > USB WebHID**).
+3. Когда браузер покажет окно выбора устройства:
+   - Выберите **Xfer data to and from EV3 brick** (Vendor ID `0x0694`, Product ID `0x0005`).
+   - Нажмите **Подключиться**.
+4. Программа скомпилируется, передастся в модуль и сразу начнёт выполняться!
 
-## Download speed and performance
+## Скорость загрузки и производительность
 
-- **Direct transfer speed:** Around **130–230 KB/s**.
-- A typical 100 KB program downloads in just **0.4–0.8 seconds**!
-- USB WebHID is the fastest and most reliable download method available in BrickCode.
+- **Скорость прямой передачи:** около **130–230 КБ/с**.
+- Обычная программа размером 100 КБ загружается всего за **0,4–0,8 секунды**!
+- USB WebHID — самый быстрый и надёжный метод загрузки в BrickCode.
 
-## Linux Setup (udev rules) #linux-setup
+## Настройка в Linux (правила udev) #linux-setup
 
-On Windows, macOS, and ChromeOS, USB WebHID works out of the box with zero configuration.
+В Windows, macOS и ChromeOS загрузка через USB WebHID работает «из коробки» без какой-либо настройки.
 
-On Linux, raw USB HID devices (`/dev/hidraw*`) are owned by `root` with restricted permissions by default. To allow your web browser to open the EV3 brick as a standard user without `sudo`, you must install a `udev` permission rule:
+В Linux прямые USB HID-устройства (`/dev/hidraw*`) по умолчанию принадлежат пользователю `root` с ограниченными правами доступа. Чтобы браузер мог открывать модуль EV3 от обычного пользователя без `sudo`, необходимо добавить правило прав доступа `udev`:
 
-### 1. Add the udev rule
+### 1. Добавьте правило udev
 
-Run the following command in a terminal to create the rule file:
+Выполните в терминале следующую команду, чтобы создать файл правила:
 
 ```bash
 echo 'SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0694", ATTRS{idProduct}=="0005", MODE="0666", TAG+="uaccess"' | sudo tee /etc/udev/rules.d/99-lego-ev3.rules
 ```
 
-### 2. Reload and apply rules
+### 2. Перезагрузите и примените правила
 
-Reload the udev rules immediately without rebooting:
+Примените новые правила udev сразу без перезагрузки системы:
 
 ```bash
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
-### 3. Reconnect the EV3
+### 3. Переподключите EV3
 
-Unplug the USB cable from your computer and plug it back in. Your browser will now be able to connect to the EV3 brick directly!
+Отсоедините USB-кабель от компьютера и подключите его снова. Теперь браузер сможет подключаться к модулю EV3 напрямую!
 
 #### ~ hint
-### Browser sandbox note (Snap / Flatpak)
-If you installed Chromium or Google Chrome through **Snap** (default on Ubuntu) or **Flatpak**, the application sandbox may block access to `/dev/hidraw*` devices even when the udev rule is installed.
+### Примечание о песочнице браузера (Snap / Flatpak)
+Если Chromium или Google Chrome установлен через **Snap** (по умолчанию в Ubuntu) или **Flatpak**, песочница приложения может блокировать доступ к `/dev/hidraw*`, даже если правило udev добавлено.
 
-If you encounter permission issues, install the native `.deb` or `.rpm` package for your browser (e.g. from the official [Google Chrome](https://www.google.com/chrome/) download page), or configure your package manager to allow raw USB device access for the browser.
+При возникновении проблем с доступом установите нативный пакет `.deb` или `.rpm` вашего браузера (например, с официальной страницы [Google Chrome](https://www.google.com/chrome/)) либо разрешите доступ к USB-устройствам в настройках пакетного менеджера.
 #### ~
 
-### No administrator (sudo) privileges?
-If you are using a managed Linux computer (such as a school, library, or contest workstation) where you do not have `sudo` access to install udev rules, you can still download your code:
-- **[File Transfer (UF2 Drag & Drop)](/troubleshoot):** Connect the EV3 via USB — the `EV3` drive mounts as a standard flash drive without requiring root privileges. Download the `.uf2` file and copy it directly to the drive.
-- **[Bluetooth Web Serial](/bluetooth):** Connect your EV3 wirelessly over Bluetooth.
+### Нет прав администратора (sudo)?
+Если вы работаете на учебном или конкурсном компьютере с Linux (в школе, библиотеке и т.д.), где нет прав `sudo` для добавления правил udev, вы всё равно можете загрузить программу:
+- **[Передача файла (перетаскивание UF2)](/troubleshoot):** подключите EV3 по USB — накопитель `EV3` определится как обычная флешка без прав суперпользователя. Скачайте файл `.uf2` и скопируйте его прямо на этот диск.
+- **[Bluetooth Web Serial](/bluetooth):** подключитесь к модулю EV3 без проводов по Bluetooth.
 
-## Troubleshooting
+## Устранение неполадок
 
-### EV3 is not appearing in the browser device picker
-- **Wait for device detection:** When you first connect the USB cable or power on the brick, your operating system may take 2–3 seconds to detect and initialize the USB HID device. Wait a few moments, then click **Download** or **Retry**.
-- **Check the cable:** Ensure you are using a data-capable miniUSB cable. Some third-party cables only supply power and cannot transfer data.
-- **Check the port:** Verify that the cable is connected to the **PC** miniUSB port on top of the EV3, not the **Host** port.
-- **Check the brick screen:** Make sure the **USB** indicator appears next to the battery icon. If it is not showing, try unplugging and firmly reconnecting the cable.
-- **Try a direct USB port:** If connecting through an unpowered USB hub or keyboard passthrough, try plugging directly into your computer's motherboard or laptop USB port.
+### EV3 не появляется в окне выбора устройств браузера
+- **Дождитесь обнаружения устройства:** при первом подключении USB-кабеля или включении модуля операционной системе может потребоваться 2–3 секунды на обнаружение и инициализацию USB HID-устройства. Подождите пару секунд и нажмите **Скачать** или **Повтор**.
+- **Проверьте кабель:** убедитесь, что вы используете полноценный кабель miniUSB с передачей данных. Некоторые сторонние кабели рассчитаны только на зарядку и не передают данные.
+- **Проверьте порт:** убедитесь, что кабель подключён к порту miniUSB **PC** сверху на модуле EV3, а не к боковому порту **Host**.
+- **Проверьте экран модуля:** убедитесь, что рядом со значком батареи отображается индикатор **USB**. Если индикатор не появляется, отсоедините и плотно подключите кабель заново.
+- **Попробуйте прямой USB-порт:** если модуль подключён через пассивный USB-концентратор или порт клавиатуры, подключите его напрямую к USB-порту компьютера или ноутбука.
 
-### "Failed to open the device" or Access Denied on Linux
-- On Linux, this error indicates missing permissions for `/dev/hidraw*`. Follow the steps in [Linux Setup (udev rules)](#linux-setup) above to install the rule, reload udev, and reconnect the USB cable.
-- If using a Snap or Flatpak package of Chrome/Chromium, try using the native `.deb` / `.rpm` package.
+### Ошибка «Failed to open the device» или отказ в доступе в Linux
+- В Linux эта ошибка означает отсутствие прав доступа к `/dev/hidraw*`. Выполните шаги из раздела [Настройка в Linux (правила udev)](#linux-setup) выше, чтобы добавить правило, перезагрузить udev и переподключить USB-кабель.
+- Если вы используете Chrome/Chromium в формате Snap или Flatpak, попробуйте установить нативный пакет `.deb` / `.rpm`.
 
-### Could not connect or device is busy
-- **Close conflicting applications:** Only one application can access the EV3 USB interface at a time. Completely close official LEGO software (**EV3 Lab / MINDSTORMS EV3**, **EV3 Classroom**), other **BrickCode tabs**, or any other tools communicating with the EV3.
-- **Exit on-brick apps:** If built-in apps such as **Port View** or **Motor Control** are open on the EV3 brick, press the **Back** button on the brick until you return to the main menu before downloading.
-- **Dismiss on-brick pop-ups:** Ensure no modal alert boxes or dialogs are open on the EV3 LCD screen, as they block new programs from launching.
+### Не удалось подключиться или устройство занято
+- **Закройте конфликтующие программы:** одновременно работать с USB-интерфейсом EV3 может только одно приложение. Полностью закройте официальное ПО LEGO (**EV3 Lab / MINDSTORMS EV3**, **EV3 Classroom**), другие **вкладки BrickCode** и любые другие программы, работающие с EV3.
+- **Выйдите из приложений на модуле:** если на модуле EV3 открыты встроенные программы вроде **Port View** или **Motor Control**, нажимайте кнопку **Назад (Back)** на модуле, пока не вернётесь в главное меню перед загрузкой.
+- **Закройте всплывающие окна на модуле:** убедитесь, что на экране EV3 не открыты диалоговые окна или предупреждения, поскольку они блокируют запуск новых программ.
 
-### Custom folder upload
-- In BrickCode, you can specify a custom destination directory on the EV3 brick under **Project Settings** (for example, `../prjs/My_Project`). Both USB WebHID and Bluetooth downloads will automatically upload programs into that folder.
+### Загрузка в пользовательскую папку
+- В BrickCode можно задать пользовательскую папку назначения на модуле EV3 в разделе **Настройки проекта** (например, `../prjs/My_Project`). Загрузки как по USB WebHID, так и по Bluetooth будут автоматически сохранять программы в эту папку.

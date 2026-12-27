@@ -1,12 +1,12 @@
-# Buffer
+# Буфер (Buffer)
 
-A _Buffer_ is a fixed-size sequence of raw bytes (`0` to `255` per byte).
+_Буфер_ (`Buffer`) — это последовательность сырых байтов фиксированного размера (от `0` до `255` на каждый байт).
 
 ## #intro
 
-Buffers are useful when working with binary data such as raw packets over USB Serial, files, or low-level memory and hardware commands.
+Буферы полезны при работе с двоичными данными, например с необработанными пакетами по USB Serial, файлами или низкоуровневыми командами памяти и оборудования.
 
-In JavaScript/TypeScript, you can create a buffer with `control.createBuffer` or `pins.createBuffer`, and read or write integers using `getNumber` and `setNumber`.
+В JavaScript и TypeScript буфер можно создать с помощью `control.createBuffer` или `pins.createBuffer`, а читать и записывать целые числа — методами `getNumber` и `setNumber`.
 
 ```typescript
 let buf = control.createBuffer(4)
@@ -15,6 +15,6 @@ buf.setNumber(NumberFormat.UInt8LE, 1, 0xAA)
 let first = buf.getNumber(NumberFormat.UInt8LE, 0)
 ```
 
-## See also
+## См. также
 
-[USB serial read buffer](/reference/usb-serial/read-buffer), [USB serial write buffer](/reference/usb-serial/write-buffer)
+[USB Serial читать буфер](/reference/usb-serial/read-buffer), [USB Serial записать буфер](/reference/usb-serial/write-buffer)

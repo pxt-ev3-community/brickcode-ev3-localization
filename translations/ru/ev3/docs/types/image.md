@@ -1,12 +1,12 @@
 # Изображение
 
-An _Image_ is a monochrome pixel bitmap used to draw graphics or display sprites on the @boardname@ screen.
+_Изображение_ (`Image`) — это монохромная пиксельная картинка (растр), используемая для рисования графики и отображения спрайтов на экране @boardname@.
 
 ## #intro
 
-The @boardname@ screen is `178` pixels wide by `128` pixels high. Each pixel in an `Image` is either clear (`0`) or black (`1`).
+Разрешение экрана @boardname@ составляет `178` пикселей в ширину и `128` пикселей в высоту. Каждый пиксель в `Image` либо пустой (`0`), либо чёрный (`1`).
 
-You can create an image using the pixel editor block `||images:sprite image||` or create an empty offscreen image buffer of a custom size with `||images:create image||`.
+Изображение можно нарисовать в пиксельном редакторе с помощью блока `||images:спрайт-изображение||` или создать пустой буфер изображения нужного размера блоком `||images:создать изображение||`.
 
 ```blocks
 let smiley = images.createImage(16, 16)
@@ -14,10 +14,10 @@ brick.drawCircle(smiley, 8, 8, 6, 1)
 brick.drawImage(images.screenImage(), smiley, 10, 10)
 ```
 
-## Drawing and transforming
+## Рисование и преобразование
 
-You can draw shapes, lines, and other images onto an `Image` buffer, measure its dimensions, or transform it by cloning, flipping, rotating, or clearing.
+На буфере `Image` можно рисовать фигуры, линии и другие изображения, узнавать его размеры, а также клонировать, переворачивать, поворачивать или очищать его.
 
-## See also
+## См. также
 
-[Images reference](/reference/images), [create image](/reference/images/create), [sprite image](/reference/images/sprite-image), [draw image](/reference/brick/draw-image)
+[Справочник: Изображения](/reference/images), [создать изображение](/reference/images/create), [спрайт-изображение](/reference/images/sprite-image), [нарисовать изображение](/reference/brick/draw-image)

@@ -2,5 +2,5 @@
 
 ## #custom
 
-- **[Image](/types/image)**: a monochrome pixel image for the @boardname@ screen
-- **[Buffer](/types/buffer)**: a fixed-size sequence of raw bytes
+- **[Изображение (Image)](/types/image)**: монохромное пиксельное изображение для экрана @boardname@
+- **[Буфер (Buffer)](/types/buffer)**: последовательность сырых байтов фиксированного размера

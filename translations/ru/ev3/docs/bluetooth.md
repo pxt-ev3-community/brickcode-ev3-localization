@@ -1,85 +1,85 @@
-# Bluetooth
+# Загрузка по Bluetooth
 
-На этой странице описана процедура загрузки программы MakeCode в контроллер EV3 через Bluetooth.
+В этом руководстве описано, как выполнить сопряжение модуля LEGO MINDSTORMS EV3 и загружать программы по беспроводному каналу Bluetooth с помощью Web Serial в BrickCode.
 
 ## Поддерживаемые браузеры
 
-Bluetooth download uses the **Web Serial API**, which is built into modern Chromium-based browsers:
+Загрузка по Bluetooth использует **Web Serial API**, встроенный в современные браузеры на базе Chromium:
 
-- Chrome для настольных компьютеров, версии 77 и выше, Windows 10 или Mac OS.
-- **Microsoft Edge** (version 89 or higher) — Windows, macOS
-- **Opera**, **Brave**, and other Chromium-based browsers
+- **Google Chrome** (версии 89 и выше) — Windows, macOS, ChromeOS
+- **Microsoft Edge** (версии 89 и выше) — Windows, macOS
+- **Opera**, **Brave** и другие браузеры на базе Chromium
 
 #### ~ hint
-Web Serial is enabled by default in all modern Chromium browsers. No flags or configuration changes in `chrome://flags` are needed!
+Web Serial включён по умолчанию во всех современных браузерах на базе Chromium. Никаких флагов или дополнительных настроек в `chrome://flags` менять не нужно!
 #### ~
 
 #### ~ hint
-### Why Web Serial instead of Web Bluetooth?
-The LEGO MINDSTORMS EV3 brick hardware only supports **Bluetooth Classic 2.1 + EDR (Serial Port Profile / SPP)** and does not support Bluetooth Low Energy (BLE / Bluetooth Smart).
+### Почему Web Serial, а не Web Bluetooth?
+Аппаратно модуль LEGO MINDSTORMS EV3 поддерживает только **Bluetooth Classic 2.1 + EDR (профиль последовательного порта / SPP)** и не поддерживает Bluetooth Low Energy (BLE / Bluetooth Smart).
 
-Поддержка загрузки Bluetooth основывается на [Web Serial](https://wicg.github.io/serial/), экспериментальной функции браузера. Web Serial находится в [стадии разработки](https://www.chromestatus.com/feature/6577673212002304).
+Поскольку браузерный [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API) поддерживает только устройства BLE (например, BBC micro:bit или LEGO SPIKE Prime), BrickCode использует **Web Serial API** для обмена данными с EV3 через стандартные последовательные порты Bluetooth RFCOMM.
 #### ~
 
-## Step 1: Turn on and pair your EV3
+## Шаг 1. Включите EV3 и выполните сопряжение
 
-Before downloading over Bluetooth, your computer and EV3 brick must be paired:
+Перед загрузкой по Bluetooth компьютер и модуль EV3 должны быть сопряжены:
 
-1. On your EV3 brick, navigate to the **Settings** tab (the wrench icon 🔧).
-2. Select **Bluetooth**, press the **Enter** (center) button, and ensure:
-   - Нажмите на кнопку **Bluetooth** для включения этого режима.
-   - **Visibility** is checked (enabled).
-3. On your computer, open Bluetooth settings:
-   - **Windows 11 / 10:** Go to **Settings > Bluetooth & devices > Add device > Bluetooth**.
-   - **macOS:** Go to **System Settings > Bluetooth**.
-4. Select your EV3 brick from the list (default name is usually **EV3**).
-5. When the EV3 screen displays **Connect?**, select the checkmark (`✓`) with the center button.
-6. When prompted, enter the passkey (default is **1234**) on the EV3 brick and confirm it on your computer to finish pairing.
+1. На модуле EV3 перейдите на вкладку **Settings (Настройки)** (значок гаечного ключа 🔧).
+2. Выберите **Bluetooth**, нажмите центральную кнопку **Ввод (Enter)** и убедитесь, что:
+   - Флажок **Bluetooth** установлен (включён).
+   - Флажок **Visibility (Видимость)** установлен (включён).
+3. Откройте настройки Bluetooth на компьютере:
+   - **Windows 11 / 10:** откройте **Параметры > Bluetooth и устройства > Добавить устройство > Bluetooth**.
+   - **macOS:** откройте **Системные настройки > Bluetooth**.
+4. Выберите свой модуль EV3 из списка (имя по умолчанию обычно **EV3**).
+5. Когда на экране EV3 появится запрос **Connect?**, выберите галочку (`✓`) центральной кнопкой.
+6. При запросе введите PIN-код (по умолчанию **1234**) на модуле EV3 и подтвердите его на компьютере для завершения сопряжения.
 
-## Step 2: Download your program in BrickCode
+## Шаг 2. Загрузите программу в BrickCode
 
-1. In BrickCode, click the **Download** button.
-2. нажмите на **Скачать** снова, чтобы загрузить через bluetooth.
-3. When the browser prompts you to select a serial port:
-   - Select the serial port matching your EV3 brick.
-   - Click **Connect**.
-4. The program compiles and transfers wirelessly to the brick, launching automatically once the upload finishes.
+1. В BrickCode нажмите кнопку **Скачать**.
+2. При появлении запроса выберите **Bluetooth** (или нажмите кнопку **«...»** рядом с **Скачать** и выберите **Метод загрузки > Bluetooth**).
+3. Когда браузер попросит выбрать последовательный порт:
+   - Выберите последовательный порт, соответствующий вашему модулю EV3.
+   - Нажмите **Подключиться**.
+4. Программа скомпилируется, передастся на модуль по беспроводной связи и автоматически запустится после окончания загрузки.
 
 ## Выбор правильного последовательного порта
 
-When the browser port picker appears, select the outgoing Bluetooth serial port assigned to your EV3:
+Когда откроется окно выбора порта в браузере, выберите **исходящий** последовательный порт Bluetooth, назначенный вашему EV3:
 
 ### Windows
-- If your EV3 name is shown (e.g., `EV3 - Serial Port`), select it.
-- If your EV3 name is not shown and multiple `Standard Serial over Bluetooth` ports appear, select the **Outgoing** port assigned to your EV3.
-- **How to find your Outgoing COM port:**
-  1. Open Windows **Settings**.
-  2. Navigate to **Bluetooth & devices > Devices > More Bluetooth settings**.
-  3. Switch to the **COM Ports** tab.
-  4. Look for the row with Direction **Outgoing** assigned to your EV3 name. That COM port number (e.g., `COM3` or `COM7`) is the one to select in your browser!
+- Если отображается имя вашего EV3 (например, `EV3 - Serial Port`), выберите его.
+- Если имя EV3 не показано и отображается несколько портов `Standard Serial over Bluetooth` («Стандартный последовательный порт по Bluetooth»), выберите **Исходящий (Outgoing)** порт, назначенный вашему EV3.
+- **Как узнать свой исходящий COM-порт:**
+  1. Откройте **Параметры** Windows.
+  2. Перейдите в раздел **Bluetooth и устройства > Устройства > Больше настроек Bluetooth** (Другие параметры Bluetooth).
+  3. Перейдите на вкладку **COM порты**.
+  4. Найдите строку с направлением **Исходящий (Outgoing)**, привязанную к имени вашего EV3. Именно этот номер COM-порта (например, `COM3` или `COM7`) нужно выбрать в браузере!
 
 ### macOS
-- На Mac OS выберите `cu.BRICKNAME-SerialPort`.
+- В окне выбора порта браузера выберите порт вида `cu.BRICKNAME-SerialPort` (например, `/dev/cu.EV3-SerialPort`).
 
-## Download speed and performance
+## Скорость загрузки и производительность
 
-- **Wireless transfer speed:** Around **30–40 KB/s**.
-- A typical 100 KB program takes approximately **2.5–3.5 seconds** to download.
-- While Bluetooth is slower than the direct USB cable connection (~130–230 KB/s), it offers full wireless convenience for testing robots on the field without plugging and unplugging cables.
+- **Скорость беспроводной передачи:** около **30–40 КБ/с**.
+- Обычная программа размером 100 КБ загружается примерно за **2,5–3,5 секунды**.
+- Хотя Bluetooth уступает в скорости прямому USB-подключению (~130–230 КБ/с), он даёт полную беспроводную свободу при тестировании роботов на полигоне без постоянного подключения кабеля.
 
-## Известные проблемы
+## Устранение неполадок
 
-### EV3 is not responding or connection failed
-- **Close conflicting applications:** Only one application can access the Bluetooth serial port at a time. Make sure official LEGO software (**EV3 Lab**, **EV3 Classroom**) and any other open **BrickCode tabs** are completely closed.
-- **Exit on-brick apps:** If built-in apps such as **Port View** or **Motor Control** are open on the EV3 screen, press the **Back** button on the brick to return to the main menu before downloading.
-- **Check on-brick pop-ups:** Make sure no dialog boxes or alert pop-ups are open on the EV3 brick screen, as they will prevent the downloaded app from launching.
+### EV3 не отвечает или не удалось подключиться
+- **Закройте конфликтующие программы:** одновременно работать с последовательным портом Bluetooth может только одно приложение. Убедитесь, что официальное ПО LEGO (**EV3 Lab**, **EV3 Classroom**) и все остальные открытые **вкладки BrickCode** полностью закрыты.
+- **Выйдите из приложений на модуле:** если на экране EV3 открыты встроенные программы вроде **Port View** или **Motor Control**, нажмите кнопку **Назад (Back)** на модуле, чтобы вернуться в главное меню перед загрузкой.
+- **Закройте всплывающие окна на модуле:** убедитесь, что на экране EV3 нет открытых диалоговых окон или предупреждений, иначе загруженная программа не сможет запуститься.
 
-### Could not open Bluetooth connection / Port open failed
-- **Check pairing status:** On your EV3 brick, go to **Settings > Bluetooth > Connections**.
-  - Make sure your computer is listed in the connections.
-  - If the computer is not listed, or if the EV3 asks **Connect?**, the pairing was lost. подключите устройство EV3 к компьютеру по Bluetooth.
-- **Reset radio channel:** Turn Bluetooth off and on again in the EV3 brick settings, or toggle Bluetooth in your computer's settings to reset the radio channel, then click **Retry**.
-- **Verify COM port:** On Windows, double-check that you selected the **Outgoing** port, not the incoming port or a port from another robot.
+### Не удалось открыть Bluetooth-соединение / Ошибка открытия порта
+- **Проверьте статус сопряжения:** на модуле EV3 откройте **Settings (Настройки) > Bluetooth > Connections (Подключения)**.
+  - Убедитесь, что ваш компьютер есть в списке подключений.
+  - Если компьютера нет в списке или EV3 спрашивает **Connect?**, сопряжение было потеряно. Удалите EV3 в настройках Bluetooth на компьютере и выполните сопряжение заново.
+- **Перезапустите радиоканал:** выключите и снова включите Bluetooth в настройках модуля EV3 или на компьютере для сброса канала связи, затем нажмите **Повтор**.
+- **Проверьте COM-порт:** в Windows убедитесь, что вы выбрали именно **Исходящий (Outgoing)** порт, а не входящий порт и не порт другого робота.
 
-### Custom folder upload
-- In BrickCode, you can specify a custom destination folder on the EV3 brick under **Project Settings**. Both USB and Bluetooth uploads will automatically use this destination directory.
+### Загрузка в пользовательскую папку
+- В BrickCode вы можете указать пользовательскую папку назначения на модуле EV3 в разделе **Настройки проекта**. Загрузки как по USB, так и по Bluetooth будут автоматически сохранять программы в эту папку.
