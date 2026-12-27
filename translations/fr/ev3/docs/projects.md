@@ -48,6 +48,11 @@
                 "imageUrl": "/static/tutorials/security-alert.png"
         },
         {
+                "name": "Robot Trainer",
+                "url": "/lessons/robot-trainer",
+                "imageUrl": "/static/lessons/robot-trainer/moves-and-turns/cover.jpg"
+        },
+        {
                 "name": "Engineering Lab",
                 "url": "/lessons/engineering-lab",
                 "imageUrl": "/static/lessons/engineering-lab/trial-and-error/cover.jpg"
