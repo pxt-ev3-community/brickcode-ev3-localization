@@ -1,1 +1,15 @@
-{}
+{
+  "NXTSoundSensorMode.DbA|block": "дБА",
+  "NXTSoundSensorMode.Db|block": "дБ",
+  "sensors.NXTSoundSensor.setDbARange|block": "**nxt датчик звука** %this|установить диапазон дБА тихо $silent|громко $loud",
+  "sensors.NXTSoundSensor.setDbRange|block": "**nxt датчик звука** %this|установить диапазон дБ тихо $silent|громко $loud",
+  "sensors.NXTSoundSensor.soundLevelRaw|block": "**nxt датчик звука** %this|уровень звука (сырой) $mode",
+  "sensors.NXTSoundSensor.soundLevel|block": "**nxt датчик звука** %this|уровень звука $mode",
+  "sensors.nxtSound1|block": "1",
+  "sensors.nxtSound2|block": "2",
+  "sensors.nxtSound3|block": "3",
+  "sensors.nxtSound4|block": "4",
+  "{id:category}Sensors": "Датчики",
+  "{id:group}Sound Sensor": "Датчик звука",
+  "{id:subcategory}NXT": "NXT"
+}

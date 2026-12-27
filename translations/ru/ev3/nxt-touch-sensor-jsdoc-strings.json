@@ -1,1 +1,7 @@
-{}
+{
+  "sensors.NXTTouchSensor.isPressed": "Проверить, нажат ли сейчас датчик касания NXT.\n@returns true, если датчик нажат, иначе false",
+  "sensors.NXTTouchSensor.onEvent": "Выполнить код, когда датчик касания NXT нажат, отжат или сработал (щелчок).",
+  "sensors.NXTTouchSensor.onEvent|param|body": "код, который необходимо выполнить при наступлении события",
+  "sensors.NXTTouchSensor.pauseUntil": "Подождать, пока датчик касания NXT не сработает.",
+  "sensors.NXTTouchSensor.wasPressed": "Проверить, срабатывал ли датчик касания NXT с момента последней проверки."
+}

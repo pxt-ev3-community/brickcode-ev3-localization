@@ -1,1 +1,12 @@
-{}
+{
+  "sensors.NXTSoundSensor.setDbARange": "Задаёт диапазон значений для определения тишины и громкого звука в режиме дБА. Необходимо для того, чтобы в режиме дБА уровень определялся в диапазоне от 0 до 100 процентов.",
+  "sensors.NXTSoundSensor.setDbARange|param|loud": "сырое значение громкого звука, например: 0",
+  "sensors.NXTSoundSensor.setDbARange|param|silent": "сырое значение тишины, например: 4095",
+  "sensors.NXTSoundSensor.setDbRange": "Задаёт диапазон значений для определения тишины и громкого звука в режиме дБ. Необходимо для того, чтобы в режиме дБ уровень определялся в диапазоне от 0 до 100 процентов.",
+  "sensors.NXTSoundSensor.setDbRange|param|loud": "сырое значение громкого звука, например: 0",
+  "sensors.NXTSoundSensor.setDbRange|param|silent": "сырое значение тишины, например: 4095",
+  "sensors.NXTSoundSensor.soundLevel": "Получить текущий уровень звука, измеренный датчиком звука NXT.\nВозвращает число от 0 до 100, обозначающее громкость звука.",
+  "sensors.NXTSoundSensor.soundLevelRaw": "Получить сырое значение АЦП с датчика звука NXT.\nВозвращает число от 0 до 4095 (примечание: 4095 — тишина, 0 — очень громко).",
+  "sensors.NXTSoundSensor.soundLevelRaw|param|mode": "режим дБ (нефильтрованная громкость, все частоты) или дБА (чувствительность человеческого уха), например: NXTSoundSensorMode.dBA",
+  "sensors.NXTSoundSensor.soundLevel|param|mode": "режим дБ (нефильтрованная громкость, все частоты) или дБА (чувствительность человеческого уха), например: NXTSoundSensorMode.dBA"
+}
