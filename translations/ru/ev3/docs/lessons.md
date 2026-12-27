@@ -14,7 +14,7 @@
     "description": "Сделайте робота, который перемещается без колёс."
   },
   {
-    "name": "Научите робота двигаться без колёс (РУКОВОДСТВО)",
+    "name": "Научите робота двигаться без колёс (ТУТОРИАЛ)",
     "imageUrl": "/static/lessons/make-it-move-without-wheels.png",
     "url": "/lessons/make-it-move-tutorial",
     "cardType": "tutorial",

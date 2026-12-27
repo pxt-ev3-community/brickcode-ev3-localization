@@ -1,8 +1,8 @@
-# Руководство
+# Туториалы
 
 Step by step guides to coding your @boardname@.
 
-## Руководство
+## Туториалы
 
 ```codecard
 [
@@ -53,4 +53,8 @@ Step by step guides to coding your @boardname@.
 
 ## См. также
 
-[Brick tutorials](/tutorials/brick), [Motors tutorials](/tutorials/motors), [Touch sensor tutorials](/tutorials/touch-sensor), [Color sensor tutorials](/tutorials/color-sensor), [Infrared sensor tutorials](/tutorials/infrared-sensor)
+[Туториалы по контроллеру](/tutorials/brick),
+[Туториалы по моторам](/tutorials/motors),
+[Туториалы по датчику касания](/tutorials/touch-sensor),
+[Туториалы по датчику цвета](/tutorials/color-sensor),
+[Туториалы по инфракрасному датчику](/tutorials/infrared-sensor)

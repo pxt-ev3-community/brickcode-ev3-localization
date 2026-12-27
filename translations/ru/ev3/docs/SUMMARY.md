@@ -16,7 +16,7 @@
     - [Попробуйте](/getting-started/try)
     - [Применение](/getting-started/use)
 
-- [Руководство](/tutorials)
+- [Туториалы](/tutorials)
     - [Пробуждение](/tutorials/wake-up)
     - [Создать анимацию](/tutorials/make-an-animation)
     - [Какое я животное?](/tutorials/what-animal-am-i)
@@ -99,9 +99,9 @@
     - [Пропорциональное движение по линии с 1 датчиком цвета](https://youtu.be/-AirqwC9DL4)
     - [Пропорциональное движение по линии с 2 датчиками цвета](https://youtu.be/QWOflBuu9Oo)
 
-## Руководство #reference
+## Справочник #reference
 
-- [Руководство](/reference)
+- [Справочник](/reference)
     - [Контроллер](/reference/brick)
         - [показать строку](/reference/brick/show-string)
         - [показать число](/reference/brick/show-number)

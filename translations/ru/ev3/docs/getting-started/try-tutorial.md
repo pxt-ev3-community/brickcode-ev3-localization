@@ -44,7 +44,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 **Попробуйте ваш код в эмуляторе!**
 
-Click the center button on the EV3 Brick in the web page. It should display the mood you selected on the screen. Не стесняйтесь использовать эмулятор, чтобы попробовать ваш код во время этого учебника!
+Click the center button on the EV3 Brick in the web page. It should display the mood you selected on the screen. Не стесняйтесь использовать симулятор, чтобы проверять свой код во время этого туториала!
 
 ![Эмулятор блока EV3](/static/getting-started/simulate.png)
 

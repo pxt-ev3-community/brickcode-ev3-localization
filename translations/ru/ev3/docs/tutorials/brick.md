@@ -1,6 +1,6 @@
 # Brick Tutorials
 
-## Руководство
+## Туториалы
 
 ```codecard
 [{

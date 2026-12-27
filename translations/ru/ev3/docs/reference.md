@@ -1,4 +1,4 @@
-# Reference
+# Справочник
 
 ```namespaces
 music.playSoundEffect(sounds.animalsCatPurr);

@@ -1,6 +1,6 @@
 # Infrared sensor
 
-## Руководство
+## Туториалы
 
 ```codecard
 [{
