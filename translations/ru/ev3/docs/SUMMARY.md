@@ -108,7 +108,7 @@
     - [Пропорциональное движение по линии с 2 датчиками цвета](https://youtu.be/QWOflBuu9Oo)
 
 - [FLL / Cargo Connect (2021-22)](/tutorials/cargo-connect)
-    - [The Guided Mission 2021-22](/tutorials/cargo-connect/the-guided-mission-2021-22)
+    - [Обучающая миссия 2021-22](/tutorials/cargo-connect/the-guided-mission-2021-22)
 
 ## Справочник #reference
 

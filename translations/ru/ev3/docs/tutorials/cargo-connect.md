@@ -1,12 +1,12 @@
 # FLL / Cargo Connect (2021-22)
 
-## Tutorials
+## Туториалы
 
 ```codecard
 [
     {
-        "name": "The Guided Mission 2021-22",
-        "description": "Use color line following and motor degree counters to deliver the Cargo Connect package and return.",
+        "name": "Обучающая миссия 2021-22",
+        "description": "Используйте движение по линии по датчику цвета и счётчики градусов мотора, чтобы доставить груз Cargo Connect и вернуться назад.",
         "cardType": "tutorial",
         "url": "/tutorials/cargo-connect/the-guided-mission-2021-22",
         "imageUrl": "/static/tutorials/cargo-connect/the-guided-mission-2021-22/cover.jpg"
@@ -14,7 +14,7 @@
 ]
 ```
 
-## See Also
+## См. также
 
-[The Guided Mission 2021-22](/tutorials/cargo-connect/the-guided-mission-2021-22),
+[Обучающая миссия 2021-22](/tutorials/cargo-connect/the-guided-mission-2021-22),
 [FIRST LEGO League](/fll)

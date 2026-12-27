@@ -29,7 +29,7 @@
 
 Перейдите на https://brickcode.org/. Главный экран заполнен видео, туториалами и примерами, которые могут пригодиться для ваших миссий.
 
-See the **[FLL / City Shaper (2019-20)](/tutorials/city-shaper)** tutorials for specific lessons related to Mission 2, or **[FLL / Cargo Connect (2021-22)](/tutorials/cargo-connect)** for [The Guided Mission 2021-22](/tutorials/cargo-connect/the-guided-mission-2021-22).
+Смотрите туториалы **[FLL / City Shaper (2019-20)](/tutorials/city-shaper)** с уроками по миссии 2 или **[FLL / Cargo Connect (2021-22)](/tutorials/cargo-connect)** для разбора миссии [Обучающая миссия 2021-22](/tutorials/cargo-connect/the-guided-mission-2021-22).
 
 ### Могу ли я загрузить программы LEGO MINDSTORMS EV3 и MakeCode на свой EV3?
 
