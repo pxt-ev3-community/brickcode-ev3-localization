@@ -2,6 +2,9 @@
   "broadcast": "Трансляция сообщений",
   "broadcast.onMessageReceived": "Зарегистрировать код для запуска при получении сообщения.",
   "broadcast.onMessageReceived|param|body": "код, который выполняется при получении сообщения",
+  "broadcast.onMessageReceived|param|message": "ID сообщения для прослушивания, eg: 0",
   "broadcast.sendMessage": "Отправляет сообщение для активации кода.",
-  "broadcast.sendMessageAndPause": "Отправляет сообщение и делает паузу до завершения обработчика."
+  "broadcast.sendMessageAndPause": "Отправляет сообщение и делает паузу до завершения обработчика.",
+  "broadcast.sendMessageAndPause|param|message": "ID сообщения для отправки, например: 0",
+  "broadcast.sendMessage|param|message": "ID сообщения для отправки, например: 0"
 }

@@ -1,6 +1,6 @@
-# Pause Until Pressed
+# Пауза до нажатия
 
-This is a code example to detect contact or collision with another object. It uses a touch sensor to detect hitting a wall or other obstacle. The motors are run and then stopped when the sensor is pressed.
+Этот пример кода показывает, как обнаружить касание или столкновение с другим объектом. В нём используется датчик касания для обнаружения удара о стену или другое препятствие. Моторы запускаются и останавливаются при срабатывании датчика касания.
 
 ```blocks
 motors.largeBC.tank(50, 50)

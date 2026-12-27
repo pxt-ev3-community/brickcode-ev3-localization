@@ -1,6 +1,6 @@
 # Танковый зигзаг
 
-This example shows how to use the [tank](/reference/motors/synced/tank) block to keep the speed of 2 large motors synchronized. The [EV3 Driving Base](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf) will move in a zig zag pattern.
+В этом примере показано, как использовать блок [независимого управления](/reference/motors/synced/tank) для синхронной работы двух больших моторов. [Приводная платформа EV3](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-driving-base-79bebfc16bd491186ea9c9069842155e.pdf) будет двигаться зигзагом.
 
 ```blocks
 /**

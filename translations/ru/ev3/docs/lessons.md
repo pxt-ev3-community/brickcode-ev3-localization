@@ -1,27 +1,31 @@
 # Уроки
 
-Learning activities for @boardname@ with MakeCode.
+Учебные задания для @boardname@ в MakeCode.
 
-## Motors and motion
+## Моторы и движение
 
 ```codecard
-[{
-    "name": "Make it Move",
-    "imageUrl":"/static/lessons/make-it-move-without-wheels.png",
+[
+  {
+    "name": "Научите робота двигаться без колёс",
+    "imageUrl": "/static/lessons/make-it-move-without-wheels.png",
     "url": "/lessons/make-it-move",
     "cardType": "project",
-    "description": "Make a robot that moves itself without wheels."
-}, {
-    "name": "Make it Move TUTORIAL",
-    "imageUrl":"/static/lessons/make-it-move-without-wheels.png",
+    "description": "Сделайте робота, который перемещается без колёс."
+  },
+  {
+    "name": "Научите робота двигаться без колёс (РУКОВОДСТВО)",
+    "imageUrl": "/static/lessons/make-it-move-without-wheels.png",
     "url": "/lessons/make-it-move-tutorial",
     "cardType": "tutorial",
-    "description": "Make a robot that moves itself without wheels."
-}, {
-    "name": "Line Detection",
-    "imageUrl":"/static/lessons/coding-activities/line-detection/car-road-line.jpg",
+    "description": "Сделайте робота, который перемещается без колёс."
+  },
+  {
+    "name": "Обнаружение линии",
+    "imageUrl": "/static/lessons/coding-activities/line-detection/car-road-line.jpg",
     "url": "/lessons/line-detection",
     "cardType": "project",
-    "description": "Make your robot drive itself by following lines."
-}]
+    "description": "Научите робота двигаться самостоятельно, следуя вдоль линий."
+  }
+]
 ```

@@ -1,6 +1,6 @@
-# Reflected light calibration
+# Калибровка отражённого света
 
-The `||sensors:calibrateLight||` blocks allows you to calibrate the reflected light of the color sensor in one block. At the time you run the block, move the sensor over a dark surface and a bright surface; then stop moving it.
+Блок `||sensors:калибровка датчика цвета||` позволяет откалибровать датчик цвета для измерения отражённого света одним блоком. Во время выполнения этого блока проведите датчиком над тёмной и над светлой поверхностью, а затем остановите его.
 
 ```blocks
 sensors.color3.onLightDetected(LightIntensityMode.Reflected, Light.Dark, function () {

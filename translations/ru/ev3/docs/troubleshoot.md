@@ -63,9 +63,9 @@
 Скачайте [эту PDF-инструкцию](/file-manager.pdf) и перетащите её на накопитель контроллера.
 Это предоставит вам программу с меню для удаления файлов.
 
-This updated version of File Manager (v2.0) can delete both programs and other files (`.rtf`, `.csv`, `.txt`, etc.), and can even delete itself from the brick (required for competitions when all extra programs must be removed).
+Обновленная версия файлового менеджера (v2.0) может удалять как программы, так и другие файлы (`.rtf`, `.csv`, `.txt`, и т.д. , и даже может удалить себя с контроллера (например, когда требуется на соревнованиях удаление всех дополнительных программ/файлов).
 
-For other common questions, try the [FAQ](/faq) page.
+Ответы на другие частые вопросы смотрите на странице [FAQ](/faq).
 
 ## Как сбросить настройки моего EV3?
 
@@ -82,4 +82,4 @@ For other common questions, try the [FAQ](/faq) page.
 
 Также вы можете обратиться в [Техподдержку LEGO](https://www.lego.com/en-us/mindstorms/support).
 
-You can also find more help at [LEGO Education EV3 FAQs](https://education.lego.com/en-us/product-resources/mindstorms-ev3/troubleshooting/faqs/).
+Вы также можете получить дополнительную помощь в [LEGO Education EV3 FAQ](https://education.lego.com/en-us/product-resources/mindstorms-ev3/troubleshooting/faqs/).

@@ -1,7 +1,7 @@
-# Reflected light measure
+# Измерение отражённого света
 
-This example uses a color sensor to measure the reflected light from a dark and light surface
-and sets the light/dark thresholds.
+В этом примере датчик цвета измеряет отражённый свет от тёмной и светлой поверхностей
+и задаёт пороги светлого и тёмного.
 
 ```blocks
 sensors.color3.onLightDetected(LightIntensityMode.Reflected, Light.Dark, function () {

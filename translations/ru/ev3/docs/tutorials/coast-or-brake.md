@@ -1,6 +1,6 @@
 # Остановка накатом или удержанием
 
-This code example will set the brake when button **A** is pressed or let the motor coast (turn freely when not running) when button **B** is pressed. The motor is turned by one rotation to cause motion.
+В этом примере кода включается удержание при остановке (торможение) при нажатии кнопки **A** или свободный накат мотора (свободное вращение без питания) при нажатии кнопки **B**. Мотор поворачивается на один оборот, чтобы задать движение.
 
 ```blocks
 brick.buttonLeft.onEvent(ButtonEvent.Pressed, function () {
