@@ -1,116 +1,116 @@
-# Make a Puppet
+# Создание марионетки
 
-Use your imagination to make a Puppet that can be used for a play or tell a story!
+Проявите воображение и создайте марионетку, которую можно использовать в спектакле или для рассказа истории!
 
-**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** средний · **Классы:** 6–8 (11–14 лет)
 
-![Maker – Make a Puppet Main Image](/static/lessons/maker/make-a-puppet/lego-maker-puppet.jpg)
+![Мейкерство — Создание марионетки](/static/lessons/maker/make-a-puppet/lego-maker-puppet.jpg)
 
-## Connect
+## Установление взаимосвязей
 
-Puppets have been used for generations to tell stories and create characters for TV and film. They can be as simple as a thumb puppet or as complex as a moving animatronic dinosaur used in a movie.
+Куклы-марионетки веками использовались для рассказывания историй и создания персонажей в театре, на телевидении и в кино. Они могут быть простыми, как пальчиковая кукла, или сложными, как подвижный аниматронный динозавр для киносъёмок.
 
-![Puppet examples](/static/lessons/maker/make-a-puppet/puppet.png)
+![Примеры марионеток](/static/lessons/maker/make-a-puppet/puppet.png)
 
-**Look at the photo and think about:**
+**Посмотрите на фотографию и подумайте:**
 
-- What do you see?
-- Can you see any new design opportunities?
-- What problems can you see?
-- How could you make use of the LEGO bricks, the EV3 Programmable Brick, motors, and sensors?
+- Что вы видите?
+- Какие новые возможности для проектирования вы видите?
+- Какие трудности здесь могут возникнуть?
+- Как можно использовать кубики LEGO, программируемый модуль EV3, моторы и датчики?
 
-### Things You’ll Need
+### Необходимые материалы
 
-- [@boardname@ Core Set](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
+- [Базовый набор @boardname@](https://education.lego.com/en-us/products/legomindstormseducationev3coreset/5003400)
 
-Additional materials to add to your Puppet:
+Дополнительные материалы для вашей марионетки:
 
-- Card stock or paper
-- Colored felt pens or pencils
-- Fabric scraps for decoration
-- Arts and crafts materials such as:
-> * Cardboard
-> * Construction paper
-> * Foam
-> * Pipe cleaners
-> * Recycled materials
-> * Rubber bands
-> * Thin plastic sheets
-> * Wire
+- Тонкий картон или бумага
+- Цветные фломастеры или карандаши
+- Лоскутки ткани для украшения
+- Материалы для творчества, например:
+> * Картон
+> * Плотная цветная бумага
+> * Вспененный материал (поролон / фоамиран)
+> * Синельная проволока (ёршики)
+> * Вторсырьё (подручные материалы)
+> * Канцелярские резинки
+> * Тонкие пластиковые листы
+> * Проволока
 
-### Prior Knowledge
+### Предварительные знания
 
-Before beginning this Maker activity, it is recommended that you know how to control a motor from your @boardname@ and program it to move. You may want to try [Run Motors](/tutorials/run-motors) or [Use](/getting-started/use) before this activity. You can also try connecting two motors together to explore mechanical movement, or jump right in and tinker on your own.
+Перед началом этого задания рекомендуется научиться управлять мотором с помощью @boardname@ и программировать его движение. Перед этим заданием рекомендуется пройти руководство [Запуск моторов](/tutorials/run-motors) или раздел [Использование](/getting-started/use). Вы также можете соединить два мотора вместе, чтобы изучить механическую передачу движения, или сразу перейти к экспериментам.
 
-## Contemplate
+## Рефлексия
 
-Follow the steps of the _Maker Design Process_ for this lesson:
+Выполняйте шаги _процесса мейкерского проектирования_ для этого урока:
 
-- Define the Problem
-- Brainstorm
-- Define the Design Criteria
-- Go Make
-- Review and Revise Your Solution
-- Communicate Your Solution
+- Определение проблемы
+- Мозговой штурм
+- Определение критериев проектирования
+- Приступайте к созданию
+- Проверка и доработка решения
+- Презентация решения
 
-### Defining the Problem
+### Определение проблемы
 
-1. What problems or storytelling ideas did you imagine?
-2. Pick one problem or character idea and explain it to a partner.
+1. Какие задачи или сюжеты для постановки вы придумали?
+2. Выберите одну идею персонажа или задачу и расскажите о ней напарнику.
 
-### Brainstorm
+### Мозговой штурм
 
-Now that you have defined a problem, start to generate ideas for solving it.
+Теперь, когда задача определена, начните придумывать идеи для её решения.
 
 ### ~hint
 
-Some things to do while brainstorming:
+Чем заняться во время мозгового штурма:
 
-- Use the bricks from the LEGO set to help you brainstorm or sketch your ideas on paper.
-- The goal of brainstorming is to explore as many solutions as possible. You can use the tinkering example in the Sample Solution section below as inspiration for getting started.
-- Share your ideas and get some feedback. It may lead to more ideas!
+- Используйте детали из набора LEGO, чтобы придумывать конструкции, или делайте наброски идей на бумаге.
+- Цель мозгового штурма — рассмотреть как можно больше различных решений. Для вдохновения перед началом работы можно изучить пример в разделе «Образец решения» ниже.
+- Поделитесь своими идеями и соберите обратную связь. Это поможет придумать ещё больше решений!
 
 ### ~
 
-### Define the Design Criteria
+### Определение критериев проектирования
 
-- You should have generated a number of ideas. Now select the best one to make.
-- Write out two or three specific design criteria your design must meet.
+- У вас уже должно появиться несколько идей. Теперь выберите лучшую из них для реализации.
+- Запишите два или три конкретных требования, которым должна отвечать ваша модель.
 
-### Go Make
+### Приступайте к созданию
 
-It is time to start making!
+Пришло время приступить к сборке!
 
-- Use the components from the @boardname@ Core Set and additional materials to make your chosen solution.
-- Test and analyze your design as you go and record any improvements that you make.
+- Используйте компоненты базового набора @boardname@ и дополнительные материалы для воплощения выбранного решения.
+- В процессе работы проводите испытания и анализируйте свою модель, фиксируя все выполняемые вами усовершенствования.
 
-### Review and Revise Your Solution
+### Проверка и доработка решения
 
-- Have you managed to solve the problem that you defined?
-- Look back at your design criteria. How well does your solution work?
-- How can you improve your design?
+- Удалось ли вам решить сформулированную ранее проблему?
+- Сверьтесь с вашими критериями проектирования. Насколько хорошо работает ваше решение?
+- Как вы можете улучшить свою конструкцию?
 
-### Communicate Your Solution
+### Презентация решения
 
-Now that you have finished you can:
+Теперь, когда вы закончили, можно сделать следующее:
 
-- Make a sketch or take a photo or video of your model.
-- Label the three most important parts and explain how they work.
-- Share your work with others.
+- Сделайте зарисовку, фотографию или видеозапись своей модели.
+- Подпишите три самые важные детали и объясните, как они работают.
+- Поделитесь своей работой с другими.
 
-## Continue
+## Продолжить
 
-### Dinosaur Puppet - Sample Solution
+### Марионетка-динозавр — Образец решения
 
-Explore Large Motor-to-Large Motor movement mechanically, or use this program with the Programmable Brick and a Large Motor on port `A` to animate the puppet’s jaw and play a dinosaur roar.
+Изучите механическую передачу между двумя большими моторами или используйте эту программу с программируемым модулем и большим мотором на порту `A`, чтобы приводить в движение челюсть марионетки и воспроизводить рык динозавра.
 
-![Dinosaur Puppet Tinkering Example](/static/lessons/maker/make-a-puppet/lego-maker-puppet.jpg)
+![Пример сборки марионетки-динозавра](/static/lessons/maker/make-a-puppet/lego-maker-puppet.jpg)
 
-#### Programming
+#### Программирование
 
-1. Drag a `||motors:run large motor A||` block inside the `||loops:forever||` loop, press **(+)**, set speed to `30`, and set distance to `30` degrees.
-2. Drag a `||music:play sound effect until done||` block below it and choose `animals trex roar`.
-3. Drag another `||motors:run large motor A||` block below the sound block, press **(+)**, set speed to `-30`, and set distance to `40` degrees.
+1. Перетащите блок `||motors:запустить большой мотор A||` внутрь цикла `||loops:постоянно||`, нажмите **(+)**, задайте скорость `30` и угол поворота `30` градусов.
+2. Поместите под ним блок `||music:воспроизвести звук и ждать конца||` и выберите `animals trex roar`.
+3. Поместите под звуковым блоком ещё один блок `||motors:запустить большой мотор A||`, нажмите **(+)**, задайте скорость `-30` и угол поворота `40` градусов.
 
 ```blocks
 forever(function () {
@@ -120,8 +120,8 @@ forever(function () {
 })
 ```
 
-Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press the `center` button on the EV3 Brick to run the program.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Нажмите центральную кнопку (`Ввод`) на модуле EV3, чтобы запустить программу.
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 Maker lesson [Make a Puppet](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-puppet/).
+Адаптировано на основе мейкер-урока LEGO® Education MINDSTORMS® EV3 [Создание марионетки](https://education.lego.com/en-us/lessons/maker-middleschool/make-a-puppet/).

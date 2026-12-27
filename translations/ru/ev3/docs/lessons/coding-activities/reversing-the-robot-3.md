@@ -1,4 +1,4 @@
-# Reversing the robot Activity 3
+# Движение робота назад — Задание 3
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Bumped, function () {

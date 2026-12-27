@@ -1,56 +1,56 @@
-# Unlocking a Car
+# Разблокировка автомобиля
 
-Design a way to use passcodes to protect cars from thieves.
+Спроектируйте способ использования кодов доступа для защиты автомобилей от угонщиков.
 
-**Duration:** 45–90 min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** продвинутый · **Классы:** 6–8 (11–14 лет)
 
-![Unlocking a car with a key fob](/static/lessons/coding-activities/unlocking-a-car/unlock-car-key.jpg)
+![Разблокировка автомобиля с помощью брелока](/static/lessons/coding-activities/unlocking-a-car/unlock-car-key.jpg)
 
-## Connect _(5 min.)_
+## Установление взаимосвязей _(5 мин.)_
 
-Today it is possible to start a car without inserting a metal key. A “smart key” or fob lets the engine start remotely when the driver presses the right combination of buttons and pedals. In this lesson you will use a combination of sensors and Boolean logic to unlock and start your robot.
+Сегодня автомобиль можно завести, даже не вставляя металлический ключ. «Умный ключ» или брелок позволяет запустить двигатель дистанционно, когда водитель нажимает правильную комбинацию кнопок и педалей. На этом уроке вы объедините несколько датчиков с помощью булевой логики, чтобы разблокировать и запустить своего робота.
 
-**Think about:**
+**Подумайте:**
 
-- How do electronic keys work?
-- How can we ensure that each key is only able to open one car?
+- Как работают электронные ключи?
+- Как гарантировать, что каждый ключ сможет открыть только один конкретный автомобиль?
 
-## Construct _(15–30 min.)_
+## Конструирование _(15–30 мин.)_
 
-### Build
+### Сборка
 
-Construct the Robot Educator [EV3 Base Model](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt99390cb485c44a1c/5ebea9587c56c17cfc07c7e4/ev3-rem-driving-base.pdf?locale=en-us), and add the Ultrasonic Sensor pointing forward. (For the Differentiation task, also connect a Touch Sensor to port `1` to act as a brake or clutch pedal.)
+Соберите [базовую модель EV3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt99390cb485c44a1c/5ebea9587c56c17cfc07c7e4/ev3-rem-driving-base.pdf?locale=en-us) Robot Educator и добавьте ультразвуковой датчик, направленный вперёд. (Для задания в разделе «Дифференциация» также подключите датчик касания к порту `1` в роли педали тормоза или сцепления.)
 
-[![EV3 Ultrasonic Sensor Driving Base](/static/lessons/common/ev3-ultrasonic-sensor-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3c5fcbc1ffb03464/5ebea94053f8071a9a3f3d1f/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us)
+[![Приводная платформа EV3 с ультразвуковым датчиком](/static/lessons/common/ev3-ultrasonic-sensor-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3c5fcbc1ffb03464/5ebea94053f8071a9a3f3d1f/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us)
 
-[![Touch Sensor](/static/lessons/make-it-smarter/ev3-parts-touch-sensor.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf)
+[![Датчик касания](/static/lessons/make-it-smarter/ev3-parts-touch-sensor.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/touch%20sensor-868fda1b9d6070a0a034fb22456a7fc9.pdf)
 
 ### ~hint
 
-If clicking the above images doesn't open the instructions, right-click on the image and choose "Save link as..." to download the PDF.
+Если при нажатии на изображения инструкция не открывается, щёлкните по изображению правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы скачать PDF.
 
 ### ~
 
-### Check
+### Проверьте
 
-Before you program, check:
+Перед программированием проверьте:
 
-- Are the wires correctly connected from the motors to ports `B` and `C`?
-- Are the wheels correctly installed?
-- Are the wheels rotating freely?
-- Are the wires correctly connected from the Ultrasonic Sensor to port `4`?
+- Правильно ли подключены кабели от моторов к портам `B` и `C`?
+- Правильно ли установлены колёса?
+- Свободно ли вращаются колёса?
+- Правильно ли подключён кабель от ультразвукового датчика к порту `4`?
 
-### Program
+### Программа
 
-Program your robot to detect the presence of the driver first, and then detect when the driver presses the ignition button:
+Запрограммируйте робота так, чтобы он сначала определял присутствие водителя, а затем — нажатие кнопки зажигания:
 
-- **Ultrasonic Sensor (port `4`):** simulates the key fob inside the driver’s pocket (“entering the bubble”).
-- **Brick Button (`up`):** acts as the ignition start button.
-- **Brick Display:** acts as the car dashboard showing status messages.
+- **Ультразвуковой датчик (порт `4`):** имитирует ключ-брелок в кармане водителя (вход в зону действия).
+- **Кнопка модуля (`Вверх`):** играет роль кнопки запуска двигателя.
+- **Экран модуля:** служит приборной панелью для вывода сообщений о состоянии.
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 pauseUntil(() => sensors.ultrasonic4.distance() < 5)
@@ -61,12 +61,12 @@ brick.showString("Ignition", 5)
 
 ### ~
 
-### Sample Solution - Presence Detection and Car Ignition in Sequence
+### Образец решения — Последовательное определение присутствия и зажигание
 
-1. Wait until the Ultrasonic Sensor on port `4` detects an object closer than `5 cm`.
-2. Show `"Welcome"` on the Brick Display.
-3. Wait until the `up` Brick Button is pressed.
-4. Show `"Ignition"` on the Brick Display, wait `3` seconds, then clear the screen.
+1. Дождитесь, пока ультразвуковой датчик на порту `4` не обнаружит объект ближе `5 см`.
+2. Выведите на экран модуля `"Welcome"`.
+3. Дождитесь нажатия кнопки модуля `Вверх`.
+4. Выведите на экран модуля `"Ignition"`, подождите `3` секунды и очистите экран.
 
 ```blocks
 pauseUntil(() => sensors.ultrasonic4.distance() < 5)
@@ -78,19 +78,19 @@ pause(3000)
 brick.clearScreen()
 ```
 
-### Download and test
+### Загрузите и испытайте
 
-Click **Download** and follow the instructions to get your code onto your EV3 Brick. Hold your hand or an object close to the Ultrasonic Sensor, then press the `up` button. Once it works, try placing the sequence inside a loop.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Поднесите руку или предмет близко к ультразвуковому датчику, затем нажмите кнопку `Вверх`. Когда программа заработает, попробуйте поместить эту последовательность внутрь цикла.
 
-## Contemplate _(35 min.)_
+## Рефлексия _(35 мин.)_
 
-Now require **both** inputs **simultaneously** using Boolean `and` logic (`&&`) inside a forever loop, so the car only starts when the key fob is present and the ignition button is pressed at the same time.
+Теперь потребуйте выполнения **обоих** условий **одновременно**, используя логическое «И» (`&&`) внутри цикла `постоянно`, чтобы автомобиль заводился только при наличии ключа и нажатии кнопки зажигания в один момент.
 
-### Sample Solution - Simultaneous Conditions to Start a Car
+### Образец решения — Одновременное выполнение условий для запуска автомобиля
 
-1. Check forever:
-2. If the Ultrasonic Sensor distance is less than `4 cm` **and** the `up` Brick Button is pressed:
-3. Play the motor start and motor idle sound effects.
+1. Постоянно проверяйте:
+2. Если расстояние по ультразвуковому датчику меньше `4 см` **и** нажата кнопка модуля `Вверх`:
+3. Воспроизведите звуки запуска и работы двигателя на холостом ходу.
 
 ```blocks
 forever(function () {
@@ -101,17 +101,17 @@ forever(function () {
 })
 ```
 
-### Differentiation
+### Дифференциация
 
-Design a passcode that requires **three** simultaneous criteria before the car starts:
+Создайте защиту с помощью кода, требующую одновременного выполнения **трёх** условий перед запуском двигателя:
 
-- The key fob is inside the car (Ultrasonic Sensor distance `< 4 cm` on port `4`).
-- The brake or clutch pedal is pressed (connect a Touch Sensor to port `1`).
-- The `enter` ignition button is pressed on the Brick.
+- Брелок находится в салоне (расстояние до ультразвукового датчика на порту `4` `< 4 см`).
+- Нажата педаль тормоза или сцепления (подключите датчик касания к порту `1`).
+- На модуле нажата кнопка зажигания `Ввод`.
 
-Display a `"Locked"` error message whenever all three conditions are not met.
+Выводите сообщение `"Locked"`, пока не выполнены все три условия сразу.
 
-### Sample Solution - Three Simultaneous Conditions to Start a Car
+### Образец решения — Три одновременных условия для запуска автомобиля
 
 ```blocks
 forever(function () {
@@ -128,19 +128,19 @@ forever(function () {
 })
 ```
 
-### Share
+### Поделиться
 
-**Think about:**
+**Подумайте:**
 
-- How does using Boolean `and` logic differ from waiting for inputs one after another in sequence?
-- How could you extend this passcode logic with a specific sequence or timing window so unauthorized users cannot start the car?
+- Чем использование булевой логики «И» отличается от последовательного ожидания сигналов друг за другом?
+- Как можно усложнить эту проверку с помощью заданной последовательности действий или временного интервала, чтобы посторонние не смогли завести машину?
 
-## Continue _(45 min.)_
+## Продолжить _(45 мин.)_
 
-- Click on the **JavaScript** tab and experiment with changing the threshold distances or combining `||` (`or`) and `&&` (`and`) conditions.
-- Drive motors `B` and `C` once the ignition condition succeeds, and stop them when a Touch Sensor or button locks the car again.
-- Document your solution with a video or commented code showing all three conditions working together.
+- Откройте вкладку **JavaScript** и поэкспериментируйте с изменением пороговых расстояний или сочетанием условий `||` (`или`) и `&&` (`и`).
+- Запускайте моторы `B` и `C` после выполнения условий зажигания и останавливайте их при повторной блокировке автомобиля датчиком касания или кнопкой.
+- Оформите отчёт о решении в виде видео или кода с комментариями, показывающими одновременную работу всех трёх условий.
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Unlocking a Car](https://education.lego.com/en-us/lessons/mindstorms-ev3/unlocking-a-car/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Разблокировка автомобиля](https://education.lego.com/en-us/lessons/mindstorms-ev3/unlocking-a-car/).

@@ -1,10 +1,10 @@
-# Ignition
+# Зажигание
 
-Explore sensor events and sensor status.
+Изучите события и состояния датчиков.
 
 ## Упражнение 1
 
-Ждите, пока датчик касания не нажмут или ультразвуковой датчик не распознает препятствие. Show an expression on the screen when they happen.
+Ждите, пока датчик касания не нажмут или ультразвуковой датчик не распознает препятствие. Выводите на экран соответствующее изображение при наступлении события.
 
 ```blocks
 sensors.touch1.onEvent(ButtonEvent.Pressed, function () {

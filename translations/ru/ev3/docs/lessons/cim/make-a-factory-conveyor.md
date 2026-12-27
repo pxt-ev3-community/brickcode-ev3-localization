@@ -1,38 +1,38 @@
-# Make a Factory Conveyor
+# Создайте заводской конвейер
 
-## Step 1 - Design brief @unplugged
+## Шаг 1 — Задание на проектирование @unplugged
 
-Design a robotic system that moves a ball along a path with a 90-degree turn, using at least one motor and one sensor. Set measurable criteria for success and constraints for your design. Record an initial sketch and explain why it could meet the brief.
+Спроектируйте роботизированную систему, перемещающую шарик по траектории с поворотом на 90 градусов и использующую как минимум один мотор и один датчик. Определите измеримые критерии успеха и ограничения конструкции. Сделайте первоначальный эскиз и объясните, почему он может соответствовать заданию.
 
-**Duration:** 120+ min. · **Level:** Intermediate · **Grades:** 9–12 (ages 14–18)
+**Продолжительность:** 120+ мин. · **Уровень:** средний · **Классы:** 9–12 (14–18 лет)
 
-![Make a Factory Conveyor](/static/lessons/cim/make-a-factory-conveyor/cover.jpg)
+![Создайте заводской конвейер](/static/lessons/cim/make-a-factory-conveyor/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official Make a Factory Conveyor video](/static/lessons/cim/make-a-factory-conveyor/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=50473528\&showDescriptions=0\&source=embed\&token=6974b4c6e20851322041b255c3a77682)
+[![Посмотреть официальное видео урока «Создайте заводской конвейер»](/static/lessons/cim/make-a-factory-conveyor/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=50473528\&showDescriptions=0\&source=embed\&token=6974b4c6e20851322041b255c3a77682)
 
-[Open the official LEGO® Education lesson page](https://education.lego.com/en-us/lessons/ev3-cim/make-a-factory-conveyor/)
+[Откройте официальную страницу урока LEGO® Education](https://education.lego.com/en-us/lessons/ev3-cim/make-a-factory-conveyor/)
 
-## Step 3 - Build a prototype @unplugged
+## Шаг 3 — Соберите прототип @unplugged
 
-Build the official [Ball Conveyor model instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3aac838596753e08/5ec69dc2a8bb8c02ad274fa1/ball-conveyor-bi.pdf?locale=en-us). Use the model to explore a solution, then sketch at least one alternative mechanism that could meet the design brief.
+Соберите модель по официальной [инструкции по сборке шарикового конвейера](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt3aac838596753e08/5ec69dc2a8bb8c02ad274fa1/ball-conveyor-bi.pdf?locale=en-us). Изучите возможное решение на этой модели, затем нарисуйте эскиз как минимум одного альтернативного механизма, который может соответствовать заданию.
 
-## Step 4 - Plan a repeatable test
+## Шаг 4 — Спланируйте повторяемое испытание
 
-Define the start position, object, route, target, and what you will measure. Prepare a results table for at least three trials. Keep the conditions consistent so you can compare results.
+Определите начальное положение, предмет, маршрут, цель и измеряемые параметры. Подготовьте таблицу результатов как минимум для трёх испытаний. Сохраняйте одинаковые условия, чтобы сравнить результаты.
 
-## Step 5 - Build and compare prototypes
+## Шаг 5 — Соберите и сравните прототипы
 
-Build two versions of the mechanism or layout. Note what each version does well and where it fails. Compare them against your criteria and choose one to refine. Use the simulator on the left to inspect the available model and explore its movement; note which parts of your physical design it represents.
+Соберите два варианта механизма или компоновки. Отметьте достоинства и недостатки каждого варианта. Сравните их по своим критериям и выберите один для доработки. Воспользуйтесь симулятором слева, чтобы изучить доступную модель и её движение; отметьте, какие части вашей реальной конструкции она представляет.
 
-## Step 6 - Record baseline results
+## Шаг 6 — Запишите исходные результаты
 
-Run your chosen prototype at least three times without changing the setup. Record the outcome and the point of failure for each trial. Compare actual results with the intended result.
+Запустите выбранный прототип как минимум три раза, не меняя настройки. Для каждого испытания запишите результат и этап, на котором произошёл сбой, если он был. Сравните фактические результаты с ожидаемыми.
 
-## Step 7 - Home the belt and handle a fault
+## Шаг 7 — Верните ленту в исходное положение и обработайте сбой
 
-Set belt motor A direction and use `||motors:set brake||`. Seek the mechanical stop with `||motors:pause until motor stalled||` and a 3.5 s guard, then use `||motors:clear motor counters||`. A timeout stops the belt and displays the check message.
+Задайте направление мотора A для ленты и используйте `||motors:удержание при остановке||`. Найдите механический упор с помощью `||motors:пауза до стопора||` и ограничения по времени 3,5 с, а затем вызовите `||motors:сбросить счётчики энкодера||`. При истечении времени ожидания лента останавливается и на экран выводится сообщение о проверке.
 
 ```blocks
 function conveyorFault(message: string) {
@@ -61,11 +61,11 @@ function homeBelt() {
 }
 ```
 
-## Step 8 - Lift the ball and confirm arrival
+## Шаг 8 — Поднимите шарик и подтвердите прибытие
 
-Use `||motors:run||` to move the belt toward the catch and check `||sensors:touch is pressed||` on S4. Stop with a fault message if the catch is not detected within eight seconds.
+Используйте `||motors:запустить||` для перемещения ленты к ловушке и проверяйте `||sensors:датчик касания нажат?||` на порту S4. Остановите работу с сообщением об ошибке, если шарик не обнаружен в ловушке в течение 8 секунд.
 
-The hint includes earlier blocks for reference. Add only the new definitions at the end.
+В подсказке для справки приведены предыдущие блоки. Добавьте в конце только новые определения.
 
 ```blocks
 function conveyorFault(message: string) {
@@ -95,9 +95,9 @@ function liftBall() {
 }
 ```
 
-## Step 9 - Move the catch and choose a route
+## Шаг 9 — Переместите ловушку и выберите маршрут
 
-Use `||logic:if then else||` to select one of two catch positions or an error indication. Motor D returns the catch to center after each transfer using `||motors:run||`. The red light and ratchet sound signal an error; they do not move the ball to a third location.
+Используйте `||logic:если то иначе||`, чтобы выбрать одно из двух положений ловушки или индикацию ошибки. Мотор D возвращает ловушку в центральное положение после каждой передачи с помощью `||motors:запустить||`. Красный индикатор и звук трещотки сигнализируют об ошибке; они не перемещают шарик в третье положение.
 
 ```blocks
 function moveCatch(target: number) {
@@ -131,15 +131,15 @@ function routeBall() {
 }
 ```
 
-## Step 10 - Run the conveyor cycle
+## Шаг 10 — Запустите цикл конвейера
 
-Wait for a reflected-light reading from `||sensors:color sensor light||` on S3, pause for the ball to settle, lift and route it, then return the belt to its starting encoder position. After an error signal, wait until the belt and catch are stationary; remove the remaining ball by hand and make sure touch sensor S4 is released before presenting a new ball.
+Дождитесь показания отражённого света от блока `||sensors:датчик цвета||` на порту S3, сделайте паузу, чтобы шарик зафиксировался, поднимите и направьте его, затем верните ленту в начальное положение по энкодеру. После сигнала ошибки дождитесь полной остановки ленты и ловушки, вручную уберите оставшийся шарик и убедитесь, что датчик касания S4 отжат, прежде чем подавать новый шарик.
 
-Add the startup and cycle blocks shown in the full program in the next step. Keep the functions you already built.
+Добавьте блоки запуска и основного цикла, показанные в полной программе на следующем шаге. Сохраните уже созданные функции.
 
-## Step 11 - Check your full program
+## Шаг 11 — Проверьте полную программу
 
-Compare your assembled blocks with the complete program below before downloading or testing. Confirm the ports, startup and homing sequence, movement targets, sensor conditions, and fault handling.
+Перед загрузкой и испытанием сравните собранные блоки с полной программой ниже. Проверьте порты, последовательность запуска и возврата в исходное положение, целевые значения перемещения, условия датчиков и обработку сбоев.
 
 ```blocks
 function conveyorFault(message: string) {
@@ -232,18 +232,18 @@ forever(function () {
 
 ```
 
-## Step 12 - Adaptation and calibration
+## Шаг 12 — Адаптация и калибровка
 
-PXT adaptation: large motor A drives and homes the belt; medium motor D moves the catch; color sensor S3 starts a cycle at reflected-light value 5; touch sensor S4 confirms the catch. Belt speed is 25%, catch speed 27%, and positions use encoder degrees. Belt homing has a 3.5 s guard and catch detection an 8 s guard. Check belt direction, mechanical stop, touch-switch placement, and reflected-light threshold under the actual build.
+Адаптация для PXT: большой мотор A приводит в движение ленту и возвращает её в исходное положение; средний мотор D поворачивает ловушку; датчик цвета S3 запускает цикл при значении отражённого света 5; датчик касания S4 подтверждает попадание в ловушку. Скорость ленты составляет 25%, скорость ловушки — 27%, а положения задаются в градусах энкодера. Для возврата ленты задано ограничение 3,5 с, а для срабатывания ловушки — 8 с. Проверьте направление ленты, механический упор, расположение датчика касания и порог отражённого света на собранной модели.
 
-## Step 13 - Test and improve
+## Шаг 13 — Испытайте и улучшите
 
-Download only after checking the complete program. Use your planned test cases, keep starting conditions consistent, and record each result. Change one setting or design feature at a time and repeat the same tests. Stop and correct the indicated sensor, motor, or mechanism fault before continuing.
+Загружайте программу только после полной проверки. Используйте запланированные тестовые сценарии, сохраняйте исходные условия неизменными и записывайте каждый результат. Меняйте за один раз только один параметр или элемент конструкции и повторяйте те же испытания. При появлении сообщения об ошибке датчика, мотора или механизма остановитесь и устраните неисправность перед продолжением.
 
-## Step 14 - Communicate your results
+## Шаг 14 — Представьте результаты
 
-Present your design, test table, and evidence. Explain which requirements it meets consistently, where it fails, and what changed after testing.
+Представьте свою конструкцию, таблицу испытаний и полученные данные. Объясните, какие требования выполняются стабильно, где возникают сбои и что было изменено по итогам испытаний.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a Factory Conveyor](https://education.lego.com/en-us/lessons/ev3-cim/make-a-factory-conveyor/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Создайте заводской конвейер](https://education.lego.com/en-us/lessons/ev3-cim/make-a-factory-conveyor/).

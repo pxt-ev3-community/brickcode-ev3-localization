@@ -1,60 +1,60 @@
-# Reversing Safely
+# Безопасное движение задним ходом
 
-Design features for a car that will improve safety as it reverses.
+Спроектируйте функции автомобиля, повышающие безопасность при движении задним ходом.
 
-**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** средний · **Классы:** 6–8 (11–14 лет)
 
-[![Car gearshift in reverse — click to watch Connect video](/static/lessons/coding-activities/reversing-safely/gear-reverse-car.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=25617f1f4975ab6f4d0113bd495a23d1\&source=embed\&photo%5fid=19282070)
+[![Рычаг коробки передач в положении заднего хода — нажмите, чтобы посмотреть вводное видео](/static/lessons/coding-activities/reversing-safely/gear-reverse-car.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=25617f1f4975ab6f4d0113bd495a23d1\&source=embed\&photo%5fid=19282070)
 
-## Connect _(5 min.)_
+## Установление взаимосвязей _(5 мин.)_
 
-Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=25617f1f4975ab6f4d0113bd495a23d1&source=embed&photo%5fid=19282070)) to watch the intro video.
+Нажмите на изображение выше (или откройте [вводное видео](https://legoeducation.23video.com/v.ihtml/player.html?token=25617f1f4975ab6f4d0113bd495a23d1&source=embed&photo%5fid=19282070)), чтобы посмотреть ролик.
 
-**Think about:**
+**Подумайте:**
 
-- What are the dangers of reversing a car or other motorized vehicle?
-- What are your area’s regional statistics concerning accidents with reversing vehicles?
-- How can a vehicle reverse more safely?
-- What happens on the outside of vehicles when they are reversing to let pedestrians and other drivers know what they are doing?
+- В чём опасность движения задним ходом на автомобиле или другом транспортном средстве?
+- Какова статистика в вашем регионе по авариям с участием автомобилей, двигающихся задним ходом?
+- Как сделать движение автомобиля задним ходом более безопасным?
+- Какие внешние сигналы подают автомобили при движении задним ходом, чтобы предупредить пешеходов и других водителей?
 
-## Construct _(15–30 min.)_
+## Конструирование _(15–30 мин.)_
 
-### Build
+### Сборка
 
-Construct the Robot Educator Driving Base model, and then add the Touch Sensor to simulate forward and reverse gears or a rear bumper.
+Соберите приводную платформу Robot Educator, а затем установите датчик касания для имитации переключения передней и задней передачи или заднего бампера.
 
-[![EV3 Robot Driving Base](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt951b6546a40a3a6e/5ebea74a6b79b57b4bea0b82/ev3-rem-driving-base.pdf?locale=en-us)
+[![Приводная платформа робота EV3](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt951b6546a40a3a6e/5ebea74a6b79b57b4bea0b82/ev3-rem-driving-base.pdf?locale=en-us)
 
-[![Touch Sensor Driving Base](/static/lessons/make-it-smarter/ev3-parts-touch-sensor.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt90339126a4318f05/5ebea6e74f8f8f50c7a8b1da/ev3-touch-sensor-driving-base.pdf?locale=en-us)
+[![Приводная платформа с датчиком касания](/static/lessons/make-it-smarter/ev3-parts-touch-sensor.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt90339126a4318f05/5ebea6e74f8f8f50c7a8b1da/ev3-touch-sensor-driving-base.pdf?locale=en-us)
 
 ### ~hint
 
-If clicking the above images doesn't open the instructions, right-click on the image and choose "Save link as..." to download the PDF (first image: EV3 Base Model; second image: Touch Sensor Driving Base).
+Если при нажатии на изображения инструкция не открывается, щёлкните по нужному изображению правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы скачать PDF (первое изображение — базовая модель EV3; второе — приводная платформа с датчиком касания).
 
 ### ~
 
-### Check
+### Проверьте
 
-Before you program, check:
+Перед программированием проверьте:
 
-- Are the wires correctly connected from the motors to ports `B` and `C`?
-- Are the wheels correctly installed?
-- Are the wheels rotating freely?
-- Are the wires correctly connected from the Touch Sensor to port `1`?
+- Правильно ли подключены кабели от моторов к портам `B` и `C`?
+- Правильно ли установлены колёса?
+- Свободно ли вращаются колёса?
+- Правильно ли подключён кабель от датчика касания к порту `1`?
 
-### Program
+### Программа
 
-Program your robot to simulate a vehicle reversing safely, including the use of light indicators (`Brick Status Light`). Use the Touch Sensor as a bumper or “brake” to trigger reversing.
+Запрограммируйте робота так, чтобы он имитировал безопасное движение задним ходом, включая световую сигнализацию (`Brick Status Light`). Используйте датчик касания как бампер или «тормоз», запускающий движение задним ходом.
 
-**Think about:**
+**Подумайте:**
 
-- Which block runs motors `B` and `C` together?
-- How do you wait until the Touch Sensor is bumped?
-- Which block activates the amber/orange lights on the @boardname@?
+- Какой блок запускает моторы `B` и `C` одновременно?
+- Как дождаться срабатывания (щелчка) датчика касания?
+- Какой блок включает жёлто-оранжевый индикатор на @boardname@?
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 motors.largeBC.run(50)
@@ -65,13 +65,13 @@ brick.setStatusLight(StatusLight.OrangeFlash)
 
 ### ~
 
-### Sample Solution - Bump and Reverse
+### Образец решения — Удар и задний ход
 
-1. Drive forward in a straight line at the desired speed.
-2. Wait for Touch Sensor `1` (simulating changing to reverse gear) to be bumped.
-3. Stop the motors and wait for `1` second.
-4. Activate the “reverse lights” (amber/orange lights on the EV3 Brick).
-5. Reverse the direction of travel for `2` seconds, then turn off the status light.
+1. Двигайтесь вперёд по прямой с нужной скоростью.
+2. Дождитесь срабатывания датчика касания `1` (имитирующего включение задней передачи).
+3. Остановите моторы и подождите `1` секунду.
+4. Включите «огни заднего хода» (мигающий оранжевый индикатор на модуле EV3).
+5. Двигайтесь задним ходом `2` секунды, а затем выключите индикатор состояния.
 
 ```blocks
 brick.setStatusLight(StatusLight.Off)
@@ -84,24 +84,24 @@ motors.largeBC.run(-50, 2, MoveUnit.Seconds)
 brick.setStatusLight(StatusLight.Off)
 ```
 
-### Download and test
+### Загрузите и испытайте
 
-Click **Download** and follow the instructions to get your code onto your EV3 Brick. Test how the robot stops when Touch Sensor `1` is bumped, turns on the warning lights, and reverses.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Проверьте, как робот останавливается при срабатывании датчика касания `1`, включает предупреждающий свет и едет назад.
 
-## Contemplate _(35 min.)_
+## Рефлексия _(35 мин.)_
 
-Build on your previous program so that it simulates forward and reverse gears:
+Доработайте предыдущую программу так, чтобы она имитировала переднюю и заднюю передачи:
 
-- Use Touch Sensor `1` as a bumper to stop the robot.
-- Use the Brick Buttons (such as the `down` button) to shift into reverse gear.
-- Have the robot indicate its actions.
+- Используйте датчик касания `1` как бампер для остановки робота.
+- Используйте кнопки модуля (например, кнопку `Вниз`) для включения задней передачи.
+- Настройте подачу сигналов о действиях робота.
 
-### Sample Solution - Bump, Wait for Reverse Gear
+### Образец решения — Удар и ожидание задней передачи
 
-1. Drive forward in a straight line at the desired speed.
-2. Wait for Touch Sensor `1` to be bumped, then stop the motors.
-3. Wait for the `down` Brick Button (simulating shifting into reverse gear) to be pressed.
-4. Activate the amber/orange “reverse lights” on the EV3 Brick and reverse for `2` seconds.
+1. Двигайтесь вперёд по прямой с нужной скоростью.
+2. Дождитесь срабатывания датчика касания `1`, затем остановите моторы.
+3. Дождитесь нажатия кнопки модуля `Вниз` (имитация включения задней передачи).
+4. Включите оранжевые «огни заднего хода» на модуле EV3 и двигайтесь назад `2` секунды.
 
 ```blocks
 brick.setStatusLight(StatusLight.Off)
@@ -114,14 +114,14 @@ motors.largeBC.run(-50, 2, MoveUnit.Seconds)
 brick.setStatusLight(StatusLight.Off)
 ```
 
-### Differentiation
+### Дифференциация
 
-Use the EV3 Brick screen as a dashboard indicator showing arrows for the direction of travel (`forward`, `stop`, `backward`). Try integrating additional signals as well:
+Используйте экран модуля EV3 как приборную панель, отображающую стрелки направления движения (`forward`, `stop`, `backward`). Попробуйте также добавить дополнительные сигналы:
 
-- **Turn signals:** Blinking amber lights when pressing the `left` or `right` Brick Buttons
-- **Horn:** Sound a horn effect when pressing the `enter` Brick Button
+- **Указатели поворота:** мигающий оранжевый индикатор при нажатии кнопок модуля `Влево` или `Вправо`
+- **Звуковой сигнал:** воспроизведение звука клаксона при нажатии кнопки модуля `Ввод`
 
-### Sample Solution - Bump, Wait for Reverse Gear with Indicators
+### Образец решения — Задний ход со световыми и звуковыми сигналами
 
 ```blocks
 let leftSignal = false
@@ -159,19 +159,19 @@ brick.setStatusLight(StatusLight.Off)
 brick.clearScreen()
 ```
 
-### Share
+### Поделиться
 
-**Think about:**
+**Подумайте:**
 
-- How does adding both external warning lights and dashboard screen indicators make reversing safer?
-- Compare your solution with your classmates' programs — how else could forward and reverse gears or turn signals be controlled?
+- Как сочетание внешних предупреждающих огней и индикаторов на экране делает движение задним ходом безопаснее?
+- Сравните своё решение с программами одноклассников — как ещё можно управлять переключением передач и поворотниками?
 
-## Continue _(45 min.)_
+## Продолжить _(45 мин.)_
 
-- Click on the **JavaScript** tab and experiment with changing motor speeds, wait times, and dashboard images.
-- Try replacing the Brick Button gear shift with a loop that checks Touch Sensor `1`, a second Touch Sensor on port `2`, or the Ultrasonic Sensor on port `4`.
-- Document your design with a presentation, video, or commented code showing how your safety features work.
+- Откройте вкладку **JavaScript** и поэкспериментируйте со скоростью моторов, длительностью пауз и изображениями на экране.
+- Попробуйте заменить переключение передачи кнопкой модуля на цикл, проверяющий датчик касания `1`, второй датчик касания в порту `2` или ультразвуковой датчик в порту `4`.
+- Оформите проект в виде презентации, видеоролика или кода с комментариями, показывающего работу ваших систем безопасности.
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Reversing Safely](https://education.lego.com/en-us/lessons/mindstorms-ev3/reversing-safely/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Безопасное движение задним ходом](https://education.lego.com/en-us/lessons/mindstorms-ev3/reversing-safely/).

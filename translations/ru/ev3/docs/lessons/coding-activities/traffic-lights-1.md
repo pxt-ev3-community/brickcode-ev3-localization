@@ -1,4 +1,4 @@
-# Traffic Lights Activity 1
+# Светофор — Задание 1
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Bumped, function () {

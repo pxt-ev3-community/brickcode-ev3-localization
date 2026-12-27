@@ -2,31 +2,31 @@
 
 Напишите программу, которая позволит сделать дороги безопаснее и поможет водителям не заснуть за рулём и не попасть в аварию.
 
-**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** средний · **Классы:** 6–8 (11–14 лет)
 
-[![Car following the line on the road — click to watch Connect video](/static/lessons/coding-activities/line-detection/car-road-line.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756\&source=embed\&photo%5fid=19837734)
+[![Автомобиль движется по дорожной разметке — нажмите, чтобы посмотреть вводное видео](/static/lessons/coding-activities/line-detection/car-road-line.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756\&source=embed\&photo%5fid=19837734)
 
-## Connect _(5 min.)_
+## Установление взаимосвязей _(5 мин.)_
 
-Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756&source=embed&photo%5fid=19837734)) to watch the intro video.
+Нажмите на изображение выше (или откройте [вводное видео](https://legoeducation.23video.com/v.ihtml/player.html?token=ee87465314f1ca7eb6a90c973c074756&source=embed&photo%5fid=19837734)), чтобы посмотреть ролик.
 
-**Think about:**
+**Подумайте:**
 
 - Как автономные автомобили реагируют на различные сигналы светофора?
 - Что может произойти, если водитель заснёт за рулём?
 - Как обнаружить, что водитель засыпает?
 
-## Construct _(15–30 min.)_
+## Конструирование _(15–30 мин.)_
 
-### Build
+### Сборка
 
-Сконструируйте автомобиль @boardname@, который может безопасно припарковаться без вмешательства водителя. Начните со сборки следующей модели:
+Сконструируйте автомобиль @boardname@, который поможет водителям не засыпать за рулём и избежать аварии. Начните со сборки следующей модели:
 
-[![EV3 robot with color sensor](/static/lessons/coding-activities/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
+[![Робот EV3 с датчиком цвета](/static/lessons/coding-activities/line-detection/ev3-robot-color-sensor-down.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-rem-color-sensor-down-driving-base-d30ed30610c3d6647d56e17bc64cf6e2.pdf)
 
 Соберите красный и зелёный «сигналы», которые ваш робот должен будет распознать. Вы можете использовать кубики LEGO, разноцветную клейкую ленту или маркер и белую бумагу. Инструкции по сборке:
 
-[![Color Squares](/static/lessons/coding-activities/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
+[![Цветные квадраты](/static/lessons/coding-activities/line-detection/ev3-color-squares.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20squares-0a88dfd98bb2e64b5b8151fc422bae36.pdf)
 
 ### ~hint
 
@@ -38,18 +38,18 @@ Click the image above (or open the [Connect video](https://legoeducation.23video
 
 Перед тем как начать программировать, проверьте:
 
-- Are all the wires correctly connected from the motors to ports `B` and `C`?
+- Правильно ли подключены все кабели от моторов к портам `B` и `C`?
 - Правильно ли установлены колёса?
 - Свободно ли вращаются колёса?
-- Are the wires connected from the Color Sensor to port `3`?
+- Подключены ли кабели от датчика цвета к порту `3`?
 
-![EV3 Driving Base](/static/lessons/coding-activities/line-detection/ev3-robot-driving-base.jpg)
+![Приводная платформа EV3](/static/lessons/coding-activities/line-detection/ev3-robot-driving-base.jpg)
 
 ### Программа
 
 Автономные автомобили должны автоматически распознавать сигналы светофора и реагировать на них. Напишите программу, которая заставит вашего робота останавливаться, когда включён красный сигнал светофора. Убедитесь, что ваш робот реагирует только на красный цвет. После того как программа будет готова и успешно пройдёт испытания, запрограммируйте робота продолжить движение, когда снова включится зелёный сигнал светофора.
 
-**Before you program, think about:**
+**Перед тем как начать программировать, подумайте:**
 
 - Как вы запрограммируете робота распознавать цвета?
 - Как вы запрограммируете робота останавливаться при обнаружении какого-либо цвета?
@@ -57,7 +57,7 @@ Click the image above (or open the [Connect video](https://legoeducation.23video
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 loops.forever(function () {
@@ -70,7 +70,7 @@ motors.stopAll()
 
 ### ~
 
-### Sample Solution - Red light detection
+### Образец решения — Распознавание красного сигнала
 
 1. Создать бесконечный цикл.
 2. Запустить моторы `B` и `C` (движение вперёд).
@@ -91,7 +91,7 @@ loops.forever(function () {
 
 Поздравляем! Ваш робот останавливается, если включается красный сигнал светофора.
 
-Now add to your program and have your robot drive forward again when the light changes from red to green.
+Теперь дополните программу так, чтобы робот снова поехал вперёд, когда красный сигнал сменится на зелёный.
 
 ### Пример решения: «Цикл обнаружения красного и зелёного цвета»
 
@@ -114,7 +114,7 @@ loops.forever(function () {
 
 Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3.
 
-## Contemplate _(35 min.)_
+## Рефлексия _(35 мин.)_
 
 Чтобы сымитировать ситуацию, которая может произойти, если водитель заснул за рулём, ваш робот может подавать аварийный звуковой сигнал при пересечении линии. Такая функция предусмотрена на современных новых автомобилях.
 
@@ -124,7 +124,7 @@ loops.forever(function () {
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 motors.largeBC.steer(0, 50)
@@ -155,7 +155,7 @@ loops.forever(function () {
 
 Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3.
 
-### Differentiation
+### Дифференциация
 
 Запрограммируйте робота двигаться по заданному пути в режиме автопилота. Вам необходимо написать программу, которая позволяет роботу распознавать тёмную или светлую линии и реагировать на них определённым образом. Ваш робот должен двигаться вдоль линии, не теряя контакт с ней.
 
@@ -163,7 +163,7 @@ loops.forever(function () {
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 while (true) {
@@ -184,7 +184,7 @@ if (true) {
 
 ### ~
 
-### Sample Solutions - Line Following in Loop
+### Образцы решения — Движение по линии в цикле
 
 #### Метод 1
 
@@ -225,23 +225,23 @@ forever(function () {
 
 ### Поделиться
 
-**Think about:**
+**Подумайте:**
 
 - Что вам показалось сложным?
-- Were there any surprises?
+- Были ли какие-нибудь неожиданности?
 - Как можно улучшить программу?
 - Можно ли сделать вашу программу более рациональной? Возможно, вы использовали слишком много блоков?
 - Существует ли более эффективный способ написания программы?
 - Как можно использовать вашу программу в реальном мире?
 
-## Continue _(45 min.)_
+## Продолжить _(45 мин.)_
 
 - Перейдите на вкладку **JavaScript** и попробуйте поменять значения различных переменных, используемых в программе.
-- Добавьте любые изображения или звуки из меню `||brick:Brick||` или `||music:Music||`.
+- Добавьте собственные изображения или звуки из меню `||brick:Модуль||` или `||music:Музыка||`.
 - Сделайте видеозапись своего проекта, в особенности его итоговой презентации и функционирования робота. Объясните некоторые важные функции вашей программы.
 - Приложите изображение вашей программы с комментариями.
 - Добавьте фото вашей рабочей группы!
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Line Detection](https://education.lego.com/en-us/lessons/mindstorms-ev3/line-detection/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Обнаружение линии](https://education.lego.com/en-us/lessons/mindstorms-ev3/line-detection/).

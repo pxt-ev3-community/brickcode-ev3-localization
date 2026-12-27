@@ -1,4 +1,4 @@
-# Three Point Turn Activity 1
+# Разворот в три приёма — Задание 1
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Bumped, function () {

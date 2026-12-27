@@ -1,4 +1,4 @@
-# Light the way Activity 2
+# Свет впереди — Задание 2
 
 ```blocks
 sensors.color3.onLightDetected(LightIntensityMode.Ambient, Light.Bright, function () {

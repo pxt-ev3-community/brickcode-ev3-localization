@@ -1,63 +1,63 @@
-# Automatic Headlights
+# Автоматические фары
 
-Design car features that will improve nighttime driving safety.
+Спроектируйте функции автомобиля, повышающие безопасность вождения в ночное время.
 
-**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** средний · **Классы:** 6–8 (11–14 лет)
 
-[![Blinding headlights at night — click to watch Connect video](/static/lessons/coding-activities/automatic-headlights/headlights-blinding.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=47ba7beab1c92632ae678d80b5a7ef99\&source=embed\&photo%5fid=19837729)
+[![Ослепляющий свет фар ночью — нажмите, чтобы посмотреть вводное видео](/static/lessons/coding-activities/automatic-headlights/headlights-blinding.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=47ba7beab1c92632ae678d80b5a7ef99\&source=embed\&photo%5fid=19837729)
 
-## Connect _(5 min.)_
+## Установление взаимосвязей _(5 мин.)_
 
-Click the image above (or open the [Connect video](https://legoeducation.23video.com/v.ihtml/player.html?token=47ba7beab1c92632ae678d80b5a7ef99&source=embed&photo%5fid=19837729)) to watch the intro video.
+Нажмите на изображение выше (или откройте [вводное видео](https://legoeducation.23video.com/v.ihtml/player.html?token=47ba7beab1c92632ae678d80b5a7ef99&source=embed&photo%5fid=19837729)), чтобы посмотреть ролик.
 
-**Think about:**
+**Подумайте:**
 
-- What are the dangers of driving at night?
-- How can we define the concept of ambient light?
-- How can drivers be assisted in their nighttime driving?
+- Какие опасности таит в себе вождение в тёмное время суток?
+- Как можно определить понятие внешнего освещения?
+- Как можно помочь водителям при вождении ночью?
 
-During this lesson you will explore how changes in ambient light can trigger reactions in programs, and how controlling a program through a decision uses Boolean logic.
+На этом уроке вы изучите, как изменение уровня внешнего освещения может запускать реакции в программе и как для принятия решений в программе используется булева логика.
 
-## Construct _(15–30 min.)_
+## Конструирование _(15–30 мин.)_
 
-### Build
+### Сборка
 
-Construct the Robot Educator Driving Base model, and add the Color Sensor pointing forward so it can measure ambient light. (You can also add a Touch Sensor if you build the manual override in the Differentiation task.)
+Соберите приводную платформу Robot Educator и закрепите на ней датчик цвета вперёд, чтобы он мог измерять внешнее освещение. (Для выполнения задания в разделе «Дифференциация» можно также добавить датчик касания для ручного переключения.)
 
-[![EV3 Robot Driving Base](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdd974fa1f435a9b7/5ebea8084f8f8f50c7a8b1ff/ev3-rem-driving-base.pdf?locale=en-us)
+[![Приводная платформа робота EV3](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdd974fa1f435a9b7/5ebea8084f8f8f50c7a8b1ff/ev3-rem-driving-base.pdf?locale=en-us)
 
-[![Color Sensor](/static/lessons/make-it-smarter/ev3-parts-color-sensor-1.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)
+[![Датчик цвета](/static/lessons/make-it-smarter/ev3-parts-color-sensor-1.jpg)](https://le-www-live-s.legocdn.com/sc/media/files/support/mindstorms%20ev3/building-instructions/design%20engineering%20projects/color%20sensor_v1-16a7231bdc187cd88a8da120c68f58d5.pdf)
 
 ### ~hint
 
-If clicking the above images doesn't open the instructions, right-click on the image and choose "Save link as..." to download the PDF.
+Если при нажатии на изображения инструкция не открывается, щёлкните по изображению правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы скачать PDF.
 
 ### ~
 
-### Check
+### Проверьте
 
-Before you program, check:
+Перед программированием проверьте:
 
-- Are the wires correctly connected from the motors to ports `B` and `C`?
-- Are the wheels correctly installed?
-- Are the wheels rotating freely?
-- Are the wires correctly connected from the Color Sensor to port `3`?
+- Правильно ли подключены кабели от моторов к портам `B` и `C`?
+- Правильно ли установлены колёса?
+- Свободно ли вращаются колёса?
+- Правильно ли подключён кабель от датчика цвета к порту `3`?
 
-### Program
+### Программа
 
-The Color Sensor has three modes:
+У датчика цвета есть три режима:
 
-- **Color** — detects LEGO® system colors
-- **Ambient Light Intensity** — detects light levels in the environment
-- **Reflected Light Intensity** — measures light from the Color Sensor reflected off a nearby surface
+- **Цвет** — распознаёт стандартные цвета LEGO®
+- **Яркость внешнего освещения** — измеряет уровень освещённости окружающей среды
+- **Яркость отражённого света** — измеряет свет датчика цвета, отражённый от ближайшей поверхности
 
-Write a program using the Color Sensor in **Ambient Light Intensity** mode to simulate automatic headlights. You can represent the headlights by showing a light bulb image (`objectsLightOn`) on the EV3 Brick Display or changing the Brick Status Light.
+Напишите программу с использованием датчика цвета в режиме **Яркость внешнего освещения**, чтобы смоделировать работу автоматических фар. Фары можно имитировать, выводя значок лампочки (`objectsLightOn`) на экран модуля EV3 или меняя цвет индикатора состояния модуля.
 
-Tip: Shine a flashlight at the Color Sensor or cover it with your hand to create a change in ambient light.
+Совет: посветите фонариком на датчик цвета или прикройте его рукой, чтобы изменить уровень внешнего освещения.
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 sensors.color3.setThreshold(Light.Dark, 15)
@@ -67,12 +67,12 @@ brick.showImage(images.objectsLightOn)
 
 ### ~
 
-### Sample Solution - Autonomous Ambient Light Detection
+### Образец решения — Автоматическое определение внешнего освещения
 
-1. Set the dark threshold for the Color Sensor on port `3` to `15`.
-2. Wait until the ambient light intensity drops below `15` (`dark`).
-3. Show the light bulb image on the EV3 Brick Display.
-4. Wait `5` seconds, then clear the screen.
+1. Установите для датчика цвета в порту `3` порог темноты («темно») равным `15`.
+2. Дождитесь, пока яркость внешнего освещения не упадёт ниже `15` (`темно`).
+3. Выведите изображение лампочки на экран модуля EV3.
+4. Подождите `5` секунд, затем очистите экран.
 
 ```blocks
 sensors.color3.setThreshold(Light.Dark, 15)
@@ -82,20 +82,20 @@ pause(5000)
 brick.clearScreen()
 ```
 
-### Download and test
+### Загрузите и испытайте
 
-Click **Download** and follow the instructions to get your code onto your EV3 Brick. Test covering the Color Sensor or dimming the lights, and observe how the display responds.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Проверьте работу, прикрывая датчик цвета или приглушая свет, и пронаблюдайте за реакцией экрана.
 
-## Contemplate _(35 min.)_
+## Рефлексия _(35 мин.)_
 
-Create a program that reacts continuously to changes in ambient light intensity so the headlights turn on when it becomes dark and turn off again when it becomes bright. Remember to monitor and tune your threshold value (`15`) for the lighting conditions in your room.
+Создайте программу, которая постоянно реагирует на изменения яркости внешнего освещения: включает фары, когда становится темно, и выключает, когда становится светло. Не забывайте отслеживать и подбирать пороговое значение (`15`) под условия освещения в вашем помещении.
 
-### Sample Solution - React to Ambient Light Detection
+### Образец решения — Реакция на изменение внешнего освещения
 
-1. Set the `dark` and `bright` thresholds for the Color Sensor on port `3` to `15`.
-2. Repeat forever:
-3. Wait until ambient light drops below `15` (`dark`) and show the light bulb image.
-4. Wait until ambient light rises above `15` (`bright`) and clear the screen.
+1. Установите для датчика цвета в порту `3` пороги `темно` и `ярко` равными `15`.
+2. Повторяйте постоянно:
+3. Дождитесь падения уровня внешнего освещения ниже `15` (`темно`) и выведите изображение лампочки.
+4. Дождитесь повышения уровня внешнего освещения выше `15` (`ярко`) и очистите экран.
 
 ```blocks
 sensors.color3.setThreshold(Light.Dark, 15)
@@ -108,11 +108,11 @@ forever(function () {
 })
 ```
 
-### Differentiation
+### Дифференциация
 
-Use event handlers alongside a loop to combine **automatic** ambient light control with a **manual** light switch. Attach a Touch Sensor to port `1` (or use a Brick Button) as a manual override so bumping it toggles the headlights manually.
+Совместите обработчики событий с циклом, чтобы объединить **автоматическое** управление фарами по внешнему освещению и **ручной** выключатель. Подключите датчик касания к порту `1` (или используйте кнопку модуля) для ручного управления, чтобы его нажатие переключало фары вручную.
 
-### Sample Solution - Manual Control over Autonomous Ambient Light Detection
+### Образец решения — Ручное управление поверх автоматического режима
 
 ```blocks
 let manualOn = false
@@ -136,19 +136,19 @@ forever(function () {
 })
 ```
 
-### Share
+### Поделиться
 
-**Think about:**
+**Подумайте:**
 
-- Ask another group to test your program and compare what you expected to happen versus what actually happened.
-- Did anything about how the ambient light sensor behaved surprise you? How could you calibrate or adjust the threshold for different rooms?
+- Попросите другую группу протестировать вашу программу и сравните ожидаемое поведение с фактическим.
+- Удивило ли вас что-нибудь в том, как датчик внешнего освещения реагировал на свет? Как можно откалибровать или настроить пороговое значение для разных помещений?
 
-## Continue _(45 min.)_
+## Продолжить _(45 мин.)_
 
-- Click on the **JavaScript** tab and experiment with changing the threshold (`15`) or adding Brick Status Light feedback (`Brick Status Light`).
-- Read the live ambient light value on the EV3 Brick screen using `||brick:show value||` while testing with a flashlight.
-- Try combining automatic headlights with driving forward using the motors on ports `B` and `C`.
+- Откройте вкладку **JavaScript** и поэкспериментируйте с изменением порогового значения (`15`) или добавлением индикации состояния модуля (`Brick Status Light`).
+- Выводите текущее значение внешнего освещения на экран модуля EV3 с помощью блока `||brick:показать значение||` во время проверки фонариком.
+- Попробуйте объединить автоматические фары с движением вперёд с помощью моторов на портах `B` и `C`.
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Automatic Headlights](https://education.lego.com/en-us/lessons/mindstorms-ev3/automatic-headlights/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Автоматические фары](https://education.lego.com/en-us/lessons/mindstorms-ev3/automatic-headlights/).

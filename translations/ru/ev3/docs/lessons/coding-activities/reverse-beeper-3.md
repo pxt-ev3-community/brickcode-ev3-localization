@@ -1,4 +1,4 @@
-# Reverse Beeper Activity 2
+# Звуковой сигнал заднего хода — Задание 2
 
 ```blocks
 let beep = false

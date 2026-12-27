@@ -1,58 +1,58 @@
-# Roaming Vehicles
+# Автономные транспортные средства
 
-Design an autonomous car that is safe enough to drive on the streets.
+Спроектируйте автономный автомобиль, достаточно безопасный для движения по улицам.
 
-**Duration:** 45–90 min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** продвинутый · **Классы:** 6–8 (11–14 лет)
 
-![GPS navigator in a car](/static/lessons/coding-activities/roaming-vehicles/roaming-vehicles-gps.jpg)
+![GPS-навигатор в автомобиле](/static/lessons/coding-activities/roaming-vehicles/roaming-vehicles-gps.jpg)
 
-## Connect _(5 min.)_
+## Установление взаимосвязей _(5 мин.)_
 
-This lesson focuses on **arrays** and how you can use them to control the sequence of movements for your wheeled robot, just like turn-by-turn directions from a GPS device.
+Этот урок посвящён **массивам** и тому, как с их помощью управлять последовательностью движений колёсного робота — совсем как пошаговыми подсказками GPS-навигатора.
 
-**Think about:**
+**Подумайте:**
 
-- How do autonomous cars work?
-- What would it take to ensure that autonomous cars are safe?
-- What types of movements do autonomous cars need to perform?
-- How could you program turn-by-turn directions into your robot to make it move around a course?
+- Как работают беспилотные автомобили?
+- Что нужно сделать, чтобы беспилотные автомобили стали безопасными?
+- Какие типы движений должны выполнять беспилотные автомобили?
+- Как можно запрограммировать пошаговый маршрут для робота, чтобы он проехал по трассе?
 
-## Construct _(15–30 min.)_
+## Конструирование _(15–30 мин.)_
 
-### Build
+### Сборка
 
-Construct the Robot Educator Driving Base model.
+Соберите приводную платформу Robot Educator.
 
-[![EV3 Robot Driving Base](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte73f21ed45123cda/5ebeaa49857d582712bcd27f/ev3-rem-driving-base.pdf?locale=en-us)
+[![Приводная платформа робота EV3](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte73f21ed45123cda/5ebeaa49857d582712bcd27f/ev3-rem-driving-base.pdf?locale=en-us)
 
 ### ~hint
 
-If clicking the above image doesn't open the instructions, right-click on the image and choose "Save link as..." to download the PDF.
+Если при нажатии на изображение инструкция не открывается, щёлкните по нему правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы скачать PDF.
 
 ### ~
 
-### Check
+### Проверьте
 
-Before you program, check:
+Перед программированием проверьте:
 
-- Are the wires correctly connected from the motors to ports `B` and `C`?
-- Are the wheels correctly installed?
-- Are the wheels rotating freely?
+- Правильно ли подключены кабели от моторов к портам `B` и `C`?
+- Правильно ли установлены колёса?
+- Свободно ли вращаются колёса?
 
-### Program
+### Программа
 
-Program your robot to move according to a recorded button command on the EV3 Brick:
+Запрограммируйте робота на выполнение движения по запомненной команде с кнопок модуля EV3:
 
-- `up` button bumped → move forward
-- `down` button bumped → move backward
-- `left` button bumped → turn left
-- `right` button bumped → turn right
+- щелчок кнопки `Вверх` → движение вперёд
+- щелчок кнопки `Вниз` → движение назад
+- щелчок кнопки `Влево` → поворот налево
+- щелчок кнопки `Вправо` → поворот направо
 
-Divide your program into two parts: first record the command in a variable (`drive`), then wait `2` seconds and move the robot according to the stored command.
+Разделите программу на две части: сначала сохраните команду в переменную (`drive`), затем подождите `2` секунды и запустите движение робота согласно сохранённой команде.
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 let drive = 0
@@ -64,12 +64,12 @@ brick.buttonUp.onEvent(ButtonEvent.Bumped, function () {
 
 ### ~
 
-### Sample Solution - Recording One Action to Make the Robot Move
+### Образец решения — Запись одного действия для движения робота
 
-1. Create a variable `drive` initialized to `0`.
-2. Wait for one of the `left` (`1`), `right` (`3`), `up` (`4`), or `down` (`5`) Brick Buttons to be bumped, play the click sound, and save the command number in `drive`.
-3. Wait `2` seconds and play the Go sound.
-4. Check `drive` and run the matching motor action, then play the Game Over sound.
+1. Создайте переменную `drive` с начальным значением `0`.
+2. Дождитесь срабатывания одной из кнопок модуля — `Влево` (`1`), `Вправо` (`3`), `Вверх` (`4`) или `Вниз` (`5`), воспроизведите звук щелчка и сохраните номер команды в переменной `drive`.
+3. Подождите `2` секунды и воспроизведите звук «Старт» (`Go`).
+4. Проверьте значение `drive`, выполните соответствующее действие моторами и затем воспроизведите звук «Конец игры» (`Game Over`).
 
 ```blocks
 let drive = 0
@@ -104,19 +104,19 @@ if (drive == 1) {
 music.playSoundEffectUntilDone(sounds.communicationGameOver)
 ```
 
-### Download and test
+### Загрузите и испытайте
 
-Click **Download** and follow the instructions to get your code onto your EV3 Brick. Press one of the direction buttons, wait 2 seconds, and verify your robot performs that movement.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Нажмите одну из кнопок направления, подождите 2 секунды и убедитесь, что робот выполняет это движение.
 
-## Contemplate _(35 min.)_
+## Рефлексия _(35 мин.)_
 
-An **array** stores a sequence of values in order (like a one-row table with multiple columns). Improve your program by using a `drive` array to record **5** button commands in sequence and then play all 5 actions back in order.
+**Массив** хранит упорядоченную последовательность значений (похожую на таблицу из одной строки с несколькими столбцами). Улучшите программу, используя массив `drive`, чтобы записать **5** последовательных команд с кнопок и затем воспроизвести все 5 действий по порядку.
 
-### Sample Solution - Recording Five Actions in an Array
+### Образец решения — Запись пяти действий в массив
 
-1. Create an empty number array `drive`.
-2. Each time `left`, `right`, `up`, or `down` is bumped, append its command code to `drive` and play a click sound.
-3. Wait until `drive` contains `5` items, pause `1` second, and loop over each command in `drive` to drive the course.
+1. Создайте пустой числовой массив `drive`.
+2. При каждом нажатии кнопок `Влево`, `Вправо`, `Вверх` или `Вниз` добавляйте код команды в массив `drive` и воспроизводите звук щелчка.
+3. Дождитесь, пока в `drive` не окажется `5` элементов, сделайте паузу `1` секунду и пройдите в цикле по каждой команде в `drive`, чтобы проехать маршрут.
 
 ```blocks
 let drive: number[] = []
@@ -153,11 +153,11 @@ for (let d of drive) {
 music.playSoundEffectUntilDone(sounds.communicationGameOver)
 ```
 
-### Differentiation
+### Дифференциация
 
-Allow any number of directions to be recorded until the user bumps the `enter` button to start the route, and move the replay loop into a reusable `||functions:satNav||` function that takes the array as a parameter.
+Разрешите запись любого числа команд до тех пор, пока пользователь не нажмёт кнопку `Ввод` для запуска маршрута, и вынесите цикл воспроизведения в переиспользуемую функцию `||functions:satNav||`, принимающую массив в качестве параметра.
 
-### Sample Solution - SatNav Replay
+### Образец решения — Повтор маршрута навигатором (SatNav)
 
 ```blocks
 let drive: number[] = []
@@ -197,19 +197,19 @@ satNav(drive)
 music.playSoundEffectUntilDone(sounds.communicationGameOver)
 ```
 
-### Share
+### Поделиться
 
-**Think about:**
+**Подумайте:**
 
-- How could you improve your program or make a function with parameters even easier to reuse for navigating different courses?
-- Can you think of an alternative way to program the robot to navigate around a room without pre-recording every turn?
+- Как можно улучшить программу или сделать функцию с параметрами ещё удобнее для прохождения разных маршрутов?
+- Можете ли вы придумать другой способ запрограммировать робота для движения по комнате без предварительной записи каждого поворота?
 
-## Continue _(45 min.)_
+## Продолжить _(45 мин.)_
 
-- Click on the **JavaScript** tab and experiment with changing turn angles (`360` degrees) and travel distances (`MoveUnit.Rotations` or `MoveUnit.Seconds`).
-- Show the recorded steps on the EV3 Brick screen (`brick.showNumber`) as you enter each command.
-- Document your autonomous route with a video or commented code.
+- Откройте вкладку **JavaScript** и поэкспериментируйте с изменением углов поворота (`360` градусов) и расстояний (`MoveUnit.Rotations` или `MoveUnit.Seconds`).
+- Выводите количество записанных шагов на экран модуля EV3 (`brick.showNumber`) по мере ввода каждой команды.
+- Задокументируйте автономный маршрут с помощью видео или кода с комментариями.
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Roaming Vehicles](https://education.lego.com/en-us/lessons/mindstorms-ev3/roaming-vehicles/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Автономные транспортные средства](https://education.lego.com/en-us/lessons/mindstorms-ev3/roaming-vehicles/).

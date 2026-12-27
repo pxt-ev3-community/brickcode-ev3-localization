@@ -1,38 +1,38 @@
-# Make a Pick and Place Robot
+# Создайте робота-манипулятора
 
-## Step 1 - Design brief @unplugged
+## Шаг 1 — Задание на проектирование @unplugged
 
-Design a robotic system that picks up an object at one location and places it at another. Set measurable criteria for success and constraints for your design. Record an initial sketch and explain why it could meet the brief.
+Спроектируйте роботизированную систему, которая захватывает объект в одном месте и переносит его в другое. Определите измеримые критерии успеха и ограничения конструкции. Сделайте первоначальный эскиз и объясните, почему он может соответствовать заданию.
 
-**Duration:** 120+ min. · **Level:** Intermediate · **Grades:** 9–12 (ages 14–18)
+**Продолжительность:** 120+ мин. · **Уровень:** средний · **Классы:** 9–12 (14–18 лет)
 
-![Make a Pick and Place Robot](/static/lessons/cim/make-a-pick-and-place-robot/cover.jpg)
+![Создайте робота-манипулятора](/static/lessons/cim/make-a-pick-and-place-robot/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official Make a Pick and Place Robot video](/static/lessons/cim/make-a-pick-and-place-robot/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=12546008\&showDescriptions=0\&source=embed\&token=57ab19f40347795a2020d9901a5d3158)
+[![Посмотреть официальное видео урока «Создайте робота-манипулятора»](/static/lessons/cim/make-a-pick-and-place-robot/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=12546008\&showDescriptions=0\&source=embed\&token=57ab19f40347795a2020d9901a5d3158)
 
-[Open the official LEGO® Education lesson page](https://education.lego.com/en-us/lessons/ev3-cim/make-a-pick-and-place-robot/)
+[Откройте официальную страницу урока LEGO® Education](https://education.lego.com/en-us/lessons/ev3-cim/make-a-pick-and-place-robot/)
 
-## Step 3 - Build a prototype @unplugged
+## Шаг 3 — Соберите прототип @unplugged
 
-Build the official [EV3 Core Set Robot Arm model instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf48a02cf8ed28af1/5ec69e866b04f30466631eeb/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us). Use the model to explore a solution, then sketch at least one alternative mechanism that could meet the design brief.
+Соберите модель по официальной [инструкции по сборке роборуки H25 из базового набора EV3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf48a02cf8ed28af1/5ec69e866b04f30466631eeb/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us). Изучите возможное решение на этой модели, затем нарисуйте эскиз как минимум одного альтернативного механизма, который может соответствовать заданию.
 
-## Step 4 - Plan a repeatable test
+## Шаг 4 — Спланируйте повторяемое испытание
 
-Define the start position, object, route, target, and what you will measure. Prepare a results table for at least three trials. Keep the conditions consistent so you can compare results.
+Определите начальное положение, предмет, маршрут, цель и измеряемые параметры. Подготовьте таблицу результатов как минимум для трёх испытаний. Сохраняйте одинаковые условия, чтобы сравнить результаты.
 
-## Step 5 - Build and compare prototypes
+## Шаг 5 — Соберите и сравните прототипы
 
-Build two versions of the mechanism or layout. Note what each version does well and where it fails. Compare them against your criteria and choose one to refine. Use the simulator on the left to inspect the available model and explore its movement; note which parts of your physical design it represents.
+Соберите два варианта механизма или компоновки. Отметьте достоинства и недостатки каждого варианта. Сравните их по своим критериям и выберите один для доработки. Воспользуйтесь симулятором слева, чтобы изучить доступную модель и её движение; отметьте, какие части вашей реальной конструкции она представляет.
 
-## Step 6 - Record baseline results
+## Шаг 6 — Запишите исходные результаты
 
-Run your chosen prototype at least three times without changing the setup. Record the outcome and the point of failure for each trial. Compare actual results with the intended result.
+Запустите выбранный прототип как минимум три раза, не меняя настройки. Для каждого испытания запишите результат и этап, на котором произошёл сбой, если он был. Сравните фактические результаты с ожидаемыми.
 
-## Step 7 - Home the elbow and base
+## Шаг 7 — Верните локоть и основание в исходное положение
 
-Use `||sensors:color sensor light||` on S3 to find the elbow reference and `||sensors:touch is pressed||` on S1 to find the base reference. Use `||control:timer 1 reset||` before each continuous seek to enforce its time limit and explicit fault state.
+Используйте `||sensors:датчик цвета||` на порту S3 для поиска исходного положения локтя и `||sensors:датчик касания нажат?||` на порту S1 для поиска исходного положения основания. Вызывайте `||control:таймер 1 сброс||` перед каждым непрерывным поиском исходной точки, чтобы контролировать лимит времени и явно фиксировать сбой.
 
 ```blocks
 function armFault(message: string) {
@@ -76,11 +76,11 @@ function homeBase() {
 }
 ```
 
-## Step 8 - Open and close the gripper
+## Шаг 8 — Открывайте и закрывайте захват
 
-Run motor A to close the gripper, then use `||motors:pause until motor stalled||` with a timeout if it fails to stall. Open to the encoder target using `||motors:run||` before a pickup.
+Запустите мотор A для закрытия захвата, затем используйте `||motors:пауза до стопора||` с ограничением по времени на случай, если стопор не наступит. Перед захватом откройте клешни до нужного положения по энкодеру с помощью блока `||motors:запустить||`.
 
-The hint includes earlier blocks for reference. Add only the new definitions at the end.
+В подсказке для справки приведены предыдущие блоки. Добавьте в конце только новые определения.
 
 ```blocks
 function armFault(message: string) {
@@ -113,9 +113,9 @@ function openGripper() {
 }
 ```
 
-## Step 9 - Move the base and elbow
+## Шаг 9 — Перемещайте основание и локоть
 
-Convert design targets into encoder travel using `||motors:motor angle||`, choose direction from the travel sign, and use `||motors:ramp||` for each move. The supplied conversion factors are 3 for the base and 5 for the elbow.
+Переведите целевые положения в перемещение по энкодеру с помощью `||motors:угол||`, выберите направление по знаку разности и выполняйте каждое движение через `||motors:плавно запустить||`. Заданные коэффициенты пересчёта равны 3 для основания и 5 для локтя.
 
 ```blocks
 function moveBase(target: number) {
@@ -144,11 +144,11 @@ function moveElbow(target: number, brake: boolean) {
 }
 ```
 
-## Step 10 - Pick up and drop off
+## Шаг 10 — Захватите и перенесите объект
 
-Move to the selected pickup position, lower the elbow, close the gripper, raise the arm, then move to the drop-off target and release.
+Повернитесь в выбранную точку захвата, опустите локоть, закройте захват, поднимите манипулятор, затем повернитесь к цели выгрузки и отпустите объект.
 
-The hint includes earlier blocks for reference. Add only the new definitions at the end.
+В подсказке для справки приведены предыдущие блоки. Добавьте в конце только новые определения.
 
 ```blocks
 function armFault(message: string) {
@@ -220,15 +220,15 @@ function dropOff() {
 }
 ```
 
-## Step 11 - Select a pickup and transfer the object
+## Шаг 11 — Выберите точку захвата и перенесите объект
 
-Use `||brick:button is pressed||` to read Brick Up and Down for the pickup position, then Enter to confirm the selection. The program then performs the pickup and drop-off sequence.
+Используйте `||brick:кнопка нажата?||` для чтения кнопок модуля «Вверх» и «Вниз» при выборе точки захвата, а затем «Ввод» для подтверждения выбора. После этого программа выполняет цикл захвата и переноса.
 
-Add the startup and cycle blocks shown in the full program in the next step. Keep the functions you already built.
+Добавьте блоки запуска и основного цикла, показанные в полной программе на следующем шаге. Сохраните уже созданные функции.
 
-## Step 12 - Check your full program
+## Шаг 12 — Проверьте полную программу
 
-Compare your assembled blocks with the complete program below before downloading or testing. Confirm the ports, startup and homing sequence, movement targets, sensor conditions, and fault handling.
+Перед загрузкой и испытанием сравните собранные блоки с полной программой ниже. Проверьте порты, последовательность запуска и возврата в исходное положение, целевые значения перемещения, условия датчиков и обработку сбоев.
 
 ```blocks
 function armFault(message: string) {
@@ -364,18 +364,18 @@ forever(function () {
 
 ```
 
-## Step 13 - Adaptation and calibration
+## Шаг 13 — Адаптация и калибровка
 
-PXT adaptation: large motor B is the elbow, large motor C is the base, and medium motor A is the gripper. Color sensor S3 homes the elbow at reflected-light 30; touch sensor S1 homes the base. Encoder target multipliers are 5 (elbow) and 3 (base); homing guards are 6 s and 8 s. Calibrate sensor threshold, direction/inversion, stop behavior, gear ratios, and gripper stall limit with the built arm before running.
+Адаптация для PXT: большой мотор B управляет локтем, большой мотор C — основанием, а средний мотор A — захватом. Датчик цвета S3 задаёт исходное положение локтя при отражённом свете 30; датчик касания S1 задаёт исходное положение основания. Коэффициенты пересчёта для энкодера: 5 (локоть) и 3 (основание); ограничения по времени при возврате домой — 6 с и 8 с. Перед запуском откалибруйте порог датчика, направление/реверс, режим остановки, передаточные отношения и порог стопора захвата на собранном манипуляторе.
 
-## Step 14 - Test and improve
+## Шаг 14 — Испытайте и улучшите
 
-Download only after checking the complete program. Use your planned test cases, keep starting conditions consistent, and record each result. Change one setting or design feature at a time and repeat the same tests. Stop and correct the indicated sensor, motor, or mechanism fault before continuing.
+Загружайте программу только после полной проверки. Используйте запланированные тестовые сценарии, сохраняйте исходные условия неизменными и записывайте каждый результат. Меняйте за один раз только один параметр или элемент конструкции и повторяйте те же испытания. При появлении сообщения об ошибке датчика, мотора или механизма остановитесь и устраните неисправность перед продолжением.
 
-## Step 15 - Communicate your results
+## Шаг 15 — Представьте результаты
 
-Present your design, test table, and evidence. Explain which requirements it meets consistently, where it fails, and what changed after testing.
+Представьте свою конструкцию, таблицу испытаний и полученные данные. Объясните, какие требования выполняются стабильно, где возникают сбои и что было изменено по итогам испытаний.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a Pick and Place Robot](https://education.lego.com/en-us/lessons/ev3-cim/make-a-pick-and-place-robot/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Создайте робота-манипулятора](https://education.lego.com/en-us/lessons/ev3-cim/make-a-pick-and-place-robot/).

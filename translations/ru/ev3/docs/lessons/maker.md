@@ -1,6 +1,6 @@
 # Мейкерство
 
-## Activities
+## Задания
 
 ```codecard
 [

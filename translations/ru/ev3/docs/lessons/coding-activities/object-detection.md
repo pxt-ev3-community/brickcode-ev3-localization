@@ -2,29 +2,29 @@
 
 Напишите программу, которая поможет избежать столкновения с другими автомобилями и различными препятствиями на дороге.
 
-**Duration:** 45–90 min. · **Level:** Intermediate · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 45–90 мин. · **Уровень:** средний · **Классы:** 6–8 (11–14 лет)
 
-![Deer in the road](/static/lessons/coding-activities/object-detection/road-deer.jpg)
+![Олень на дороге](/static/lessons/coding-activities/object-detection/road-deer.jpg)
 
-## Connect _(5 min.)_
+## Установление взаимосвязей _(5 мин.)_
 
-**Think about:**
+**Подумайте:**
 
 - В каких ситуациях автомобиль может столкнуться с препятствием?
 - Что необходимо сделать, чтобы предотвратить столкновение с различными препятствиями?
 - Что зачастую становится причиной пробок в городах с высокой плотностью населения?
 
-## Construct _(15–30 min.)_
+## Конструирование _(15–30 мин.)_
 
-### Build
+### Сборка
 
 Сконструируйте автомобиль @boardname@, который поможет избежать столкновений с автомобилями и различными препятствиями на дороге. Начните со сборки следующей модели:
 
-[![EV3 Ultrasonic Sensor Driving Base](/static/lessons/common/ev3-ultrasonic-sensor-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-ultrasonic-sensor-driving-base-61ffdfa461aee2470b8ddbeab16e2070.pdf)
+[![Приводная платформа EV3 с ультразвуковым датчиком](/static/lessons/common/ev3-ultrasonic-sensor-driving-base.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-ultrasonic-sensor-driving-base-61ffdfa461aee2470b8ddbeab16e2070.pdf)
 
 Соберите препятствие, которое будет необходимо обнаружить вашему роботу. Соберите из кубиков LEGO **кубоид** или любое другое препятствие.
 
-[![Cuboid block](/static/lessons/coding-activities/object-detection/ev3-cuboid.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-cuboid-dc93b2e60bed2981e76b3bac9ea04558.pdf)
+[![Блок-параллелепипед](/static/lessons/coding-activities/object-detection/ev3-cuboid.jpg)](https://le-www-live-s.legocdn.com/sc/media/lessons/mindstorms-ev3/building-instructions/ev3-cuboid-dc93b2e60bed2981e76b3bac9ea04558.pdf)
 
 ### ~hint
 
@@ -36,17 +36,17 @@
 
 Перед тем как начать программировать, проверьте:
 
-- Are all the wires correctly connected from the motors to ports `B` and `C`?
+- Правильно ли подключены все кабели от моторов к портам `B` и `C`?
 - Правильно ли установлены колёса?
 - Свободно ли вращаются колёса?
-- Are the wires connected from the Ultrasonic Sensor to port `4`?
+- Подключён ли кабель от ультразвукового датчика к порту `4`?
 
 ### Программа
 
 - Запрограммируйте робота на обнаружение препятствий, которые он может встретить на своём пути при движении вперёд (или назад).
 - Запрограммируйте робота останавливаться при обнаружении препятствия на расстоянии менее 20 см от него.
 
-**Before you program, think about:**
+**Перед тем как начать программировать, подумайте:**
 
 - Как вы запрограммируете робота для обнаружения препятствий?
 - Как вы запрограммируете робота останавливаться при обнаружении какого-либо препятствия?
@@ -54,7 +54,7 @@
 
 ### ~hint
 
-Consider using these blocks in your solution:
+Попробуйте использовать в своём решении эти блоки:
 
 ```block
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -73,7 +73,7 @@ motors.stopAll()
 1. Запустить программу после нажатия кнопки «`Ввод`» на модуле EV3.
 2. Включить моторы `B` и `C` со скоростью `50`.
 3. Подождать, пока ультразвуковой датчик обнаружит препятствие, находящееся на расстоянии менее `20` см от него.
-4. Stop all motors.
+4. Выключите все моторы.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -85,11 +85,11 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 ### Загрузите и испытайте
 
-Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Press the `center` button on the EV3 Brick to run the program.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Нажмите центральную кнопку (`Ввод`) на модуле EV3, чтобы запустить программу.
 
-## Contemplate _(35 min.)_
+## Рефлексия _(35 мин.)_
 
-On the road, when a driver sees an object, they slow their car down before coming to a full stop.
+На дороге, заметив препятствие, водитель сбрасывает скорость перед полной остановкой автомобиля.
 
 Запрограммируйте приводную платформу EV3 на выполнение таких же действий.
 
@@ -97,11 +97,11 @@ On the road, when a driver sees an object, they slow their car down before comin
 
 - обнаруживает препятствие на расстоянии менее `10` см, робот должен остановиться;
 - обнаруживает препятствие на расстоянии от `10` до `20` см, робот должен замедлить ход;
-- Does not detect any object, continue to move at full speed.
+- Объекты не обнаружены — продолжает движение с полной скоростью.
 
 ### ~hint
 
-Consider using this block in your solution:
+Попробуйте использовать в своём решении этот блок:
 
 ```block
 if (true) {
@@ -110,12 +110,12 @@ if (true) {
 
 ### ~
 
-### Sample Solution - Detect Objects and React
+### Образец решения — Обнаружение объектов и реакция
 
-1. Loop forever.
-2. If the Ultrasonic Sensor detects an object less than `10` cm away, stop all motors.
-3. Otherwise, if it detects an object less than `20` cm away, slow down to speed `10`.
-4. Otherwise, turn motors `B` and `C` on at speed `50`.
+1. Повторяйте постоянно.
+2. Если ультразвуковой датчик обнаруживает объект ближе `10` см, выключите все моторы.
+3. Иначе, если он обнаруживает объект ближе `20` см, снизьте скорость до `10`.
+4. Иначе включите моторы `B` и `C` со скоростью `50`.
 
 ```blocks
 loops.forever(function () {
@@ -131,9 +131,9 @@ loops.forever(function () {
 
 ### Загрузите и испытайте
 
-Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Press the `center` button on the EV3 Brick to run the program.
+Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Нажмите центральную кнопку (`Ввод`) на модуле EV3, чтобы запустить программу.
 
-### Differentiation
+### Дифференциация
 
 - Объединитесь с другими группами и создайте автомобильную пробку, расположив всех своих роботов в линию на различном расстоянии друг от друга.
 - Пусть все запустят своих роботов одновременно, чтобы посмотреть, что произойдёт.
@@ -141,19 +141,19 @@ loops.forever(function () {
 
 ### Поделиться
 
-**Think about:**
+**Подумайте:**
 
 - Расскажите, как вы понимаете выражение «эффективное программирование».
 - Изучите различные решения, предложенные другими программистами.
 
-## Continue _(45 min.)_
+## Продолжить _(45 мин.)_
 
-- Click on the **JavaScript** tab and experiment with changing the values in the code.
-- Add a custom image or sounds from the `||brick:Brick||` or `||music:Music||` menus.
+- Переключитесь на вкладку **JavaScript** и поэкспериментируйте с изменением значений в коде.
+- Добавьте собственные изображения или звуки из меню `||brick:Модуль||` или `||music:Музыка||`.
 - Сделайте видеозапись своего проекта, в особенности его итоговой презентации и функционирования робота. Объясните некоторые важные функции вашей программы.
 - Приложите изображение вашей программы с комментариями.
 - Добавьте фото вашей рабочей группы!
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Object Detection](https://education.lego.com/en-us/lessons/mindstorms-ev3/object-detection/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Обнаружение объекта](https://education.lego.com/en-us/lessons/mindstorms-ev3/object-detection/).

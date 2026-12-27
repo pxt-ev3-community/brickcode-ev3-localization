@@ -1,46 +1,46 @@
-# Make a CNC Drawing Machine
+# Создайте чертёжный станок с ЧПУ
 
-## Step 1 - Design brief @unplugged
+## Шаг 1 — Задание на проектирование @unplugged
 
-Design, build, and program a machine that draws a pattern accurately and repeats it. Set measurable criteria for success and constraints for your design. Record an initial sketch and explain why it could meet the brief.
+Спроектируйте, соберите и запрограммируйте станок, который точно рисует узор и может его повторить. Определите измеримые критерии успеха и ограничения конструкции. Сделайте первоначальный эскиз и объясните, почему он может соответствовать заданию.
 
-**Duration:** 120+ min. · **Level:** Intermediate · **Grades:** 9–12 (ages 14–18)
+**Продолжительность:** 120+ мин. · **Уровень:** средний · **Классы:** 9–12 (14–18 лет)
 
-![Make a CNC Drawing Machine](/static/lessons/cim/make-a-cnc-drawing-machine/cover.jpg)
+![Создайте чертёжный станок с ЧПУ](/static/lessons/cim/make-a-cnc-drawing-machine/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 — Посмотрите видео урока @unplugged
 
-[![Watch the official Make a CNC Drawing Machine video](/static/lessons/cim/make-a-cnc-drawing-machine/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=50473411\&showDescriptions=0\&source=embed\&token=bf9b5bf038fbaee7a4433e2d47d693b5)
+[![Посмотреть официальное видео урока «Создайте чертёжный станок с ЧПУ»](/static/lessons/cim/make-a-cnc-drawing-machine/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?autoMute=0\&autoPlay=0\&hideBigPlay=1\&photo_id=50473411\&showDescriptions=0\&source=embed\&token=bf9b5bf038fbaee7a4433e2d47d693b5)
 
-[Open the official LEGO® Education lesson page](https://education.lego.com/en-us/lessons/ev3-cim/make-a-cnc-drawing-machine/)
+[Откройте официальную страницу урока LEGO® Education](https://education.lego.com/en-us/lessons/ev3-cim/make-a-cnc-drawing-machine/)
 
-## Step 3 - Build a prototype @unplugged
+## Шаг 3 — Соберите прототип @unplugged
 
-Build the official [Pen Arm model instructions](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt913484aaa8bd7f84/5ec69d277976043edd42a60c/pen-arm-bi.pdf?locale=en-us). Use the model to explore a solution, then sketch at least one alternative mechanism that could meet the design brief.
+Соберите модель по официальной [инструкции по сборке рычага с держателем ручки](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt913484aaa8bd7f84/5ec69d277976043edd42a60c/pen-arm-bi.pdf?locale=en-us). Изучите возможное решение на этой модели, затем нарисуйте эскиз как минимум одного альтернативного механизма, который может соответствовать заданию.
 
-## Step 4 - Plan a repeatable test
+## Шаг 4 — Спланируйте повторяемое испытание
 
-Define the start position, object, route, target, and what you will measure. Prepare a results table for at least three trials. Keep the conditions consistent so you can compare results.
+Определите начальное положение, предмет, маршрут, цель и измеряемые параметры. Подготовьте таблицу результатов как минимум для трёх испытаний. Сохраняйте одинаковые условия, чтобы сравнить результаты.
 
-## Step 5 - Build and compare prototypes
+## Шаг 5 — Соберите и сравните прототипы
 
-Build two versions of the mechanism or layout. Note what each version does well and where it fails. Compare them against your criteria and choose one to refine. Use the simulator on the left to inspect the available model and explore its movement; note which parts of your physical design it represents.
+Соберите два варианта механизма или компоновки. Отметьте достоинства и недостатки каждого варианта. Сравните их по своим критериям и выберите один для доработки. Воспользуйтесь симулятором слева, чтобы изучить доступную модель и её движение; отметьте, какие части вашей реальной конструкции она представляет.
 
-## Step 6 - Record baseline results
+## Шаг 6 — Запишите исходные результаты
 
-Run your chosen prototype at least three times without changing the setup. Record the outcome and the point of failure for each trial. Compare actual results with the intended result.
+Запустите выбранный прототип как минимум три раза, не меняя настройки. Для каждого испытания запишите результат и этап, на котором произошёл сбой, если он был. Сравните фактические результаты с ожидаемыми.
 
-## Step 7 - Track the starting angle
+## Шаг 7 — Задайте начальный угол
 
-Initialize a shared gyro reference for the arm before defining the pen and arm movement helpers.
+Задайте общую исходную точку отсчёта гироскопа для рычага, прежде чем создавать вспомогательные функции перемещения ручки и рычага.
 
 ```blocks
 let gyroZero = 0
 ```
 
-## Step 8 - Move the pen
+## Шаг 8 — Перемещайте ручку
 
-Keep pen movement relative to the motor encoder. Compare the target with `||motors:motor angle||` and use `||motors:run||` only for nonzero travel.
+Управляйте перемещением ручки относительно показаний энкодера мотора. Сравнивайте целевое значение с блоком `||motors:угол||` и используйте `||motors:запустить||` только при ненулевом перемещении.
 
 ```blocks
 function movePen(target: number) {
@@ -52,11 +52,11 @@ function movePen(target: number) {
 }
 ```
 
-## Step 9 - Turn the arm with gyro feedback
+## Шаг 9 — Поворачивайте рычаг по показаниям гироскопа
 
-Use `||sensors:gyro angle||` on S2 to move the arm in either direction. Use `||control:timer 1 reset||` to start the five-second guard that stops a failed turn and reports a sensor check.
+Используйте блок `||sensors:угол гироскопа||` на S2 для поворота рычага в обе стороны. Используйте `||control:таймер 1 сброс||`, чтобы запустить пятисекундный контроль времени: если поворот не завершён, система остановится и выведет сообщение о необходимости проверить датчик.
 
-The hint includes earlier blocks for reference. Add only the new definitions at the end.
+В подсказке для справки приведены предыдущие блоки. Добавьте в конце только новые определения.
 
 ```blocks
 let gyroZero = 0
@@ -94,11 +94,11 @@ function turnArm(target: number) {
 }
 ```
 
-## Step 10 - Draw the repeatable pattern
+## Шаг 10 — Нарисуйте повторяемый узор
 
-Record the starting `||sensors:gyro angle||`, then alternate arm angles with the pen up and down to trace the sample pattern.
+Сохраните начальный `||sensors:угол гироскопа||`, затем чередуйте углы поворота рычага с подъёмом и опусканием ручки, чтобы нанести образец узора.
 
-The hint includes earlier blocks for reference. Add only the new definitions at the end.
+В подсказке для справки приведены предыдущие блоки. Добавьте в конце только новые определения.
 
 ```blocks
 let gyroZero = 0
@@ -149,15 +149,15 @@ function drawPattern() {
 }
 ```
 
-## Step 11 - Wait for the work surface and start button
+## Шаг 11 — Дождитесь рабочей поверхности и кнопки запуска
 
-Use `||sensors:is color sensor detected||` on S3 to wait for blue or white paper, then check `||sensors:touch is pressed||` on S4 before drawing.
+Используйте `||sensors:датчик цвета обнаружил?||` на порту S3 для ожидания синей или белой бумаги, а затем проверьте `||sensors:датчик касания нажат?||` на порту S4 перед началом рисования.
 
-Add the startup and cycle blocks shown in the full program in the next step. Keep the functions you already built.
+Добавьте блоки запуска и основного цикла, показанные в полной программе на следующем шаге. Сохраните уже созданные функции.
 
-## Step 12 - Check your full program
+## Шаг 12 — Проверьте полную программу
 
-Compare your assembled blocks with the complete program below before downloading or testing. Confirm the ports, startup and homing sequence, movement targets, sensor conditions, and fault handling.
+Перед загрузкой и испытанием сравните собранные блоки с полной программой ниже. Проверьте порты, последовательность запуска и возврата в исходное положение, целевые значения перемещения, условия датчиков и обработку сбоев.
 
 ```blocks
 let gyroZero = 0
@@ -229,18 +229,18 @@ forever(function () {
 
 ```
 
-## Step 13 - Adaptation and calibration
+## Шаг 13 — Адаптация и калибровка
 
-PXT adaptation: large motor B turns the arm and large motor C moves the pen; gyro S2 is the arm reference, color sensor S3 detects blue/white paper, and touch S4 starts a cycle. The arm uses ±10% speed, the pen uses 5%, and a 5 s gyro timeout signals a setup fault. PXT computes pen travel from the encoder and arm angle from the gyro. Verify arm and pen gearing and calibrate the gyro before running.
+Адаптация для PXT: большой мотор B поворачивает рычаг, большой мотор C перемещает ручку; гироскоп S2 задаёт отсчёт угла рычага, датчик цвета S3 определяет синюю или белую бумагу, а датчик касания S4 запускает цикл. Скорость рычага — ±10%, ручки — 5%, а превышение 5-секундного ожидания по гироскопу сигнализирует об ошибке настройки. PXT рассчитывает ход ручки по энкодеру, а угол поворота рычага — по гироскопу. Перед запуском проверьте зубчатые передачи рычага и ручки и откалибруйте гироскоп.
 
-## Step 14 - Test and improve
+## Шаг 14 — Испытайте и улучшите
 
-Download only after checking the complete program. Use your planned test cases, keep starting conditions consistent, and record each result. Change one setting or design feature at a time and repeat the same tests. Stop and correct the indicated sensor, motor, or mechanism fault before continuing.
+Загружайте программу только после полной проверки. Используйте запланированные тестовые сценарии, сохраняйте исходные условия неизменными и записывайте каждый результат. Меняйте за один раз только один параметр или элемент конструкции и повторяйте те же испытания. При появлении сообщения об ошибке датчика, мотора или механизма остановитесь и устраните неисправность перед продолжением.
 
-## Step 15 - Communicate your results
+## Шаг 15 — Представьте результаты
 
-Present your design, test table, and evidence. Explain which requirements it meets consistently, where it fails, and what changed after testing.
+Представьте свою конструкцию, таблицу испытаний и полученные данные. Объясните, какие требования выполняются стабильно, где возникают сбои и что было изменено по итогам испытаний.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Make a CNC Drawing Machine](https://education.lego.com/en-us/lessons/ev3-cim/make-a-cnc-drawing-machine/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Создайте чертёжный станок с ЧПУ](https://education.lego.com/en-us/lessons/ev3-cim/make-a-cnc-drawing-machine/).

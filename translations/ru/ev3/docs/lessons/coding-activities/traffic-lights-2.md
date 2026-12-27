@@ -1,4 +1,4 @@
-# Traffic Lights Activity 2
+# Светофор — Задание 2
 
 ```blocks
 sensors.color3.onColorDetected(ColorSensorColor.Red, function () {

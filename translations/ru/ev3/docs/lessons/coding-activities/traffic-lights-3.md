@@ -1,4 +1,4 @@
-# Traffic Lights Activity 3
+# Светофор — Задание 3
 
 ```blocks
 forever(function () {

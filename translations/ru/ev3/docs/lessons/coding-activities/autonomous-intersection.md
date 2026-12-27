@@ -1,55 +1,55 @@
-# Autonomous Intersection
+# Автономный перекрёсток
 
-Design an autonomous car that can safely cross an intersection.
+Спроектируйте автономный автомобиль, способный безопасно пересекать перекрёсток.
 
-**Duration:** 120+ min. · **Level:** Advanced · **Grades:** 6–8 (ages 11–14)
+**Продолжительность:** 120+ мин. · **Уровень:** продвинутый · **Классы:** 6–8 (11–14 лет)
 
-![Green traffic light at an intersection](/static/lessons/coding-activities/autonomous-intersection/traffic-light-green.jpg)
+![Зелёный сигнал светофора на перекрёстке](/static/lessons/coding-activities/autonomous-intersection/traffic-light-green.jpg)
 
-## Connect
+## Установление взаимосвязей
 
-### Design Brief
+### Задание на проектирование
 
-Crossing intersections safely is a major challenge for autonomous car designers. Cars must stay alert to danger at all times—detecting other vehicles and traffic lights while controlling their speed during driving and turning.
+Безопасный проезд перекрёстков — одна из главных задач для разработчиков беспилотных автомобилей. Автомобиль должен постоянно отслеживать опасность — распознавать другие машины и сигналы светофора, одновременно контролируя скорость при движении и поворотах.
 
-Your challenge is to design an autonomous vehicle that can safely cross an intersection. Your solution must be able to:
+Ваша задача — спроектировать беспилотный автомобиль, который сможет безопасно проехать перекрёсток. Ваше решение должно обеспечивать выполнение следующих действий:
 
-- Drive to an intersection, properly signal, and turn right.
-- Repeat the sequence turning left.
-- Detect traffic lights and react accordingly to their signals.
-- Detect other cars and react accordingly.
+- Подъехать к перекрёстку, правильно подать сигнал и повернуть направо.
+- Повторить последовательность с поворотом налево.
+- Распознавать сигналы светофора и реагировать на них соответствующим образом.
+- Обнаруживать другие автомобили и реагировать на них.
 
-### Setup
+### Подготовка
 
-Design your classroom intersection track so it provides real-world context for the challenge. Here is a suggested intersection layout, where **A** marks the traffic light position and **B** marks the stop line:
+Подготовьте в классе полигон с перекрёстком, чтобы приблизить испытание к реальным дорожным условиям. Ниже приведена рекомендуемая схема перекрёстка, где **A** обозначает положение светофора, а **B** — стоп-линию:
 
-![Intersection setup diagram](/static/lessons/coding-activities/autonomous-intersection/setup-intersection-robot.jpg)
+![Схема разметки перекрёстка](/static/lessons/coding-activities/autonomous-intersection/setup-intersection-robot.jpg)
 
-### Brainstorm
+### Мозговой штурм
 
-Look at the design brief and generate multiple possible solutions before choosing your hardware and code architecture:
+Изучите задание на проектирование и предложите несколько возможных решений, прежде чем выбрать конструкцию и архитектуру программы:
 
-- Which sensors and indicators from earlier lessons will you combine (Color Sensor, Ultrasonic Sensor, Gyro Sensor, Brick Status Light)?
-- Will you need to adjust the physical sensor placement on your robot?
-- Write down or sketch your possible designs and pseudocode.
+- Какие датчики и индикаторы из предыдущих уроков вы объедините (датчик цвета, ультразвуковой датчик, гироскоп, индикатор состояния модуля)?
+- Понадобится ли изменить физическое расположение датчиков на роботе?
+- Запишите или зарисуйте возможные варианты конструкции и псевдокод.
 
-### Select the Best Solution
+### Выбор лучшего решения
 
-Weigh the pros and cons of each idea with your team and decide on the final design to build and program.
+Оцените с командой плюсы и минусы каждой идеи и выберите итоговую конструкцию для сборки и программирования.
 
-## Construct
+## Конструирование
 
-### Build and Program a Solution
+### Сборка и программирование решения
 
-Start from the EV3 Driving Base and add the sensors needed for your intersection design (such as a Color Sensor on port `3` for stop lines or traffic signals, and an Ultrasonic Sensor on port `4` to detect other vehicles).
+Начните с базовой приводной платформы EV3 и добавьте датчики, необходимые для вашей схемы проезда перекрёстка (например, датчик цвета на порту `3` для стоп-линий или сигналов светофора и ультразвуковой датчик на порту `4` для обнаружения других машин).
 
-[![EV3 Robot Driving Base](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdcfff19300486a0e/5ebeac94daab7c7c2a544e23/ev3-rem-driving-base.pdf?locale=en-us)
+[![Приводная платформа робота EV3](/static/lessons/coding-activities/autonomous-parking/ev3-robot-driving-base.jpg)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdcfff19300486a0e/5ebeac94daab7c7c2a544e23/ev3-rem-driving-base.pdf?locale=en-us)
 
 ### ~hint
 
-If clicking the above image doesn't open the instructions, right-click on the image and choose "Save link as..." to download the EV3 Base Model PDF.
+Если при нажатии на изображение инструкция не открывается, щёлкните по нему правой кнопкой мыши и выберите «Сохранить ссылку как...», чтобы скачать PDF с базовой моделью EV3.
 
-Here are useful building-block ideas combining the skills from the previous lessons:
+Вот полезные заготовки из блоков, объединяющие навыки предыдущих уроков:
 
 ```block
 sensors.ultrasonic4.pauseUntil(UltrasonicSensorEvent.ObjectNear)
@@ -60,12 +60,12 @@ motors.largeBC.tank(50, 0, 180, MoveUnit.Degrees)
 
 ### ~
 
-### Sample Starter Idea - Stop at Traffic Light or Obstacle, Signal, and Turn
+### Базовая идея — Остановка на светофоре или перед препятствием, сигнал и поворот
 
-1. Drive forward while watching for obstacles (`< 20 cm`) or a red signal (`ColorSensorColor.Red`).
-2. If an obstacle is ahead, stop until the path is clear.
-3. At a red signal, stop and wait until the light turns green (`ColorSensorColor.Green`).
-4. Activate the turn indicator (`StatusLight.OrangeFlash`), turn through the intersection, and turn off the indicator.
+1. Двигайтесь вперёд, отслеживая препятствия (`< 20 см`) и красный сигнал (`ColorSensorColor.Red`).
+2. Если впереди препятствие, остановитесь, пока путь не освободится.
+3. На красный сигнал остановитесь и дождитесь зелёного света (`ColorSensorColor.Green`).
+4. Включите сигнал поворота (`StatusLight.OrangeFlash`), поверните на перекрёстке и выключите индикатор.
 
 ```blocks
 brick.setStatusLight(StatusLight.Off)
@@ -85,25 +85,25 @@ while (true) {
 }
 ```
 
-## Contemplate
+## Рефлексия
 
-### Test and Analyze
+### Испытание и анализ
 
-Test your vehicle on the intersection setup and evaluate how reliably it stops, detects signals, avoids collisions, and completes right and left turns.
+Испытайте автомобиль на полигоне с перекрёстком и оцените, насколько надёжно он останавливается, распознаёт сигналы, избегает столкновений и выполняет правый и левый повороты.
 
-### Review and Revise
+### Проверка и доработка
 
-Refine your sensor thresholds, turning angles, and collision-avoidance logic until your robot consistently meets all four criteria in the design brief.
+Уточните пороги срабатывания датчиков, углы поворота и логику предотвращения столкновений, чтобы робот стабильно выполнял все четыре требования задания.
 
-### Communicate
+### Презентация решения
 
-Share your learning process, engineering trade-offs, and final robot demonstration with your class using video, photos, or commented code.
+Поделитесь с классом ходом работы, инженерными компромиссами и итоговой демонстрацией робота с помощью видео, фотографий или кода с комментариями.
 
-## Continue
+## Продолжить
 
-- Switch to the **JavaScript** tab and compare text-based programming with blocks, organizing maneuvers into reusable functions (such as `turnLeft`, `turnRight`, and `checkTraffic`).
-- Add a Gyro Sensor or encoder counts for more repeatable left and right turns at intersections.
+- Переключитесь на вкладку **JavaScript** и сравните текстовое программирование с блоками, оформив манёвры в виде переиспользуемых функций (например, `turnLeft`, `turnRight` и `checkTraffic`).
+- Добавьте гироскоп или счётчики энкодера, чтобы левый и правый повороты на перекрёстках стали ещё точнее.
 
-## Source
+## Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Autonomous Intersection](https://education.lego.com/en-us/lessons/mindstorms-ev3/autonomous-intersection/).
+Адаптировано на основе урока LEGO® Education MINDSTORMS® EV3 [Автономный перекрёсток](https://education.lego.com/en-us/lessons/mindstorms-ev3/autonomous-intersection/).
