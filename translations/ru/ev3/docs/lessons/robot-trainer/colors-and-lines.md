@@ -1,32 +1,32 @@
-# Colors and Lines
+# Цвета и линии
 
 ### @explicitHints true
 
-## Step 1 - Your challenge @unplugged
+## Шаг 1 - Ваша задача @unplugged
 
-A tape line connects two workstations. Can the robot stay on its edge without a map?
+Линия из ленты соединяет две рабочие станции. Сможет ли робот удержаться на её краю без карты?
 
-**Duration:** 45-90 min. · **Level:** Intermediate · **Grades:** 6-8 (ages 11-14)
+**Продолжительность:** 45–90 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![Colors and Lines](/static/lessons/robot-trainer/colors-and-lines/cover.jpg)
+![Цвета и линии](/static/lessons/robot-trainer/colors-and-lines/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео к уроку @unplugged
 
-[![Watch Colors and Lines](/static/lessons/robot-trainer/colors-and-lines/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=e1e9580bb6b513559d9b5c0097262f1d\&source=embed\&photo%5fid=55847239\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Смотреть «Цвета и линии»](/static/lessons/robot-trainer/colors-and-lines/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=e1e9580bb6b513559d9b5c0097262f1d\&source=embed\&photo%5fid=55847239\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=e1e9580bb6b513559d9b5c0097262f1d&source=embed&photo%5fid=55847239&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Смотреть видео к уроку](https://legoeducation.23video.com/v.ihtml/player.html?token=e1e9580bb6b513559d9b5c0097262f1d&source=embed&photo%5fid=55847239&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) with the left motor on **B** and the right motor on **C**. Fit [Color Sensor Down](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf0abfd3aebba904b/5ec7c0f300455b25665ae803/ev3-rem-color-sensor-down-driving-base.pdf) on **3**. Lay black tape on a pale surface.
+Соберите [Приводную платформу](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) с левым мотором на порту **B** и правым мотором на порту **C**. Установите [Датчик цвета (вниз)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf0abfd3aebba904b/5ec7c0f300455b25665ae803/ev3-rem-color-sensor-down-driving-base.pdf) на порт **3**. Наклейте чёрную ленту на светлую поверхность.
 
 #### ~ tutorialhint
 
-![Driving Base for Colors and Lines](/static/lessons/robot-trainer/colors-and-lines/build.png)
+![Приводная платформа для урока «Цвета и линии»](/static/lessons/robot-trainer/colors-and-lines/build.png)
 
-## Step 4 - Record two reference points
+## Шаг 4 - Запишите две опорные точки
 
-Create `||variables:dark||` and `||variables:bright||`. Use `||brick:on button||` to record `||sensors:color sensor reflected light||`: press Down over black and Up over white. Enter restores the default range. Each button gives a different confirmation beep.
+Создайте переменные `||variables:dark||` и `||variables:bright||`. Используйте `||brick:при кнопке||`, чтобы записать `||sensors:датчик цвета — отражённый свет||`: нажмите «Вниз» над чёрным и «Вверх» над белым. Кнопка «Ввод» восстанавливает диапазон по умолчанию. Каждая кнопка издаёт свой звуковой сигнал подтверждения.
 
 #### ~ tutorialhint
 
@@ -48,11 +48,11 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 5 - Scale the reading
+## Шаг 5 - Масштабируйте показания
 
-Make a `||functions:reflection||` function with a return value. Subtract dark and divide by the measured range to turn the reading into a percentage. Calibrate again if bright is no higher than dark.
+Создайте функцию `||functions:reflection||` с возвращаемым значением. Вычтите dark и разделите на измеренный диапазон, чтобы перевести показание в проценты. Выполните калибровку заново, если значение bright не больше dark.
 
-The hint includes the earlier calibration blocks for reference. Keep them and add only the reflection function.
+Для ориентира подсказка включает предыдущие блоки калибровки. Оставьте их и добавьте только функцию reflection.
 
 #### ~ tutorialhint
 
@@ -78,9 +78,9 @@ function reflection() {
 }
 ```
 
-## Step 6 - Find the line
+## Шаг 6 - Найдите линию
 
-Add a Boolean called `||variables:following||`. Left switches off tracking and swings the sensor over the tape using `||motors:run||` on motor C. Use `||sensors:pause until color detected||` to wait for black, then stop C.
+Добавьте логическую переменную `||variables:following||`. Кнопка «Влево» отключает слежение и выводит датчик на ленту с помощью `||motors:запустить||` на моторе C. Используйте `||sensors:пауза пока датчик цвета не обнаружит||`, чтобы дождаться чёрного цвета, затем остановите мотор C.
 
 #### ~ tutorialhint
 
@@ -94,11 +94,11 @@ brick.buttonLeft.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 7 - Compare two corrections
+## Шаг 7 - Сравните два способа коррекции
 
-Add Right to switch between two wheel speeds with `||logic:if then else||` and `||motors:tank motors||`. Download and try it before and after calibration. Press Left to switch back to finding black.
+Добавьте кнопку «Вправо» для переключения между двумя скоростями колёс с помощью `||logic:если иначе||` и `||motors:независимое управление||`. Загрузите и проверьте программу до и после калибровки. Нажмите «Влево», чтобы вернуться к поиску чёрной линии.
 
-Keep the earlier variables, calibration blocks and functions shown in the hint. Add only the Right button event.
+Оставьте прежние переменные, блоки калибровки и функции, показанные в подсказке. Добавьте только событие кнопки «Вправо».
 
 #### ~ tutorialhint
 
@@ -142,13 +142,13 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 8 - Smooth the turns
+## Шаг 8 - Сгладьте повороты
 
-Replace the if/else inside the loop with one `||motors:steer motors||` block at 25% speed. Subtract reflection from 50 and double the result for the BrickCode steering scale. A reading of 50 sends the robot straight.
+Замените блок «если иначе» внутри цикла одним блоком `||motors:рулевое управление||` на скорости 25%. Вычтите значение reflection из 50 и удвойте результат для шкалы рулевого управления BrickCode. Значение 50 направляет робота прямо.
 
-## Step 9 - Check your full program
+## Шаг 9 - Проверьте полную программу
 
-Compare your blocks with the complete challenge program.
+Сравните свои блоки с полной программой задания.
 
 #### ~ tutorialhint
 
@@ -188,10 +188,10 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 10 - Download and test
+## Шаг 10 - Загрузите и проверьте
 
-**Download** to the EV3 Brick. Calibrate on the two surfaces. Position the sensor on the edge with black to its left and press Right once. Compare the time and number of overshoots with the first run.
+**Загрузите** программу на модуль EV3. Выполните калибровку на двух поверхностях. Расположите датчик на краю линии так, чтобы чёрная полоса была слева от него, и один раз нажмите «Вправо». Сравните время прохождения и число отклонений с первым запуском.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Colors and Lines](https://education.lego.com/en-us/lessons/ev3-robot-trainer/4-colors-and-lines/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Цвета и линии](https://education.lego.com/en-us/lessons/ev3-robot-trainer/4-colors-and-lines/).

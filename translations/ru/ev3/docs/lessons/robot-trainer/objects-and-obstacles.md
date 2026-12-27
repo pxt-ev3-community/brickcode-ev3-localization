@@ -1,32 +1,32 @@
-# Objects and Obstacles
+# Объекты и препятствия
 
 ### @explicitHints true
 
-## Step 1 - Your challenge @unplugged
+## Шаг 1 - Ваша задача @unplugged
 
-Can a warning get louder and faster as a box gets closer?
+Может ли предупреждающий сигнал становиться громче и чаще по мере приближения кубоида?
 
-**Duration:** 45-90 min. · **Level:** Beginner · **Grades:** 6-8 (ages 11-14)
+**Продолжительность:** 45–90 мин. · **Уровень:** Начальный · **Классы:** 6–8 (возраст 11–14 лет)
 
-![Objects and Obstacles](/static/lessons/robot-trainer/objects-and-obstacles/cover.jpg)
+![Объекты и препятствия](/static/lessons/robot-trainer/objects-and-obstacles/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео к уроку @unplugged
 
-[![Watch Objects and Obstacles](/static/lessons/robot-trainer/objects-and-obstacles/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=4b1f8248a6c5647255fcc3bf32276e76\&source=embed\&photo%5fid=55847235\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Смотреть «Объекты и препятствия»](/static/lessons/robot-trainer/objects-and-obstacles/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=4b1f8248a6c5647255fcc3bf32276e76\&source=embed\&photo%5fid=55847235\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=4b1f8248a6c5647255fcc3bf32276e76&source=embed&photo%5fid=55847235&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Смотреть видео к уроку](https://legoeducation.23video.com/v.ihtml/player.html?token=4b1f8248a6c5647255fcc3bf32276e76&source=embed&photo%5fid=55847235&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) with the left motor on **B** and the right motor on **C**. Attach the [Ultrasonic Sensor](https://education.lego.com/v3/assets/blt293eea581807678a/bltedef29b6f889ec04/5ec7bfe42de1237ddb71fd6a/ev3-ultrasonic-sensor-driving-base.pdf) on **4** and build the [Cuboid](https://education.lego.com/v3/assets/blt293eea581807678a/blte4254820c190a5cb/5ec7bfe8bda9fc0fb1cde3fd/ev3-cuboid.pdf).
+Соберите [Приводную платформу](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) с левым мотором на порту **B** и правым мотором на порту **C**. Установите [Ультразвуковой датчик](https://education.lego.com/v3/assets/blt293eea581807678a/bltedef29b6f889ec04/5ec7bfe42de1237ddb71fd6a/ev3-ultrasonic-sensor-driving-base.pdf) на порт **4** и соберите [Кубоид](https://education.lego.com/v3/assets/blt293eea581807678a/blte4254820c190a5cb/5ec7bfe8bda9fc0fb1cde3fd/ev3-cuboid.pdf).
 
 #### ~ tutorialhint
 
-![Driving Base for Objects and Obstacles](/static/lessons/robot-trainer/objects-and-obstacles/build.png)
+![Приводная платформа для урока «Объекты и препятствия»](/static/lessons/robot-trainer/objects-and-obstacles/build.png)
 
-## Step 4 - Read the distance
+## Шаг 4 - Считайте расстояние
 
-Make a Boolean variable called `||variables:monitoring||`. Press Right once to show the `||sensors:ultrasonic distance||` in cm with `||brick:show value||` and use `||music:play tone||` to beep below 15 cm.
+Создайте логическую переменную `||variables:monitoring||`. Нажмите «Вправо» один раз, чтобы выводить `||sensors:ультразвук — расстояние||` в см с помощью `||brick:показать значение||` и подавать звуковой сигнал блоком `||music:проиграть тон||` при расстоянии меньше 15 см.
 
 #### ~ tutorialhint
 
@@ -44,9 +44,9 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 5 - Approach and back away
+## Шаг 5 - Подъезд и отъезд
 
-Add Left to end the monitor, stop below 6 cm, wait one second and reverse until the `||sensors:ultrasonic distance||` reading changes by more than 6 cm. Test with the Cuboid at two distances.
+Добавьте кнопку «Влево», чтобы завершить мониторинг, остановиться ближе 6 см, подождать одну секунду и отъехать назад, пока показание `||sensors:ультразвук — расстояние||` не изменится более чем на 6 см. Проверьте работу с кубоидом на двух разных расстояниях.
 
 #### ~ tutorialhint
 
@@ -69,9 +69,9 @@ brick.buttonLeft.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 6 - Start a slow approach
+## Шаг 6 - Начните медленное сближение
 
-Replace both events and the variable with an `||basic:on start||` program. Run at 20% and use a `||loops:while||` loop while the distance is at least 5 cm. Stop the motors after the loop.
+Замените оба события и переменную на программу в блоке `||basic:при начале||`. Запустите моторы на 20% и используйте цикл `||loops:пока||`, пока расстояние не меньше 5 см. Остановите моторы после цикла.
 
 #### ~ tutorialhint
 
@@ -83,9 +83,9 @@ while (sensors.ultrasonic4.distance() >= 5) {
 motors.largeBC.stop()
 ```
 
-## Step 7 - Change the warning
+## Шаг 7 - Измените предупреждение
 
-Replace the pause inside the loop. Subtract distance from 100 for `||music:set volume||`. Divide cm by 200 for seconds, or multiply by 5 for milliseconds.
+Замените паузу внутри цикла. Вычтите расстояние из 100 для блока `||music:установить громкость||`. Разделите расстояние в см на 200 для секунд или умножьте на 5 для миллисекунд.
 
 #### ~ tutorialhint
 
@@ -97,9 +97,9 @@ while (sensors.ultrasonic4.distance() >= 5) {
 }
 ```
 
-## Step 8 - Check your full program
+## Шаг 8 - Проверьте полную программу
 
-Compare your blocks with the complete challenge program.
+Сравните свои блоки с полной программой задания.
 
 #### ~ tutorialhint
 
@@ -113,10 +113,10 @@ while (sensors.ultrasonic4.distance() >= 5) {
 motors.largeBC.stop()
 ```
 
-## Step 9 - Download and test
+## Шаг 9 - Загрузите и проверьте
 
-**Download** to the EV3 Brick. Place the Cuboid about 40 cm away. Listen for shorter gaps and increasing volume. Check that the motors stop below 5 cm. Keep the sensor facing the flat side.
+**Загрузите** программу на модуль EV3. Поставьте кубоид примерно на расстоянии 40 см. Проследите, что паузы сокращаются, а громкость растёт. Убедитесь, что моторы останавливаются при расстоянии меньше 5 см. Направляйте датчик на плоскую сторону кубоида.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Objects and Obstacles](https://education.lego.com/en-us/lessons/ev3-robot-trainer/2-objects-and-obstacles/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Объекты и препятствия](https://education.lego.com/en-us/lessons/ev3-robot-trainer/2-objects-and-obstacles/).

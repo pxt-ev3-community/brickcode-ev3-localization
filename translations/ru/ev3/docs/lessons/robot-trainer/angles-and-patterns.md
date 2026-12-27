@@ -1,32 +1,32 @@
-# Angles and Patterns
+# Углы и фигуры
 
 ### @explicitHints true
 
-## Step 1 - Your challenge @unplugged
+## Шаг 1 - Ваша задача @unplugged
 
-How can the Driving Base make the same turn even when the wheels slip?
+Как приводная платформа может выполнять одинаковый поворот, даже когда колёса проскальзывают?
 
-**Duration:** 45-90 min. · **Level:** Intermediate · **Grades:** 6-8 (ages 11-14)
+**Продолжительность:** 45–90 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![Angles and Patterns](/static/lessons/robot-trainer/angles-and-patterns/cover.jpg)
+![Углы и фигуры](/static/lessons/robot-trainer/angles-and-patterns/cover.jpg)
 
-## Step 2 - Watch the lesson video @unplugged
+## Шаг 2 - Посмотрите видео к уроку @unplugged
 
-[![Watch Angles and Patterns](/static/lessons/robot-trainer/angles-and-patterns/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=d52b0f6a8d68f2a3db237f8066959073\&source=embed\&photo%5fid=55847242\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
+[![Смотреть «Углы и фигуры»](/static/lessons/robot-trainer/angles-and-patterns/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=d52b0f6a8d68f2a3db237f8066959073\&source=embed\&photo%5fid=55847242\&autoPlay=0\&autoMute=0\&hideBigPlay=1\&showDescriptions=0)
 
-[Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=d52b0f6a8d68f2a3db237f8066959073&source=embed&photo%5fid=55847242&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[Смотреть видео к уроку](https://legoeducation.23video.com/v.ihtml/player.html?token=d52b0f6a8d68f2a3db237f8066959073&source=embed&photo%5fid=55847242&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) with the left motor on **B** and the right motor on **C**. Connect the [Gyro Sensor](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt51ab0df04cfb5661/5ec7c14c1df2000f9ba978ef/ev3-gyro-sensor-driving-base.pdf) to **2**. Keep the robot still at startup and during each gyro reset.
+Соберите [Приводную платформу](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) с левым мотором на порту **B** и правым мотором на порту **C**. Подключите [Гироскопический датчик](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt51ab0df04cfb5661/5ec7c14c1df2000f9ba978ef/ev3-gyro-sensor-driving-base.pdf) к порту **2**. Держите робота неподвижно при запуске и во время каждого сброса гироскопа.
 
 #### ~ tutorialhint
 
-![Driving Base for Angles and Patterns](/static/lessons/robot-trainer/angles-and-patterns/build.png)
+![Приводная платформа для урока «Углы и фигуры»](/static/lessons/robot-trainer/angles-and-patterns/build.png)
 
-## Step 4 - Measure a pivot
+## Шаг 4 - Измерьте поворот на месте
 
-Use `||brick:on button left pressed||` for a 45° pivot at 40% followed by one wheel rotation. Use `||sensors:reset gyro||` before the turn and the absolute `||sensors:gyro angle||` so either sensor orientation works.
+Используйте `||brick:при нажатии кнопки «Влево»||` для разворота на 45° со скоростью 40% с последующим одним оборотом колеса. Перед поворотом используйте `||sensors:сброс гироскопа||` и берите абсолютное значение `||sensors:угол гироскопа||`, чтобы программа работала при любой ориентации датчика.
 
 #### ~ tutorialhint
 
@@ -42,9 +42,9 @@ brick.buttonLeft.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 5 - Try a pattern
+## Шаг 5 - Попробуйте траекторию
 
-Create a `||functions:pattern||` function and call it from `||brick:on button right pressed||`. Download and compare the two runs. Can you change the first turn to 90° and run the pattern after it?
+Создайте функцию `||functions:pattern||` и вызовите её из блока `||brick:при нажатии кнопки «Вправо»||`. Загрузите программу и сравните оба запуска. Сможете ли вы изменить первый поворот на 90° и выполнить эту фигуру после него?
 
 #### ~ tutorialhint
 
@@ -65,9 +65,9 @@ brick.buttonRight.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Step 6 - Build a reusable segment
+## Шаг 6 - Создайте переиспользуемый фрагмент
 
-Replace the experiments with one `||functions:segment||` function that takes an angle. Drive two rotations at 50% with `||motors:run||`, then spin with `||motors:steer motors||` at 10%. Stop two degrees early to allow for coasting.
+Замените эксперименты одной функцией `||functions:segment||`, принимающей угол. Проедьте два оборота со скоростью 50% с помощью `||motors:запустить||`, затем поверните на месте с помощью `||motors:рулевое управление||` на 10%. Останавливайтесь на два градуса раньше, чтобы компенсировать инерцию.
 
 #### ~ tutorialhint
 
@@ -83,11 +83,11 @@ function segment(angle: number) {
 }
 ```
 
-## Step 7 - Define the polygons
+## Шаг 7 - Задайте многоугольники
 
-Call `||functions:segment||` four times for a square and three times for a triangle using repeat loops. Why is the outside turn of the triangle 120°?
+Вызовите `||functions:segment||` четыре раза для квадрата и три раза для треугольника с помощью циклов повторения. Почему внешний угол поворота для треугольника равен 120°?
 
-The hint includes the segment function from the previous step. Keep that definition and add only square and triangle.
+Подсказка включает функцию segment из предыдущего шага. Сохраните это определение и добавьте только функции square и triangle.
 
 #### ~ tutorialhint
 
@@ -113,13 +113,13 @@ function triangle() {
 }
 ```
 
-## Step 8 - Order the calls
+## Шаг 8 - Задайте порядок вызовов
 
-In `||basic:on start||`, put the `||functions:square||` call in a repeat loop. Add a single `||functions:triangle||` call below the loop, outside it.
+В блоке `||basic:при начале||` поместите вызов `||functions:square||` внутрь цикла повторения. Добавьте один вызов `||functions:triangle||` ниже цикла, за его пределами.
 
-## Step 9 - Check your full program
+## Шаг 9 - Проверьте полную программу
 
-Compare your blocks with the complete challenge program.
+Сравните свои блоки с полной программой задания.
 
 #### ~ tutorialhint
 
@@ -149,10 +149,10 @@ for (let index = 0; index < 3; index++) {
 triangle()
 ```
 
-## Step 10 - Download and test
+## Шаг 10 - Загрузите и проверьте
 
-**Download** to the EV3 Brick. Leave space for both shapes. Mark the first corner and count three square laps before the triangle. Adjust the two-degree allowance if the corners drift.
+**Загрузите** программу на модуль EV3. Оставьте достаточно места для обеих фигур. Отметьте первый угол и отсчитайте три прохода квадрата перед треугольником. Скорректируйте поправку в два градуса, если углы смещаются.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [Angles and Patterns](https://education.lego.com/en-us/lessons/ev3-robot-trainer/5-angles-and-patterns/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Углы и фигуры](https://education.lego.com/en-us/lessons/ev3-robot-trainer/5-angles-and-patterns/).

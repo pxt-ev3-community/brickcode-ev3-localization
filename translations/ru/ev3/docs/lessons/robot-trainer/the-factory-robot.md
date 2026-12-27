@@ -1,28 +1,28 @@
-# The Factory Robot
+# Заводской робот
 
 ### @explicitHints true
 
-## Step 1 - Your challenge @unplugged
+## Шаг 1 - Ваша задача @unplugged
 
-Design two attachments or combine earlier designs. How close can you get to the center of the target and then to the charger without touching it?
+Сконструируйте два навесных модуля или объедините предыдущие конструкции. Насколько близко вы сможете подъехать к центру мишени, а затем к зарядной станции, не задев её?
 
-**Duration:** 90-120 min. · **Level:** Intermediate · **Grades:** 6-8 (ages 11-14)
+**Продолжительность:** 90–120 мин. · **Уровень:** Средний · **Классы:** 6–8 (возраст 11–14 лет)
 
-![The Factory Robot](/static/lessons/robot-trainer/the-factory-robot/cover.jpg)
+![Заводской робот](/static/lessons/robot-trainer/the-factory-robot/cover.jpg)
 
-## Step 2 - Lay out the factory floor @unplugged
+## Шаг 2 - Разметьте пол завода @unplugged
 
-[![Factory path with measurements](/static/lessons/robot-trainer/the-factory-robot/path.png)](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/)
+[![Заводской маршрут с размерами](/static/lessons/robot-trainer/the-factory-robot/path.png)](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/)
 
-Use black tape, a measuring tape and a marker to recreate the [factory path](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/). Mark the target circle and put a large object at the charging station.
+Используйте чёрную ленту, рулетку и маркер, чтобы воссоздать [заводской маршрут](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/). Отметьте целевой круг и поставьте крупный предмет у зарядной станции.
 
-## Step 3 - Build the robot
+## Шаг 3 - Соберите робота
 
-Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) with the left motor on **B** and the right motor on **C**. Build the [Cuboid](https://education.lego.com/v3/assets/blt293eea581807678a/blte4254820c190a5cb/5ec7bfe8bda9fc0fb1cde3fd/ev3-cuboid.pdf). For the sample solution combine the [Medium Motor](https://education.lego.com/v3/assets/blt293eea581807678a/blt5c3aa94ebe1a56ac/5ec7c08df1de13036f79abf7/ev3-medium-motor-driving-base.pdf) (**A**), [Gyro Sensor](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt51ab0df04cfb5661/5ec7c14c1df2000f9ba978ef/ev3-gyro-sensor-driving-base.pdf) (**2**), [Color Sensor Down](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf0abfd3aebba904b/5ec7c0f300455b25665ae803/ev3-rem-color-sensor-down-driving-base.pdf) (**3**) and [Ultrasonic Sensor](https://education.lego.com/v3/assets/blt293eea581807678a/bltedef29b6f889ec04/5ec7bfe42de1237ddb71fd6a/ev3-ultrasonic-sensor-driving-base.pdf) (**4**). Keep the gyro still during startup.
+Соберите [Приводную платформу](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltdb0d9e7188f73df5/5ec7bfb29b2ffb61d5c8091a/ev3-rem-driving-base.pdf) с левым мотором на порту **B** и правым мотором на порту **C**. Соберите [Кубоид](https://education.lego.com/v3/assets/blt293eea581807678a/blte4254820c190a5cb/5ec7bfe8bda9fc0fb1cde3fd/ev3-cuboid.pdf). Для образцового решения объедините [Средний мотор](https://education.lego.com/v3/assets/blt293eea581807678a/blt5c3aa94ebe1a56ac/5ec7c08df1de13036f79abf7/ev3-medium-motor-driving-base.pdf) (**A**), [Гироскопический датчик](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt51ab0df04cfb5661/5ec7c14c1df2000f9ba978ef/ev3-gyro-sensor-driving-base.pdf) (**2**), [Датчик цвета (вниз)](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf0abfd3aebba904b/5ec7c0f300455b25665ae803/ev3-rem-color-sensor-down-driving-base.pdf) (**3**) и [Ультразвуковой датчик](https://education.lego.com/v3/assets/blt293eea581807678a/bltedef29b6f889ec04/5ec7bfe42de1237ddb71fd6a/ev3-ultrasonic-sensor-driving-base.pdf) (**4**). Держите гироскоп неподвижно во время запуска.
 
-## Step 4 - Pick up the load
+## Шаг 4 - Подберите груз
 
-Create a `||functions:grabCuboid||` function. Approach slowly until the `||sensors:ultrasonic distance||` drops below 3.8 cm, stop and lower the arm by 100°. The EV3 reading is in whole cm.
+Создайте функцию `||functions:grabCuboid||`. Медленно приближайтесь, пока `||sensors:ультразвук — расстояние||` не опустится ниже 3.8 см, остановитесь и опустите захват на 100°. Датчик EV3 показывает расстояние в целых сантиметрах.
 
 #### ~ tutorialhint
 
@@ -37,9 +37,9 @@ function grabCuboid() {
 }
 ```
 
-## Step 5 - Aim for the center
+## Шаг 5 - Нацельтесь на центр
 
-Create a `||functions:dropOff||` function. Drive 4.8 rotations, turn past 43° at low speed using the `||sensors:gyro angle||` and travel 2.8 rotations before lifting the arm. Use the same starting mark each time.
+Создайте функцию `||functions:dropOff||`. Проедьте 4.8 оборота, поверните больше чем на 43° на малой скорости по показаниям `||sensors:угол гироскопа||` и проедьте 2.8 оборота, прежде чем поднять захват. Каждый раз стартуйте с одной и той же отметки.
 
 #### ~ tutorialhint
 
@@ -57,9 +57,9 @@ function dropOff() {
 }
 ```
 
-## Step 6 - Locate the edge
+## Шаг 6 - Найдите край линии
 
-Create a `||functions:findLine||` function. Reverse in an arc until the angle changes by more than 45°. Pivot onto black, then reverse slowly until the `||sensors:color sensor reflected light||` rises above 50%.
+Создайте функцию `||functions:findLine||`. Двигайтесь назад по дуге, пока угол не изменится более чем на 45°. Поверните на чёрную линию, затем медленно двигайтесь назад, пока `||sensors:датчик цвета — отражённый свет||` не превысит 50%.
 
 #### ~ tutorialhint
 
@@ -83,9 +83,9 @@ function findLine() {
 }
 ```
 
-## Step 7 - Approach the charger
+## Шаг 7 - Подъедьте к зарядной станции
 
-Create a `||functions:followLine||` function. Use the difference from 50% in `||motors:steer motors||`. Double the Classroom correction for BrickCode. Stop below 6 cm.
+Создайте функцию `||functions:followLine||`. Используйте разницу с 50% в блоке `||motors:рулевое управление||`. Удвойте коррекцию из EV3 Classroom для BrickCode. Остановитесь при расстоянии менее 6 см.
 
 #### ~ tutorialhint
 
@@ -99,9 +99,9 @@ function followLine() {
 }
 ```
 
-## Step 8 - Check your full program
+## Шаг 8 - Проверьте полную программу
 
-Put the four calls in order in `||basic:on start||`. Keep the function definitions separate.
+Поместите четыре вызова по порядку в блок `||basic:при начале||`. Определения функций оставьте отдельно.
 
 #### ~ tutorialhint
 
@@ -155,10 +155,10 @@ findLine()
 followLine()
 ```
 
-## Step 9 - Download and test
+## Шаг 9 - Загрузите и проверьте
 
-**Download** to the EV3 Brick. Test the first two calls alone first. Measure how far the Cuboid lands from the center. Then run all four calls and measure the gap at the charger. Change one value at a time.
+**Загрузите** программу на модуль EV3. Сначала проверьте только первые два вызова. Измерьте, насколько далеко от центра оказывается кубоид. Затем выполните все четыре вызова и измерьте зазор у зарядной станции. Изменяйте за раз только один параметр.
 
-### Source
+### Источник
 
-Adapted from the LEGO® Education MINDSTORMS® EV3 lesson [The Factory Robot](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/).
+Адаптировано из урока LEGO® Education MINDSTORMS® EV3 [Заводской робот](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/).
