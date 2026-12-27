@@ -17,7 +17,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
 })
 ```
 
-Der Editor funktioniert in [den meisten modernen Browsern](/browsers). Er funktioniert [offline](/offline) sobald er geladen wurde und benötigt keine Installation. Wirf einen Blick auf einige der [Funktionen](/about/editor-features) des Editors.
+The editor works in [most modern browsers](/browsers) and doesn't require any installation. An internet connection is currently required; see the [offline](/offline) page for details. Wirf einen Blick auf einige der [Funktionen](/about/editor-features) des Editors.
 
 ### ~ hint
 

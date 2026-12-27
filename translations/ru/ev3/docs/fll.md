@@ -19,7 +19,7 @@
 - Вам нужно установить последнюю прошивку на свой EV3. See the [Troubleshoot](/troubleshoot) page for instructions on how to do that.
 - Для загрузки программ необходимо соединить компьютер через USB с EV3.
 - You will need internet access and a browser on your computer to get to https://brickcode.org/.
-- You can also [use the editor offline](/offline) when an internet connection is unavailable.
+- If you need to work without internet access, see the [offline](/offline) page for current limitations and local hosting options.
 
 ### Я знаю LabView, а чем MakeCode отличается от него?
 
@@ -43,7 +43,7 @@ Go to https://brickcode.org/. Главный экран заполнен вид�
 
 ### Работает ли это редактор без интернета?
 
-Нет, редактор кэшируется в кэше браузера. See the [offline guide](/offline) for details on using MakeCode without internet access.
+No, an active internet connection is currently required to load BrickCode and compile programs. Offline PWA caching is not available yet — see the [offline](/offline) page for details and local hosting options.
 
 ### Как мне понять, для чего нужен тот или иной блок?
 

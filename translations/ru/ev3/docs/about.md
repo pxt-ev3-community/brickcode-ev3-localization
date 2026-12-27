@@ -17,7 +17,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Bumped, () => {
 })
 ```
 
-Редактор работает в [большинстве современных браузеров](/browsers). Он работает [автономном режиме](/offline) после загрузки и не требует установки. Взгляните на некоторые из [функций](/about/editor-features) редактора.
+The editor works in [most modern browsers](/browsers) and doesn't require any installation. An internet connection is currently required; see the [offline](/offline) page for details. Взгляните на некоторые из [функций](/about/editor-features) редактора.
 
 ### ~ hint
 
