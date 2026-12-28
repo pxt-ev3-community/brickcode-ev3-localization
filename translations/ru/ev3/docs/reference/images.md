@@ -1,8 +1,8 @@
-# Images
+# Изображения
 
-Create, draw, and transform monochrome images and graphics on the EV3 screen.
+Создавайте, рисуйте и преобразуйте монохромные изображения и графику на экране EV3.
 
-## Create
+## Создание
 
 ```cards
 images._spriteImage(img`.`)
@@ -11,7 +11,7 @@ images.screenImage().clone()
 image.getDimension(images.screenImage(), ImageDimension.Width)
 ```
 
-## Draw
+## Рисование
 
 ```cards
 brick.drawImage(images.screenImage(), img`.`, 0, 0)
@@ -22,7 +22,7 @@ brick.drawCircle(images.screenImage(), 10, 10, 5, 1)
 brick.fillCircle(images.screenImage(), 10, 10, 5)
 ```
 
-## Transform
+## Преобразование
 
 ```cards
 images.screenImage().flipX()
@@ -31,19 +31,19 @@ images.screenImage().rotated(ImageRotation.Deg90)
 images.screenImage().clear()
 ```
 
-## See also
+## См. также
 
-[sprite image](/reference/images/sprite-image),
-[create image](/reference/images/create),
-[clone](/reference/images/image/clone),
-[get dimension](/reference/images/get-dimension),
-[draw image](/reference/brick/draw-image),
-[draw line](/reference/images/draw-line),
-[draw rectangle](/reference/images/draw-rect),
-[fill rectangle](/reference/images/fill-rect),
-[draw circle](/reference/images/draw-circle),
-[fill circle](/reference/images/fill-circle),
-[flip horizontally](/reference/images/image/flip-x),
-[flip vertically](/reference/images/image/flip-y),
-[rotated](/reference/images/image/rotated),
-[clear](/reference/images/clear)
+[спрайт-изображение](/reference/images/sprite-image),
+[создать изображение](/reference/images/create),
+[клонировать](/reference/images/image/clone),
+[получить размер](/reference/images/get-dimension),
+[нарисовать изображение](/reference/brick/draw-image),
+[нарисовать линию](/reference/images/draw-line),
+[нарисовать прямоугольник](/reference/images/draw-rect),
+[закрасить прямоугольник](/reference/images/fill-rect),
+[нарисовать круг](/reference/images/draw-circle),
+[закрасить круг](/reference/images/fill-circle),
+[перевернуть горизонтально](/reference/images/image/flip-x),
+[перевернуть вертикально](/reference/images/image/flip-y),
+[повернуть](/reference/images/image/rotated),
+[очистить](/reference/images/clear)
