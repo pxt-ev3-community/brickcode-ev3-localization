@@ -1,4 +1,4 @@
-# Pause On Start
+# Пауза при запуске
 
 ## Introduction @unplugged
 

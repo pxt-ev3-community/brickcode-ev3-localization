@@ -31,7 +31,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 - Перетащите блок `||brick:on button||` из раздела «Кнопки» в секцию инструментов `||brick:Brick||`.
 - Перетащите блок экрана модуля `||brick:show mood||` внутрь блока `||brick:on button||`.
-- Change mood to `neutral`.
+- Измените настроение на `neutral` (нейтральное).
 
 ```block
 brick.showMood(moods.neutral)
@@ -82,11 +82,11 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 - Перетащите блок `||motors:run large A motor||` внутрь блока `||brick:on button||`.
 - Измените значение `large motor A` на `large motor D`.
 - Нажмите на значок **(+)**.
-- Change to `1` rotation.
+- Изменить на `1` вращение.
 
 **Загрузка.** Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
 
-## Did It Rotate?
+## Мотор вращается?
 
 Убедитесь, что мотор выполнил один оборот с мощностью 50 и затем прекратил работу.
 
@@ -156,7 +156,7 @@ sensors.color4.pauseUntilColorDetected(ColorSensorColor.Green)
 
 **Загрузка.** Нажмите на кнопку «**Загрузить**» и следуйте инструкциям на экране, чтобы загрузить свою программу в модуль EV3. Для запуска программы нажмите центральную кнопку на модуле EV3.
 
-## Place a Colored Brick in Front of the Color Sensor
+## Поместите цветной кубик перед датчиком цвета
 
 ![Изображение: цветные кубики перед датчиком цвета, руки человека, модуль EV3](/static/getting-started/14_ColorSensorWorking.png)
 

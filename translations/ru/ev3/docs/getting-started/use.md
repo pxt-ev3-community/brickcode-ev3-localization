@@ -26,7 +26,7 @@
 
 ### ~
 
-## Make It Move
+## Научите робота двигаться
 
 **Запрограммируйте:** создайте программу, которая заставит приводную платформу двигаться вперёд и остановиться на финишной линии, которая находится на расстоянии `1` метра от старта.
 
@@ -40,7 +40,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 - Перетащите блок `||motors:steer large motors B+C||` внутрь блока `||brick:on button||`.
 - Нажмите на значок **(+)**.
-- Change to `1` rotation.
+- Изменить вращение на `1`.
 
 ### ~hint
 
@@ -97,7 +97,7 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 
 - Перетащите блок мотора `||motors:tank large motors B+C||` внутрь блока `||brick:on button||`.
 - Перетащите блок ультразвукового датчика `||sensors:set ultrasonic 4||` и поместите его под блоком мотора.
-- Drag a `||sensors:pause until ultrasonic 4||` block and place it under the threshold block.
+- Перетащите блок `||sensors:пауза до ультразвуковой датчик [4]||` и поместите его под блоком порогового значения.
 - Перетащите блок `||motors:stop all motors||` и поместите его под блоком датчика.
 
 ### ~hint
@@ -117,4 +117,4 @@ sensors.ultrasonic4.setThreshold(UltrasonicSensorEvent.ObjectDetected, 10)
 **Поздравляем!**
 
 Можно двигаться дальше!
-Try a [Design Engineering](/lessons/design-engineering), [Coding Activities](/lessons/coding-activities), or [Maker](/lessons/maker) activity.
+Попробуйте задания разделов [«Инженерные проекты»](/lessons/design-engineering), [«Задания по программированию»](/lessons/coding-activities) или [«Мейкерство»](/lessons/maker).

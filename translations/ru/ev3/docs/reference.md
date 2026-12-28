@@ -7,7 +7,7 @@ motors.stopAll();
 brick.showMood(moods.sleeping);
 ```
 
-## Advanced
+## Дополнительно
 
 ```namespaces
 console.log("");

@@ -1,6 +1,6 @@
 # Датчики
 
-# Color
+# Датчик цвета
 
 ```cards
 sensors.color1.onColorDetected(ColorSensorColor.Blue, function () {})
@@ -12,7 +12,7 @@ sensors.color1.light(LightIntensityMode.Ambient)
 sensors.color(ColorSensorColor.Blue)
 ```
 
-## Touch
+## Датчик касания
 
 ```cards
 sensors.touch1.onEvent(ButtonEvent.Pressed, function () {})
@@ -21,7 +21,7 @@ sensors.touch1.isPressed()
 sensors.touch1.wasPressed()
 ```
 
-## Gyro
+## Гироскопический датчик
 
 ```cards
 sensors.gyro1.angle();
@@ -29,7 +29,7 @@ sensors.gyro1.rate();
 sensors.gyro1.reset();
 ```
 
-## Ultrasonic
+## Ультразвуковой датчик
 
 ```cards
 sensors.ultrasonic4.onEvent(UltrasonicSensorEvent.ObjectDetected, function () {});
@@ -37,7 +37,7 @@ sensors.ultrasonic1.distance();
 sensors.ultrasonic1.pauseUntil(UltrasonicSensorEvent.ObjectDetected);
 ```
 
-## Infrared
+## Инфракрасный датчик
 
 ```cards
 sensors.infrared1.onEvent(null, function () {});
@@ -46,7 +46,7 @@ sensors.infrared1.proximity();
 
 ```
 
-## Infrared beacon button
+## Инфракрасный пульт
 
 ```cards
 sensors.remoteButtonCenter.onEvent(ButtonEvent.Pressed, function () {})
@@ -56,7 +56,7 @@ sensors.remoteButtonCenter.wasPressed()
 sensors.infrared1.setRemoteChannel(null)
 ```
 
-## NXT Touch
+## Датчик касания NXT
 
 ```cards
 sensors.nxtTouch1.isPressed()
@@ -65,7 +65,7 @@ sensors.nxtTouch1.onEvent(ButtonEvent.Pressed, function () {})
 sensors.nxtTouch1.pauseUntil(ButtonEvent.Pressed)
 ```
 
-## NXT Light
+## NXT Датчик отражения
 
 ```cards
 sensors.nxtLight1.light(NXTLightIntensityMode.Reflected)
@@ -73,7 +73,7 @@ sensors.nxtLight1.setReflectedLightRange(3372, 445)
 sensors.nxtLight1.setAmbientLightRange(3411, 633)
 ```
 
-## NXT Sound
+## Датчик звука NXT
 
 ```cards
 sensors.nxtSound1.soundLevel(NXTSoundSensorMode.DbA)

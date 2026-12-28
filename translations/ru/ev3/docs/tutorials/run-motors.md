@@ -1,4 +1,4 @@
-# Run motors
+# Запуск моторов
 
 ## Introduction @unplugged
 
@@ -53,7 +53,7 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 
 ## Шаг 4
 
-Open the `||brick:Brick||` Toolbox drawer and drag out **2** `||brick:on button||` blocks. In the `||brick:on button||` blocks, use the drop-down menu to select the `left` and `right` buttons.
+Откройте `||brick:Контроллер||` в панели инструментов и перетащите **2** `||brick:при нажатии||` блоков. In the `||brick:on button||` blocks, use the drop-down menu to select the `left` and `right` buttons.
 
 ```blocks
 brick.buttonUp.onEvent(ButtonEvent.Pressed, function () {
