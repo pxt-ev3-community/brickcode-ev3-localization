@@ -1,20 +1,20 @@
-# rgb Raw
+# сырые RGB
 
-Get the current raw red, green, and blue light values from the color sensor as an array.
+Получить текущие сырые значения красного, зелёного и синего света с датчика цвета в виде массива.
 
 ```sig
 sensors.color1.rgbRaw()
 ```
 
-The sensor switches to raw RGB mode and returns an array of three numbers `[red, green, blue]`. These raw measurements are useful when you want finer color separation than the preset `||sensors:color||` values provide.
+Датчик переключается в режим сырых значений RGB и возвращает массив из трёх чисел `[red, green, blue]`. Эти сырые измерения полезны, когда требуется более точное различение цветов, чем дают предустановленные значения блока `||sensors:цвет||`.
 
-## Returns
+## Возвращает
 
-- an [array](/types/array) of three [number](/types/number) values representing the raw `[red, green, blue]` readings.
+- [массив](/types/array) из трёх [числовых](/types/number) значений, представляющих сырые показания `[red, green, blue]`.
 
-## Example
+## Пример
 
-Continuously read the raw RGB values from `color 1` and display them on the brick screen.
+Непрерывно считывать сырые значения RGB с датчика `цвета 1` и выводить их на экран контроллера.
 
 ```blocks
 forever(function () {
@@ -25,6 +25,6 @@ forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[color](/reference/sensors/color-sensor/color), [light](/reference/sensors/color-sensor/light)
+[цвет](/reference/sensors/color-sensor/color), [свет](/reference/sensors/color-sensor/light)
