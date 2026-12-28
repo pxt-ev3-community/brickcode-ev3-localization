@@ -1,18 +1,18 @@
-# clear Line
+# очистить строку
 
-Clear a single line of text on the brick's screen.
+Очистить одну строку текста на экране контроллера.
 
 ```sig
 brick.clearLine(1)
 ```
 
-## Parameters
+## Параметры
 
-- **line**: the line [number](/types/number) on the screen to clear (`1` to `12`, starting at line `1`).
+- **line**: номер строки экрана ([число](/types/number)) для очистки (от `1` до `12`, нумерация с `1`).
 
-## Example
+## Пример
 
-Show two lines of text on the screen, wait `2` seconds, and then clear only the first line.
+Вывести на экран две строки текста, подождать `2` секунды и очистить только первую строку.
 
 ```blocks
 brick.showString("First line", 1);
@@ -21,6 +21,6 @@ pause(2000);
 brick.clearLine(1);
 ```
 
-## See also
+## См. также
 
-[clear lines](/reference/brick/clear-lines), [clear screen](/reference/brick/clear-screen), [show string](/reference/brick/show-string)
+[очистить строки](/reference/brick/clear-lines), [очистить экран](/reference/brick/clear-screen), [показать строку](/reference/brick/show-string)

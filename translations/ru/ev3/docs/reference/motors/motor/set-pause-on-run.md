@@ -1,24 +1,24 @@
-# set Pause On Run
+# установить ожидание завершения
 
-Set whether the program pauses while a motor moves for a given distance or duration.
+Задать, должна ли программа ждать завершения движения мотора на указанную дистанцию или время.
 
 ```sig
 motors.largeA.setPauseOnRun(false)
 ```
 
-By default, when you run a motor or motor pair for a specified duration or rotation distance (using `||motors:run||`, `||motors:ramp||`, `||motors:tank||`, or `||motors:steer||`), the program waits until that movement finishes before continuing to the next block.
+По умолчанию, когда вы запускаете мотор или пару моторов на заданную длительность или количество оборотов (с помощью `||motors:Запустить||`, `||motors:плавно запустить||`, `||motors:Независимое управление||` или `||motors:Рулевое управление||`), программа ждёт завершения этого движения перед переходом к следующему блоку.
 
-If you set pause on run to `false`, the program continues immediately after starting the motor movement. This lets you start multiple motors at the same time or run other code while the motor is moving. You can use `||motors:pause until ready||` later if you want to wait until the motor finishes.
+Если установить ожидание завершения в `false`, выполнение программы продолжится сразу после запуска мотора. Это позволяет запускать несколько моторов одновременно или выполнять другой код, пока мотор движется. Позже вы можете использовать блок `||motors:пауза до готовности||`, чтобы дождаться завершения работы мотора.
 
-Pause on run is **ON** (`true`) by default when your program starts.
+При запуске программы ожидание завершения по умолчанию **ВКЛЮЧЕНО** (`true`).
 
-## Parameters
+## Параметры
 
-- **brake**: a [boolean](/types/boolean) value: `true` to pause the program until the movement finishes, or `false` to continue program execution immediately.
+- **brake**: [логическое значение](/types/boolean): `true`, чтобы ждать завершения движения, или `false`, чтобы продолжить выполнение программы сразу.
 
-## Example
+## Пример
 
-Start motor **A** and motor **B** at the same time for `2` rotations without pausing, then wait until both motors have finished moving.
+Одновременно запустить мотор **A** и мотор **B** на `2` оборота без паузы, а затем дождаться завершения движения обоих моторов.
 
 ```blocks
 motors.largeA.setPauseOnRun(false)
@@ -29,6 +29,6 @@ motors.largeA.pauseUntilReady()
 motors.largeB.pauseUntilReady()
 ```
 
-## See also
+## См. также
 
-[pause until ready](/reference/motors/motor/pause-until-ready), [run](/reference/motors/motor/run), [set brake](/reference/motors/motor/set-brake)
+[пауза до готовности](/reference/motors/motor/pause-until-ready), [Запустить](/reference/motors/motor/run), [установить тип торможения](/reference/motors/motor/set-brake)

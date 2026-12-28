@@ -1,18 +1,18 @@
-# volume
+# громкость
 
-Get the current output volume of the sound synthesizer.
+Получить текущую выходную громкость звукового синтезатора.
 
 ```sig
 music.volume()
 ```
 
-## Returns
+## Возвращает
 
-- a [number](/types/number) representing the current volume level, from `0` (silent) to `100` (maximum volume).
+- [число](/types/number), обозначающее текущий уровень громкости от `0` (без звука) до `100` (максимальная громкость).
 
-## Example
+## Пример
 
-Show the current sound volume on the brick screen, then set it to `75` and show the updated value.
+Показать текущую громкость звука на экране контроллера, затем установить значение `75` и вывести обновлённую громкость.
 
 ```blocks
 brick.showValue("before", music.volume(), 1)
@@ -20,6 +20,6 @@ music.setVolume(75)
 brick.showValue("after", music.volume(), 2)
 ```
 
-## See also
+## См. также
 
-[set volume](/reference/music/set-volume), [play sound effect](/reference/music/play-sound-effect), [play tone](/reference/music/play-tone)
+[установить громкость](/reference/music/set-volume), [воспроизвести звуковой эффект](/reference/music/play-sound-effect), [воспроизвести мелодию](/reference/music/play-tone)

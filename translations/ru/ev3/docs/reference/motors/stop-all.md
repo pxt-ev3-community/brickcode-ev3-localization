@@ -10,7 +10,7 @@ motors.stopAll();
 
 ## Пример
 
-Tank the EV3 Brick forward at half speed for 5 seconds and then stop.
+Запустить приводную платформу EV3 вперёд на половине скорости на 5 секунд и затем остановиться.
 
 ```blocks
 motors.largeAB.tank(50, 50);
@@ -20,7 +20,7 @@ motors.stopAll();
 
 ## Смотрите также
 
-[stop](/reference/motors/motor/stop),
-[reset](/reference/motors/motor/reset),
-[reset-all](/reference/motors/reset-all),
-[set brake](/reference/motors/motor/set-brake)
+[остановить](/reference/motors/motor/stop),
+[перезапуск](/reference/motors/motor/reset),
+[сбросить все моторы](/reference/motors/reset-all),
+[установить тип торможения](/reference/motors/motor/set-brake)

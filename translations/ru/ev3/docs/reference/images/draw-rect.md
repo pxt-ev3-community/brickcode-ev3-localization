@@ -1,30 +1,30 @@
-# Draw Rectangle
+# нарисовать прямоугольник
 
-Draw a rectangle outline on an image or the screen.
+Нарисовать контур прямоугольника на изображении или на экране.
 
 ```sig
 brick.drawRect(images.screenImage(), 0, 0, 20, 20, 1)
 ```
 
-The border is drawn inward inside the specified `width` and `height` bounds.
+Рамка рисуется внутрь от границ указанной ширины `width` и высоты `height`.
 
-## Parameters
+## Параметры
 
-- **picture**: the target [Image](/types/image) to draw on (defaults to `screen`).
-- **x**: the horizontal coordinate of the top-left corner.
-- **y**: the vertical coordinate of the top-left corner.
-- **w**: the rectangle width in pixels.
-- **h**: the rectangle height in pixels.
-- **width**: _(optional)_ the border thickness in pixels (`1` to `10`, defaults to `1`).
+- **picture**: целевое изображение [Image](/types/image) для рисования (по умолчанию `screen` — экран).
+- **x**: координата верхнего левого угла по горизонтали.
+- **y**: координата верхнего левого угла по вертикали.
+- **w**: ширина прямоугольника в пикселях.
+- **h**: высота прямоугольника в пикселях.
+- **width**: _(необязательно)_ толщина рамки в пикселях (от `1` до `10`, по умолчанию `1`).
 
-## Example
+## Пример
 
-Draw a framed box with a `2`-pixel border on the EV3 screen.
+Нарисовать рамку с толщиной границы `2` пикселя на экране EV3.
 
 ```blocks
 brick.drawRect(images.screenImage(), 20, 20, 138, 88, 2)
 ```
 
-## See also
+## См. также
 
-[fill rectangle](/reference/images/fill-rect), [draw line](/reference/images/draw-line), [draw circle](/reference/images/draw-circle)
+[закрасить прямоугольник](/reference/images/fill-rect), [нарисовать линию](/reference/images/draw-line), [нарисовать круг](/reference/images/draw-circle)

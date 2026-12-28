@@ -1,45 +1,45 @@
-# motor
+# мотор
 
-Get the left or right single motor from a synchronized motor pair.
+Получить левый или правый одиночный мотор из синхронизированной пары моторов.
 
 ```sig
 motors.largeBC.motor(MotorPairSide.Left)
 ```
 
-Use **motor** when you work with a motor pair (or a variable holding one) and need to access just one of its motors — for example, to read the encoder angle or speed, clear its counter, run it independently, or configure its properties.
+Используйте **мотор**, когда вы работаете с парой моторов (или переменной с ней) и нужно обратиться только к одному из моторов — например, считать угол энкодера или скорость, сбросить счётчик, запустить отдельно или настроить его параметры.
 
-Each built-in motor pair maps its **left** and **right** sides to the following individual motors:
+Каждая встроенная пара моторов сопоставляет свою **левую** и **правую** стороны со следующими отдельными моторами:
 
-| Motor pair       | Left (`MotorPairSide.Left`) | Right (`MotorPairSide.Right`) |
-| ---------------- | --------------------------- | ----------------------------- |
-| `motors.largeBC` | `motors.largeB`             | `motors.largeC`               |
-| `motors.largeAD` | `motors.largeA`             | `motors.largeD`               |
-| `motors.largeAB` | `motors.largeA`             | `motors.largeB`               |
-| `motors.largeCD` | `motors.largeC`             | `motors.largeD`               |
+| Пара моторов     | Левый (`MotorPairSide.Left`) | Правый (`MotorPairSide.Right`) |
+| ---------------- | ---------------------------- | ------------------------------ |
+| `motors.largeBC` | `motors.largeB`              | `motors.largeC`                |
+| `motors.largeAD` | `motors.largeA`              | `motors.largeD`                |
+| `motors.largeAB` | `motors.largeA`              | `motors.largeB`                |
+| `motors.largeCD` | `motors.largeC`              | `motors.largeD`                |
 
-The returned object is the exact same `Motor` instance as the individual motor (for example, `motors.largeBC.motor(MotorPairSide.Left)` is `motors.largeB`), so settings such as [brake](/reference/motors/motor/set-brake), [inverted](/reference/motors/motor/set-inverted), and [regulated](/reference/motors/motor/set-regulated) are shared between them.
+Возвращаемый объект является тем же самым экземпляром `Motor`, что и отдельный мотор (например, `motors.largeBC.motor(MotorPairSide.Left)` — это `motors.largeB`), поэтому такие настройки, как [торможение](/reference/motors/motor/set-brake), [реверс](/reference/motors/motor/set-inverted) и [регулирование](/reference/motors/motor/set-regulated), у них общие.
 
 ## ~hint
 
-Each motor pair and each individual motor stores its own independent set of settings: [setBrake](/reference/motors/motor/set-brake), [setBrakeSettleTime](/reference/motors/motor/set-brake-settle-time), [setInverted](/reference/motors/motor/set-inverted), [setRegulated](/reference/motors/motor/set-regulated), [setRunPhase](/reference/motors/motor/set-run-phase), and `setPauseOnRun`.
+Каждая пара моторов и каждый отдельный мотор хранят собственный независимый набор настроек: [setBrake](/reference/motors/motor/set-brake), [setBrakeSettleTime](/reference/motors/motor/set-brake-settle-time), [setInverted](/reference/motors/motor/set-inverted), [setRegulated](/reference/motors/motor/set-regulated), [setRunPhase](/reference/motors/motor/set-run-phase) и `setPauseOnRun`.
 
-Changing these settings on the motor pair affects only the pair's own operations (`tank`, `steer`, `run`, `ramp`, `stop`), not the individual motor returned by **motor** — and vice versa. Hardware state (encoder counters and commands sent to the port) is shared because it refers to the same physical motor.
+Изменение этих настроек для пары моторов влияет только на операции самой пары (`tank`, `steer`, `run`, `ramp`, `stop`), а не на отдельный мотор, возвращаемый через **мотор** — и наоборот. Аппаратное состояние (счётчики энкодеров и команды, отправляемые в порт) является общим, так как относится к одному и тому же физическому мотору.
 
 ## ~
 
-## Parameters
+## Параметры
 
-- **side**: the side of the motor pair to select. Use `MotorPairSide.Left` for the first motor or `MotorPairSide.Right` for the second motor.
+- **side**: выбираемая сторона пары моторов. Используйте `MotorPairSide.Left` для первого мотора или `MotorPairSide.Right` для второго мотора.
 
-## Returns
+## Возвращает
 
-- a `Motor` instance representing the selected motor from the pair. You can plug it into any single-motor or universal motor block such as [angle](/reference/motors/motor/angle), [speed](/reference/motors/motor/speed), [clear counts](/reference/motors/motor/clear-counts), [run](/reference/motors/motor/run), [stop](/reference/motors/motor/stop), or [reset](/reference/motors/motor/reset).
+- экземпляр `Motor`, представляющий выбранный мотор из пары. Его можно подставить в любой блок для одиночного или универсального мотора, например [угол](/reference/motors/motor/angle), [скорость](/reference/motors/motor/speed), [сбросить счётчики энкодера](/reference/motors/motor/clear-counts), [Запустить](/reference/motors/motor/run), [остановить](/reference/motors/motor/stop) или [перезапуск](/reference/motors/motor/reset).
 
-## Examples
+## Примеры
 
-### Read the encoder angle of one motor
+### Чтение угла энкодера одного мотора
 
-Store the **B+C** motor pair in a `chassisMotors` variable, reset it, drive forward for 2 seconds at 50% speed, stop, and show the left motor's encoder angle on the brick screen. To switch to another pair of ports later, you only need to change `chassisMotors` in one place.
+Сохраните пару моторов **B+C** в переменную `chassisMotors`, сбросьте её, двигайтесь вперёд 2 секунды на скорости 50%, остановитесь и выведите угол энкодера левого мотора на экран контроллера. Чтобы позже переключиться на другую пару портов, достаточно изменить `chassisMotors` в одном месте.
 
 ```blocks
 let chassisMotors = motors.largeBC
@@ -50,9 +50,9 @@ let leftAngle = chassisMotors.motor(MotorPairSide.Left).angle()
 brick.showValue("left angle", leftAngle, 1)
 ```
 
-### Reset and monitor the right motor encoder
+### Сброс и отслеживание энкодера правого мотора
 
-Clear the right motor's encoder counter using `chassisMotors`, drive forward, and continuously display the right motor's rotation angle.
+Сбросьте счётчик энкодера правого мотора через `chassisMotors`, начните движение вперёд и непрерывно отображайте угол поворота правого мотора.
 
 ```blocks
 let chassisMotors = motors.largeBC
@@ -64,6 +64,6 @@ forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[tank](/reference/motors/synced/tank), [steer](/reference/motors/synced/steer), [angle](/reference/motors/motor/angle), [speed](/reference/motors/motor/speed), [clear counts](/reference/motors/motor/clear-counts)
+[Независимое управление](/reference/motors/synced/tank), [Рулевое управление](/reference/motors/synced/steer), [угол](/reference/motors/motor/angle), [скорость](/reference/motors/motor/speed), [сбросить счётчики энкодера](/reference/motors/motor/clear-counts)

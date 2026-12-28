@@ -24,7 +24,7 @@ Read about [touch sensors](/reference/sensors/touch-sensor) and using them as to
 
 ## Возвращает
 
-- a [boolean](/types/boolean): `true` if the button is pressed, `false` if the button is not pressed
+- [логическое значение](/types/boolean): `true`, если кнопка нажата, или `false`, если кнопка не нажата
 
 ## Пример
 

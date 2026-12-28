@@ -1,27 +1,27 @@
-# Fill Rectangle
+# закрасить прямоугольник
 
-Draw a solid filled rectangle on an image or the screen.
+Нарисовать сплошной закрашенный прямоугольник на изображении или на экране.
 
 ```sig
 brick.fillRect(images.screenImage(), 0, 0, 20, 20)
 ```
 
-## Parameters
+## Параметры
 
-- **picture**: the target [Image](/types/image) to draw on (defaults to `screen`).
-- **x**: the horizontal coordinate of the top-left corner.
-- **y**: the vertical coordinate of the top-left corner.
-- **w**: the rectangle width in pixels.
-- **h**: the rectangle height in pixels.
+- **picture**: целевое изображение [Image](/types/image) для рисования (по умолчанию `screen` — экран).
+- **x**: координата верхнего левого угла по горизонтали.
+- **y**: координата верхнего левого угла по вертикали.
+- **w**: ширина прямоугольника в пикселях.
+- **h**: высота прямоугольника в пикселях.
 
-## Example
+## Пример
 
-Draw a solid `60` by `30` bar on the EV3 screen.
+Нарисовать закрашенную полосу размером `60` на `30` на экране EV3.
 
 ```blocks
 brick.fillRect(images.screenImage(), 50, 45, 60, 30)
 ```
 
-## See also
+## См. также
 
-[draw rectangle](/reference/images/draw-rect), [fill circle](/reference/images/fill-circle), [draw line](/reference/images/draw-line)
+[нарисовать прямоугольник](/reference/images/draw-rect), [закрасить круг](/reference/images/fill-circle), [нарисовать линию](/reference/images/draw-line)

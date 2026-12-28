@@ -63,7 +63,7 @@ motors.largeB.run(-25)
 
 ## Несколько двигателей
 
-При использовании блока**запустить** с несколькими двигателями нет никакой гарантии, что их скорость останется синхронизированной. Use [tank](/reference/motors/synced/tank) or [steer](/reference/motors/synced/steer) for synchronized motor operations.
+При использовании блока**запустить** с несколькими двигателями нет никакой гарантии, что их скорость останется синхронизированной. Для синхронного управления двумя моторами используйте [Независимое управление](/reference/motors/synced/tank) или [Рулевое управление](/reference/motors/synced/steer).
 
 ```blocks
 motors.largeBC.run(50)

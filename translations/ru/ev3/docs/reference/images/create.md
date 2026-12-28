@@ -1,25 +1,25 @@
-# Create Image
+# создать изображение
 
-Create a new empty image with the specified width and height.
+Создать новое пустое изображение с указанной шириной и высотой.
 
 ```sig
 images.createImage(178, 128)
 ```
 
-You can draw shapes and sprites onto an offscreen image created with `create image`, and then display the finished buffer on the EV3 screen with [draw image](/reference/brick/draw-image).
+Вы можете рисовать фигуры и спрайты в закадровом изображении, созданном с помощью `create image`, а затем вывести готовый буфер на экран EV3 блоком [нарисовать изображение](/reference/brick/draw-image).
 
-## Parameters
+## Параметры
 
-- **width**: the width of the new image in pixels (defaults to `178` for full screen width).
-- **height**: the height of the new image in pixels (defaults to `128` for full screen height).
+- **width**: ширина нового изображения в пикселях (по умолчанию `178` — полная ширина экрана).
+- **height**: высота нового изображения в пикселях (по умолчанию `128` — полная высота экрана).
 
-## Returns
+## Возвращает
 
-- a new blank [Image](/types/image) of size `width` by `height`.
+- новое пустое [Изображение](/types/image) размером `width` на `height`.
 
-## Example
+## Пример
 
-Create a `40` by `40` image buffer, draw a rectangle inside it, and show it on the screen.
+Создать буфер изображения `40` на `40`, нарисовать в нём прямоугольник и круг и вывести его на экран.
 
 ```blocks
 let picture = images.createImage(40, 40)
@@ -28,6 +28,6 @@ brick.fillCircle(picture, 20, 20, 10)
 brick.drawImage(images.screenImage(), picture, 60, 40)
 ```
 
-## See also
+## См. также
 
-[clone](/reference/images/image/clone), [draw image](/reference/brick/draw-image), [clear](/reference/images/clear)
+[клонировать](/reference/images/image/clone), [нарисовать изображение](/reference/brick/draw-image), [очистить](/reference/images/clear)

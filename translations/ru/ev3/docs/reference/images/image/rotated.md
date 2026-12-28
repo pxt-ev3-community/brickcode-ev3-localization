@@ -1,24 +1,24 @@
-# Rotated
+# повернуть
 
-Return a new image rotated by `90°`, `180°`, or `-90°`.
+Вернуть новое изображение, повёрнутое на `90°`, `180°` или `-90°`.
 
 ```sig
 images.screenImage().rotated(ImageRotation.Deg90)
 ```
 
-This operation does not modify the original image.
+Эта операция не изменяет исходное изображение.
 
-## Parameters
+## Параметры
 
-- **deg**: the rotation angle (`90°`, `180°`, or `-90°`).
+- **deg**: угол поворота (`90°`, `180°` или `-90°`).
 
-## Returns
+## Возвращает
 
-- a new rotated [Image](/types/image).
+- новое повёрнутое изображение [Image](/types/image).
 
-## Example
+## Пример
 
-Rotate an arrow sprite `90°` clockwise and draw both versions on the screen.
+Повернуть спрайт стрелки на `90°` по часовой стрелке и нарисовать оба варианта на экране.
 
 ```blocks
 let arrow = img`
@@ -33,6 +33,6 @@ brick.drawImage(images.screenImage(), arrow, 40, 50)
 brick.drawImage(images.screenImage(), turned, 90, 50)
 ```
 
-## See also
+## См. также
 
-[flip horizontally](/reference/images/image/flip-x), [flip vertically](/reference/images/image/flip-y), [clone](/reference/images/image/clone)
+[перевернуть горизонтально](/reference/images/image/flip-x), [перевернуть вертикально](/reference/images/image/flip-y), [клонировать](/reference/images/image/clone)

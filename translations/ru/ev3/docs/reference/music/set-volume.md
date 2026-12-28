@@ -1,8 +1,8 @@
 # @extends
 
-## Example #example
+## Пример #example
 
-Play a tyrannosaurus roar at half volume.
+Воспроизвести рёв тираннозавра на половинной громкости.
 
 ```blocks
 music.setVolume(50)

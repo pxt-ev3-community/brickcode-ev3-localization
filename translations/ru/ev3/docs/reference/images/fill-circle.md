@@ -1,26 +1,26 @@
-# Fill Circle
+# закрасить круг
 
-Draw a solid filled circle on an image or the screen.
+Нарисовать сплошной закрашенный круг на изображении или на экране.
 
 ```sig
 brick.fillCircle(images.screenImage(), 10, 10, 5)
 ```
 
-## Parameters
+## Параметры
 
-- **picture**: the target [Image](/types/image) to draw on (defaults to `screen`).
-- **cx**: the horizontal coordinate of the circle center.
-- **cy**: the vertical coordinate of the circle center.
-- **r**: the radius of the circle in pixels.
+- **picture**: целевое изображение [Image](/types/image) для рисования (по умолчанию `screen` — экран).
+- **cx**: координата центра круга по горизонтали.
+- **cy**: координата центра круга по вертикали.
+- **r**: радиус круга в пикселях.
 
-## Example
+## Пример
 
-Draw a filled circle of radius `25` at the center of the EV3 screen.
+Нарисовать закрашенный круг радиусом `25` в центре экрана EV3.
 
 ```blocks
 brick.fillCircle(images.screenImage(), 89, 64, 25)
 ```
 
-## See also
+## См. также
 
-[draw circle](/reference/images/draw-circle), [fill rectangle](/reference/images/fill-rect), [draw line](/reference/images/draw-line)
+[нарисовать круг](/reference/images/draw-circle), [закрасить прямоугольник](/reference/images/fill-rect), [нарисовать линию](/reference/images/draw-line)

@@ -1,3 +1,3 @@
-# play Sound Until Done
+# воспроизвести звук и ждать завершения
 
-This function is not enabled for @boardname@.
+Эта функция не поддерживается на @boardname@.

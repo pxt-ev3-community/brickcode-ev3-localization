@@ -1,28 +1,28 @@
-# Draw Line
+# нарисовать линию
 
-Draw a straight line between two points on an image or the screen.
+Нарисовать прямую линию между двумя точками на изображении или на экране.
 
 ```sig
 brick.drawLine(images.screenImage(), 0, 0, 10, 10, 1)
 ```
 
-## Parameters
+## Параметры
 
-- **picture**: the target [Image](/types/image) to draw on (defaults to `screen`).
-- **x0**: the horizontal starting coordinate (`0` to `177` on screen).
-- **y0**: the vertical starting coordinate (`0` to `127` on screen).
-- **x1**: the horizontal ending coordinate (`0` to `177` on screen).
-- **y1**: the vertical ending coordinate (`0` to `127` on screen).
-- **width**: _(optional)_ the line thickness in pixels (`1` to `10`, defaults to `1`).
+- **picture**: целевое изображение [Image](/types/image) для рисования (по умолчанию `screen` — экран).
+- **x0**: начальная координата по горизонтали (от `0` до `177` на экране).
+- **y0**: начальная координата по вертикали (от `0` до `127` на экране).
+- **x1**: конечная координата по горизонтали (от `0` до `177` на экране).
+- **y1**: конечная координата по вертикали (от `0` до `127` на экране).
+- **width**: _(необязательно)_ толщина линии в пикселях (от `1` до `10`, по умолчанию `1`).
 
-## Example
+## Пример
 
-Draw a diagonal `3`-pixel thick line across the EV3 screen.
+Нарисовать диагональную линию толщиной `3` пикселя через весь экран EV3.
 
 ```blocks
 brick.drawLine(images.screenImage(), 10, 10, 167, 117, 3)
 ```
 
-## See also
+## См. также
 
-[draw rectangle](/reference/images/draw-rect), [draw circle](/reference/images/draw-circle), [draw image](/reference/brick/draw-image)
+[нарисовать прямоугольник](/reference/images/draw-rect), [нарисовать круг](/reference/images/draw-circle), [нарисовать изображение](/reference/brick/draw-image)

@@ -1,22 +1,22 @@
-# pause Until Stalled
+# пауза до стопора
 
-Pause the program until the motor stops turning (stalls).
+Приостановить выполнение программы до тех пор, пока мотор не перестанет вращаться (упрётся в препятствие).
 
 ```sig
 motors.largeA.pauseUntilStalled()
 ```
 
-The block monitors the motor's rotation angle and pauses until the motor stops moving (for example, when a mechanical arm reaches a physical stop or an obstacle blocks the wheel).
+Блок отслеживает угол поворота мотора и ставит программу на паузу, пока мотор не остановится (например, когда механический манипулятор доходит до физического упора или препятствие блокирует колесо).
 
-You can optionally specify a maximum timeout in milliseconds so the program continues even if the motor does not stall within that time.
+При желании можно указать максимальное время ожидания в миллисекундах, чтобы программа продолжилась, даже если мотор не застопорится за это время.
 
-## Parameters
+## Параметры
 
-- **timeOut**: _(optional)_ a [number](/types/number) specifying the maximum time to wait, in milliseconds.
+- **timeOut**: _(необязательно)_ [число](/types/number), задающее максимальное время ожидания в миллисекундах.
 
-## Example
+## Пример
 
-Run motor **A** at `30%` speed until it stalls against a stop, then stop the motor and show a message on the screen.
+Запустить мотор **A** на скорости `30%`, пока он не упрётся в ограничитель, затем остановить мотор и вывести сообщение на экран.
 
 ```blocks
 motors.largeA.run(30)
@@ -25,6 +25,6 @@ motors.largeA.stop()
 brick.showString("Motor stalled!", 1)
 ```
 
-## See also
+## См. также
 
-[pause until ready](/reference/motors/motor/pause-until-ready), [run](/reference/motors/motor/run), [stop](/reference/motors/motor/stop)
+[пауза до готовности](/reference/motors/motor/pause-until-ready), [Запустить](/reference/motors/motor/run), [остановить](/reference/motors/motor/stop)

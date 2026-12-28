@@ -6,8 +6,8 @@ Allows to specify an acceleration or deceleration phases for run commands.
 motors.largeD.setRunPhase(MovePhase.Acceleration, 1, MoveUnit.Seconds)
 ```
 
-Once the run phase is specified on a motor (or pair of motors),
-it will be automatically applied to [run](/reference/motors/motor/run) commands.
+После того как фаза работы задана для мотора (или пары моторов),
+она будет автоматически применяться к командам [Запустить](/reference/motors/motor/run).
 
 ## Time vs Rotation
 

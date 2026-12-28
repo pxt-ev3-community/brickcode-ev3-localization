@@ -1,23 +1,23 @@
-# Draw Image
+# нарисовать изображение
 
-Draw an image onto another image or the brick's screen at specified coordinates.
+Нарисовать изображение поверх другого изображения или на экране контроллера в указанных координатах.
 
 ```sig
 brick.drawImage(images.screenImage(), null, 0, 0)
 ```
 
-You can draw an image directly on the screen (or onto another [Image](/types/image) buffer) at specified X and Y coordinates. The sprite editor lets you draw custom monochrome pixel art, or you can supply an image asset created in the Asset Editor.
+Вы можете рисовать изображение прямо на экране (или на другом буфере [Image](/types/image)) в заданных координатах X и Y. Редактор спрайтов позволяет нарисовать собственную монохромную пиксельную графику, либо можно использовать изображение из раздела «Мои ресурсы».
 
-## Parameters
+## Параметры
 
-- **picture**: the target [Image](/types/image) (defaults to `screen`).
-- **image**: an [Image](/types/image) to draw. Click on the image parameter in the block to open the pixel art editor, or select an asset from "My Assets".
-- **x**: the horizontal position to start drawing (0 to 177 on screen).
-- **y**: the vertical position to start drawing (0 to 127 on screen).
+- **picture**: целевое изображение [Image](/types/image) (по умолчанию `screen` — экран).
+- **image**: изображение [Image](/types/image), которое нужно нарисовать. Нажмите на параметр изображения в блоке, чтобы открыть редактор пиксельной графики или выбрать ресурс из «Мои ресурсы».
+- **x**: позиция по горизонтали для начала рисования (от 0 до 177 на экране).
+- **y**: позиция по вертикали для начала рисования (от 0 до 127 на экране).
 
-## Example
+## Пример
 
-Draw a custom smiley face image at position `(30, 20)` on the screen.
+Нарисовать собственный смайлик в позиции `(30, 20)` на экране.
 
 ```blocks
 brick.drawImage(images.screenImage(), img`
@@ -40,6 +40,6 @@ brick.drawImage(images.screenImage(), img`
 `, 30, 20)
 ```
 
-## See also
+## См. также
 
-[show image](/reference/brick/show-image), [clear screen](/reference/brick/clear-screen)
+[показать изображение](/reference/brick/show-image), [очистить экран](/reference/brick/clear-screen)

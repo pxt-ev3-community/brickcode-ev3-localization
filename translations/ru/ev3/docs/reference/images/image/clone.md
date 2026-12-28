@@ -1,20 +1,20 @@
-# Clone
+# клонировать
 
-Create an independent copy of an image.
+Создать независимую копию изображения.
 
 ```sig
 images.screenImage().clone()
 ```
 
-Modifying the cloned copy does not change the original image.
+Изменение клонированной копии не меняет исходное изображение.
 
-## Returns
+## Возвращает
 
-- a new [Image](/types/image) containing a copy of the pixels from `picture`.
+- новое изображение [Image](/types/image), содержащее копию пикселей из `picture`.
 
-## Example
+## Пример
 
-Clone an arrow sprite, flip the copy horizontally, and draw both arrows on the screen.
+Клонировать спрайт стрелки, отразить копию по горизонтали и нарисовать обе стрелки на экране.
 
 ```blocks
 let arrow = img`
@@ -30,6 +30,6 @@ brick.drawImage(images.screenImage(), arrow, 40, 50)
 brick.drawImage(images.screenImage(), flipped, 100, 50)
 ```
 
-## See also
+## См. также
 
-[create image](/reference/images/create), [flip horizontally](/reference/images/image/flip-x), [flip vertically](/reference/images/image/flip-y)
+[создать изображение](/reference/images/create), [перевернуть горизонтально](/reference/images/image/flip-x), [перевернуть вертикально](/reference/images/image/flip-y)

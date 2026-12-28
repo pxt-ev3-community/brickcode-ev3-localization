@@ -1,3 +1,3 @@
-# sounds
+# звуки
 
-This function is not enabled for @boardname@.
+Эта функция не поддерживается на @boardname@.

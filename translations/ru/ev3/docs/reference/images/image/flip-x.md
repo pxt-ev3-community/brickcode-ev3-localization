@@ -1,16 +1,16 @@
-# Flip Horizontally
+# перевернуть горизонтально
 
-Mirror the pixels of an image horizontally (left to right).
+Зеркально отразить пиксели изображения по горизонтали (слева направо).
 
 ```sig
 images.screenImage().flipX()
 ```
 
-This operation modifies the image in place. If you want to keep the original image unchanged, make a copy first with [clone](/reference/images/image/clone).
+Эта операция изменяет само исходное изображение. Если нужно сохранить исходное изображение без изменений, сначала сделайте копию с помощью [клонировать](/reference/images/image/clone).
 
-## Example
+## Пример
 
-Flip an arrow sprite horizontally and draw it on the screen.
+Отразить спрайт стрелки по горизонтали и нарисовать его на экране.
 
 ```blocks
 let picture = img`
@@ -24,6 +24,6 @@ picture.flipX()
 brick.drawImage(images.screenImage(), picture, 60, 50)
 ```
 
-## See also
+## См. также
 
-[flip vertically](/reference/images/image/flip-y), [clone](/reference/images/image/clone), [clear](/reference/images/clear)
+[перевернуть вертикально](/reference/images/image/flip-y), [клонировать](/reference/images/image/clone), [очистить](/reference/images/clear)

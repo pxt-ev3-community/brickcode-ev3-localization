@@ -1,20 +1,20 @@
-# Sprite Image
+# спрайт-изображение
 
-An image literal or asset created with the pixel art editor.
+Литерал изображения или ресурс, созданный в редакторе пиксельной графики.
 
 ```sig
 images._spriteImage(img`.`)
 ```
 
-Click on the image slot in the block to open the pixel art editor and draw monochrome graphics, or choose a built-in image from the gallery or "My Assets".
+Нажмите на слот изображения в блоке, чтобы открыть пиксельный редактор и нарисовать монохромную картинку, либо выберите готовое изображение из галереи или раздела «Мои ресурсы».
 
-## Returns
+## Возвращает
 
-- an [Image](/types/image) containing the sprite pixel data.
+- [Изображение](/types/image) с пиксельными данными спрайта.
 
-## Example
+## Пример
 
-Store a custom smiley image in a variable and draw it on the screen.
+Сохранить свой смайлик в переменную и нарисовать его на экране.
 
 ```blocks
 let smiley = img`
@@ -30,6 +30,6 @@ let smiley = img`
 brick.drawImage(images.screenImage(), smiley, 20, 20)
 ```
 
-## See also
+## См. также
 
-[create image](/reference/images/create), [draw image](/reference/brick/draw-image)
+[создать изображение](/reference/images/create), [нарисовать изображение](/reference/brick/draw-image)

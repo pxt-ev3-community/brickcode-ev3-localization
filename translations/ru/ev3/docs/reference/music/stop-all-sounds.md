@@ -1,8 +1,8 @@
 # @extends
 
-## Example #example
+## Пример #example
 
-Play a sound effect but stop it right away.
+Воспроизвести звуковой эффект и сразу же остановить его.
 
 ```blocks
 music.playSoundEffect(sounds.expressionsCrying)

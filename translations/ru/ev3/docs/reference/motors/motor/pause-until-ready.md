@@ -1,22 +1,22 @@
-# pause Until Ready
+# пауза до готовности
 
-Pause the program until the motor finishes its previous command.
+Приостановить выполнение программы, пока мотор не завершит предыдущую команду.
 
 ```sig
 motors.largeA.pauseUntilReady()
 ```
 
-When a motor or motor pair is running a timed or distance-based command (for example, after calling `||motors:set pause on run||` with `false`), `||motors:pause until ready||` waits until the motor finishes moving and becomes ready for a new command.
+Когда мотор или пара моторов выполняют команду по времени или дистанции (например, после вызова `||motors:установить ожидание завершения||` со значением `false`), блок `||motors:пауза до готовности||` ждёт, пока мотор завершит движение и будет готов к новой команде.
 
-You can optionally specify a maximum timeout in milliseconds so the program does not wait forever if the motor takes too long or gets stalled.
+При желании можно указать максимальное время ожидания (тайм-аут) в миллисекундах, чтобы программа не ждала бесконечно, если движение занимает слишком много времени или мотор заклинило.
 
-## Parameters
+## Параметры
 
-- **timeOut**: _(optional)_ a [number](/types/number) specifying the maximum time to wait, in milliseconds.
+- **timeOut**: _(необязательно)_ [число](/types/number), задающее максимальное время ожидания в миллисекундах.
 
-## Example
+## Пример
 
-Run motor **A** for `3` seconds without blocking, display a message on the screen while it moves, and then wait up to `5000` milliseconds until the motor is ready.
+Запустить мотор **A** на `3` секунды без блокировки, вывести сообщение на экран во время движения, а затем ждать до `5000` миллисекунд, пока мотор не освободится.
 
 ```blocks
 motors.largeA.setPauseOnRun(false)
@@ -26,6 +26,6 @@ motors.largeA.pauseUntilReady(5000)
 brick.showString("Motor is ready!", 2)
 ```
 
-## See also
+## См. также
 
-[set pause on run](/reference/motors/motor/set-pause-on-run), [run](/reference/motors/motor/run), [stop](/reference/motors/motor/stop)
+[установить ожидание завершения](/reference/motors/motor/set-pause-on-run), [Запустить](/reference/motors/motor/run), [остановить](/reference/motors/motor/stop)

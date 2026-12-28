@@ -1,8 +1,8 @@
 # @extends
 
-## Example #example
+## Пример #example
 
-This program checks the speed from the large `A` motor and uses the speed to adjust a tone it rings.
+Эта программа проверяет скорость большого мотора `A` и использует её для изменения частоты издаваемого тона.
 
 ```blocks
 loops.forever(function () {

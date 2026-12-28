@@ -1,23 +1,23 @@
-# Get Dimension
+# получить размер
 
-Get the width or height of an image in pixels.
+Получить ширину или высоту изображения в пикселях.
 
 ```sig
 image.getDimension(images.screenImage(), ImageDimension.Width)
 ```
 
-## Parameters
+## Параметры
 
-- **picture**: the [Image](/types/image) to measure.
-- **dimension**: the dimension to get: `width` (`ImageDimension.Width`) or `height` (`ImageDimension.Height`).
+- **picture**: изображение [Image](/types/image), размер которого нужно измерить.
+- **dimension**: нужное измерение: ширина (`ImageDimension.Width`) или высота (`ImageDimension.Height`).
 
-## Returns
+## Возвращает
 
-- a [number](/types/number) representing the width or height of the image in pixels.
+- [число](/types/number), обозначающее ширину или высоту изображения в пикселях.
 
-## Example
+## Пример
 
-Create an image, measure its width and height, and display both values on the screen.
+Создать изображение, измерить его ширину и высоту и вывести оба значения на экран.
 
 ```blocks
 let myImage = img`
@@ -32,6 +32,6 @@ brick.showValue("width", w, 1)
 brick.showValue("height", h, 2)
 ```
 
-## See also
+## См. также
 
-[create image](/reference/images/create), [clone](/reference/images/image/clone), [screen image](/reference/images/screen-image)
+[создать изображение](/reference/images/create), [клонировать](/reference/images/image/clone), [Изображение экрана](/reference/images/screen-image)

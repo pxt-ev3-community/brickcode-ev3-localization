@@ -1,16 +1,16 @@
-# Flip Vertically
+# перевернуть вертикально
 
-Mirror the pixels of an image vertically (top to bottom).
+Зеркально отразить пиксели изображения по вертикали (сверху вниз).
 
 ```sig
 images.screenImage().flipY()
 ```
 
-This operation modifies the image in place. If you want to keep the original image unchanged, make a copy first with [clone](/reference/images/image/clone).
+Эта операция изменяет само исходное изображение. Если нужно сохранить исходное изображение без изменений, сначала сделайте копию с помощью [клонировать](/reference/images/image/clone).
 
-## Example
+## Пример
 
-Flip an arrow sprite vertically and draw it on the screen.
+Отразить спрайт стрелки по вертикали и нарисовать его на экране.
 
 ```blocks
 let picture = img`
@@ -24,6 +24,6 @@ picture.flipY()
 brick.drawImage(images.screenImage(), picture, 60, 50)
 ```
 
-## See also
+## См. также
 
-[flip horizontally](/reference/images/image/flip-x), [clone](/reference/images/image/clone), [clear](/reference/images/clear)
+[перевернуть горизонтально](/reference/images/image/flip-x), [клонировать](/reference/images/image/clone), [очистить](/reference/images/clear)

@@ -1,28 +1,28 @@
-# Draw Circle
+# нарисовать круг
 
-Draw a circle outline on an image or the screen.
+Нарисовать контур круга на изображении или на экране.
 
 ```sig
 brick.drawCircle(images.screenImage(), 10, 10, 5, 1)
 ```
 
-## Parameters
+## Параметры
 
-- **picture**: the target [Image](/types/image) to draw on (defaults to `screen`).
-- **cx**: the horizontal coordinate of the circle center.
-- **cy**: the vertical coordinate of the circle center.
-- **r**: the radius of the circle in pixels.
-- **width**: _(optional)_ the line thickness in pixels (`1` to `10`, defaults to `1`).
+- **picture**: целевое изображение [Image](/types/image) для рисования (по умолчанию `screen` — экран).
+- **cx**: координата центра круга по горизонтали.
+- **cy**: координата центра круга по вертикали.
+- **r**: радиус круга в пикселях.
+- **width**: _(необязательно)_ толщина линии в пикселях (от `1` до `10`, по умолчанию `1`).
 
-## Example
+## Пример
 
-Draw concentric circles with `1`-pixel and `3`-pixel outlines at the center of the screen.
+Нарисовать в центре экрана концентрические окружности с толщиной контура `1` и `3` пикселя.
 
 ```blocks
 brick.drawCircle(images.screenImage(), 89, 64, 40, 3)
 brick.drawCircle(images.screenImage(), 89, 64, 20, 1)
 ```
 
-## See also
+## См. также
 
-[fill circle](/reference/images/fill-circle), [draw rectangle](/reference/images/draw-rect), [draw line](/reference/images/draw-line)
+[закрасить круг](/reference/images/fill-circle), [нарисовать прямоугольник](/reference/images/draw-rect), [нарисовать линию](/reference/images/draw-line)

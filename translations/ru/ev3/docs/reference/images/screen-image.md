@@ -1,25 +1,25 @@
-# Screen Image
+# Изображение экрана
 
-Get the image buffer representing the EV3 brick screen (`178` by `128` pixels).
+Получить буфер изображения, представляющий экран контроллера EV3 (`178` на `128` пикселей).
 
 ```sig
 images.screenImage()
 ```
 
-Drawing blocks use the screen image by default so shapes and sprites appear directly on the display.
+Блоки рисования по умолчанию используют изображение экрана, поэтому фигуры и спрайты сразу появляются на дисплее.
 
-## Returns
+## Возвращает
 
-- the [Image](/types/image) for the EV3 brick screen.
+- [Изображение](/types/image) для экрана контроллера EV3.
 
-## Example
+## Пример
 
-Draw a line directly onto the brick screen.
+Нарисовать линию прямо на экране контроллера.
 
 ```blocks
 brick.drawLine(images.screenImage(), 0, 0, 177, 127)
 ```
 
-## See also
+## См. также
 
-[draw image](/reference/brick/draw-image), [clear screen](/reference/brick/clear-screen)
+[нарисовать изображение](/reference/brick/draw-image), [очистить экран](/reference/brick/clear-screen)
