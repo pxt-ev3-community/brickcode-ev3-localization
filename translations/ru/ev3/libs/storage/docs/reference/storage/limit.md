@@ -1,42 +1,42 @@
-# File limit
+# Установить предел файла
 
-Limits the growth of a file.
+Ограничивает рост размера файла.
 
-If the file size exceeds the specified limit, the oldest half of the file is removed and only the newest half is kept.
+Если размер файла превышает заданный предел, самая старая половина файла удаляется, а более новая половина сохраняется.
 
-This is useful for log files that continuously grow over time.
+Это удобно для журналов, которые постоянно растут со временем.
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.limit("log.rtf", 1024)
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name.
+Имя файла.
 
 ### size
 
-Maximum file size in bytes.
+Максимальный размер файла в байтах.
 
-## Notes
+## Примечания
 
-- The limit is specified in bytes.
-- The file is not resized exactly to the specified limit.
-- When the file size exceeds the limit, the oldest half of the file is discarded.
-- If the file does not exist or `size` is negative, nothing happens.
-- This behavior is useful for rotating log files while preserving the most recent data.
+- Предел задаётся в байтах.
+- Файл не обрезается ровно до указанного предела.
+- Когда размер файла превышает предел, отбрасывается самая старая половина файла.
+- Если файл не существует или `size` отрицательно, ничего не происходит.
+- Такое поведение удобно для ротации журналов с сохранением самых свежих данных.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [File size](/reference/storage/size)
-- [Append text](/reference/storage/append)
-- [Append line](/reference/storage/append-line)
-- [Remove file](/reference/storage/remove)
+- [Хранилище](/reference/storage)
+- [размер файла](/reference/storage/size)
+- [добавить текст](/reference/storage/append)
+- [добавить новую строку](/reference/storage/append-line)
+- [удалить файл](/reference/storage/remove)
 
 ```package
 storage

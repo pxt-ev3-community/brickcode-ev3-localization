@@ -1,37 +1,37 @@
-# Read CSV row
+# Прочитать строку CSV
 
-Reads a row from a CSV file as an array of strings.
+Считывает строку из CSV-файла в виде массива строк.
 
-Before reading a CSV file, configure the separator that was used when the file was created.
+Перед чтением CSV-файла настройте разделитель, который использовался при его создании.
 
-## Example
+## Пример
 
 ```blocks
 let row = storage.internal.readCSVRow("scores.csv", 0)
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The CSV file name.
+Имя CSV-файла.
 
 ### row
 
-The zero-based row index to read (`0` is the first row).
+Индекс строки для чтения с отсчётом от нуля (`0` — первая строка).
 
-## Notes
+## Примечания
 
-- Returns an empty array if `row` is negative, out of range, or the line is empty.
-- Calls `read()`, so on the EV3 brick a missing file is created empty.
+- Возвращает пустой массив, если `row` отрицательно, выходит за пределы диапазона или строка пустая.
+- Вызывает `read()`, поэтому на контроллере EV3 отсутствующий файл создаётся пустым.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [CSV files](/reference/storage/csv-files)
-- [Set CSV separator](/reference/storage/set-csv-separator)
-- [Read CSV cell](/reference/storage/read-csv-cell)
-- [CSV row count](/reference/storage/csv-row-count)
+- [Хранилище](/reference/storage)
+- [CSV-файлы](/reference/storage/csv-files)
+- [разделитель CSV](/reference/storage/set-csv-separator)
+- [прочитать ячейку CSV](/reference/storage/read-csv-cell)
+- [число строк CSV](/reference/storage/csv-row-count)
 
 ```package
 storage

@@ -1,20 +1,20 @@
-# connect USB serial
+# подключить USB Serial
 
-Set the serial baud rate, enable background auto-reconnect, and connect to a USB Serial device on the @boardname@ USB-A Host port.
+Устанавливает скорость передачи данных, включает фоновое автоподключение и соединяется с устройством USB Serial через порт USB-A Host контроллера @boardname@.
 
 ```sig
 usbSerial.connect(UsbSerialBaudRate.Baud115200)
 ```
 
-If a USB Serial device is already connected, calling `||usbSerial:connect USB serial||` updates its line baud rate immediately. If the device is plugged in later or unplugged and reconnected, the background manager automatically reconnects every `500` ms until `||usbSerial:disconnect USB serial||` is called.
+Если устройство USB Serial уже подключено, вызов `||usbSerial:подключить USB Serial||` сразу обновляет скорость линии. Если устройство подключить позже или отключить и снова подключить, фоновый менеджер автоматически переподключается каждые `500` мс до вызова `||usbSerial:отключить USB Serial||`.
 
-## Parameters
+## Параметры
 
-- **baudRate**: the serial baud rate (`115200`, `57600`, `38400`, `19200`, or `9600` in blocks; any value from `300` to `3000000` in JavaScript). For USB-UART bridges (`CP210x`, `CH340`, `FTDI`), this must match the device firmware's baud rate; for native USB CDC-ACM devices (`OpenMV`, `Raspberry Pi Pico`, `BBC micro:bit`), the default `115200` is sufficient.
+- **baudRate**: скорость последовательного порта (`115200`, `57600`, `38400`, `19200` или `9600` в блоках; любое значение от `300` до `3000000` в JavaScript). Для мостов USB-UART (`CP210x`, `CH340`, `FTDI`) она должна совпадать со скоростью прошивки устройства; для нативных устройств USB CDC-ACM (`OpenMV`, `Raspberry Pi Pico`, `BBC micro:bit`) достаточно значения по умолчанию `115200`.
 
-## Example
+## Пример
 
-Connect at `115200` baud and show the detected device info on the brick screen.
+Подключиться на скорости `115200` бод и вывести сведения об обнаруженном устройстве на экран контроллера.
 
 ```blocks
 usbSerial.connect(UsbSerialBaudRate.Baud115200)
@@ -22,12 +22,12 @@ brick.clearLine(1)
 brick.showString(usbSerial.deviceInfo(), 1)
 ```
 
-## See also
+## См. также
 
-[disconnect USB serial](/reference/usb-serial/disconnect),
-[USB serial connected](/reference/usb-serial/is-connected),
-[USB serial status](/reference/usb-serial/status),
-[USB serial device info](/reference/usb-serial/device-info)
+[отключить USB Serial](/reference/usb-serial/disconnect),
+[USB Serial подключён](/reference/usb-serial/is-connected),
+[статус USB Serial](/reference/usb-serial/status),
+[сведения об устройстве USB Serial](/reference/usb-serial/device-info)
 
 ```package
 usb-serial

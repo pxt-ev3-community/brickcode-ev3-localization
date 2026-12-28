@@ -1,18 +1,18 @@
-# was Pressed
+# был нажат?
 
-Check to see if the NXT touch sensor was pressed since the last time it was checked.
+Проверяет, был ли датчик касания NXT нажат с момента прошлой проверки.
 
 ```sig
 sensors.nxtTouch1.wasPressed()
 ```
 
-## Returns
+## Возвращает
 
-- a [boolean](/types/boolean) value that is `true` if the sensor was pressed before. It is `false` if the sensor was not pressed.
+- [логическое значение](/types/boolean): `true`, если датчик был нажат ранее. Равно `false`, если датчик не был нажат.
 
-## Example
+## Пример
 
-Check if the NXT touch sensor was pressed. If so, show a message on the screen.
+Проверить, был ли нажат датчик касания NXT. Если да, вывести сообщение на экран.
 
 ```blocks
 forever(function () {
@@ -22,9 +22,9 @@ forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[is pressed](/reference/sensors/nxt-touch-sensor/is-pressed)
+[нажат?](/reference/sensors/nxt-touch-sensor/is-pressed)
 
 ```package
 nxt-touch-sensor

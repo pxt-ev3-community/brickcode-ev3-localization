@@ -1,19 +1,19 @@
-# USB serial write value
+# USB Serial записать значение
 
-Send a `name:value` line to the connected USB Serial device.
+Отправляет строку вида `name:value` на подключённое устройство USB Serial.
 
 ```sig
 usbSerial.writeValue("x", 0)
 ```
 
-## Parameters
+## Параметры
 
-- **name**: a [string](/types/string) label for the value (if empty, only the number and newline are sent).
-- **value**: the [number](/types/number) to send.
+- **name**: [строка](/types/string) с названием значения (если пустая, отправляются только число и символ новой строки).
+- **value**: [число](/types/number) для отправки.
 
-## Example
+## Пример
 
-Stream the ultrasonic sensor distance every `100` ms.
+Передавать расстояние от ультразвукового датчика каждые `100` мс.
 
 ```blocks
 loops.forever(function () {
@@ -22,11 +22,11 @@ loops.forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial write number](/reference/usb-serial/write-number),
-[USB serial write line](/reference/usb-serial/write-line),
-[USB serial write numbers](/reference/usb-serial/write-numbers)
+[USB Serial записать число](/reference/usb-serial/write-number),
+[USB Serial записать строку](/reference/usb-serial/write-line),
+[USB Serial записать числа](/reference/usb-serial/write-numbers)
 
 ```package
 usb-serial

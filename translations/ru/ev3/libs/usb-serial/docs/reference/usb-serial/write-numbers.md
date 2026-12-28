@@ -1,28 +1,28 @@
-# USB serial write numbers
+# USB Serial записать числа
 
-Send an array of numbers as a comma-separated line ending with `\n`.
+Отправляет массив чисел в виде строки со значениями через запятую, оканчивающейся символом `\n`.
 
 ```sig
 usbSerial.writeNumbers([0, 1])
 ```
 
-## Parameters
+## Параметры
 
-- **values**: an [array](/types/array) of numbers to format as `a,b,c\n`.
+- **values**: [массив](/types/array) чисел для форматирования в виде `a,b,c\n`.
 
-## Example
+## Пример
 
-Send two motor angles in one line.
+Отправить углы поворота двух моторов одной строкой.
 
 ```blocks
 usbSerial.writeNumbers([motors.largeB.angle(), motors.largeC.angle()])
 ```
 
-## See also
+## См. также
 
-[USB serial write number](/reference/usb-serial/write-number),
-[USB serial write value](/reference/usb-serial/write-value),
-[USB serial write line](/reference/usb-serial/write-line)
+[USB Serial записать число](/reference/usb-serial/write-number),
+[USB Serial записать значение](/reference/usb-serial/write-value),
+[USB Serial записать строку](/reference/usb-serial/write-line)
 
 ```package
 usb-serial

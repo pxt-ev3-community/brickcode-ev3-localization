@@ -1,18 +1,18 @@
-# USB serial connected
+# USB Serial подключён
 
-Check whether a USB Serial device is currently open and active on the @boardname@ USB-A Host port.
+Проверяет, открыто ли и активно ли сейчас устройство USB Serial в порту USB-A Host контроллера @boardname@.
 
 ```sig
 usbSerial.isConnected()
 ```
 
-## Returns
+## Возвращает
 
-- a [boolean](/types/boolean) value: `true` if a USB Serial device is connected, `false` otherwise.
+- [логическое значение](/types/boolean): `true`, если устройство USB Serial подключено, и `false` в противном случае.
 
-## Example
+## Пример
 
-Turn the brick status light green while a USB Serial device is connected.
+Включить зелёный индикатор состояния контроллера, пока устройство USB Serial подключено.
 
 ```blocks
 loops.forever(function () {
@@ -25,12 +25,12 @@ loops.forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[connect USB serial](/reference/usb-serial/connect),
-[disconnect USB serial](/reference/usb-serial/disconnect),
-[USB serial status](/reference/usb-serial/status),
-[USB serial device info](/reference/usb-serial/device-info)
+[подключить USB Serial](/reference/usb-serial/connect),
+[отключить USB Serial](/reference/usb-serial/disconnect),
+[статус USB Serial](/reference/usb-serial/status),
+[сведения об устройстве USB Serial](/reference/usb-serial/device-info)
 
 ```package
 usb-serial

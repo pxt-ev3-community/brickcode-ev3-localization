@@ -1,20 +1,20 @@
-# Append CSV
+# Добавить в CSV
 
-Appends a row of numeric CSV data to a file.
+Дописывает строку с числовыми данными CSV в файл.
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.appendCSV("data.csv", [10, 20, 30])
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The CSV file name.
+Имя CSV-файла.
 
-Example:
+Пример:
 
 ```typescript
 "data.csv"
@@ -22,23 +22,23 @@ Example:
 
 ### data
 
-Array of numeric values to append.
+Массив числовых значений для добавления.
 
-## Notes
+## Примечания
 
-- CSV values are separated using the currently selected CSV separator.
-- Use `set CSV separator` to change the separator.
-- `.csv` files are not displayed in the EV3 file browser.
+- Значения CSV разделяются текущим выбранным разделителем CSV.
+- Используйте блок `разделитель CSV`, чтобы изменить разделитель.
+- Файлы `.csv` не отображаются в файловом менеджере EV3.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [CSV files](/reference/storage/csv-files)
-- [Set CSV separator](/reference/storage/set-csv-separator)
-- [Overwrite CSV headers](/reference/storage/overwrite-csv-headers)
-- [Append CSV headers](/reference/storage/append-csv-headers)
-- [Read CSV row](/reference/storage/read-csv-row)
-- [CSV row count](/reference/storage/csv-row-count)
+- [Хранилище](/reference/storage)
+- [CSV-файлы](/reference/storage/csv-files)
+- [разделитель CSV](/reference/storage/set-csv-separator)
+- [перезаписать заголовки CSV](/reference/storage/overwrite-csv-headers)
+- [добавить заголовки CSV](/reference/storage/append-csv-headers)
+- [прочитать строку CSV](/reference/storage/read-csv-row)
+- [число строк CSV](/reference/storage/csv-row-count)
 
 ```package
 storage

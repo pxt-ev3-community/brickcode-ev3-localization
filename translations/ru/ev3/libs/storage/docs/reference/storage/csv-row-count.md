@@ -1,35 +1,35 @@
-# CSV row count
+# Число строк CSV
 
-Returns the number of rows in a CSV file.
+Возвращает количество строк в CSV-файле.
 
-The first row is usually the header row and is included in the count.
+Первая строка обычно содержит заголовки и учитывается при подсчёте.
 
-## Example
+## Пример
 
 ```blocks
 let rows = storage.internal.csvRowCount("data.csv")
 brick.printNumber(rows, 1)
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The CSV file name.
+Имя CSV-файла.
 
-## Notes
+## Примечания
 
-- Returns `0` if the file is empty.
-- A trailing empty line caused by a final CRLF is ignored.
-- Calls `read()`, so on the EV3 brick a missing file is created empty.
+- Возвращает `0`, если файл пуст.
+- Завершающая пустая строка, вызванная переводом строки CRLF в конце файла, игнорируется.
+- Вызывает `read()`, поэтому на контроллере EV3 отсутствующий файл создаётся пустым.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [CSV files](/reference/storage/csv-files)
-- [Append CSV](/reference/storage/append-csv)
-- [Read CSV row](/reference/storage/read-csv-row)
-- [Read CSV cell](/reference/storage/read-csv-cell)
+- [Хранилище](/reference/storage)
+- [CSV-файлы](/reference/storage/csv-files)
+- [добавить в CSV](/reference/storage/append-csv)
+- [прочитать строку CSV](/reference/storage/read-csv-row)
+- [прочитать ячейку CSV](/reference/storage/read-csv-cell)
 
 ```package
 storage

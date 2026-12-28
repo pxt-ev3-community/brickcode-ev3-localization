@@ -1,8 +1,8 @@
-# File exists
+# Существует ли файл
 
-Checks whether a file exists.
+Проверяет, существует ли файл.
 
-## Example
+## Пример
 
 ```blocks
 if (storage.internal.exists("log.rtf")) {
@@ -10,23 +10,23 @@ if (storage.internal.exists("log.rtf")) {
 }
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name to check.
+Имя файла для проверки.
 
-## Notes
+## Примечания
 
-- Returns `true` if the file exists on the EV3 brick, or `false` otherwise.
-- In the browser simulator, `exists` always returns `true` because the virtual filesystem proxy initializes entries on access.
+- Возвращает `true`, если файл существует на контроллере EV3, или `false` в противном случае.
+- В симуляторе браузера `exists` всегда возвращает `true`, так как прокси виртуальной файловой системы создаёт записи при обращении.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [File size](/reference/storage/size)
-- [Read file](/reference/storage/read)
-- [Remove file](/reference/storage/remove)
+- [Хранилище](/reference/storage)
+- [размер файла](/reference/storage/size)
+- [прочитать файл](/reference/storage/read)
+- [удалить файл](/reference/storage/remove)
 
 ```package
 storage

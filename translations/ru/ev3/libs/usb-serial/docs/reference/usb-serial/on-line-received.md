@@ -1,6 +1,6 @@
-# on USB serial line received
+# при получении строки USB Serial
 
-Run code with the received line whenever a newline-terminated (`\n`) message arrives over USB Serial.
+Выполняет код с полученной строкой каждый раз, когда по USB Serial поступает сообщение, завершающееся символом новой строки (`\n`).
 
 ```sig
 usbSerial.onLineReceived(function (line) {
@@ -8,15 +8,15 @@ usbSerial.onLineReceived(function (line) {
 })
 ```
 
-This handler automatically drains all complete `\n`-terminated lines currently in the receive buffer and passes each line (without `\r\n`) into `line`.
+Этот обработчик автоматически извлекает все полные строки с завершением `\n` из буфера приёма и передаёт каждую строку (без `\r\n`) в параметр `line`.
 
-## Parameters
+## Параметры
 
-- **handler**: code to run for each incoming line, receiving `line` as a [string](/types/string).
+- **handler**: код, выполняемый для каждой входящей строки; получает `line` как [строку](/types/string).
 
-## Example
+## Пример
 
-Show the latest line received from a USB Serial device on line 1 of the screen.
+Показать последнюю строку, полученную от устройства USB Serial, в 1-й строке экрана.
 
 ```blocks
 usbSerial.onLineReceived(function (line) {
@@ -25,11 +25,11 @@ usbSerial.onLineReceived(function (line) {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial on data received](/reference/usb-serial/on-data-received),
-[USB serial read line](/reference/usb-serial/read-line),
-[USB serial read until](/reference/usb-serial/read-until)
+[USB Serial при получении данных](/reference/usb-serial/on-data-received),
+[USB Serial читать строку](/reference/usb-serial/read-line),
+[USB Serial читать до](/reference/usb-serial/read-until)
 
 ```package
 usb-serial

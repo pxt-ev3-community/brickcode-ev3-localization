@@ -1,23 +1,23 @@
-# set ambient light range
+# установить диапазон внешнего освещения
 
-Set the raw sensor values that correspond to `0%` (dark) and `100%` (bright) in ambient light mode.
+Задаёт сырые показания датчика, соответствующие `0%` (темнота) и `100%` (яркий свет) в режиме внешнего освещения.
 
 ```sig
 sensors.nxtLight1.setAmbientLightRange(3411, 633)
 ```
 
-Use this function to calibrate the ambient light measurement for your environment. Raw sensor readings will be mapped to the normalized range of `0` to `100`.
+Используйте эту функцию для калибровки измерений внешнего освещения под ваши условия. Сырые показания датчика будут преобразованы в нормализованный диапазон от `0` до `100`.
 
-The **dark** value should be greater than the **bright** value. If `dark` is less than or equal to `bright`, the range is not changed.
+Значение **темноты** (`dark`) должно быть больше значения **яркости** (`bright`). Если `dark` меньше или равно `bright`, диапазон не изменится.
 
-## Parameters
+## Параметры
 
-- **dark**: the raw sensor value that represents complete darkness.
-- **bright**: the raw sensor value that represents the brightest ambient light.
+- **dark**: сырое значение датчика, соответствующее полной темноте.
+- **bright**: сырое значение датчика, соответствующее самому яркому внешнему освещению.
 
-## Example
+## Пример
 
-Calibrate the ambient light range and display the normalized ambient light value.
+Откалибровать диапазон внешнего освещения и вывести нормализованное значение на экран.
 
 ```blocks
 sensors.nxtLight1.setAmbientLightRange(3411, 633)
@@ -29,10 +29,10 @@ forever(function () {
 })
 ```
 
-## See Also
+## См. также
 
-[light](/reference/sensors/nxt-light-sensor/light),
-[set reflected range](/reference/sensors/nxt-light-sensor/set-reflected-range)
+[освещённость](/reference/sensors/nxt-light-sensor/light),
+[диапазон отражённого света](/reference/sensors/nxt-light-sensor/set-reflected-range)
 
 ```package
 nxt-light-sensor

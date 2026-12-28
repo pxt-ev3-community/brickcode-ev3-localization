@@ -1,20 +1,20 @@
-# Append CSV headers
+# Добавить заголовки CSV
 
-Appends a row of CSV column headers to a file.
+Дописывает строку с заголовками столбцов CSV в файл.
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.appendCSVHeaders("data.csv", ["Name", "Score"])
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The CSV file name.
+Имя CSV-файла.
 
-Example:
+Пример:
 
 ```typescript
 "data.csv"
@@ -22,21 +22,21 @@ Example:
 
 ### headers
 
-Array of header names to append.
+Массив названий заголовков для добавления.
 
-## Notes
+## Примечания
 
-- CSV values are separated using the currently selected CSV separator.
-- Use `set CSV separator` to change the separator.
-- `.csv` files are not displayed in the EV3 file browser.
+- Значения CSV разделяются текущим выбранным разделителем CSV.
+- Используйте блок `разделитель CSV`, чтобы изменить разделитель.
+- Файлы `.csv` не отображаются в файловом менеджере EV3.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [CSV files](/reference/storage/csv-files)
-- [Set CSV separator](/reference/storage/set-csv-separator)
-- [Overwrite CSV headers](/reference/storage/overwrite-csv-headers)
-- [Append CSV](/reference/storage/append-csv)
+- [Хранилище](/reference/storage)
+- [CSV-файлы](/reference/storage/csv-files)
+- [разделитель CSV](/reference/storage/set-csv-separator)
+- [перезаписать заголовки CSV](/reference/storage/overwrite-csv-headers)
+- [добавить в CSV](/reference/storage/append-csv)
 
 ```package
 storage

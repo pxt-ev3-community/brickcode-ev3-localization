@@ -1,30 +1,30 @@
-# send message and pause
+# отправить сообщение и ждать
 
-Send a broadcast message and pause the current code until a handler finishes running.
+Отправляет транслируемое сообщение и приостанавливает текущий код до завершения работы обработчика.
 
 ```sig
 broadcast.sendMessageAndPause(0)
 ```
 
-This block raises the internal broadcast event for the given message and then waits until an `||broadcast:on received||` handler for that message finishes executing.
+Этот блок вызывает внутреннее событие трансляции для заданного сообщения, а затем ждёт завершения работы обработчика `||broadcast:когда получено||` для этого сообщения.
 
 ### ~ hint
 
-#### Important behavior
+#### Важные особенности работы
 
-- If **no** handler is registered for the message, this block pauses **indefinitely**.
-- If **multiple** handlers are registered for the same message, execution resumes as soon as the **first** handler finishes.
-- Avoid calling `||broadcast:send and pause||` with the same message inside its own handler, as that can cause a deadlock.
+- Если для этого сообщения **не** задано ни одного обработчика, блок приостановит выполнение **навсегда**.
+- Если для одного сообщения задано **несколько** обработчиков, выполнение продолжится сразу после завершения **первого** из них.
+- Избегайте вызова `||broadcast:отправить и ждать||` с тем же сообщением внутри его собственного обработчика — это может привести к взаимной блокировке.
 
 ### ~
 
-## Parameters
+## Параметры
 
-- **message**: the message ID to send (a [number](/types/number), typically selected from the **Messages** enum dropdown in blocks).
+- **message**: идентификатор отправляемого сообщения ([число](/types/number), обычно выбирается из списка **Сообщения** в блоках).
 
-## Example
+## Пример
 
-Run two steps strictly in sequence, waiting for `Move` to finish before running `Beep`.
+Выполнить два шага строго последовательно, дожидаясь завершения `Move` перед запуском `Beep`.
 
 ```blocks
 enum Messages {
@@ -44,11 +44,11 @@ broadcast.sendMessageAndPause(Messages.Move)
 broadcast.sendMessageAndPause(Messages.Beep)
 ```
 
-## See also
+## См. также
 
-[on message received](/reference/broadcast/on-message-received),
-[send message](/reference/broadcast/send-message),
-[Broadcast](/reference/broadcast)
+[при получении сообщения](/reference/broadcast/on-message-received),
+[отправить сообщение](/reference/broadcast/send-message),
+[Трансляция](/reference/broadcast)
 
 ```package
 broadcast

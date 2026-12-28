@@ -1,18 +1,18 @@
-# USB serial device info
+# сведения об устройстве USB Serial
 
-Get diagnostic text or the `VID:PID` and device path of the last USB Serial connection attempt.
+Получает диагностический текст или `VID:PID` и путь к устройству последней попытки подключения USB Serial.
 
 ```sig
 usbSerial.deviceInfo()
 ```
 
-## Returns
+## Возвращает
 
-- a [string](/types/string) describing the connected chip and USB device (for example, `"CDC-ACM 37c5:1204 /dev/bus/usb/001/002"`), `"no usb serial device"`, or an error reason.
+- [строка](/types/string), описывающая подключённый чип и USB-устройство (например, `"CDC-ACM 37c5:1204 /dev/bus/usb/001/002"`), `"no usb serial device"` или причину ошибки.
 
-## Example
+## Пример
 
-Display the USB Serial diagnostic string on line 1 of the brick screen.
+Вывести диагностическую строку USB Serial в 1-й строке экрана контроллера.
 
 ```blocks
 loops.forever(function () {
@@ -22,11 +22,11 @@ loops.forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial status](/reference/usb-serial/status),
-[USB serial connected](/reference/usb-serial/is-connected),
-[connect USB serial](/reference/usb-serial/connect)
+[статус USB Serial](/reference/usb-serial/status),
+[USB Serial подключён](/reference/usb-serial/is-connected),
+[подключить USB Serial](/reference/usb-serial/connect)
 
 ```package
 usb-serial

@@ -1,24 +1,24 @@
-# USB serial read until
+# USB Serial читать до
 
-Read text from the USB Serial receive buffer up to the specified delimiter character without blocking.
+Считывает без блокировки текст из буфера приёма USB Serial до указанного символа-разделителя.
 
 ```sig
 usbSerial.readUntil(usbSerial.delimiters(UsbSerialDelimiters.Comma))
 ```
 
-The matching delimiter character is consumed from the buffer. If the delimiter has not arrived yet, this returns an empty string `""`.
+Найденный символ-разделитель удаляется из буфера. Если разделитель ещё не пришёл, возвращается пустая строка `""`.
 
-## Parameters
+## Параметры
 
-- **delimiter**: a [string](/types/string) whose first character acts as the delimiter (or pick a standard one from `UsbSerialDelimiters`).
+- **delimiter**: [строка](/types/string), первый символ которой служит разделителем (или выберите стандартный из `UsbSerialDelimiters`).
 
-## Returns
+## Возвращает
 
-- a [string](/types/string) containing the bytes before the delimiter, or `""` if not found yet.
+- [строка](/types/string), содержащая байты до разделителя, или `""`, если разделитель ещё не найден.
 
-## Example
+## Пример
 
-Read comma-separated values as they arrive.
+Считывать значения, разделённые запятыми, по мере их поступления.
 
 ```blocks
 usbSerial.onDataReceived(usbSerial.delimiters(UsbSerialDelimiters.Comma), function () {
@@ -28,11 +28,11 @@ usbSerial.onDataReceived(usbSerial.delimiters(UsbSerialDelimiters.Comma), functi
 })
 ```
 
-## See also
+## См. также
 
-[USB serial read line](/reference/usb-serial/read-line),
-[USB serial on data received](/reference/usb-serial/on-data-received),
-[USB serial read string](/reference/usb-serial/read-string)
+[USB Serial читать строку](/reference/usb-serial/read-line),
+[USB Serial при получении данных](/reference/usb-serial/on-data-received),
+[USB Serial читать текст](/reference/usb-serial/read-string)
 
 ```package
 usb-serial

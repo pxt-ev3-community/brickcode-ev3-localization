@@ -1,16 +1,16 @@
-# disconnect USB serial
+# отключить USB Serial
 
-Close the active USB Serial connection and pause background auto-reconnect.
+Закрывает активное соединение USB Serial и приостанавливает фоновое автоподключение.
 
 ```sig
 usbSerial.disconnect()
 ```
 
-Auto-reconnect remains paused until `||usbSerial:connect USB serial||` is called again.
+Автоподключение остаётся приостановленным до повторного вызова `||usbSerial:подключить USB Serial||`.
 
-## Example
+## Пример
 
-Disconnect from the USB Serial device when the Down button is pressed.
+Отключиться от устройства USB Serial при нажатии кнопки «Вниз».
 
 ```blocks
 brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
@@ -18,11 +18,11 @@ brick.buttonDown.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## See also
+## См. также
 
-[connect USB serial](/reference/usb-serial/connect),
-[USB serial connected](/reference/usb-serial/is-connected),
-[USB serial status](/reference/usb-serial/status)
+[подключить USB Serial](/reference/usb-serial/connect),
+[USB Serial подключён](/reference/usb-serial/is-connected),
+[статус USB Serial](/reference/usb-serial/status)
 
 ```package
 usb-serial

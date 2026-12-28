@@ -1,18 +1,18 @@
-# USB serial read string
+# USB Serial читать текст
 
-Read and remove all currently buffered bytes from the USB Serial receive buffer as a string.
+Считывает и удаляет все накопленные байты из буфера приёма USB Serial в виде строки.
 
 ```sig
 usbSerial.readString()
 ```
 
-## Returns
+## Возвращает
 
-- a [string](/types/string) containing all buffered bytes, or `""` if the buffer is empty.
+- [строка](/types/string), содержащая все накопленные байты, или `""`, если буфер пуст.
 
-## Example
+## Пример
 
-Display any buffered text received over USB Serial every `100` ms.
+Выводить любой накопленный текст, полученный по USB Serial, каждые `100` мс.
 
 ```blocks
 loops.forever(function () {
@@ -25,11 +25,11 @@ loops.forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial read line](/reference/usb-serial/read-line),
-[USB serial read until](/reference/usb-serial/read-until),
-[USB serial read buffer](/reference/usb-serial/read-buffer)
+[USB Serial читать строку](/reference/usb-serial/read-line),
+[USB Serial читать до](/reference/usb-serial/read-until),
+[USB Serial читать буфер](/reference/usb-serial/read-buffer)
 
 ```package
 usb-serial

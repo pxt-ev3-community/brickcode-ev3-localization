@@ -1,22 +1,22 @@
-# send message
+# отправить сообщение
 
-Send a broadcast message to activate matching handlers without waiting for them to finish.
+Отправляет транслируемое сообщение для запуска подходящих обработчиков без ожидания их завершения.
 
 ```sig
 broadcast.sendMessage(0)
 ```
 
-This block raises the internal broadcast event for the given message and returns immediately. Any `||broadcast:on received||` handlers registered for that message run concurrently.
+Этот блок вызывает внутреннее событие трансляции для указанного сообщения и сразу же возвращает управление. Все обработчики `||broadcast:когда получено||`, зарегистрированные для этого сообщения, выполняются параллельно.
 
-Use `||broadcast:send and pause||` instead if you want the current code to wait until a handler finishes.
+Используйте `||broadcast:отправить и ждать||`, если нужно дождаться завершения обработчика перед продолжением текущего кода.
 
-## Parameters
+## Параметры
 
-- **message**: the message ID to send (a [number](/types/number), typically selected from the **Messages** enum dropdown in blocks).
+- **message**: идентификатор отправляемого сообщения ([число](/types/number), обычно выбирается из списка **Сообщения** в блоках).
 
-## Example
+## Пример
 
-Trigger a separate handler to update the screen when the Up button is pressed.
+Запустить отдельный обработчик для обновления экрана при нажатии кнопки «Вверх».
 
 ```blocks
 enum Messages {
@@ -33,11 +33,11 @@ brick.buttonUp.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## See also
+## См. также
 
-[on message received](/reference/broadcast/on-message-received),
-[send message and pause](/reference/broadcast/send-message-and-pause),
-[Broadcast](/reference/broadcast)
+[при получении сообщения](/reference/broadcast/on-message-received),
+[отправить сообщение и ждать](/reference/broadcast/send-message-and-pause),
+[Трансляция](/reference/broadcast)
 
 ```package
 broadcast

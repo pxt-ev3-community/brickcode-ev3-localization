@@ -1,24 +1,24 @@
-# sound level
+# уровень звука
 
-Gets the current sound level measured by the NXT sound sensor as a percentage.
+Получает текущий уровень звука, измеренный датчиком звука NXT, в процентах.
 
 ```sig
 sensors.nxtSound1.soundLevel(NXTSoundSensorMode.DbA)
 ```
 
-## Parameters
+## Параметры
 
-- **mode**: the measurement mode to use.
-  - `dB`: Unweighted sound pressure level. Measures raw volume across all frequencies (including mechanical noise).
-  - `dBA`: A-weighted sound level. Filters frequencies to match human ear sensitivity (best for detecting voice or claps).
+- **mode**: используемый режим измерения.
+  - `dB`: невзвешенный уровень звукового давления. Измеряет общую громкость на всех частотах (включая механические шумы).
+  - `dBA`: уровень звука со взвешиванием типа A. Фильтрует частоты в соответствии с чувствительностью человеческого уха (лучше всего подходит для распознавания голоса и хлопков).
 
-## Returns
+## Возвращает
 
-- a [number](/types/number) between `0` (absolute silence) and `100` (very loud).
+- [число](/types/number) от `0` (полная тишина) до `100` (очень громко).
 
-## Example
+## Пример
 
-Wait for a loud sound (like a clap) in `dBA` mode to show a smile on the EV3 screen.
+Дождаться громкого звука (например, хлопка) в режиме `dBA`, чтобы показать улыбку на экране EV3.
 
 ```blocks
 forever(function () {
@@ -30,11 +30,11 @@ forever(function () {
 })
 ```
 
-## See Also
+## См. также
 
-[sound level (raw)](/reference/sensors/nxt-sound-sensor/sound-level-raw),
-[set dB range](/reference/sensors/nxt-sound-sensor/set-db-range),
-[set dBA range](/reference/sensors/nxt-sound-sensor/set-dba-range)
+[уровень звука (сырой)](/reference/sensors/nxt-sound-sensor/sound-level-raw),
+[установить диапазон дБ](/reference/sensors/nxt-sound-sensor/set-db-range),
+[установить диапазон дБА](/reference/sensors/nxt-sound-sensor/set-dba-range)
 
 ```package
 nxt-sound-sensor

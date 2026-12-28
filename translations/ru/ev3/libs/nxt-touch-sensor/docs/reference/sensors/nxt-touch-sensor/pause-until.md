@@ -1,27 +1,27 @@
-# pause Until
+# пауза до
 
-Wait until the NXT touch sensor is pressed, released, or bumped.
+Ждёт, пока датчик касания NXT не будет нажат, отпущен или щёлкнут (нажат и отпущен).
 
 ```sig
 sensors.nxtTouch1.pauseUntil(ButtonEvent.Pressed)
 ```
 
-## Parameters
+## Параметры
 
-- **ev**: the touch sensor action to wait for. The actions are: `pressed`, `released`, or `bumped`.
+- **ev**: ожидаемое действие датчика касания. Доступные действия: нажата (`pressed`), отпущена (`released`) или щёлкнута (`bumped`).
 
-## Example
+## Пример
 
-Wait for the NXT touch sensor to be pressed and then show a `green` status light.
+Дождаться нажатия датчика касания NXT и включить `зелёный` индикатор состояния.
 
 ```blocks
 sensors.nxtTouch1.pauseUntil(ButtonEvent.Pressed)
 brick.setStatusLight(StatusLight.Green)
 ```
 
-## See also
+## См. также
 
-[on event](/reference/sensors/nxt-touch-sensor/on-event)
+[при событии](/reference/sensors/nxt-touch-sensor/on-event)
 
 ```package
 nxt-touch-sensor

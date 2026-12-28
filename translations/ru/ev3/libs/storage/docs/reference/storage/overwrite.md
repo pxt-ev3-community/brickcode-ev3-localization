@@ -1,35 +1,35 @@
-# Overwrite file
+# Перезаписать файл
 
-Completely replaces the contents of a file with new text.
+Полностью заменяет содержимое файла новым текстом.
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.overwrite("data.rtf", "Hello")
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name to overwrite.
+Имя файла для перезаписи.
 
 ### data
 
-The new file contents.
+Новое содержимое файла.
 
-## Notes
+## Примечания
 
-- Existing file contents are deleted before writing.
-- The file is automatically created if it does not exist.
-- `.rtf` files are recommended for readable EV3 text files.
+- Перед записью существующее содержимое файла удаляется.
+- Файл создаётся автоматически, если он ещё не существует.
+- Файлы `.rtf` рекомендуются для текстовых файлов, которые можно просматривать на EV3.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [Append text](/reference/storage/append)
-- [Append line](/reference/storage/append-line)
-- [Read file](/reference/storage/read)
+- [Хранилище](/reference/storage)
+- [добавить текст](/reference/storage/append)
+- [добавить новую строку](/reference/storage/append-line)
+- [прочитать файл](/reference/storage/read)
 
 ```package
 storage

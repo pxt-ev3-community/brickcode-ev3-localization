@@ -1,6 +1,6 @@
-# on message received
+# при получении сообщения
 
-Run code when a specified broadcast message is sent within the program.
+Выполняет код при отправке указанного транслируемого сообщения внутри программы.
 
 ```sig
 broadcast.onMessageReceived(0, function () {
@@ -8,16 +8,16 @@ broadcast.onMessageReceived(0, function () {
 })
 ```
 
-Register one or more handlers for a named message. Whenever `||broadcast:send||` or `||broadcast:send and pause||` raises that message, the registered code runs. After `body` finishes, the handler automatically signals completion so any caller waiting in `||broadcast:send and pause||` can continue.
+Регистрирует один или несколько обработчиков для именованного сообщения. Каждый раз, когда блок `||broadcast:отправить||` или `||broadcast:отправить и ждать||` отправляет это сообщение, выполняется зарегистрированный код. После завершения `body` обработчик автоматически сигнализирует о завершении работы, чтобы любой вызов `||broadcast:отправить и ждать||` мог продолжить выполнение.
 
-## Parameters
+## Параметры
 
-- **message**: the message ID to listen for (a [number](/types/number), typically selected from the **Messages** enum dropdown in blocks).
-- **body**: the code to run when the message is received.
+- **message**: идентификатор отслеживаемого сообщения ([число](/types/number), обычно выбирается из списка **Сообщения** в блоках).
+- **body**: код, который выполняется при получении сообщения.
 
-## Example
+## Пример
 
-Flash the status light and play a tone whenever the `Alert` message is sent by pressing the Enter button.
+Мигать индикатором состояния и воспроизводить звук при отправке сообщения `Alert` нажатием центральной кнопки.
 
 ```blocks
 enum Messages {
@@ -35,11 +35,11 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## See also
+## См. также
 
-[send message](/reference/broadcast/send-message),
-[send message and pause](/reference/broadcast/send-message-and-pause),
-[Broadcast](/reference/broadcast)
+[отправить сообщение](/reference/broadcast/send-message),
+[отправить сообщение и ждать](/reference/broadcast/send-message-and-pause),
+[Трансляция](/reference/broadcast)
 
 ```package
 broadcast

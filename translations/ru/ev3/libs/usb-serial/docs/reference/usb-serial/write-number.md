@@ -1,29 +1,29 @@
-# USB serial write number
+# USB Serial записать число
 
-Send a number formatted as text to the connected USB Serial device (without a trailing newline).
+Отправляет число в текстовом виде на подключённое устройство USB Serial (без символа новой строки в конце).
 
 ```sig
 usbSerial.writeNumber(0)
 ```
 
-## Parameters
+## Параметры
 
-- **value**: the [number](/types/number) to send.
+- **value**: [число](/types/number) для отправки.
 
-## Example
+## Пример
 
-Send the current gyro angle followed by a newline.
+Отправить текущий угол гиродатчика с последующим переводом строки.
 
 ```blocks
 usbSerial.writeNumber(sensors.gyro1.angle())
 usbSerial.writeLine("")
 ```
 
-## See also
+## См. также
 
-[USB serial write value](/reference/usb-serial/write-value),
-[USB serial write numbers](/reference/usb-serial/write-numbers),
-[USB serial write line](/reference/usb-serial/write-line)
+[USB Serial записать значение](/reference/usb-serial/write-value),
+[USB Serial записать числа](/reference/usb-serial/write-numbers),
+[USB Serial записать строку](/reference/usb-serial/write-line)
 
 ```package
 usb-serial

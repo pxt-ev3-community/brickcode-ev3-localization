@@ -1,24 +1,24 @@
-# USB serial read buffer
+# USB Serial читать буфер
 
-Read and remove up to `length` bytes from the USB Serial receive buffer as a [buffer](/types/buffer).
+Считывает и удаляет до `length` байт из буфера приёма USB Serial в виде [буфера](/types/buffer).
 
 ```sig
 usbSerial.readBuffer(0)
 ```
 
-Passing `0` (or a negative number) reads all currently available bytes in the buffer.
+Передача `0` (или отрицательного числа) считывает все доступные на данный момент байты из буфера.
 
-## Parameters
+## Параметры
 
-- **length**: maximum number of bytes to read, or `0` to read all buffered bytes.
+- **length**: максимальное количество считываемых байт или `0` для чтения всех байт из буфера.
 
-## Returns
+## Возвращает
 
-- a [buffer](/types/buffer) containing the bytes read (may be empty if no data is available).
+- [буфер](/types/buffer) со считанными байтами (может быть пустым, если данных нет).
 
-## Example
+## Пример
 
-Read up to `16` raw bytes whenever data is available.
+Считывать до `16` сырых байт всякий раз, когда доступны данные.
 
 ```blocks
 loops.forever(function () {
@@ -31,11 +31,11 @@ loops.forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial write buffer](/reference/usb-serial/write-buffer),
-[USB serial bytes available](/reference/usb-serial/available),
-[clear USB serial buffer](/reference/usb-serial/clear-buffer)
+[USB Serial записать буфер](/reference/usb-serial/write-buffer),
+[доступно байтов USB Serial](/reference/usb-serial/available),
+[очистить буфер USB Serial](/reference/usb-serial/clear-buffer)
 
 ```package
 usb-serial

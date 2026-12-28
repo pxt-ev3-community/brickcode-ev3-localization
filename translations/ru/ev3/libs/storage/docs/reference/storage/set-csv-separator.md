@@ -1,48 +1,48 @@
-# Set CSV separator
+# Разделитель CSV
 
-Sets the separator character used for CSV files.
+Задаёт символ-разделитель, используемый для CSV-файлов.
 
-Different spreadsheet applications and regional settings may require different separators.
+Различные табличные редакторы и региональные настройки могут требовать разные разделители.
 
-By default, a comma is used.
+По умолчанию используется запятая.
 
-## Example
+## Пример
 
 ```blocks
 storage.setCSVSeparator(CSVSeparator.Semicolon)
 ```
 
-## Parameters
+## Параметры
 
 ### sep
 
-The CSV separator type.
+Тип разделителя CSV.
 
-Available values:
+Доступные значения:
 
 - `CSVSeparator.Comma`
 - `CSVSeparator.Semicolon`
 
-## Notes
+## Примечания
 
-- The separator affects:
+- Разделитель влияет на следующие блоки:
 
-  - `overwrite CSV headers`
-  - `append CSV headers`
-  - `append CSV`
-  - `read CSV row`
-  - `read CSV cell`
-- Many European regional settings use semicolons instead of commas.
+  - `перезаписать заголовки CSV`
+  - `добавить заголовки CSV`
+  - `добавить в CSV`
+  - `прочитать строку CSV`
+  - `прочитать ячейку CSV`
+- Во многих европейских региональных настройках вместо запятых используется точка с запятой.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [CSV files](/reference/storage/csv-files)
-- [Overwrite CSV headers](/reference/storage/overwrite-csv-headers)
-- [Append CSV headers](/reference/storage/append-csv-headers)
-- [Append CSV](/reference/storage/append-csv)
-- [Read CSV row](/reference/storage/read-csv-row)
-- [Read CSV cell](/reference/storage/read-csv-cell)
+- [Хранилище](/reference/storage)
+- [CSV-файлы](/reference/storage/csv-files)
+- [перезаписать заголовки CSV](/reference/storage/overwrite-csv-headers)
+- [добавить заголовки CSV](/reference/storage/append-csv-headers)
+- [добавить в CSV](/reference/storage/append-csv)
+- [прочитать строку CSV](/reference/storage/read-csv-row)
+- [прочитать ячейку CSV](/reference/storage/read-csv-cell)
 
 ```package
 storage

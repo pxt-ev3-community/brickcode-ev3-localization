@@ -1,39 +1,39 @@
-# Overwrite CSV headers
+# Перезаписать заголовки CSV
 
-Overwrites a CSV file and writes a new header row.
+Перезаписывает CSV-файл и записывает в него новую строку заголовков.
 
-All existing contents of the file are removed before the headers are written.
+Перед записью заголовков всё существующее содержимое файла удаляется.
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.overwriteCSVHeaders("data.csv", ["Time", "Distance", "Speed"])
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The CSV file name to overwrite.
+Имя CSV-файла для перезаписи.
 
 ### headers
 
-Array of header names to write.
+Массив названий заголовков для записи.
 
-## Notes
+## Примечания
 
-- CSV values are separated using the currently selected CSV separator.
-- Use `set CSV separator` to change the separator.
-- Unlike **append CSV headers**, values are written directly without CSV quoting/escaping.
-- `.csv` files are not displayed in the EV3 file browser.
+- Значения CSV разделяются текущим выбранным разделителем CSV.
+- Используйте блок `разделитель CSV`, чтобы изменить разделитель.
+- В отличие от **добавить заголовки CSV**, значения записываются напрямую без CSV-экранирования и заключения в кавычки.
+- Файлы `.csv` не отображаются в файловом менеджере EV3.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [CSV files](/reference/storage/csv-files)
-- [Set CSV separator](/reference/storage/set-csv-separator)
-- [Append CSV headers](/reference/storage/append-csv-headers)
-- [Append CSV](/reference/storage/append-csv)
+- [Хранилище](/reference/storage)
+- [CSV-файлы](/reference/storage/csv-files)
+- [разделитель CSV](/reference/storage/set-csv-separator)
+- [добавить заголовки CSV](/reference/storage/append-csv-headers)
+- [добавить в CSV](/reference/storage/append-csv)
 
 ```package
 storage

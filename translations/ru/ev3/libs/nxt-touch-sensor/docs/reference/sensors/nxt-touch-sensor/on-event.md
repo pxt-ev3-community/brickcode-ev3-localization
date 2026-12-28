@@ -1,20 +1,20 @@
-# on Event
+# при событии
 
-Run some code when the NXT touch sensor is pressed, released, or bumped.
+Выполняет код при нажатии, отпускании или щелчке (нажатии и отпускании) датчика касания NXT.
 
 ```sig
 sensors.nxtTouch1.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## Parameters
+## Параметры
 
-- **ev**: the touch sensor action to wait for. The actions are: `pressed`, `released`, or `bumped`.
-- **body**: the code to run when the action happens.
+- **ev**: ожидаемое действие датчика касания. Доступные действия: нажата (`pressed`), отпущена (`released`) или щёлкнута (`bumped`).
+- **body**: код, который выполняется при наступлении события.
 
-## Example
+## Пример
 
-Show a `green` status light when the NXT touch sensor is pressed.
+Включить `зелёный` индикатор состояния при нажатии на датчик касания NXT.
 
 ```blocks
 sensors.nxtTouch1.onEvent(ButtonEvent.Pressed, function () {
@@ -22,9 +22,9 @@ sensors.nxtTouch1.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## See also
+## См. также
 
-[pause until](/reference/sensors/nxt-touch-sensor/pause-until)
+[пауза до](/reference/sensors/nxt-touch-sensor/pause-until)
 
 ```package
 nxt-touch-sensor

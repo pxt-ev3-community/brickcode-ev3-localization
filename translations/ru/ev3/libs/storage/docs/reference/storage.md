@@ -1,8 +1,8 @@
-# Storage
+# Хранилище
 
-The Storage extension provides file access for the EV3 brick, including temporary, internal, and external storage.
+Расширение «Хранилище» предоставляет доступ к файлам на контроллере EV3, включая временное, внутреннее и внешнее хранилище.
 
-## Read
+## Чтение
 
 ```cards
 storage.internal.exists("data.rtf")
@@ -10,7 +10,7 @@ storage.internal.size("data.rtf")
 storage.internal.read("data.rtf")
 ```
 
-## Write
+## Запись
 
 ```cards
 storage.internal.overwrite("data.rtf", "Hello")
@@ -18,14 +18,14 @@ storage.internal.append("data.rtf", "Hello")
 storage.internal.appendLine("data.rtf", "Hello")
 ```
 
-## Manage
+## Управление
 
 ```cards
 storage.internal.limit("data.rtf", 1024)
 storage.internal.remove("data.rtf")
 ```
 
-## CSV (Extra)
+## CSV (Дополнительно)
 
 ```cards
 storage.internal.overwriteCSVHeaders("data.csv", ["Time", "Distance"])
@@ -37,132 +37,132 @@ storage.internal.csvRowCount("data.csv")
 storage.setCSVSeparator(CSVSeparator.Comma)
 ```
 
-## Storage locations
+## Расположения хранилища
 
-| Instance            | Path on EV3                                                                | Description                                                         |
-| ------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| `storage.temporary` | `/tmp/logs/`                                                               | Files stored in temporary memory and removed when the EV3 restarts. |
-| `storage.internal`  | `/home/root/lms2012/prjs/BrkProg_SAVE/` (or `prjs/<path>` / absolute path) | Files stored in the EV3 internal file system.                       |
-| `storage.external`  | `/media/card/`                                                             | Files stored on the SD card.                                        |
+| Экземпляр           | Путь на EV3                                                                   | Описание                                                             |
+| ------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `storage.temporary` | `/tmp/logs/`                                                                  | Файлы хранятся во временной памяти и удаляются при перезагрузке EV3. |
+| `storage.internal`  | `/home/root/lms2012/prjs/BrkProg_SAVE/` (или `prjs/<path>` / абсолютный путь) | Файлы хранятся во внутренней файловой системе EV3.                   |
+| `storage.external`  | `/media/card/`                                                                | Файлы хранятся на SD-карте.                                          |
 
-## File paths
+## Пути к файлам
 
-### Temporary storage
+### Временное хранилище
 
-Temporary files are stored in `/tmp/logs/` in memory and are automatically removed when the EV3 restarts. A leading `/` is stripped before prefixing `/tmp/logs/`.
+Временные файлы сохраняются в памяти в `/tmp/logs/` и автоматически удаляются при перезагрузке EV3. Начальный символ `/` удаляется перед добавлением префикса `/tmp/logs/`.
 
-Example:
+Пример:
 
 ```blocks
 storage.temporary.append("log.rtf", "Hello")
 ```
 
-### Internal storage
+### Внутреннее хранилище
 
-Files are stored in the EV3 internal file system.
+Файлы хранятся во внутренней файловой системе EV3.
 
-A file name without a path is automatically stored in:
+Имя файла без указания пути автоматически сохраняется в:
 
 ```text
 /home/root/lms2012/prjs/BrkProg_SAVE/
 ```
 
-Example:
+Пример:
 
 ```text
 data.rtf → /home/root/lms2012/prjs/BrkProg_SAVE/data.rtf
 ```
 
-A relative path is stored inside the EV3 projects directory:
+Относительный путь сохраняется внутри каталога проектов EV3:
 
 ```text
 Logs/data.rtf → /home/root/lms2012/prjs/Logs/data.rtf
 ```
 
-Absolute Linux paths are used without modification:
+Абсолютные пути Linux используются без изменений:
 
 ```text
 /home/root/data.rtf → /home/root/data.rtf
 ```
 
-When creating a missing file, only a single parent directory level is created automatically (directory creation is not recursive).
+При создании отсутствующего файла автоматически создаётся только один уровень родительского каталога (создание каталогов не рекурсивно).
 
-### External storage
+### Внешнее хранилище
 
-Files are stored on the SD card in `/media/card/`. A leading `/` is stripped before prefixing `/media/card/`.
+Файлы сохраняются на SD-карте в `/media/card/`. Начальный символ `/` удаляется перед добавлением префикса `/media/card/`.
 
-Example:
+Пример:
 
 ```blocks
 storage.external.append("data.rtf", "Hello")
 ```
 
-## File formats
+## Форматы файлов
 
-### Text files
+### Текстовые файлы
 
-For files that should be visible and readable in the EV3 interface, use the `.rtf` extension.
+Для файлов, которые должны отображаться и читаться в интерфейсе EV3, используйте расширение `.rtf`.
 
-Example:
+Пример:
 
 ```text
 notes.rtf
 ```
 
-### CSV files
+### CSV-файлы
 
-CSV files can be used to store tabular data.
+CSV-файлы можно использовать для хранения табличных данных.
 
-Example:
+Пример:
 
 ```text
 data.csv
 ```
 
-The EV3 file browser does not display CSV files.
+Файловый менеджер EV3 не отображает CSV-файлы.
 
-## Automatic console logging
+## Автоматическое журналирование консоли
 
-When the `storage` package is loaded, it automatically removes `console.txt` from `storage.temporary` and registers a listener that appends all `console` output to `storage.temporary` (`console.txt`), rotating the file with a `65536`-byte limit via `limit()`.
+При загрузке пакета `storage` он автоматически удаляет `console.txt` из `storage.temporary` и регистрирует обработчик, который дописывает весь вывод `console` в `storage.temporary` (`console.txt`), ограничивая размер файла пределом в `65536` байт через `limit()`.
 
-## TypeScript buffer methods
+## Методы работы с буферами в TypeScript
 
-In addition to the block APIs above, each `storage.Storage` instance exposes the following TypeScript methods:
+Помимо перечисленных выше API блоков, каждый экземпляр `storage.Storage` предоставляет следующие методы TypeScript:
 
-- `appendBuffer(filename: string, data: Buffer): void` — append raw bytes to a new or existing file.
-- `overwriteWithBuffer(filename: string, data: Buffer): void` — replace file contents with raw bytes.
-- `readAsBuffer(filename: string): Buffer` — read file contents as a `Buffer` (creates an empty file if it does not exist).
-- `dirname(filename: string): string` — return the directory portion of `filename`.
+- `appendBuffer(filename: string, data: Buffer): void` — дописать сырые байты в новый или существующий файл.
+- `overwriteWithBuffer(filename: string, data: Buffer): void` — заменить содержимое файла сырыми байтами.
+- `readAsBuffer(filename: string): Buffer` — прочитать содержимое файла как `Buffer` (создаёт пустой файл, если его не существует).
+- `dirname(filename: string): string` — вернуть часть пути с каталогом из `filename`.
 
-## Simulator support
+## Поддержка симулятора
 
-Some file operations behave differently in the browser simulator:
+Некоторые файловые операции в симуляторе браузера работают иначе:
 
-- `exists(filename)` always returns `true` in the simulator because the simulator `mmapRegistry` proxy creates a virtual file entry on access.
-- `size(filename)` returns `0` for non-existent files in the simulator (on a real EV3 brick it returns `-1`).
-- Directories are simulated flat in memory, and large files may behave differently than on real hardware.
+- `exists(filename)` в симуляторе всегда возвращает `true`, поскольку прокси `mmapRegistry` симулятора создаёт запись виртуального файла при обращении.
+- `size(filename)` для несуществующих файлов возвращает `0` в симуляторе (на реальном контроллере EV3 возвращается `-1`).
+- Каталоги в памяти симулируются как плоская структура, а большие файлы могут вести себя иначе, чем на реальном оборудовании.
 
-Always test important storage code on a real EV3 brick.
+Всегда проверяйте важный код работы с хранилищем на реальном контроллере EV3.
 
-## See also
+## См. также
 
-- [Text files](/reference/storage/text-files)
-- [CSV files](/reference/storage/csv-files)
-- [Append text](/reference/storage/append)
-- [Append line](/reference/storage/append-line)
-- [Overwrite file](/reference/storage/overwrite)
-- [Read file](/reference/storage/read)
-- [File exists](/reference/storage/exists)
-- [File size](/reference/storage/size)
-- [File limit](/reference/storage/limit)
-- [Remove file](/reference/storage/remove)
-- [Set CSV separator](/reference/storage/set-csv-separator)
-- [Overwrite CSV headers](/reference/storage/overwrite-csv-headers)
-- [Append CSV headers](/reference/storage/append-csv-headers)
-- [Append CSV](/reference/storage/append-csv)
-- [Read CSV row](/reference/storage/read-csv-row)
-- [Read CSV cell](/reference/storage/read-csv-cell)
-- [CSV row count](/reference/storage/csv-row-count)
+- [Текстовые файлы](/reference/storage/text-files)
+- [CSV-файлы](/reference/storage/csv-files)
+- [добавить текст](/reference/storage/append)
+- [добавить новую строку](/reference/storage/append-line)
+- [перезаписать файл](/reference/storage/overwrite)
+- [прочитать файл](/reference/storage/read)
+- [существует ли файл](/reference/storage/exists)
+- [размер файла](/reference/storage/size)
+- [установить предел](/reference/storage/limit)
+- [удалить файл](/reference/storage/remove)
+- [разделитель CSV](/reference/storage/set-csv-separator)
+- [перезаписать заголовки CSV](/reference/storage/overwrite-csv-headers)
+- [добавить заголовки CSV](/reference/storage/append-csv-headers)
+- [добавить в CSV](/reference/storage/append-csv)
+- [прочитать строку CSV](/reference/storage/read-csv-row)
+- [прочитать ячейку CSV](/reference/storage/read-csv-cell)
+- [число строк CSV](/reference/storage/csv-row-count)
 
 ```package
 storage

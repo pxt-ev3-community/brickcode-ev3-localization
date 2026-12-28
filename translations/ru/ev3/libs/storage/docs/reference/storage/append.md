@@ -1,35 +1,35 @@
-# Append file
+# Добавить в файл
 
-Adds text to the end of a file.
+Добавляет текст в конец файла.
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.append("log.rtf", "New line")
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name to append data to.
+Имя файла, в который нужно дописать данные.
 
 ### data
 
-The text to append.
+Текст для добавления.
 
-## Notes
+## Примечания
 
-- The file is created automatically if it does not exist.
-- Existing contents are preserved.
-- `.rtf` files are visible in the EV3 file browser.
+- Файл создаётся автоматически, если он не существует.
+- Существующее содержимое файла сохраняется.
+- Файлы `.rtf` отображаются в файловом менеджере EV3.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [Append line](/reference/storage/append-line)
-- [Overwrite file](/reference/storage/overwrite)
-- [Read file](/reference/storage/read)
+- [Хранилище](/reference/storage)
+- [добавить новую строку](/reference/storage/append-line)
+- [перезаписать файл](/reference/storage/overwrite)
+- [прочитать файл](/reference/storage/read)
 
 ```package
 storage

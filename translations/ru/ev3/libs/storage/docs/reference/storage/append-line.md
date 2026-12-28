@@ -1,22 +1,22 @@
-# Append line
+# Добавить новую строку
 
-Appends a line of text to a file.
+Дописывает строку текста в файл.
 
-A new line (`\r\n`) is automatically added after the text.
+После текста автоматически добавляется перевод строки (`\r\n`).
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.appendLine("log.rtf", "Started")
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name to append data to.
+Имя файла, в который нужно дописать данные.
 
-Example:
+Пример:
 
 ```typescript
 "log.rtf"
@@ -24,20 +24,20 @@ Example:
 
 ### data
 
-The text line to append.
+Строка текста для добавления.
 
-## Notes
+## Примечания
 
-- The file is automatically created if it does not exist.
-- `.rtf` files are visible in the EV3 file browser.
-- Relative paths can be used to store files inside folders.
+- Файл создаётся автоматически, если он ещё не существует.
+- Файлы `.rtf` отображаются в файловом менеджере EV3.
+- Можно использовать относительные пути для сохранения файлов в папках.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [Append text](/reference/storage/append)
-- [Overwrite file](/reference/storage/overwrite)
-- [Read file](/reference/storage/read)
+- [Хранилище](/reference/storage)
+- [добавить текст](/reference/storage/append)
+- [перезаписать файл](/reference/storage/overwrite)
+- [прочитать файл](/reference/storage/read)
 
 ```package
 storage

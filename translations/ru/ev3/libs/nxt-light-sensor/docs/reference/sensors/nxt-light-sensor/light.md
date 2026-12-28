@@ -6,24 +6,24 @@
 sensors.nxtLight1.light(NXTLightIntensityMode.Reflected)
 ```
 
-The light sensor can measure either **ambient** light (light from the surrounding environment) or **reflected** light (light reflected from a surface illuminated by the sensor's built-in LED).
+Датчик освещённости может измерять как **внешнее освещение** (свет из окружающей среды), так и **отражённый свет** (свет, отражённый от поверхности при включённом встроенном светодиоде датчика).
 
-For each measurement type, you can choose between:
+Для каждого типа измерений можно выбрать между:
 
-- Измеренное значения света находится в диапазоне от `0` (тёмное) до `100` (яркое). The normalization range can be adjusted using the sensor calibration methods.
-- **Raw** mode, which returns the unprocessed analog sensor reading in the range of approximately `0` to `4095`.
+- Измеренное значения света находится в диапазоне от `0` (тёмное) до `100` (яркое). Диапазон нормализации можно настроить с помощью методов калибровки датчика.
+- Режим **сырых значений**, который возвращает необработанное аналоговое показание датчика примерно от `0` до `4095`.
 
 ## Параметры
 
 - **mode**: тип измерения освещенности. Это либо `окружающий`, либо `отраженный` свет.
-    - `Reflected` – normalized reflected light (`0`–`100`)
-    - `ReflectedRaw` – raw reflected light (`0`–`4095`)
-    - `Ambient` – normalized ambient light (`0`–`100`)
-    - `AmbientRaw` – raw ambient light (`0`–`4095`)
+    - `Reflected` – нормализованный отражённый свет (`0`–`100`)
+    - `ReflectedRaw` – сырые значения отражённого света (`0`–`4095`)
+    - `Ambient` – нормализованное внешнее освещение (`0`–`100`)
+    - `AmbientRaw` – сырые значения внешнего освещения (`0`–`4095`)
 
 ## Возвращает
 
-- число, которое представляет собой величину измеренного света. The returned range depends on the selected mode.
+- число, которое представляет собой величину измеренного света. Возвращаемый диапазон зависит от выбранного режима.
 
 ## Пример
 
@@ -39,10 +39,10 @@ forever(function () {
 })
 ```
 
-## See Also
+## См. также
 
-[set reflected range](/reference/sensors/nxt-light-sensor/set-reflected-range),
-[set ambient range](/reference/sensors/nxt-light-sensor/set-ambient-range)
+[диапазон отражённого света](/reference/sensors/nxt-light-sensor/set-reflected-range),
+[диапазон внешнего освещения](/reference/sensors/nxt-light-sensor/set-ambient-range)
 
 ```package
 nxt-light-sensor

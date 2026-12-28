@@ -1,20 +1,20 @@
-# USB serial read line
+# USB Serial читать строку
 
-Read one newline-terminated (`\n`) line from the USB Serial receive buffer without blocking.
+Считывает без блокировки одну строку, оканчивающуюся символом новой строки (`\n`), из буфера приёма USB Serial.
 
 ```sig
 usbSerial.readLine()
 ```
 
-Trailing `\r` characters (for `\r\n` line endings) are stripped automatically. If no complete line is currently in the buffer, this returns an empty string `""`.
+Завершающие символы `\r` (для окончаний строк `\r\n`) удаляются автоматически. Если в буфере пока нет ни одной завершённой строки, возвращается пустая строка `""`.
 
-## Returns
+## Возвращает
 
-- a [string](/types/string) containing the next complete line, or `""` if none is ready yet.
+- [строка](/types/string), содержащая следующую полную строку, или `""`, если строка ещё не готова.
 
-## Example
+## Пример
 
-Display each incoming line inside `||usbSerial:USB serial on data received||`.
+Выводить каждую входящую строку внутри `||usbSerial:USB Serial при получении данных||`.
 
 ```blocks
 usbSerial.onDataReceived(usbSerial.delimiters(UsbSerialDelimiters.NewLine), function () {
@@ -23,12 +23,12 @@ usbSerial.onDataReceived(usbSerial.delimiters(UsbSerialDelimiters.NewLine), func
 })
 ```
 
-## See also
+## См. также
 
-[USB serial on data received](/reference/usb-serial/on-data-received),
-[on USB serial line received](/reference/usb-serial/on-line-received),
-[USB serial read until](/reference/usb-serial/read-until),
-[USB serial read string](/reference/usb-serial/read-string)
+[USB Serial при получении данных](/reference/usb-serial/on-data-received),
+[при получении строки USB Serial](/reference/usb-serial/on-line-received),
+[USB Serial читать до](/reference/usb-serial/read-until),
+[USB Serial читать текст](/reference/usb-serial/read-string)
 
 ```package
 usb-serial

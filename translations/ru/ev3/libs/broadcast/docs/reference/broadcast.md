@@ -1,6 +1,6 @@
-# Broadcast
+# Трансляция
 
-Send and receive named messages to coordinate different parts of a program running on the @boardname@ brick.
+Отправка и получение именованных сообщений для согласованной работы разных частей программы на контроллере @boardname@.
 
 ```cards
 broadcast.onMessageReceived(0, function () {
@@ -12,31 +12,31 @@ broadcast.sendMessageAndPause(0)
 
 ### ~ reminder
 
-#### Single-program scope
+#### Область действия одной программы
 
-**Broadcast** sends internal events **within one program** on the @boardname@ brick. It does not send messages over Bluetooth, USB, or between separate bricks.
+**Трансляция** отправляет внутренние события **внутри одной программы** на контроллере @boardname@. Она не передаёт сообщения по Bluetooth, USB или между разными контроллерами.
 
 ### ~
 
-## How it works
+## Как это работает
 
-The Broadcast extension is built on top of `control.onEvent`, `control.raiseEvent`, and `control.waitForEvent` using two dedicated internal event sources:
+Расширение «Трансляция» работает поверх `control.onEvent`, `control.raiseEvent` и `control.waitForEvent`, используя два отдельных внутренних источника событий:
 
-1. One event source notifies listeners when a message is sent.
-2. A second event source notifies callers of `||broadcast:send and pause||` when a handler finishes running.
+1. Первый источник событий уведомляет обработчики при отправке сообщения.
+2. Второй источник событий уведомляет вызовы `||broadcast:отправить и ждать||` о завершении работы обработчика.
 
-In the Blocks editor, message names are picked from the **Messages** dropdown (initialized with `message1`). You can add your own message names — such as `Move`, `Turn`, or `Reset` — directly from the dropdown menu.
+В редакторе блоков имена сообщений выбираются из выпадающего списка **Сообщения** (по умолчанию создаётся `message1`). Вы можете добавлять собственные имена сообщений — например, `Move`, `Turn` или `Reset` — прямо из этого выпадающего списка.
 
-## Notes and limits
+## Примечания и ограничения
 
-- **Wait without a listener:** `||broadcast:send and pause||` waits indefinitely if no `||broadcast:on received||` handler is registered for that message.
-- **Multiple listeners:** if several handlers listen for the same message, `||broadcast:send and pause||` resumes as soon as the **first** handler finishes.
-- **Calling the same message from its handler:** avoid calling `||broadcast:send and pause||` for the same message inside its own handler, as it can pause that handler indefinitely.
-- **Message ID range:** IDs are normalized with `((id + 1) | 0) & 0xffff` (lower 16 bits, shifted by `1` to avoid the wildcard value `0` for normal IDs). In TypeScript, avoid passing values whose lower 16 bits are `0xffff`, since those wrap to `0`.
+- **Ожидание без обработчика:** блок `||broadcast:отправить и ждать||` ждёт бесконечно, если для этого сообщения не задан ни один обработчик `||broadcast:когда получено||`.
+- **Несколько обработчиков:** если на одно сообщение реагируют несколько обработчиков, `||broadcast:отправить и ждать||` продолжает выполнение сразу после завершения **первого** из них.
+- **Вызов того же сообщения из его обработчика:** не вызывайте `||broadcast:отправить и ждать||` для того же сообщения внутри его собственного обработчика, так как это может остановить обработчик навсегда.
+- **Диапазон идентификаторов сообщений:** идентификаторы нормализуются формулой `((id + 1) | 0) & 0xffff` (младшие 16 бит со сдвигом на `1`, чтобы избежать группового значения `0` для обычных идентификаторов). В TypeScript избегайте передачи значений, у которых младшие 16 бит равны `0xffff`, так как они сворачиваются в `0`.
 
-## Example
+## Пример
 
-Use `||broadcast:send and pause||` to run two named steps in order, one after the other.
+Используйте `||broadcast:отправить и ждать||`, чтобы выполнить два именованных шага строго по очереди, один за другим.
 
 ```blocks
 enum Messages {
@@ -59,13 +59,13 @@ broadcast.sendMessageAndPause(Messages.Step2)
 brick.showString("Done", 3)
 ```
 
-## See also
+## См. также
 
-[on message received](/reference/broadcast/on-message-received),
-[send message](/reference/broadcast/send-message),
-[send message and pause](/reference/broadcast/send-message-and-pause),
-[on event](/reference/control/on-event),
-[raise event](/reference/control/raise-event)
+[при получении сообщения](/reference/broadcast/on-message-received),
+[отправить сообщение](/reference/broadcast/send-message),
+[отправить сообщение и ждать](/reference/broadcast/send-message-and-pause),
+[при событии](/reference/control/on-event),
+[вызвать событие](/reference/control/raise-event)
 
 ```package
 broadcast

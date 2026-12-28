@@ -1,18 +1,18 @@
-# USB serial write buffer
+# USB Serial записать буфер
 
-Send a raw byte [buffer](/types/buffer) to the connected USB Serial device.
+Отправляет [буфер](/types/buffer) сырых байтов на подключённое устройство USB Serial.
 
 ```sig
 usbSerial.writeBuffer(control.createBuffer(4))
 ```
 
-## Parameters
+## Параметры
 
-- **buf**: the [buffer](/types/buffer) of bytes to transmit over Bulk OUT.
+- **buf**: [буфер](/types/buffer) байтов для передачи через канал Bulk OUT.
 
-## Example
+## Пример
 
-Send a 4-byte binary command packet.
+Отправить 4-байтовый двоичный командный пакет.
 
 ```typescript
 let pkt = control.createBuffer(4)
@@ -21,10 +21,10 @@ pkt.setNumber(NumberFormat.UInt8LE, 1, 0xAA)
 usbSerial.writeBuffer(pkt)
 ```
 
-## See also
+## См. также
 
-[USB serial read buffer](/reference/usb-serial/read-buffer),
-[USB serial write string](/reference/usb-serial/write-string)
+[USB Serial читать буфер](/reference/usb-serial/read-buffer),
+[USB Serial записать текст](/reference/usb-serial/write-string)
 
 ```package
 usb-serial

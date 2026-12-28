@@ -1,8 +1,8 @@
 # USB Serial
 
-Send and receive serial data with external USB devices (USB CDC ACM and USB-UART adapters) plugged into the @boardname@ side **USB-A Host** port.
+Отправка и приём последовательных данных с внешних USB-устройств (USB CDC ACM и адаптеров USB-UART), подключённых к боковому порту **USB-A Host** контроллера @boardname@.
 
-## Configuration
+## Настройка
 
 ```cards
 usbSerial.connect(UsbSerialBaudRate.Baud115200)
@@ -13,7 +13,7 @@ usbSerial.statusValue(UsbSerialStatus.Connected)
 usbSerial.deviceInfo()
 ```
 
-## Write
+## Запись
 
 ```cards
 usbSerial.writeLine("hello")
@@ -24,7 +24,7 @@ usbSerial.writeNumbers([0, 1])
 usbSerial.writeBuffer(control.createBuffer(4))
 ```
 
-## Read
+## Чтение
 
 ```cards
 usbSerial.onDataReceived(usbSerial.delimiters(UsbSerialDelimiters.NewLine), function () {
@@ -43,41 +43,41 @@ usbSerial.available()
 usbSerial.clearBuffer()
 ```
 
-## Setup
+## Подключение и настройка
 
-1. Plug your USB serial device (such as an Arduino, BBC micro:bit, Raspberry Pi Pico, NodeMCU, ESP32, STM32, OpenCM9.04, or a CH9102 / CP210x / CH340 / FTDI USB-UART adapter) into the side **USB-A Host** port on the @boardname@ brick (next to the microSD slot), not the top **PC** Mini-USB port.
-2. Optionally call `||usbSerial:connect USB serial||` to choose a baud rate (default is `115200`). Background auto-connect and hot-plug reconnect run automatically.
-3. Read incoming lines with `||usbSerial:USB serial on data received||` / `||usbSerial:USB serial read line||` and send commands with `||usbSerial:USB serial write line||`.
+1. Подключите устройство USB Serial (например, Arduino, BBC micro:bit, Raspberry Pi Pico, NodeMCU, ESP32, STM32, OpenCM9.04 или адаптер USB-UART CH9102 / CP210x / CH340 / FTDI) к боковому порту **USB-A Host** на контроллере @boardname@ (рядом со слотом microSD), а не к верхнему порту **PC** Mini-USB.
+2. При необходимости вызовите `||usbSerial:подключить USB Serial||`, чтобы выбрать скорость передачи данных (по умолчанию `115200`). Фоновое автоподключение и повторное подключение при «горячем» подключении работают автоматически.
+3. Считывайте входящие строки с помощью `||usbSerial:USB Serial при получении данных||` / `||usbSerial:USB Serial читать строку||` и отправляйте команды блоком `||usbSerial:USB Serial записать строку||`.
 
 ### ~ hint
 
-#### Supported USB protocols
+#### Поддерживаемые протоколы USB
 
-- **USB CDC ACM**: native USB virtual COM port devices (BBC micro:bit, Arduino, Raspberry Pi Pico, NodeMCU / ESP32 with CH9102, STM32, OpenCM9.04, OpenMV, LEGO SPIKE Essential, ESP32-S2/S3, etc.)
-- **CP210x**: Silicon Labs USB-UART bridges (CP2102 NodeMCU / ESP32, etc.)
-- **CH340 / CH341**: WCH USB-UART bridges (Arduino clones, Wemos D1 mini, ESP32-CAM, etc.)
-- **FTDI**: FT232 / FT2232 USB-UART bridges (FT232RL Arduino clones, USB-TTL adapters, etc.)
+- **USB CDC ACM**: устройства с нативным виртуальным COM-портом USB (BBC micro:bit, Arduino, Raspberry Pi Pico, NodeMCU / ESP32 с CH9102, STM32, OpenCM9.04, OpenMV, LEGO SPIKE Essential, ESP32-S2/S3 и др.)
+- **CP210x**: мосты USB-UART Silicon Labs (CP2102 NodeMCU / ESP32 и др.)
+- **CH340 / CH341**: мосты USB-UART WCH (клоны Arduino, Wemos D1 mini, ESP32-CAM и др.)
+- **FTDI**: мосты USB-UART FT232 / FT2232 (клоны Arduino на FT232RL, адаптеры USB-TTL и др.)
 
 ### ~
 
-## Limits
+## Ограничения
 
-- Receive ring buffer holds up to `8192` bytes (older unread bytes are overwritten if full).
-- Up to `16` distinct delimiter event handlers can be registered simultaneously.
+- Кольцевой буфер приёма вмещает до `8192` байт (при переполнении старые непрочитанные байты перезаписываются).
+- Одновременно можно зарегистрировать до `16` различных обработчиков событий по разделителю.
 
 ### ~ reminder
 
-#### USB-A Host power & speed
+#### Питание и скорость порта USB-A Host
 
-The @boardname@ side **USB-A Host** port is **USB 1.1 (`12` Mbps)** and supplies **`5` V up to `500` mA**. Power high-current loads (such as servos or motors) from a separate `5` V supply with a shared `GND` to prevent brownouts or USB disconnects.
+Боковой порт **USB-A Host** контроллера @boardname@ работает по стандарту **USB 1.1 (`12` Мбит/с)** и обеспечивает питание **`5` В до `500` мА**. Питайте мощные нагрузки (например, сервоприводы или моторы) от отдельного источника `5` В с общим проводом `GND`, чтобы избежать просадок напряжения и обрывов USB.
 
 ### ~
 
-## Examples
+## Примеры
 
-### OpenMV H7 (Color Tracking + RGB LED Control)
+### OpenMV H7 (отслеживание цвета + управление RGB-светодиодом)
 
-On OpenMV H7 (firmware `v5.0.1`, `main.py` saved to the camera): tracks the largest round red object using the `csi` API, streams `x,y,fps\n` to @boardname@, and switches the onboard RGB LED on `R`, `G`, `B`, `OFF` commands.
+На OpenMV H7 (прошивка `v5.0.1`, файл `main.py` сохранён на камеру): отслеживает самый крупный круглый красный объект через API `csi`, отправляет `x,y,fps\n` на @boardname@ и переключает встроенный RGB-светодиод по командам `R`, `G`, `B`, `OFF`.
 
 https://youtu.be/X5ZRSgeiwOQ
 
@@ -165,7 +165,7 @@ while True:
             pass
 ```
 
-On @boardname@:
+На @boardname@:
 
 ```blocks
 let lastLine = ""
@@ -215,9 +215,9 @@ loops.forever(function () {
 })
 ```
 
-### BBC micro:bit (Icons, Telemetry & Buttons)
+### BBC micro:bit (значки, телеметрия и кнопки)
 
-On BBC micro:bit (at `115200` baud over USB DAPLink): displays icons, arrows, or a light-level bar graph on commands from @boardname@ (`HEART`, `HAPPY`, `LEFT`, `RIGHT`, `TEMP`), and sends back temperature/light telemetry plus `BTN_A`, `BTN_B`, `BTN_AB`, and `SHAKE` events.
+На BBC micro:bit (скорость `115200` бод через USB DAPLink): отображает значки, стрелки или столбиковую диаграмму освещённости по командам от @boardname@ (`HEART`, `HAPPY`, `LEFT`, `RIGHT`, `TEMP`) и отправляет обратно телеметрию температуры/освещённости, а также события `BTN_A`, `BTN_B`, `BTN_AB` и `SHAKE`.
 
 https://youtu.be/oVaGssApdJk
 
@@ -273,7 +273,7 @@ basic.showIcon(IconNames.Yes)
 serial.writeLine("MB_READY")
 ```
 
-On @boardname@:
+На @boardname@:
 
 ```blocks
 let lastLine = ""
@@ -339,9 +339,9 @@ loops.forever(function () {
 })
 ```
 
-### Raspberry Pi Pico (LED & Button)
+### Raspberry Pi Pico (светодиод и кнопка)
 
-On Raspberry Pi Pico (CircuitPython `code.py` on `CIRCUITPY`): controls an LED on `GP16` via `ON` / `OFF` / `TOGGLE` commands from @boardname@, and sends `BTN_GP15` when a button on `GP15` (`Pull.UP`, active-low to `GND`) is pressed.
+На Raspberry Pi Pico (CircuitPython `code.py` на накопителе `CIRCUITPY`): управляет светодиодом на `GP16` по командам `ON` / `OFF` / `TOGGLE` от @boardname@ и отправляет `BTN_GP15` при нажатии кнопки на `GP15` (`Pull.UP`, замыкание на `GND`).
 
 https://youtu.be/eSdtMGVs5fM
 
@@ -384,7 +384,7 @@ while True:
     time.sleep(0.02)
 ```
 
-On @boardname@:
+На @boardname@:
 
 ```blocks
 let lastLine = ""
@@ -444,9 +444,9 @@ loops.forever(function () {
 })
 ```
 
-### Arduino Uno (Potentiometer & Geekservo 360)
+### Arduino Uno (потенциометр и Geekservo 360)
 
-On Arduino Uno (at `115200` baud): reads a potentiometer on `A0`, maps it to motor speed `-100..100` (`±8` deadband), streams it to @boardname@ every `50` ms, and drives a continuous-rotation Geekservo 360 on pin `9` (`0` = left, `180` = right, `90` = stop) on `L` / `R` / `S` commands.
+На Arduino Uno (скорость `115200` бод): считывает потенциометр на входе `A0`, преобразует значение в скорость мотора `-100..100` (мёртвая зона `±8`), отправляет её на @boardname@ каждые `50` мс и управляет сервоприводом постоянного вращения Geekservo 360 на выводе `9` (`0` = влево, `180` = вправо, `90` = стоп) по командам `L` / `R` / `S`.
 
 https://youtu.be/OHOQxhWyjeE
 
@@ -498,7 +498,7 @@ void loop() {
 }
 ```
 
-On @boardname@:
+На @boardname@:
 
 ```blocks
 let lastLine = ""
@@ -550,27 +550,27 @@ loops.forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[connect USB serial](/reference/usb-serial/connect),
-[disconnect USB serial](/reference/usb-serial/disconnect),
-[USB serial connected](/reference/usb-serial/is-connected),
-[USB serial status](/reference/usb-serial/status),
-[USB serial device info](/reference/usb-serial/device-info),
-[USB serial write line](/reference/usb-serial/write-line),
-[USB serial write number](/reference/usb-serial/write-number),
-[USB serial write value](/reference/usb-serial/write-value),
-[USB serial write string](/reference/usb-serial/write-string),
-[USB serial write numbers](/reference/usb-serial/write-numbers),
-[USB serial write buffer](/reference/usb-serial/write-buffer),
-[USB serial read line](/reference/usb-serial/read-line),
-[USB serial read until](/reference/usb-serial/read-until),
-[USB serial on data received](/reference/usb-serial/on-data-received),
-[on USB serial line received](/reference/usb-serial/on-line-received),
-[USB serial read string](/reference/usb-serial/read-string),
-[USB serial read buffer](/reference/usb-serial/read-buffer),
-[USB serial bytes available](/reference/usb-serial/available),
-[clear USB serial buffer](/reference/usb-serial/clear-buffer)
+[подключить USB Serial](/reference/usb-serial/connect),
+[отключить USB Serial](/reference/usb-serial/disconnect),
+[USB Serial подключён](/reference/usb-serial/is-connected),
+[статус USB Serial](/reference/usb-serial/status),
+[сведения об устройстве USB Serial](/reference/usb-serial/device-info),
+[USB Serial записать строку](/reference/usb-serial/write-line),
+[USB Serial записать число](/reference/usb-serial/write-number),
+[USB Serial записать значение](/reference/usb-serial/write-value),
+[USB Serial записать текст](/reference/usb-serial/write-string),
+[USB Serial записать числа](/reference/usb-serial/write-numbers),
+[USB Serial записать буфер](/reference/usb-serial/write-buffer),
+[USB Serial читать строку](/reference/usb-serial/read-line),
+[USB Serial читать до](/reference/usb-serial/read-until),
+[USB Serial при получении данных](/reference/usb-serial/on-data-received),
+[при получении строки USB Serial](/reference/usb-serial/on-line-received),
+[USB Serial читать текст](/reference/usb-serial/read-string),
+[USB Serial читать буфер](/reference/usb-serial/read-buffer),
+[доступно байтов USB Serial](/reference/usb-serial/available),
+[очистить буфер USB Serial](/reference/usb-serial/clear-buffer)
 
 ```package
 usb-serial

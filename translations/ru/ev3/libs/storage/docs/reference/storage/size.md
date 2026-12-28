@@ -1,31 +1,31 @@
-# File size
+# Размер файла
 
-Returns the file size in bytes.
+Возвращает размер файла в байтах.
 
-## Example
+## Пример
 
 ```blocks
 let bytes = storage.internal.size("log.rtf")
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name to inspect.
+Имя проверяемого файла.
 
-## Notes
+## Примечания
 
-- Returns the file size in bytes.
-- Returns `-1` if the file does not exist on the EV3 brick.
-- In the browser simulator, returns `0` for non-existent files.
+- Возвращает размер файла в байтах.
+- Возвращает `-1`, если файл не существует на контроллере EV3.
+- В симуляторе браузера возвращает `0` для несуществующих файлов.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [File exists](/reference/storage/exists)
-- [File limit](/reference/storage/limit)
-- [Read file](/reference/storage/read)
+- [Хранилище](/reference/storage)
+- [существует ли файл](/reference/storage/exists)
+- [установить предел](/reference/storage/limit)
+- [прочитать файл](/reference/storage/read)
 
 ```package
 storage

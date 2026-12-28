@@ -1,17 +1,17 @@
-# is Pressed
+# нажат?
 
-Check to see if a NXT touch sensor is currently pressed or not.
+Проверяет, нажат ли датчик касания NXT в данный момент.
 
 ```sig
 sensors.nxtTouch1.isPressed()
 ```
-## Returns
+## Возвращает
 
-- a [boolean](/types/boolean) value that is `true` if the sensor is currently pressed. It's `false` if the sensor is not pressed.
+- [логическое значение](/types/boolean): `true`, если датчик нажат в данный момент. Равно `false`, если датчик не нажат.
 
-## Example
+## Пример
 
-If the NXT touch sensor `NXT touch 1` is pressed, show a `green` status light. Otherwise, set the status light to `orange`.
+Если датчик касания NXT `датчик касания NXT 1` нажат, включить `зелёный` индикатор состояния. Иначе включить `оранжевый` индикатор состояния.
 
 ```blocks
 forever(function () {
@@ -23,9 +23,9 @@ forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[was pressed](/reference/sensors/nxt-touch-sensor/was-pressed), [on event](/reference/sensors/nxt-touch-sensor/on-event)
+[был нажат?](/reference/sensors/nxt-touch-sensor/was-pressed), [при событии](/reference/sensors/nxt-touch-sensor/on-event)
 
 ```package
 nxt-touch-sensor

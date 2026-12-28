@@ -1,29 +1,29 @@
-# Remove file
+# Удалить файл
 
-Deletes a file.
+Удаляет файл.
 
-## Example
+## Пример
 
 ```blocks
 storage.internal.remove("log.rtf")
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name to delete.
+Имя файла для удаления.
 
-## Notes
+## Примечания
 
-- Does nothing if the file does not exist.
+- Ничего не делает, если файл не существует.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [File exists](/reference/storage/exists)
-- [File size](/reference/storage/size)
-- [File limit](/reference/storage/limit)
+- [Хранилище](/reference/storage)
+- [существует ли файл](/reference/storage/exists)
+- [размер файла](/reference/storage/size)
+- [установить предел](/reference/storage/limit)
 
 ```package
 storage

@@ -1,18 +1,18 @@
-# USB serial write line
+# USB Serial записать строку
 
-Send a line of text followed by a newline character (`\n`) to the connected USB Serial device.
+Отправляет строку текста с завершающим символом новой строки (`\n`) на подключённое устройство USB Serial.
 
 ```sig
 usbSerial.writeLine("")
 ```
 
-## Parameters
+## Параметры
 
-- **text**: the [string](/types/string) to write over USB Serial.
+- **text**: [строка](/types/string) для отправки по USB Serial.
 
-## Example
+## Пример
 
-Send `"LED1"` when the Up button is pressed.
+Отправить `"LED1"` при нажатии кнопки «Вверх».
 
 ```blocks
 brick.buttonUp.onEvent(ButtonEvent.Pressed, function () {
@@ -20,11 +20,11 @@ brick.buttonUp.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial write string](/reference/usb-serial/write-string),
-[USB serial write value](/reference/usb-serial/write-value),
-[USB serial read line](/reference/usb-serial/read-line)
+[USB Serial записать текст](/reference/usb-serial/write-string),
+[USB Serial записать значение](/reference/usb-serial/write-value),
+[USB Serial читать строку](/reference/usb-serial/read-line)
 
 ```package
 usb-serial

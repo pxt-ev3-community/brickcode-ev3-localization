@@ -1,10 +1,10 @@
 # Датчик освещенности (света) NXT
 
-The NXT Light Sensor measures the intensity of light. It is a legacy analog sensor that can detect either ambient light from the surroundings or reflected light from surfaces.
+Датчик освещённости NXT измеряет интенсивность света. Это аналоговый датчик предыдущего поколения, способный определять как внешнее освещение окружающей среды, так и отражённый от поверхностей свет.
 
-The sensor operates in two primary modes:
-- **Reflected light:** Turns on the sensor's built-in red LED to illuminate a surface and measures the amount of light reflected back. Useful for line following and surface contrast detection.
-- **Ambient light:** Turns off the built-in LED and measures the surrounding environmental light level. Useful for detecting changes in room illumination or ambient brightness.
+Датчик работает в двух основных режимах:
+- **Отражённый свет:** включает встроенный красный светодиод датчика для подсветки поверхности и измеряет количество отразившегося обратно света. Полезно для движения по линии и определения контрастности поверхностей.
+- **Внешнее освещение:** выключает встроенный светодиод и измеряет уровень освещённости окружающей среды. Полезно для обнаружения изменений освещения в помещении или общей яркости.
 
 ```cards
 sensors.nxtLight1.light(NXTLightIntensityMode.Reflected)

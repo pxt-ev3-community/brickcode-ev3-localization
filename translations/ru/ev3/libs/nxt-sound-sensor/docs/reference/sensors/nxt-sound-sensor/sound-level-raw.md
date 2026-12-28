@@ -1,25 +1,25 @@
-# sound level (raw)
+# уровень звука (сырой)
 
-Gets the raw 12-bit ADC value from the NXT sound sensor.
+Получает сырое 12-битное значение АЦП с датчика звука NXT.
 
 ```sig
 sensors.nxtSound1.soundLevelRaw(NXTSoundSensorMode.Db)
 ```
 
-This block is useful for advanced calibration and filtering where the mapped `0-100%` scale lacks precision.
-**Note:** The raw ADC scale is inverted. A value of `4095` represents complete silence, and `0` represents the maximum measurable volume.
+Этот блок полезен для тонкой калибровки и фильтрации, когда шкала `0-100%` недостаточно точна.
+**Примечание:** шкала сырых значений АЦП инвертирована. Значение `4095` соответствует полной тишине, а `0` — максимальной измеряемой громкости.
 
-## Parameters
+## Параметры
 
-- **mode**: the hardware filter mode to use (`dB` for all frequencies, `dBA` for human hearing profile).
+- **mode**: используемый режим аппаратного фильтра (`dB` — все частоты, `dBA` — профиль человеческого слуха).
 
-## Returns
+## Возвращает
 
-- a [number](/types/number) between `0` (very loud) and `4095` (silence).
+- [число](/types/number) от `0` (очень громко) до `4095` (тишина).
 
-## Example
+## Пример
 
-Continuously read the raw unweighted sound data (`dB`) and display it on the EV3 brick screen for custom threshold calibration.
+Непрерывно считывать сырые невзвешенные данные о звуке (`dB`) и выводить их на экран контроллера EV3 для подбора собственных порогов.
 
 ```blocks
 forever(function () {
@@ -28,11 +28,11 @@ forever(function () {
 })
 ```
 
-## See Also
+## См. также
 
-[sound level](/reference/sensors/nxt-sound-sensor/sound-level),
-[set dB range](/reference/sensors/nxt-sound-sensor/set-db-range),
-[set dBA range](/reference/sensors/nxt-sound-sensor/set-dba-range)
+[уровень звука](/reference/sensors/nxt-sound-sensor/sound-level),
+[установить диапазон дБ](/reference/sensors/nxt-sound-sensor/set-db-range),
+[установить диапазон дБА](/reference/sensors/nxt-sound-sensor/set-dba-range)
 
 ```package
 nxt-sound-sensor

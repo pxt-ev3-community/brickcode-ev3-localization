@@ -1,31 +1,31 @@
-# Read file
+# Прочитать файл
 
-Reads text from a file.
+Считывает текст из файла.
 
-## Example
+## Пример
 
 ```blocks
 let text = storage.internal.read("log.rtf")
 ```
 
-## Parameters
+## Параметры
 
 ### filename
 
-The file name to read from.
+Имя файла для чтения.
 
-## Notes
+## Примечания
 
-- Returns the file contents as text.
-- If the file does not exist on the EV3 brick, an empty file is created (along with its parent directory if missing, single level only) and an empty string is returned. If the file cannot be created or opened, the brick panics with code `906`.
+- Возвращает содержимое файла в виде текста.
+- Если файл не существует на контроллере EV3, создаётся пустой файл (а при необходимости и один уровень родительского каталога) и возвращается пустая строка. Если файл не удаётся создать или открыть, контроллер завершает выполнение с кодом ошибки `906`.
 
-## See also
+## См. также
 
-- [Storage](/reference/storage)
-- [File exists](/reference/storage/exists)
-- [File size](/reference/storage/size)
-- [Append text](/reference/storage/append)
-- [Overwrite file](/reference/storage/overwrite)
+- [Хранилище](/reference/storage)
+- [существует ли файл](/reference/storage/exists)
+- [размер файла](/reference/storage/size)
+- [добавить текст](/reference/storage/append)
+- [перезаписать файл](/reference/storage/overwrite)
 
 ```package
 storage

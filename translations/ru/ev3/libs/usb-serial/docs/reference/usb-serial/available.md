@@ -1,18 +1,18 @@
-# USB serial bytes available
+# доступно байтов USB Serial
 
-Get the number of unread bytes currently waiting in the USB Serial receive buffer.
+Получает количество непрочитанных байт, находящихся в буфере приёма USB Serial.
 
 ```sig
 usbSerial.available()
 ```
 
-## Returns
+## Возвращает
 
-- a [number](/types/number) from `0` to `8192` representing buffered unread bytes.
+- [число](/types/number) от `0` до `8192`, обозначающее количество непрочитанных байт в буфере.
 
-## Example
+## Пример
 
-Show the receive buffer fill count on line 1 of the screen.
+Показать количество байт в буфере приёма в 1-й строке экрана.
 
 ```blocks
 loops.forever(function () {
@@ -22,11 +22,11 @@ loops.forever(function () {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial read buffer](/reference/usb-serial/read-buffer),
-[USB serial read string](/reference/usb-serial/read-string),
-[clear USB serial buffer](/reference/usb-serial/clear-buffer)
+[USB Serial читать буфер](/reference/usb-serial/read-buffer),
+[USB Serial читать текст](/reference/usb-serial/read-string),
+[очистить буфер USB Serial](/reference/usb-serial/clear-buffer)
 
 ```package
 usb-serial

@@ -1,28 +1,28 @@
-# USB serial write string
+# USB Serial записать текст
 
-Send raw UTF-8 text to the connected USB Serial device without appending a newline.
+Отправляет необработанный текст UTF-8 на подключённое устройство USB Serial без добавления символа новой строки.
 
 ```sig
 usbSerial.writeString("")
 ```
 
-## Parameters
+## Параметры
 
-- **text**: the [string](/types/string) to write over USB Serial.
+- **text**: [строка](/types/string) для отправки по USB Serial.
 
-## Example
+## Пример
 
-Send `"OK"` without a newline character.
+Отправить `"OK"` без символа новой строки.
 
 ```blocks
 usbSerial.writeString("OK")
 ```
 
-## See also
+## См. также
 
-[USB serial write line](/reference/usb-serial/write-line),
-[USB serial write buffer](/reference/usb-serial/write-buffer),
-[USB serial read string](/reference/usb-serial/read-string)
+[USB Serial записать строку](/reference/usb-serial/write-line),
+[USB Serial записать буфер](/reference/usb-serial/write-buffer),
+[USB Serial читать текст](/reference/usb-serial/read-string)
 
 ```package
 usb-serial

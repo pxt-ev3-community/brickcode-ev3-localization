@@ -1,14 +1,14 @@
-# clear USB serial buffer
+# очистить буфер USB Serial
 
-Discard all unread bytes currently in the USB Serial receive buffer.
+Удаляет все непрочитанные байты, находящиеся в буфере приёма USB Serial.
 
 ```sig
 usbSerial.clearBuffer()
 ```
 
-## Example
+## Пример
 
-Clear any stale bytes from the buffer when the Center button is pressed.
+Очистить все старые байты из буфера при нажатии центральной кнопки.
 
 ```blocks
 brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
@@ -16,11 +16,11 @@ brick.buttonEnter.onEvent(ButtonEvent.Pressed, function () {
 })
 ```
 
-## See also
+## См. также
 
-[USB serial bytes available](/reference/usb-serial/available),
-[USB serial read buffer](/reference/usb-serial/read-buffer),
-[USB serial read string](/reference/usb-serial/read-string)
+[доступно байтов USB Serial](/reference/usb-serial/available),
+[USB Serial читать буфер](/reference/usb-serial/read-buffer),
+[USB Serial читать текст](/reference/usb-serial/read-string)
 
 ```package
 usb-serial

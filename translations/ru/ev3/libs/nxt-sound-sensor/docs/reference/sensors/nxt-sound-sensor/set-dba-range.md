@@ -1,23 +1,23 @@
-# set dBA range
+# установить диапазон дБА
 
-Set the raw sensor values that correspond to `0%` (silence) and `100%` (loud) in dBA mode.
+Задаёт сырые показания датчика, соответствующие `0%` (тишина) и `100%` (громко) в режиме дБА.
 
 ```sig
 sensors.nxtSound1.setDbARange(4095, 0)
 ```
 
-Use this function to calibrate the dBA (human hearing sensitivity profile) measurement for your environment. Raw sensor readings will be mapped to the normalized range of `0` to `100`.
+Используйте эту функцию для калибровки измерений в режиме дБА (профиль чувствительности человеческого слуха) под ваши условия. Сырые показания датчика будут преобразованы в нормализованный диапазон от `0` до `100`.
 
-The **silent** value should be greater than the **loud** value. If `silent` is less than or equal to `loud`, the range is not changed.
+Значение **тишины** (`silent`) должно быть больше значения **громкого звука** (`loud`). Если `silent` меньше или равно `loud`, диапазон не изменится.
 
-## Parameters
+## Параметры
 
-- **silent**: the raw sensor value that represents silence (default is `4095`).
-- **loud**: the raw sensor value that represents the loudest sound (default is `0`).
+- **silent**: сырое значение датчика, соответствующее тишине (по умолчанию `4095`).
+- **loud**: сырое значение датчика, соответствующее самому громкому звуку (по умолчанию `0`).
 
-## Example
+## Пример
 
-Calibrate the dBA sound range and display the normalized sound level.
+Откалибровать диапазон уровня звука в дБА и вывести нормализованное значение на экран.
 
 ```blocks
 sensors.nxtSound1.setDbARange(3800, 600)
@@ -29,11 +29,11 @@ forever(function () {
 })
 ```
 
-## See Also
+## См. также
 
-[set dB range](/reference/sensors/nxt-sound-sensor/set-db-range),
-[sound level](/reference/sensors/nxt-sound-sensor/sound-level),
-[sound level (raw)](/reference/sensors/nxt-sound-sensor/sound-level-raw)
+[установить диапазон дБ](/reference/sensors/nxt-sound-sensor/set-db-range),
+[уровень звука](/reference/sensors/nxt-sound-sensor/sound-level),
+[уровень звука (сырой)](/reference/sensors/nxt-sound-sensor/sound-level-raw)
 
 ```package
 nxt-sound-sensor

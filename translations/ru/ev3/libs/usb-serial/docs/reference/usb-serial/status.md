@@ -1,18 +1,18 @@
-# USB serial status
+# статус USB Serial
 
-Get the current connection state of the USB Serial host driver.
+Получает текущее состояние соединения хост-драйвера USB Serial.
 
 ```sig
 usbSerial.status()
 ```
 
-## Returns
+## Возвращает
 
-- a `UsbSerialStatus` value: `Disconnected` (`0`), `Searching` (`1`), `Connected` (`2`), or `Error` (`3`).
+- значение `UsbSerialStatus`: `Disconnected` (`0`), `Searching` (`1`), `Connected` (`2`) или `Error` (`3`).
 
-## Example
+## Пример
 
-Check if the USB Serial driver encountered an error and show diagnostic info on the screen.
+Проверить, возникла ли ошибка в драйвере USB Serial, и вывести диагностическую информацию на экран.
 
 ```blocks
 if (usbSerial.status() == UsbSerialStatus.Error) {
@@ -21,11 +21,11 @@ if (usbSerial.status() == UsbSerialStatus.Error) {
 }
 ```
 
-## See also
+## См. также
 
-[USB serial connected](/reference/usb-serial/is-connected),
-[USB serial device info](/reference/usb-serial/device-info),
-[connect USB serial](/reference/usb-serial/connect)
+[USB Serial подключён](/reference/usb-serial/is-connected),
+[сведения об устройстве USB Serial](/reference/usb-serial/device-info),
+[подключить USB Serial](/reference/usb-serial/connect)
 
 ```package
 usb-serial
