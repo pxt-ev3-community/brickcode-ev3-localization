@@ -28,6 +28,7 @@
   "brick.setStatusLight|param|pattern": "the lights pattern to use. eg: StatusLight.Orange",
   "brick.statusLight": "Gets the current light pattern.",
   "control": "Program controls and events.",
+  "control.EulerIntegrator.resetTime": "Clears the pending rate and re-anchors the timestamp without resetting the accumulated value.",
   "control.Timer": "A timer",
   "control.Timer.millis": "Get the elapsed time in millis since the last reset",
   "control.Timer.pauseUntil": "Pause until the timer reaches the given amount of milliseconds",
@@ -175,6 +176,7 @@
   "sensors.internal.readUartInfo": "Reads mode descriptor metadata (TYPES) for a UART sensor on a 0-based input port (0..3).",
   "sensors.internal.setAnalogMode": "Configures an NXT analog sensor type and mode on a 0-based input port (0..3) via /dev/lms_analog ioctl.",
   "sensors.internal.setUartModes": "Applies the current DEVCON configuration to all connected UART ports and waits for data readiness.",
+  "sensors.internal.uartReset": "Resets the UART driver state on a 0-based input port (0..3) by setting its connection to CONN_NONE.",
   "sensors.internal.updateUartMode": "Writes the requested UART connection and mode for a 0-based port (0..3) into the shared DEVCON buffer.",
   "serial.writeDmesg": "Send DMESG debug buffer over serial."
 }
