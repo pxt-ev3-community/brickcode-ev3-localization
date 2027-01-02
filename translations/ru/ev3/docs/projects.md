@@ -83,7 +83,7 @@
         "imageUrl": "/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-1.jpg"
     },
     {
-        "name": "Real World Vehicles",
+        "name": "Современный транспорт",
         "url": "/lessons/real-world-vehicles",
         "imageUrl": "/static/lessons/real-world-vehicles/make-a-speed-control-system/cover.jpg"
     }
@@ -108,5 +108,5 @@
 [Космические проекты](/lessons/space-challenge),
 [Задания по программированию](/lessons/coding-activities),
 [Мейкерство](/lessons/maker),
-[Real World Vehicles](/lessons/real-world-vehicles)
+[Современный транспорт](/lessons/real-world-vehicles)
 

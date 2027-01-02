@@ -104,7 +104,7 @@
   - [Создание проигрывателя](/lessons/maker/sound-machine)
   - [Создание марионетки](/lessons/maker/puppet)
   - [Создание охранного устройства](/lessons/maker/security-gadget)
-- [Real World Vehicles](/lessons/real-world-vehicles)
+- [Современный транспорт](/lessons/real-world-vehicles)
   - [Система круиз-контроля](/lessons/real-world-vehicles/make-a-speed-control-system)
   - [Автономный робот-исследователь](/lessons/real-world-vehicles/make-an-autonomous-robotic-explorer)
   - [Беспилотный автомобиль](/lessons/real-world-vehicles/make-a-driverless-car)
